@@ -389,6 +389,7 @@ export const SERIES: readonly Series[] = [
     story: [
       'Con bacterias, la evolución en el laboratorio sigue dando mejoras tras decenas de miles de generaciones, cada vez más pequeñas. Quiero saber si aquí también, o si estos programas llegan a un techo.',
       'Hasta ahora siguen mejorando, cada vez más despacio. Pero no en todo: en un mundo lleno ganan casi siempre a sus antepasados, y en uno vacío algunos empiezan mucho peor.',
+      'La capacidad de ocupar terreno vacío se estropea cuando no hace falta. Con desastres que dejan media tierra vacía no se pierde: mejora, y sin que se vea un precio.',
     ],
     entries: [
       {
@@ -430,9 +431,16 @@ export const SERIES: readonly Series[] = [
         learned: 'Mejoran en lo que su mundo les pide. Lo que no usan puede perderse: en 26 mundos la capacidad de colonizar cae a la mitad o menos.',
       },
       {
-        id: '050-desastres', verdict: 'en-marcha', date: '2026-12-24',
+        id: '050-desastres', verdict: 'a-medias', date: '2026-12-24',
         question: 'Si hay que volver a colonizar, ¿se conserva esa capacidad?, ¿y a qué precio?',
         prediction: 'Se conservaría con desastres periódicos, y a cambio competirían peor en un mundo lleno.',
+        result: 'Lo primero, sí: con desastres colonizan mejor en 72 de 90 mundos. El precio no se ve: en un mundo lleno los de vida tranquila ganan 41 de 90.',
+        learned: 'Lo que no se usa se estropea, y lo que se usa mejora sin un precio visible. Falta saber si lo consigue el terreno vacío o las muertes.',
+      },
+      {
+        id: '051-muertes-repartidas', verdict: 'en-marcha', date: '2026-12-24',
+        question: '¿Hace falta terreno vacío, o basta con que mueran muchos?',
+        prediction: 'Con las mismas muertes repartidas por todo el tablero también colonizarían mejor que en un mundo tranquilo, pero menos que con media tierra vacía.',
         result: 'Todavía calculando.',
         learned: 'Pendiente.',
       },

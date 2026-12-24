@@ -6,3 +6,9 @@ export function clearHalf(world: World): number {
   const start = world.rng.below(width);
   return world.clear((cell) => (cell % width - start + width) % width < width / 2);
 }
+
+/** Kills each organism with probability one half, wherever it is: as many deaths as clearHalf, without an empty region. */
+export function thinHalf(world: World): number {
+  const { rng } = world;
+  return world.clear(() => rng.chance(0.5));
+}
