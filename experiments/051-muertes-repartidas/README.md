@@ -65,3 +65,31 @@ Necesita los datos de `runs/050/`.
 seq 50001 50090 | xargs -P 2 -L 1 node --max-old-space-size=256 experiments/051-muertes-repartidas/run.ts
 node experiments/051-muertes-repartidas/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-24. Datos en `results.json`.
+
+**Validez:** se cumple. Los 90 mundos tienen todas las medidas. En el futuro repartido nacen 0,95 veces las crías del futuro en banda (mediana), dentro de lo exigido.
+
+1. **Las muertes bastan para mejorar:** el futuro repartido coloniza mejor que el tranquilo en 59 de 90 mundos, p = 0,004. Predicción cumplida.
+2. **El terreno vacío no añade un efecto grande:** el futuro en banda gana al repartido en 53 de 90, p = 0,11. La prueba de equivalencia descarta un reparto de 70 a 30, p = 0,016. Predicción fallida.
+
+| Secundarias, sin umbral | Mundos | p |
+|---|---|---|
+| El repartido coloniza mejor que en el tick 25.000 | 74 de 90 | 4 × 10⁻¹⁰ |
+| Gana al tranquilo en un mundo lleno | 64 de 90 | 0,00008 |
+| Gana al de banda en un mundo lleno | 61 de 90 | 0,001 |
+| Gana a la población del tick 25.000 en un mundo lleno | 90 de 90 | 2 × 10⁻²⁷ |
+
+## Conclusión
+
+**Se cumple la primera predicción y falla la segunda.** Según la tabla escrita: bastan las muertes, y el terreno vacío no añade un efecto grande. Uno moderado no queda descartado.
+
+**Lo que no esperaba:** las poblaciones con muertes repartidas también compiten mejor en un mundo lleno, contra las tranquilas y contra las de banda. Era una medida secundaria, así que es una pista fuerte y no una conclusión.
+
+Eso cambia cómo leo el 050. "Lo que se usa se conserva" explica que no pierdan la colonización, pero no que mejoren en las dos cosas. Una explicación más simple es que, cuando muchos mueren, nacen más: hay más mutaciones y más selección en el mismo tiempo. Aquí nacen 1,8 veces las crías del futuro tranquilo (mediana).
+
+**Visto después:** el terreno vacío quizá proteja de los peores casos. La colonización cae a la mitad o menos en 0 mundos con banda y en 5 con muertes repartidas (30 en los tranquilos). Son pocos para afirmarlo.
+
+**Siguiente paso:** el 052 repite la sorpresa con mundos nuevos y la prueba con el mismo número de nacimientos.

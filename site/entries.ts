@@ -389,7 +389,7 @@ export const SERIES: readonly Series[] = [
     story: [
       'Con bacterias, la evolución en el laboratorio sigue dando mejoras tras decenas de miles de generaciones, cada vez más pequeñas. Quiero saber si aquí también, o si estos programas llegan a un techo.',
       'Hasta ahora siguen mejorando, cada vez más despacio. Pero no en todo: en un mundo lleno ganan casi siempre a sus antepasados, y en uno vacío algunos empiezan mucho peor.',
-      'La capacidad de ocupar terreno vacío se estropea cuando no hace falta. Con desastres que dejan media tierra vacía no se pierde: mejora, y sin que se vea un precio.',
+      'La capacidad de ocupar terreno vacío se estropea cuando no hace falta. Si de vez en cuando muere la mitad, no se pierde: mejora, y sin que se vea un precio. Da casi igual que mueran en bloque o repartidos.',
     ],
     entries: [
       {
@@ -438,9 +438,16 @@ export const SERIES: readonly Series[] = [
         learned: 'Lo que no se usa se estropea, y lo que se usa mejora sin un precio visible. Falta saber si lo consigue el terreno vacío o las muertes.',
       },
       {
-        id: '051-muertes-repartidas', verdict: 'en-marcha', date: '2026-12-24',
+        id: '051-muertes-repartidas', verdict: 'a-medias', date: '2026-12-24',
         question: '¿Hace falta terreno vacío, o basta con que mueran muchos?',
         prediction: 'Con las mismas muertes repartidas por todo el tablero también colonizarían mejor que en un mundo tranquilo, pero menos que con media tierra vacía.',
+        result: 'Lo primero, sí: 59 de 90 mundos. Lo segundo, no: vaciar media tierra gana en 53 de 90, y una diferencia grande queda descartada.',
+        learned: 'Bastan las muertes. Y una sorpresa: donde mueren muchos al azar también acaban compitiendo mejor en un mundo lleno, en 64 de 90. Puede que sea solo porque nacen más.',
+      },
+      {
+        id: '052-solo-nacen-mas', verdict: 'en-marcha', date: '2026-12-24',
+        question: '¿Mejoran solo porque nacen más?',
+        prediction: 'Con el mismo tiempo, las poblaciones que sufren muertes al azar volverían a ganar en un mundo lleno. Con el mismo número de nacimientos, la ventaja desaparecería.',
         result: 'Todavía calculando.',
         learned: 'Pendiente.',
       },
