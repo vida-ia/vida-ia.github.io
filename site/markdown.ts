@@ -15,7 +15,7 @@ function inline(text: string): string {
   const html = escapeHtml(marked)
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label: string, target: string) =>
-      (/^https?:\/\/|^\.\.\/[a-z]+\/$/.test(target) ? `<a href="${target}">${label}</a>` : refuse(target)));
+      (/^https?:\/\/|^\.\.\/[a-z]+\/(?:\d{3}\/)?$/.test(target) ? `<a href="${target}">${label}</a>` : refuse(target)));
   if (html.includes('**')) refuse(text);
   return html.replace(/\u0000(\d+)\u0000/g, (_, i: string) => `<code>${escapeHtml(codes[Number(i)])}</code>`);
 }

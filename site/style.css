@@ -93,6 +93,9 @@ article > * { max-width: 72ch; }
 article > p, article > ul, article > ol { margin-top: 14px; }
 article > h2 { margin-top: 44px; }
 article li { margin-top: 8px; }
+article > pre { margin-top: 14px; }
+article > p code { overflow-wrap: anywhere; }
+article > .actions { margin-top: 28px; }
 .where { color: var(--soft); margin-bottom: 12px; }
 .versus { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 28px; max-width: 980px; }
 .versus section { background: var(--panel); padding: 22px 26px 26px; }

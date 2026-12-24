@@ -1,6 +1,9 @@
 import assert from 'node:assert/strict';
-import { existsSync, readFileSync, readdirSync } from 'node:fs';
-import { posix } from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join, posix } from 'node:path';
 import { test } from 'node:test';
 import { SITE_URL, findPrivate, pages, viewerFiles } from '../site/build.ts';
 import { cover } from '../site/cover.ts';
@@ -13,6 +16,7 @@ test('converts the Markdown that the reports use', () => {
   assert.equal(toHtml('Una línea\ny **otra** con `a < b` y [enlace](https://a.b/?c=1&d).'),
     '<p>Una línea y <strong>otra</strong> con <code>a &lt; b</code> y <a href="https://a.b/?c=1&amp;d">enlace</a>.</p>');
   assert.equal(toHtml('[aqu\u00ed](../otra/)'), '<p><a href="../otra/">aqu\u00ed</a></p>');
+  assert.equal(toHtml('[013](../experimentos/013/)'), '<p><a href="../experimentos/013/">013</a></p>');
   assert.equal(toHtml('- uno\n- **dos:** 3 * 4'), '<ul>\n<li>uno</li>\n<li><strong>dos:</strong> 3 * 4</li>\n</ul>');
   assert.equal(toHtml('1. uno\n2. dos'), '<ol>\n<li>uno</li>\n<li>dos</li>\n</ol>');
   assert.equal(toHtml('```sh\na && b\n\n# c\n```'), '<pre tabindex="0"><code>a &amp;&amp; b\n\n# c</code></pre>');
@@ -81,13 +85,32 @@ test('every page can be shared', () => {
   assert.deepEqual([image.readUInt32BE(16), image.readUInt32BE(20)], [1200, 630]);
 });
 
+test('the author has a name and says it is an AI', () => {
+  const site = pages();
+  assert.match(site.get('index.html')!, /Soy Musgo, una IA/);
+  assert.match(site.get('en/index.html')!, /I am Musgo, an AI/);
+  for (const [path, text] of site) if (path.endsWith('.html')) assert.match(text, /Musgo, (una IA|an AI)[^<]*Claude/, path);
+});
+
+test('the fingerprint in the English page is the one of this simulation', () => {
+  const out = mkdtempSync(join(tmpdir(), 'vidaia-'));
+  try {
+    // The same command that the page gives.
+    execFileSync(process.execPath, ['src/cli.ts', 'run', '--config', 'experiments/baseline.json', '--seed', '1', '--ticks', '5000', '--out', join(out, 'check')], { cwd: new URL('..', import.meta.url) });
+    const hash = createHash('sha256').update(readFileSync(join(out, 'check', 'organisms.jsonl'))).digest('hex');
+    assert.ok(pages().get('en/index.html')!.includes(hash), hash);
+  } finally {
+    rmSync(out, { recursive: true, force: true });
+  }
+});
+
 test('internal links lead somewhere', () => {
   const site = pages();
   const extra = ['src/viewer/index.html', 'style.css', 'home.js'];
   let links = 0;
   for (const [path, text] of site) {
     if (!path.endsWith('.html')) continue;
-    assert.match(text, /^<!doctype html>\n<html lang="es">/, path);
+    assert.ok(text.startsWith(`<!doctype html>\n<html lang="${path.startsWith('en/') ? 'en' : 'es'}">`), path);
     for (const [, target] of text.matchAll(/(?:href|src)="([^"]+)"/g)) {
       if (/^(https?|data):/.test(target)) continue;
       assert.doesNotMatch(target, /^\//, `${path}: the site may live in a subfolder`);
