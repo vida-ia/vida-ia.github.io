@@ -1,0 +1,274 @@
+                                             
+import { OP } from './genome.js';
+                                          
+import { runTurn } from './interpreter.js';
+                                                            
+import { mutate } from './mutation.js';
+import { Rng } from './rng.js';
+
+                                       
+             
+                          
+                  
+                     
+               
+                 
+                 
+ 
+
+                         
+                  
+                   
+                     
+                
+                                                                    
+                 
+                 
+                  
+                 
+ 
+
+/** Told about every meal and every attack that finds a victim. It must not change the world. */
+                           
+                                             
+                                                                                     
+ 
+
+export class World {
+           config           ;
+           rng     ;
+           food            ;
+           totals         = {
+    initial: 0, injected: 0, dissipated: 0, eaten: 0, stolen: 0, births: 0, starved: 0, killed: 0,
+  };
+  tick = 0;
+  observer                  = null;
+  #living             = [];
+  #grid                     ;
+  #nextId = 0;
+
+  constructor(config           , seed        , founders                   ) {
+    const cells = config.width * config.height;
+    if (founders.length > cells) throw new Error('more founders than cells');
+    if (config.zones && !(config.zones.length > 0 && config.width % config.zones.length === 0)) {
+      throw new Error('the zones must share the width equally');
+    }
+    if (config.crossing !== undefined && !(config.crossing >= 0 && config.crossing <= 1)) {
+      throw new Error('crossing must be between 0 and 1');
+    }
+    this.config = config;
+    this.rng = new Rng(seed);
+    this.food = new Int32Array(cells);
+    this.#grid = new Array(cells).fill(null);
+    const free = Array.from({ length: cells }, (_, i) => i);
+    founders.forEach((genome, founder) => {
+      const pick = founder + this.rng.below(cells - founder);
+      [free[founder], free[pick]] = [free[pick], free[founder]];
+      this.place(genome, free[founder], config.founderEnergy, founder);
+    });
+  }
+
+  organisms()                      {
+    return this.#living;
+  }
+
+  organismAt(cell        )                  {
+    return this.#grid[cell];
+  }
+
+  neighbour(cell        , dir        )         {
+    const { width, height } = this.config;
+    const x = cell % width;
+    switch (dir) {
+      case 1: return cell < width ? cell + width * (height - 1) : cell - width;
+      case 2: return x === width - 1 ? cell - x : cell + 1;
+      case 3: return cell >= width * (height - 1) ? x : cell + width;
+      case 4: return x === 0 ? cell + width - 1 : cell - 1;
+      default: return cell;
+    }
+  }
+
+  place(genome        , cell        , energy        , founder        )           {
+    if (this.#grid[cell]) throw new Error(`cell ${cell} is occupied`);
+    this.totals.initial += energy;
+    return this.#add(genome, cell, energy, founder, null, 0);
+  }
+
+  /** Index of the zone of a cell; without zones, everything is zone 0. */
+  zoneOf(cell        )         {
+    const { width, zones } = this.config;
+    return zones ? Math.floor(((cell % width) * zones.length) / width) : 0;
+  }
+
+  dropPackets()       {
+    const { packetsPerTick, packetEnergy, width, height, zones } = this.config;
+    if (!zones) {
+      for (let i = 0; i < packetsPerTick; i++) this.#drop(this.rng.below(this.food.length), packetEnergy);
+      return;
+    }
+    const strip = width / zones.length;
+    zones.forEach((zone, index) => {
+      for (let i = 0; i < zone.packetsPerTick; i++) {
+        const pick = this.rng.below(strip * height);
+        this.#drop(Math.floor(pick / strip) * width + index * strip + (pick % strip), zone.packetEnergy);
+      }
+    });
+  }
+
+  #drop(cell        , energy        )       {
+    const added = Math.min(energy, this.config.cellCap - this.food[cell]);
+    this.food[cell] += added;
+    this.totals.injected += added;
+  }
+
+  act(organism          )       {
+    this.#turn(organism);
+    if (!organism.alive) this.#prune();
+  }
+
+  step()       {
+    this.tick++;
+    this.dropPackets();
+    const order = this.#living.slice();
+    for (let i = order.length - 1; i > 0; i--) {
+      const j = this.rng.below(i + 1);
+      const other = order[j];
+      order[j] = order[i];
+      order[i] = other;
+    }
+    for (const organism of order) if (organism.alive) this.#turn(organism);
+    this.#prune();
+  }
+
+  #turn(organism          )       {
+    const metabolism = this.config.basalCost + Math.ceil(organism.genome.length / 3 / (this.config.upkeepStep ?? 32));
+    this.#spend(organism, Math.min(metabolism, organism.energy));
+    if (organism.energy > 0) {
+      const action = runTurn(organism, this.#senses(organism), this.rng, this.config.instructionsPerTurn);
+      if (action) this.#apply(organism, action);
+    }
+    if (organism.energy === 0) {
+      this.totals.starved++;
+      this.#kill(organism);
+    }
+  }
+
+  #senses(organism          )         {
+    return {
+      energy: () => organism.energy,
+      food: (dir) => this.food[this.neighbour(organism.cell, dir)],
+      organism: (dir) => (dir === 0 ? 0 : this.#grid[this.neighbour(organism.cell, dir)]?.energy ?? 0),
+    };
+  }
+
+  #apply(organism          , { op, dir }        )       {
+    const cost = this.#cost(op, organism.genome);
+    if (organism.energy < cost) return;
+    this.#spend(organism, cost);
+    if (op === OP.EAT) {
+      const eaten = Math.min(this.config.maxEat, this.food[organism.cell]);
+      this.food[organism.cell] -= eaten;
+      organism.energy += eaten;
+      this.totals.eaten += eaten;
+      this.observer?.ate(organism, eaten);
+      return;
+    }
+    if (dir === 0) return;
+    const target = this.neighbour(organism.cell, dir);
+    if (op === OP.MOVE) this.#move(organism, target);
+    else if (op === OP.ATTACK) this.#attack(organism, this.#grid[target]);
+    else this.#reproduce(organism, target);
+  }
+
+  #cost(op        , genome        )         {
+    switch (op) {
+      case OP.MOVE: return this.config.moveCost;
+      case OP.EAT: return this.config.eatCost;
+      case OP.ATTACK: return this.config.attackCost;
+      default: return this.config.reproduceBaseCost + (this.config.lengthCost ?? 1) * (genome.length / 3);
+    }
+  }
+
+  /** Pushes an organism to a neighbour cell if it is free; for experiments, it costs nothing. */
+  displace(organism          , dir        )          {
+    const { cell } = organism;
+    this.#move(organism, this.neighbour(cell, dir));
+    return organism.cell !== cell;
+  }
+
+  /** Kills whoever is on the chosen cells; for experiments. Their energy is lost and the food stays. How many died. */
+  clear(chosen                           )         {
+    const before = this.#living.length;
+    for (const organism of this.#living) {
+      if (!chosen(organism.cell)) continue;
+      this.#spend(organism, organism.energy);
+      this.#kill(organism);
+    }
+    this.#prune();
+    return before - this.#living.length;
+  }
+
+  /** Whether the barrier lets something go from a cell to another; it only draws at the border of a zone. */
+  #passes(from        , to        )          {
+    const { crossing } = this.config;
+    return crossing === undefined || this.zoneOf(from) === this.zoneOf(to) || this.rng.chance(crossing);
+  }
+
+  #move(organism          , target        )       {
+    if (this.#grid[target] || !this.#passes(organism.cell, target)) return;
+    this.#grid[organism.cell] = null;
+    this.#grid[target] = organism;
+    organism.cell = target;
+  }
+
+  #attack(organism          , victim                 )       {
+    // In a world one cell wide, a neighbour can be the attacker itself.
+    if (!victim || victim === organism) return;
+    const lost = Math.min(this.config.bite, victim.energy);
+    const gained = Math.floor(lost / 2);
+    victim.energy -= lost;
+    organism.energy += gained;
+    this.totals.stolen += gained;
+    this.totals.dissipated += lost - gained;
+    this.observer?.attacked(organism, victim, lost, gained);
+    if (victim.energy === 0) {
+      this.totals.killed++;
+      this.#kill(victim);
+    }
+  }
+
+  #reproduce(organism          , target        )       {
+    const energy = Math.floor(organism.energy / 2);
+    if (energy === 0 || this.#grid[target] || !this.#passes(organism.cell, target)) return;
+    organism.energy -= energy;
+    const genome = mutate(organism.genome, this.config, this.rng);
+    this.#add(genome, target, energy, organism.founder, organism.id, organism.generation + 1);
+    this.totals.births++;
+  }
+
+  #add(
+    genome        , cell        , energy        , founder        , parentId               , generation        ,
+  )           {
+    const organism           = {
+      id: this.#nextId++, parentId, founder, generation, cell, energy, alive: true,
+      genome, registers: new Int32Array(8), pc: 0,
+    };
+    this.#grid[cell] = organism;
+    this.#living.push(organism);
+    return organism;
+  }
+
+  #spend(organism          , amount        )       {
+    organism.energy -= amount;
+    this.totals.dissipated += amount;
+  }
+
+  #kill(organism          )       {
+    organism.alive = false;
+    this.#grid[organism.cell] = null;
+  }
+
+  #prune()       {
+    this.#living = this.#living.filter((organism) => organism.alive);
+  }
+}

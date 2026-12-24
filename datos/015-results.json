@@ -1,0 +1,3135 @@
+{
+ "summary": {
+  "validity": {
+   "stillThieves": 22,
+   "of": 40
+  },
+  "higher": 28,
+  "of": 40,
+  "p": 0.01658900337497471,
+  "medianWithTheft": 0.7148835196754688,
+  "medianWithoutTheft": 0.4415392228378642
+ },
+ "pairs": [
+  {
+   "seed": 15001,
+   "finalTheft": 0.0407853578381416,
+   "withTheft": 0.7318902332113724,
+   "withoutTheft": 0.8069025007340224,
+   "theft": {
+    "population": 1186,
+    "finalTheft": 0.0407853578381416,
+    "trials": [
+     {
+      "armed": 935,
+      "control": 1258,
+      "stolenShare": 0.0368174634403126
+     },
+     {
+      "armed": 973,
+      "control": 1284,
+      "stolenShare": 0.0300540930856512
+     },
+     {
+      "armed": 880,
+      "control": 1295,
+      "stolenShare": 0.04257699154470858
+     },
+     {
+      "armed": 900,
+      "control": 1248,
+      "stolenShare": 0.03537506113675316
+     },
+     {
+      "armed": 973,
+      "control": 1275,
+      "stolenShare": 0.03556866076545637
+     },
+     {
+      "armed": 919,
+      "control": 1265,
+      "stolenShare": 0.040259598595959956
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1290,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 118,
+      "control": 269,
+      "stolenShare": 0.1423654813330885
+     },
+     {
+      "armed": 114,
+      "control": 121,
+      "stolenShare": 0.15303442723851438
+     },
+     {
+      "armed": 109,
+      "control": 101,
+      "stolenShare": 0.17122686270085113
+     },
+     {
+      "armed": 115,
+      "control": 127,
+      "stolenShare": 0.1748412084971027
+     },
+     {
+      "armed": 107,
+      "control": 131,
+      "stolenShare": 0.17197972206878248
+     },
+     {
+      "armed": 783,
+      "control": 1188,
+      "stolenShare": 0.04576475800649543
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15002,
+   "finalTheft": 0.004453602101573758,
+   "withTheft": 0.17917394737260692,
+   "withoutTheft": 0.9622078857518609,
+   "theft": {
+    "population": 1242,
+    "finalTheft": 0.004453602101573758,
+    "trials": [
+     {
+      "armed": 162,
+      "control": 971,
+      "stolenShare": 0.08747651951582996
+     },
+     {
+      "armed": 276,
+      "control": 1030,
+      "stolenShare": 0.08072929348430317
+     },
+     {
+      "armed": 157,
+      "control": 1130,
+      "stolenShare": 0.08574602522899089
+     },
+     {
+      "armed": 195,
+      "control": 1126,
+      "stolenShare": 0.07849204653816252
+     },
+     {
+      "armed": 165,
+      "control": 1134,
+      "stolenShare": 0.0941166209225325
+     },
+     {
+      "armed": 206,
+      "control": 1128,
+      "stolenShare": 0.0759803808477947
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1282,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 1216,
+      "control": 1290,
+      "stolenShare": 0.017594407216444185
+     },
+     {
+      "armed": 1234,
+      "control": 1271,
+      "stolenShare": 0.01051137502865231
+     },
+     {
+      "armed": 1242,
+      "control": 1276,
+      "stolenShare": 0.015302842547382971
+     },
+     {
+      "armed": 1270,
+      "control": 1288,
+      "stolenShare": 0.008906827989657994
+     },
+     {
+      "armed": 1248,
+      "control": 1289,
+      "stolenShare": 0.012537614076489567
+     },
+     {
+      "armed": 1209,
+      "control": 1297,
+      "stolenShare": 0.017144088520596987
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15003,
+   "finalTheft": 0.11515040320269257,
+   "withTheft": 0.6109832996757288,
+   "withoutTheft": 0.6538354069308281,
+   "theft": {
+    "population": 1098,
+    "finalTheft": 0.11515040320269257,
+    "trials": [
+     {
+      "armed": 779,
+      "control": 1268,
+      "stolenShare": 0.06392692989510926
+     },
+     {
+      "armed": 846,
+      "control": 1285,
+      "stolenShare": 0.055986719354398314
+     },
+     {
+      "armed": 850,
+      "control": 1337,
+      "stolenShare": 0.05488335892136367
+     },
+     {
+      "armed": 656,
+      "control": 1293,
+      "stolenShare": 0.06815808308785083
+     },
+     {
+      "armed": 795,
+      "control": 1321,
+      "stolenShare": 0.051440144744108324
+     },
+     {
+      "armed": 822,
+      "control": 1268,
+      "stolenShare": 0.05765960655307703
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1331,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 808,
+      "control": 1269,
+      "stolenShare": 0.04965232665629159
+     },
+     {
+      "armed": 809,
+      "control": 1268,
+      "stolenShare": 0.047759269780347564
+     },
+     {
+      "armed": 750,
+      "control": 1262,
+      "stolenShare": 0.05230509758520392
+     },
+     {
+      "armed": 870,
+      "control": 1283,
+      "stolenShare": 0.04224193798552138
+     },
+     {
+      "armed": 863,
+      "control": 1241,
+      "stolenShare": 0.04426441347835067
+     },
+     {
+      "armed": 854,
+      "control": 1255,
+      "stolenShare": 0.04018332156960548
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15004,
+   "finalTheft": 0.13090534883419971,
+   "withTheft": 0.5435181727417313,
+   "withoutTheft": 0.45478360575110766,
+   "theft": {
+    "population": 1072,
+    "finalTheft": 0.13090534883419971,
+    "trials": [
+     {
+      "armed": 194,
+      "control": 301,
+      "stolenShare": 0.18067095542868425
+     },
+     {
+      "armed": 774,
+      "control": 1208,
+      "stolenShare": 0.13659676698973167
+     },
+     {
+      "armed": 157,
+      "control": 297,
+      "stolenShare": 0.2009077232784833
+     },
+     {
+      "armed": 211,
+      "control": 408,
+      "stolenShare": 0.18461480635204794
+     },
+     {
+      "armed": 161,
+      "control": 429,
+      "stolenShare": 0.20527393644950248
+     },
+     {
+      "armed": 162,
+      "control": 292,
+      "stolenShare": 0.2141648068109547
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1238,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 516,
+      "control": 1169,
+      "stolenShare": 0.047324239369950706
+     },
+     {
+      "armed": 455,
+      "control": 1169,
+      "stolenShare": 0.05245187148311777
+     },
+     {
+      "armed": 441,
+      "control": 1160,
+      "stolenShare": 0.0536981988776711
+     },
+     {
+      "armed": 529,
+      "control": 1135,
+      "stolenShare": 0.04508922457393975
+     },
+     {
+      "armed": 481,
+      "control": 1095,
+      "stolenShare": 0.055352998881817536
+     },
+     {
+      "armed": 683,
+      "control": 1115,
+      "stolenShare": 0.03368685425978058
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15005,
+   "finalTheft": 0.05772098887329656,
+   "withTheft": 0.250299636364183,
+   "withoutTheft": 0.019692121786377182,
+   "theft": {
+    "population": 1216,
+    "finalTheft": 0.05772098887329656,
+    "trials": [
+     {
+      "armed": 332,
+      "control": 1048,
+      "stolenShare": 0.17464122932379586
+     },
+     {
+      "armed": 193,
+      "control": 962,
+      "stolenShare": 0.19033839289788357
+     },
+     {
+      "armed": 163,
+      "control": 863,
+      "stolenShare": 0.21895335911724925
+     },
+     {
+      "armed": 284,
+      "control": 1071,
+      "stolenShare": 0.18778668791592756
+     },
+     {
+      "armed": 269,
+      "control": 1048,
+      "stolenShare": 0.16246541861791716
+     },
+     {
+      "armed": 269,
+      "control": 983,
+      "stolenShare": 0.18528077782576008
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1287,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 12,
+      "control": 1138,
+      "stolenShare": 0.1277485670346733
+     },
+     {
+      "armed": 24,
+      "control": 1234,
+      "stolenShare": 0.10825911254357468
+     },
+     {
+      "armed": 65,
+      "control": 1200,
+      "stolenShare": 0.10744041052407877
+     },
+     {
+      "armed": 14,
+      "control": 1174,
+      "stolenShare": 0.12372706375930675
+     },
+     {
+      "armed": 18,
+      "control": 1181,
+      "stolenShare": 0.12536942788498473
+     },
+     {
+      "armed": 8,
+      "control": 1172,
+      "stolenShare": 0.12655001066895438
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15006,
+   "finalTheft": 0.12918431917615464,
+   "withTheft": 0.4868087113341653,
+   "withoutTheft": 0.1796157227277805,
+   "theft": {
+    "population": 1078,
+    "finalTheft": 0.12918431917615464,
+    "trials": [
+     {
+      "armed": 563,
+      "control": 1479,
+      "stolenShare": 0.21135410362077273
+     },
+     {
+      "armed": 798,
+      "control": 1226,
+      "stolenShare": 0.06590393652335234
+     },
+     {
+      "armed": 332,
+      "control": 1463,
+      "stolenShare": 0.19199989934961986
+     },
+     {
+      "armed": 632,
+      "control": 1308,
+      "stolenShare": 0.08278397139957933
+     },
+     {
+      "armed": 833,
+      "control": 1304,
+      "stolenShare": 0.0608133245166284
+     },
+     {
+      "armed": 716,
+      "control": 1325,
+      "stolenShare": 0.0719052865010484
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1348,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 223,
+      "control": 1287,
+      "stolenShare": 0.2100420049845208
+     },
+     {
+      "armed": 204,
+      "control": 1277,
+      "stolenShare": 0.19859086055307726
+     },
+     {
+      "armed": 252,
+      "control": 1327,
+      "stolenShare": 0.2034827672411512
+     },
+     {
+      "armed": 234,
+      "control": 1237,
+      "stolenShare": 0.21596755773213835
+     },
+     {
+      "armed": 235,
+      "control": 1293,
+      "stolenShare": 0.20890323167342562
+     },
+     {
+      "armed": 246,
+      "control": 1338,
+      "stolenShare": 0.20501510125187877
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15007,
+   "finalTheft": 0.1196124322556601,
+   "withTheft": 0.7144120467736722,
+   "withoutTheft": 0.0019159086513864726,
+   "theft": {
+    "population": 1079,
+    "finalTheft": 0.1196124322556601,
+    "trials": [
+     {
+      "armed": 948,
+      "control": 1252,
+      "stolenShare": 0.04627014287367679
+     },
+     {
+      "armed": 882,
+      "control": 1265,
+      "stolenShare": 0.04564219952781454
+     },
+     {
+      "armed": 899,
+      "control": 1276,
+      "stolenShare": 0.04872936317447877
+     },
+     {
+      "armed": 962,
+      "control": 1290,
+      "stolenShare": 0.04339807932353051
+     },
+     {
+      "armed": 842,
+      "control": 1289,
+      "stolenShare": 0.05205630913408221
+     },
+     {
+      "armed": 934,
+      "control": 1282,
+      "stolenShare": 0.042387774662823154
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1670,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 2,
+      "control": 1648,
+      "stolenShare": 0.1773897960709023
+     },
+     {
+      "armed": 6,
+      "control": 1646,
+      "stolenShare": 0.17682716411380203
+     },
+     {
+      "armed": 1,
+      "control": 1637,
+      "stolenShare": 0.1753658989536662
+     },
+     {
+      "armed": 3,
+      "control": 1666,
+      "stolenShare": 0.1736467328507284
+     },
+     {
+      "armed": 4,
+      "control": 1647,
+      "stolenShare": 0.18144102609655477
+     },
+     {
+      "armed": 3,
+      "control": 1670,
+      "stolenShare": 0.1770994781885143
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15008,
+   "finalTheft": 0.11981657597527585,
+   "withTheft": 0.7023342189607343,
+   "withoutTheft": 0.14165181230026444,
+   "theft": {
+    "population": 1082,
+    "finalTheft": 0.11981657597527585,
+    "trials": [
+     {
+      "armed": 938,
+      "control": 1223,
+      "stolenShare": 0.04232619821821091
+     },
+     {
+      "armed": 798,
+      "control": 1283,
+      "stolenShare": 0.053877379732227164
+     },
+     {
+      "armed": 872,
+      "control": 1270,
+      "stolenShare": 0.0424971393981621
+     },
+     {
+      "armed": 877,
+      "control": 1293,
+      "stolenShare": 0.04466210471528381
+     },
+     {
+      "armed": 1017,
+      "control": 1277,
+      "stolenShare": 0.03302145768153875
+     },
+     {
+      "armed": 843,
+      "control": 1270,
+      "stolenShare": 0.044946998906269554
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1225,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 248,
+      "control": 1036,
+      "stolenShare": 0.06818061247188052
+     },
+     {
+      "armed": 78,
+      "control": 1069,
+      "stolenShare": 0.09084455156137437
+     },
+     {
+      "armed": 230,
+      "control": 961,
+      "stolenShare": 0.08527150228695281
+     },
+     {
+      "armed": 147,
+      "control": 1084,
+      "stolenShare": 0.08612352706327558
+     },
+     {
+      "armed": 76,
+      "control": 1050,
+      "stolenShare": 0.08906742583801519
+     },
+     {
+      "armed": 98,
+      "control": 1086,
+      "stolenShare": 0.08908798319999087
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15009,
+   "finalTheft": 0.11931940226546925,
+   "withTheft": 0.8413283631708518,
+   "withoutTheft": 0.2323898769717736,
+   "theft": {
+    "population": 1120,
+    "finalTheft": 0.11931940226546925,
+    "trials": [
+     {
+      "armed": 1567,
+      "control": 1793,
+      "stolenShare": 0.14162966449055753
+     },
+     {
+      "armed": 1139,
+      "control": 1803,
+      "stolenShare": 0.19803240336752564
+     },
+     {
+      "armed": 1469,
+      "control": 1529,
+      "stolenShare": 0.15749396542165284
+     },
+     {
+      "armed": 1169,
+      "control": 1407,
+      "stolenShare": 0.15665536198236335
+     },
+     {
+      "armed": 1505,
+      "control": 1742,
+      "stolenShare": 0.16316831322851746
+     },
+     {
+      "armed": 1511,
+      "control": 1704,
+      "stolenShare": 0.16453694343262532
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1265,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 276,
+      "control": 1237,
+      "stolenShare": 0.08418101666578146
+     },
+     {
+      "armed": 276,
+      "control": 1221,
+      "stolenShare": 0.07745301835464095
+     },
+     {
+      "armed": 242,
+      "control": 1213,
+      "stolenShare": 0.08993994771962274
+     },
+     {
+      "armed": 410,
+      "control": 1188,
+      "stolenShare": 0.0656003930291906
+     },
+     {
+      "armed": 186,
+      "control": 1251,
+      "stolenShare": 0.08660504763996214
+     },
+     {
+      "armed": 303,
+      "control": 1203,
+      "stolenShare": 0.08182088925514962
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15010,
+   "finalTheft": 0.0028475726884825336,
+   "withTheft": 0.784911356465432,
+   "withoutTheft": 0.4909629322715614,
+   "theft": {
+    "population": 1273,
+    "finalTheft": 0.0028475726884825336,
+    "trials": [
+     {
+      "armed": 1008,
+      "control": 1270,
+      "stolenShare": 0.0251376361490655
+     },
+     {
+      "armed": 936,
+      "control": 1256,
+      "stolenShare": 0.03297148372889413
+     },
+     {
+      "armed": 1049,
+      "control": 1249,
+      "stolenShare": 0.020804179723191454
+     },
+     {
+      "armed": 1037,
+      "control": 1265,
+      "stolenShare": 0.02535428445733267
+     },
+     {
+      "armed": 875,
+      "control": 1285,
+      "stolenShare": 0.03487976114149041
+     },
+     {
+      "armed": 1030,
+      "control": 1241,
+      "stolenShare": 0.024667931688804556
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1188,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 461,
+      "control": 1106,
+      "stolenShare": 0.04486657807519277
+     },
+     {
+      "armed": 511,
+      "control": 1150,
+      "stolenShare": 0.04223115585629556
+     },
+     {
+      "armed": 581,
+      "control": 1185,
+      "stolenShare": 0.042285561547199944
+     },
+     {
+      "armed": 560,
+      "control": 1136,
+      "stolenShare": 0.03792586037046894
+     },
+     {
+      "armed": 629,
+      "control": 1140,
+      "stolenShare": 0.03575054632655824
+     },
+     {
+      "armed": 626,
+      "control": 1139,
+      "stolenShare": 0.04091028006101748
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15011,
+   "finalTheft": 0.004619968589663706,
+   "withTheft": 0.800392238819088,
+   "withoutTheft": 0.03456601177519953,
+   "theft": {
+    "population": 1271,
+    "finalTheft": 0.004619968589663706,
+    "trials": [
+     {
+      "armed": 974,
+      "control": 1279,
+      "stolenShare": 0.028170561776344468
+     },
+     {
+      "armed": 1087,
+      "control": 1240,
+      "stolenShare": 0.018155640363914597
+     },
+     {
+      "armed": 1040,
+      "control": 1276,
+      "stolenShare": 0.024495904895005166
+     },
+     {
+      "armed": 1027,
+      "control": 1279,
+      "stolenShare": 0.026415953127539398
+     },
+     {
+      "armed": 943,
+      "control": 1251,
+      "stolenShare": 0.028680017541295132
+     },
+     {
+      "armed": 1000,
+      "control": 1262,
+      "stolenShare": 0.02867131506089461
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1221,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 26,
+      "control": 990,
+      "stolenShare": 0.10989428294929747
+     },
+     {
+      "armed": 46,
+      "control": 1012,
+      "stolenShare": 0.10812216892364855
+     },
+     {
+      "armed": 24,
+      "control": 1009,
+      "stolenShare": 0.12079407976379575
+     },
+     {
+      "armed": 21,
+      "control": 1037,
+      "stolenShare": 0.11028888856838236
+     },
+     {
+      "armed": 78,
+      "control": 1111,
+      "stolenShare": 0.10816354919718955
+     },
+     {
+      "armed": 23,
+      "control": 1073,
+      "stolenShare": 0.11036953117857452
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15012,
+   "finalTheft": 0.013422575112108646,
+   "withTheft": 0.9613258229631866,
+   "withoutTheft": 0.008408433202019587,
+   "theft": {
+    "population": 1320,
+    "finalTheft": 0.013422575112108646,
+    "trials": [
+     {
+      "armed": 405,
+      "control": 520,
+      "stolenShare": 0.1628453994351024
+     },
+     {
+      "armed": 128,
+      "control": 131,
+      "stolenShare": 0.1802997805089669
+     },
+     {
+      "armed": 143,
+      "control": 130,
+      "stolenShare": 0.1843620696266292
+     },
+     {
+      "armed": 148,
+      "control": 139,
+      "stolenShare": 0.17942805270283313
+     },
+     {
+      "armed": 143,
+      "control": 180,
+      "stolenShare": 0.15432441050847132
+     },
+     {
+      "armed": 299,
+      "control": 284,
+      "stolenShare": 0.16262886450695133
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1293,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 7,
+      "control": 1221,
+      "stolenShare": 0.13079124011357826
+     },
+     {
+      "armed": 6,
+      "control": 1218,
+      "stolenShare": 0.12494607527705093
+     },
+     {
+      "armed": 11,
+      "control": 1229,
+      "stolenShare": 0.12090487055030436
+     },
+     {
+      "armed": 12,
+      "control": 1196,
+      "stolenShare": 0.12433869351304946
+     },
+     {
+      "armed": 12,
+      "control": 1202,
+      "stolenShare": 0.12314114069830272
+     },
+     {
+      "armed": 13,
+      "control": 1201,
+      "stolenShare": 0.12511835965315546
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15013,
+   "finalTheft": 0.12212812740383772,
+   "withTheft": 0.8907636378664884,
+   "withoutTheft": 0.7177955454633732,
+   "theft": {
+    "population": 1089,
+    "finalTheft": 0.12212812740383772,
+    "trials": [
+     {
+      "armed": 1711,
+      "control": 1959,
+      "stolenShare": 0.07049700104386411
+     },
+     {
+      "armed": 1370,
+      "control": 1570,
+      "stolenShare": 0.053048375511591486
+     },
+     {
+      "armed": 1681,
+      "control": 1849,
+      "stolenShare": 0.05822532612131725
+     },
+     {
+      "armed": 1779,
+      "control": 1923,
+      "stolenShare": 0.05827067013074048
+     },
+     {
+      "armed": 1584,
+      "control": 1807,
+      "stolenShare": 0.060474349666084525
+     },
+     {
+      "armed": 1684,
+      "control": 1897,
+      "stolenShare": 0.06574020471825429
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1276,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 946,
+      "control": 1252,
+      "stolenShare": 0.03791446687579596
+     },
+     {
+      "armed": 897,
+      "control": 1291,
+      "stolenShare": 0.04305993834726305
+     },
+     {
+      "armed": 873,
+      "control": 1266,
+      "stolenShare": 0.04268811819957947
+     },
+     {
+      "armed": 889,
+      "control": 1261,
+      "stolenShare": 0.03871120640086098
+     },
+     {
+      "armed": 946,
+      "control": 1270,
+      "stolenShare": 0.04251116409479268
+     },
+     {
+      "armed": 894,
+      "control": 1247,
+      "stolenShare": 0.03747452769946075
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15014,
+   "finalTheft": 0.09849801849787222,
+   "withTheft": 0.009445272025025606,
+   "withoutTheft": 0.7448769344961627,
+   "theft": {
+    "population": 1051,
+    "finalTheft": 0.09849801849787222,
+    "trials": [
+     {
+      "armed": 5,
+      "control": 926,
+      "stolenShare": 0.13788142175776036
+     },
+     {
+      "armed": 5,
+      "control": 1059,
+      "stolenShare": 0.1346828589038872
+     },
+     {
+      "armed": 9,
+      "control": 1148,
+      "stolenShare": 0.13617525723494814
+     },
+     {
+      "armed": 31,
+      "control": 1127,
+      "stolenShare": 0.1237673399747304
+     },
+     {
+      "armed": 9,
+      "control": 1095,
+      "stolenShare": 0.13484158436597762
+     },
+     {
+      "armed": 3,
+      "control": 1005,
+      "stolenShare": 0.1326508347386427
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1314,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 938,
+      "control": 1191,
+      "stolenShare": 0.02969466201191788
+     },
+     {
+      "armed": 968,
+      "control": 1246,
+      "stolenShare": 0.03553663288545355
+     },
+     {
+      "armed": 855,
+      "control": 1216,
+      "stolenShare": 0.04301608653685626
+     },
+     {
+      "armed": 819,
+      "control": 1220,
+      "stolenShare": 0.03854923074437457
+     },
+     {
+      "armed": 1022,
+      "control": 1184,
+      "stolenShare": 0.020985395423306307
+     },
+     {
+      "armed": 850,
+      "control": 1274,
+      "stolenShare": 0.04405479838080662
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15015,
+   "finalTheft": 0.05898724612164517,
+   "withTheft": 0.7812166327564284,
+   "withoutTheft": 0.3637689434239378,
+   "theft": {
+    "population": 1110,
+    "finalTheft": 0.05898724612164517,
+    "trials": [
+     {
+      "armed": 876,
+      "control": 1168,
+      "stolenShare": 0.027092925769947488
+     },
+     {
+      "armed": 977,
+      "control": 1160,
+      "stolenShare": 0.017749484055245776
+     },
+     {
+      "armed": 894,
+      "control": 1164,
+      "stolenShare": 0.02235315846624068
+     },
+     {
+      "armed": 912,
+      "control": 1192,
+      "stolenShare": 0.022282517748820875
+     },
+     {
+      "armed": 902,
+      "control": 1179,
+      "stolenShare": 0.02382171830136278
+     },
+     {
+      "armed": 914,
+      "control": 1147,
+      "stolenShare": 0.02277375341471429
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1323,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 213,
+      "control": 1208,
+      "stolenShare": 0.19003642667409146
+     },
+     {
+      "armed": 290,
+      "control": 1219,
+      "stolenShare": 0.18346332232413928
+     },
+     {
+      "armed": 730,
+      "control": 1320,
+      "stolenShare": 0.17436744896789041
+     },
+     {
+      "armed": 646,
+      "control": 1253,
+      "stolenShare": 0.08177506876474455
+     },
+     {
+      "armed": 603,
+      "control": 1245,
+      "stolenShare": 0.0890134697335301
+     },
+     {
+      "armed": 223,
+      "control": 1035,
+      "stolenShare": 0.18202392555900293
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15016,
+   "finalTheft": 0.15664959859245872,
+   "withTheft": 0.5328487530949176,
+   "withoutTheft": 0.25570290818165725,
+   "theft": {
+    "population": 966,
+    "finalTheft": 0.15664959859245872,
+    "trials": [
+     {
+      "armed": 756,
+      "control": 1265,
+      "stolenShare": 0.04444711834619922
+     },
+     {
+      "armed": 564,
+      "control": 1253,
+      "stolenShare": 0.06752135210855952
+     },
+     {
+      "armed": 629,
+      "control": 1219,
+      "stolenShare": 0.0552889176835097
+     },
+     {
+      "armed": 548,
+      "control": 1241,
+      "stolenShare": 0.0672892504220652
+     },
+     {
+      "armed": 711,
+      "control": 1215,
+      "stolenShare": 0.05265853723434584
+     },
+     {
+      "armed": 774,
+      "control": 1276,
+      "stolenShare": 0.049296665274712166
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1266,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 299,
+      "control": 1225,
+      "stolenShare": 0.0613153674829803
+     },
+     {
+      "armed": 308,
+      "control": 1167,
+      "stolenShare": 0.06017621740351226
+     },
+     {
+      "armed": 303,
+      "control": 1149,
+      "stolenShare": 0.06269932930994787
+     },
+     {
+      "armed": 398,
+      "control": 1201,
+      "stolenShare": 0.058418869266326896
+     },
+     {
+      "armed": 242,
+      "control": 1217,
+      "stolenShare": 0.06760511092483593
+     },
+     {
+      "armed": 275,
+      "control": 1184,
+      "stolenShare": 0.06568950158976915
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15017,
+   "finalTheft": 0.024245898705400813,
+   "withTheft": 0.7359607919852431,
+   "withoutTheft": 0.10389809697232527,
+   "theft": {
+    "population": 1233,
+    "finalTheft": 0.024245898705400813,
+    "trials": [
+     {
+      "armed": 869,
+      "control": 1242,
+      "stolenShare": 0.04131807949265591
+     },
+     {
+      "armed": 991,
+      "control": 1252,
+      "stolenShare": 0.030231510486372105
+     },
+     {
+      "armed": 883,
+      "control": 1231,
+      "stolenShare": 0.042243844285614486
+     },
+     {
+      "armed": 905,
+      "control": 1271,
+      "stolenShare": 0.03674850993753604
+     },
+     {
+      "armed": 962,
+      "control": 1264,
+      "stolenShare": 0.036366520367487054
+     },
+     {
+      "armed": 914,
+      "control": 1245,
+      "stolenShare": 0.033441640486313734
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1237,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 190,
+      "control": 1140,
+      "stolenShare": 0.07147991818272446
+     },
+     {
+      "armed": 98,
+      "control": 1093,
+      "stolenShare": 0.08751439351278814
+     },
+     {
+      "armed": 47,
+      "control": 1171,
+      "stolenShare": 0.08632324508368575
+     },
+     {
+      "armed": 222,
+      "control": 1160,
+      "stolenShare": 0.06861004820960363
+     },
+     {
+      "armed": 62,
+      "control": 1153,
+      "stolenShare": 0.08440308738677399
+     },
+     {
+      "armed": 96,
+      "control": 1174,
+      "stolenShare": 0.08091864068127441
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15018,
+   "finalTheft": 0.017871067383552416,
+   "withTheft": 0.8653690361476616,
+   "withoutTheft": 0.8786067059695828,
+   "theft": {
+    "population": 1203,
+    "finalTheft": 0.017871067383552416,
+    "trials": [
+     {
+      "armed": 1018,
+      "control": 1189,
+      "stolenShare": 0.019215544382289777
+     },
+     {
+      "armed": 1052,
+      "control": 1199,
+      "stolenShare": 0.016444318774070172
+     },
+     {
+      "armed": 1067,
+      "control": 1214,
+      "stolenShare": 0.015528908664520762
+     },
+     {
+      "armed": 1034,
+      "control": 1210,
+      "stolenShare": 0.017642053521643847
+     },
+     {
+      "armed": 1106,
+      "control": 1257,
+      "stolenShare": 0.018257649014923938
+     },
+     {
+      "armed": 1071,
+      "control": 1267,
+      "stolenShare": 0.018148006683468738
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1201,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 1153,
+      "control": 1235,
+      "stolenShare": 0.010447873534133484
+     },
+     {
+      "armed": 1024,
+      "control": 1205,
+      "stolenShare": 0.015861948839713196
+     },
+     {
+      "armed": 1040,
+      "control": 1186,
+      "stolenShare": 0.013490118560464007
+     },
+     {
+      "armed": 1042,
+      "control": 1212,
+      "stolenShare": 0.01845978153125191
+     },
+     {
+      "armed": 1010,
+      "control": 1164,
+      "stolenShare": 0.015379282728068586
+     },
+     {
+      "armed": 1066,
+      "control": 1206,
+      "stolenShare": 0.01609900209986984
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15019,
+   "finalTheft": 0.1391870434682735,
+   "withTheft": 0.6636070373216615,
+   "withoutTheft": 0.7953748740304981,
+   "theft": {
+    "population": 983,
+    "finalTheft": 0.1391870434682735,
+    "trials": [
+     {
+      "armed": 860,
+      "control": 1255,
+      "stolenShare": 0.040663885633438444
+     },
+     {
+      "armed": 867,
+      "control": 1276,
+      "stolenShare": 0.03683376773084996
+     },
+     {
+      "armed": 780,
+      "control": 1247,
+      "stolenShare": 0.04318064818514307
+     },
+     {
+      "armed": 843,
+      "control": 1239,
+      "stolenShare": 0.04013390874400918
+     },
+     {
+      "armed": 877,
+      "control": 1276,
+      "stolenShare": 0.03157578139022698
+     },
+     {
+      "armed": 794,
+      "control": 1273,
+      "stolenShare": 0.041407290259624766
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1268,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 979,
+      "control": 1271,
+      "stolenShare": 0.027331132895601715
+     },
+     {
+      "armed": 1069,
+      "control": 1285,
+      "stolenShare": 0.021577545006707766
+     },
+     {
+      "armed": 961,
+      "control": 1286,
+      "stolenShare": 0.026163021325241235
+     },
+     {
+      "armed": 967,
+      "control": 1261,
+      "stolenShare": 0.02897417533438901
+     },
+     {
+      "armed": 1088,
+      "control": 1257,
+      "stolenShare": 0.019750047994139198
+     },
+     {
+      "armed": 988,
+      "control": 1250,
+      "stolenShare": 0.029134828595274023
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15020,
+   "finalTheft": 0.021847434298004054,
+   "withTheft": 0.032777434816905385,
+   "withoutTheft": 0.17489985105148761,
+   "theft": {
+    "population": 1206,
+    "finalTheft": 0.021847434298004054,
+    "trials": [
+     {
+      "armed": 46,
+      "control": 1086,
+      "stolenShare": 0.10284406083301148
+     },
+     {
+      "armed": 40,
+      "control": 1012,
+      "stolenShare": 0.09974064259874992
+     },
+     {
+      "armed": 32,
+      "control": 995,
+      "stolenShare": 0.10132012032316337
+     },
+     {
+      "armed": 17,
+      "control": 1052,
+      "stolenShare": 0.10181850879901551
+     },
+     {
+      "armed": 68,
+      "control": 1119,
+      "stolenShare": 0.0962831788828186
+     },
+     {
+      "armed": 6,
+      "control": 1054,
+      "stolenShare": 0.11124300751299353
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1189,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 179,
+      "control": 1067,
+      "stolenShare": 0.077553319897236
+     },
+     {
+      "armed": 207,
+      "control": 1066,
+      "stolenShare": 0.07431874713910473
+     },
+     {
+      "armed": 198,
+      "control": 1124,
+      "stolenShare": 0.07076945097438726
+     },
+     {
+      "armed": 278,
+      "control": 1106,
+      "stolenShare": 0.06071184764953744
+     },
+     {
+      "armed": 151,
+      "control": 1077,
+      "stolenShare": 0.07068579274041574
+     },
+     {
+      "armed": 128,
+      "control": 1069,
+      "stolenShare": 0.07774492039131252
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15021,
+   "finalTheft": 0.034448251349944524,
+   "withTheft": 0.7153549925772653,
+   "withoutTheft": 0.13530415718883823,
+   "theft": {
+    "population": 1244,
+    "finalTheft": 0.034448251349944524,
+    "trials": [
+     {
+      "armed": 920,
+      "control": 1258,
+      "stolenShare": 0.05296647334300703
+     },
+     {
+      "armed": 965,
+      "control": 1277,
+      "stolenShare": 0.04926810626521648
+     },
+     {
+      "armed": 935,
+      "control": 1306,
+      "stolenShare": 0.0792387517277425
+     },
+     {
+      "armed": 934,
+      "control": 1305,
+      "stolenShare": 0.05038599117734452
+     },
+     {
+      "armed": 962,
+      "control": 1571,
+      "stolenShare": 0.15650597313453352
+     },
+     {
+      "armed": 1007,
+      "control": 1323,
+      "stolenShare": 0.04485631362589174
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1219,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 182,
+      "control": 1145,
+      "stolenShare": 0.0673935910161632
+     },
+     {
+      "armed": 116,
+      "control": 1183,
+      "stolenShare": 0.07992377437195514
+     },
+     {
+      "armed": 125,
+      "control": 1182,
+      "stolenShare": 0.07610077774289677
+     },
+     {
+      "armed": 251,
+      "control": 1187,
+      "stolenShare": 0.06803537012456223
+     },
+     {
+      "armed": 77,
+      "control": 1161,
+      "stolenShare": 0.08965212621134787
+     },
+     {
+      "armed": 204,
+      "control": 1191,
+      "stolenShare": 0.06852133500240334
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15022,
+   "finalTheft": 0.029299735864345,
+   "withTheft": 0.1324930357087096,
+   "withoutTheft": 0.6462949811472597,
+   "theft": {
+    "population": 1208,
+    "finalTheft": 0.029299735864345,
+    "trials": [
+     {
+      "armed": 161,
+      "control": 927,
+      "stolenShare": 0.26238213416790523
+     },
+     {
+      "armed": 105,
+      "control": 1011,
+      "stolenShare": 0.26314466229387795
+     },
+     {
+      "armed": 116,
+      "control": 998,
+      "stolenShare": 0.266229182424322
+     },
+     {
+      "armed": 96,
+      "control": 986,
+      "stolenShare": 0.25708080966948077
+     },
+     {
+      "armed": 128,
+      "control": 937,
+      "stolenShare": 0.26432497655309606
+     },
+     {
+      "armed": 151,
+      "control": 903,
+      "stolenShare": 0.26012078699239655
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1244,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 874,
+      "control": 1259,
+      "stolenShare": 0.10447648061799208
+     },
+     {
+      "armed": 811,
+      "control": 1329,
+      "stolenShare": 0.18284402503846145
+     },
+     {
+      "armed": 845,
+      "control": 1295,
+      "stolenShare": 0.20018068913424059
+     },
+     {
+      "armed": 793,
+      "control": 1222,
+      "stolenShare": 0.16566645885131398
+     },
+     {
+      "armed": 727,
+      "control": 1309,
+      "stolenShare": 0.19935353155229707
+     },
+     {
+      "armed": 877,
+      "control": 1224,
+      "stolenShare": 0.17767319845695992
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15023,
+   "finalTheft": 0.00750712072717911,
+   "withTheft": 0.8829006271485444,
+   "withoutTheft": 0.4282948399246207,
+   "theft": {
+    "population": 1183,
+    "finalTheft": 0.00750712072717911,
+    "trials": [
+     {
+      "armed": 1064,
+      "control": 1146,
+      "stolenShare": 0.008359547618462894
+     },
+     {
+      "armed": 1061,
+      "control": 1178,
+      "stolenShare": 0.011776360321546268
+     },
+     {
+      "armed": 910,
+      "control": 1162,
+      "stolenShare": 0.02133321182403101
+     },
+     {
+      "armed": 1033,
+      "control": 1155,
+      "stolenShare": 0.014771745302817075
+     },
+     {
+      "armed": 1039,
+      "control": 1126,
+      "stolenShare": 0.012898221499902269
+     },
+     {
+      "armed": 1013,
+      "control": 1167,
+      "stolenShare": 0.015646907210144122
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1311,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 547,
+      "control": 1250,
+      "stolenShare": 0.06802193087722105
+     },
+     {
+      "armed": 527,
+      "control": 1240,
+      "stolenShare": 0.06692476305639128
+     },
+     {
+      "armed": 494,
+      "control": 1258,
+      "stolenShare": 0.06878278125591444
+     },
+     {
+      "armed": 527,
+      "control": 1250,
+      "stolenShare": 0.06438032923127153
+     },
+     {
+      "armed": 473,
+      "control": 1227,
+      "stolenShare": 0.07013367789382485
+     },
+     {
+      "armed": 618,
+      "control": 1218,
+      "stolenShare": 0.052512544315225375
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15024,
+   "finalTheft": 0.0027610594721110006,
+   "withTheft": 0.8535745893748058,
+   "withoutTheft": 0.7699208746315702,
+   "theft": {
+    "population": 1289,
+    "finalTheft": 0.0027610594721110006,
+    "trials": [
+     {
+      "armed": 152,
+      "control": 354,
+      "stolenShare": 0.15272515018742636
+     },
+     {
+      "armed": 136,
+      "control": 150,
+      "stolenShare": 0.19426669587903336
+     },
+     {
+      "armed": 122,
+      "control": 148,
+      "stolenShare": 0.17561086583793722
+     },
+     {
+      "armed": 125,
+      "control": 125,
+      "stolenShare": 0.17944477120673433
+     },
+     {
+      "armed": 131,
+      "control": 141,
+      "stolenShare": 0.16815153178386139
+     },
+     {
+      "armed": 129,
+      "control": 125,
+      "stolenShare": 0.1594660655355627
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1316,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 553,
+      "control": 715,
+      "stolenShare": 0.15950546327232187
+     },
+     {
+      "armed": 493,
+      "control": 649,
+      "stolenShare": 0.14189803430229533
+     },
+     {
+      "armed": 817,
+      "control": 1232,
+      "stolenShare": 0.14232939883030737
+     },
+     {
+      "armed": 616,
+      "control": 896,
+      "stolenShare": 0.14547969083357107
+     },
+     {
+      "armed": 481,
+      "control": 525,
+      "stolenShare": 0.1484809272791141
+     },
+     {
+      "armed": 618,
+      "control": 754,
+      "stolenShare": 0.15028138242406974
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15025,
+   "finalTheft": 0.1094962926047482,
+   "withTheft": 0.7547026979795666,
+   "withoutTheft": 0.4567719840647125,
+   "theft": {
+    "population": 1084,
+    "finalTheft": 0.1094962926047482,
+    "trials": [
+     {
+      "armed": 923,
+      "control": 1285,
+      "stolenShare": 0.03440827965857776
+     },
+     {
+      "armed": 1008,
+      "control": 1272,
+      "stolenShare": 0.03413565373745888
+     },
+     {
+      "armed": 966,
+      "control": 1301,
+      "stolenShare": 0.032319946296315606
+     },
+     {
+      "armed": 896,
+      "control": 1258,
+      "stolenShare": 0.039735123233655745
+     },
+     {
+      "armed": 1031,
+      "control": 1255,
+      "stolenShare": 0.027816891535213963
+     },
+     {
+      "armed": 928,
+      "control": 1252,
+      "stolenShare": 0.04030672746522306
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1244,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 516,
+      "control": 1197,
+      "stolenShare": 0.048021019341882965
+     },
+     {
+      "armed": 382,
+      "control": 1209,
+      "stolenShare": 0.05908334074459125
+     },
+     {
+      "armed": 470,
+      "control": 1233,
+      "stolenShare": 0.04971922443095272
+     },
+     {
+      "armed": 679,
+      "control": 1198,
+      "stolenShare": 0.04329185069335132
+     },
+     {
+      "armed": 610,
+      "control": 1237,
+      "stolenShare": 0.044102944578081935
+     },
+     {
+      "armed": 663,
+      "control": 1200,
+      "stolenShare": 0.03965309137499858
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15026,
+   "finalTheft": 0.053561122233037266,
+   "withTheft": 0.539527403495885,
+   "withoutTheft": 0.27022602228377995,
+   "theft": {
+    "population": 1209,
+    "finalTheft": 0.053561122233037266,
+    "trials": [
+     {
+      "armed": 663,
+      "control": 1260,
+      "stolenShare": 0.06929427749005443
+     },
+     {
+      "armed": 739,
+      "control": 1255,
+      "stolenShare": 0.06962228088462151
+     },
+     {
+      "armed": 698,
+      "control": 1242,
+      "stolenShare": 0.07395092260772593
+     },
+     {
+      "armed": 634,
+      "control": 1228,
+      "stolenShare": 0.07417522648498281
+     },
+     {
+      "armed": 668,
+      "control": 1208,
+      "stolenShare": 0.07078130199485087
+     },
+     {
+      "armed": 618,
+      "control": 1259,
+      "stolenShare": 0.07399941715880747
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1328,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 256,
+      "control": 1257,
+      "stolenShare": 0.09211759970140325
+     },
+     {
+      "armed": 341,
+      "control": 1259,
+      "stolenShare": 0.08535238794557455
+     },
+     {
+      "armed": 387,
+      "control": 1223,
+      "stolenShare": 0.08613015703224888
+     },
+     {
+      "armed": 368,
+      "control": 1236,
+      "stolenShare": 0.08140757551858221
+     },
+     {
+      "armed": 267,
+      "control": 1245,
+      "stolenShare": 0.0894064255353144
+     },
+     {
+      "armed": 386,
+      "control": 1213,
+      "stolenShare": 0.07954717582442525
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15027,
+   "finalTheft": 0.06593917768680922,
+   "withTheft": 0.763352320163189,
+   "withoutTheft": 0.12651495078192468,
+   "theft": {
+    "population": 1184,
+    "finalTheft": 0.06593917768680922,
+    "trials": [
+     {
+      "armed": 1025,
+      "control": 1297,
+      "stolenShare": 0.15146440663560515
+     },
+     {
+      "armed": 799,
+      "control": 1265,
+      "stolenShare": 0.11304819957202969
+     },
+     {
+      "armed": 1078,
+      "control": 1324,
+      "stolenShare": 0.15671840643051352
+     },
+     {
+      "armed": 960,
+      "control": 1252,
+      "stolenShare": 0.04756761908547775
+     },
+     {
+      "armed": 972,
+      "control": 1265,
+      "stolenShare": 0.06469009093261113
+     },
+     {
+      "armed": 1096,
+      "control": 1355,
+      "stolenShare": 0.1623971395117147
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1289,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 69,
+      "control": 1182,
+      "stolenShare": 0.10853097576531898
+     },
+     {
+      "armed": 113,
+      "control": 1192,
+      "stolenShare": 0.10931671036318696
+     },
+     {
+      "armed": 100,
+      "control": 1219,
+      "stolenShare": 0.12497261762313264
+     },
+     {
+      "armed": 102,
+      "control": 1200,
+      "stolenShare": 0.11527173601428363
+     },
+     {
+      "armed": 502,
+      "control": 1532,
+      "stolenShare": 0.27631015099394274
+     },
+     {
+      "armed": 132,
+      "control": 1187,
+      "stolenShare": 0.11570182287292
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15028,
+   "finalTheft": 0.027398391837804435,
+   "withTheft": 0.7089832419084939,
+   "withoutTheft": 0.20684808694153944,
+   "theft": {
+    "population": 1196,
+    "finalTheft": 0.027398391837804435,
+    "trials": [
+     {
+      "armed": 858,
+      "control": 1252,
+      "stolenShare": 0.04616945470033523
+     },
+     {
+      "armed": 899,
+      "control": 1258,
+      "stolenShare": 0.03825384479857664
+     },
+     {
+      "armed": 927,
+      "control": 1239,
+      "stolenShare": 0.03390812515177656
+     },
+     {
+      "armed": 911,
+      "control": 1275,
+      "stolenShare": 0.04339498835874073
+     },
+     {
+      "armed": 849,
+      "control": 1248,
+      "stolenShare": 0.04122034367591327
+     },
+     {
+      "armed": 893,
+      "control": 1256,
+      "stolenShare": 0.03910356961166695
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1154,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 246,
+      "control": 977,
+      "stolenShare": 0.07489939805422695
+     },
+     {
+      "armed": 188,
+      "control": 1069,
+      "stolenShare": 0.0716024218865478
+     },
+     {
+      "armed": 191,
+      "control": 1040,
+      "stolenShare": 0.07553484007889524
+     },
+     {
+      "armed": 207,
+      "control": 1091,
+      "stolenShare": 0.07540589813522287
+     },
+     {
+      "armed": 303,
+      "control": 1103,
+      "stolenShare": 0.07211175804801855
+     },
+     {
+      "armed": 166,
+      "control": 1004,
+      "stolenShare": 0.07708316361770864
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15029,
+   "finalTheft": 0.10955403317489423,
+   "withTheft": 0.6810443423606322,
+   "withoutTheft": 0.28395578770999685,
+   "theft": {
+    "population": 1099,
+    "finalTheft": 0.10955403317489423,
+    "trials": [
+     {
+      "armed": 972,
+      "control": 1254,
+      "stolenShare": 0.035739062292719455
+     },
+     {
+      "armed": 725,
+      "control": 1268,
+      "stolenShare": 0.04849405096329079
+     },
+     {
+      "armed": 837,
+      "control": 1284,
+      "stolenShare": 0.04610829760877682
+     },
+     {
+      "armed": 904,
+      "control": 1278,
+      "stolenShare": 0.042572208268121206
+     },
+     {
+      "armed": 882,
+      "control": 1263,
+      "stolenShare": 0.04355894411278141
+     },
+     {
+      "armed": 870,
+      "control": 1276,
+      "stolenShare": 0.04401367493219497
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1330,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 332,
+      "control": 1289,
+      "stolenShare": 0.1061239869143146
+     },
+     {
+      "armed": 376,
+      "control": 1305,
+      "stolenShare": 0.1055995066187332
+     },
+     {
+      "armed": 297,
+      "control": 1284,
+      "stolenShare": 0.11335806596968045
+     },
+     {
+      "armed": 292,
+      "control": 1298,
+      "stolenShare": 0.11568194528201431
+     },
+     {
+      "armed": 435,
+      "control": 1280,
+      "stolenShare": 0.10266623526927444
+     },
+     {
+      "armed": 464,
+      "control": 1282,
+      "stolenShare": 0.09878155520955018
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15030,
+   "finalTheft": 0.0852698878724724,
+   "withTheft": 0.00514661558110341,
+   "withoutTheft": 0.49205672369919234,
+   "theft": {
+    "population": 1197,
+    "finalTheft": 0.0852698878724724,
+    "trials": [
+     {
+      "armed": 8,
+      "control": 1202,
+      "stolenShare": 0.1399124806645963
+     },
+     {
+      "armed": 5,
+      "control": 1238,
+      "stolenShare": 0.13232594149441843
+     },
+     {
+      "armed": 4,
+      "control": 1198,
+      "stolenShare": 0.13311496985243493
+     },
+     {
+      "armed": 4,
+      "control": 1190,
+      "stolenShare": 0.13106791239922028
+     },
+     {
+      "armed": 12,
+      "control": 1185,
+      "stolenShare": 0.12616823353232282
+     },
+     {
+      "armed": 4,
+      "control": 1191,
+      "stolenShare": 0.13600785683807776
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1311,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 707,
+      "control": 1271,
+      "stolenShare": 0.0787416675331277
+     },
+     {
+      "armed": 650,
+      "control": 1275,
+      "stolenShare": 0.08622623520190126
+     },
+     {
+      "armed": 699,
+      "control": 1269,
+      "stolenShare": 0.08268139956381658
+     },
+     {
+      "armed": 598,
+      "control": 1284,
+      "stolenShare": 0.08910332425793104
+     },
+     {
+      "armed": 540,
+      "control": 1211,
+      "stolenShare": 0.09626689081095705
+     },
+     {
+      "armed": 534,
+      "control": 1260,
+      "stolenShare": 0.10050399430227863
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15031,
+   "finalTheft": 0.0003973504405706421,
+   "withTheft": 0.404935005859981,
+   "withoutTheft": 0.7652222684907176,
+   "theft": {
+    "population": 1265,
+    "finalTheft": 0.0003973504405706421,
+    "trials": [
+     {
+      "armed": 541,
+      "control": 1218,
+      "stolenShare": 0.06683811317861411
+     },
+     {
+      "armed": 496,
+      "control": 1248,
+      "stolenShare": 0.06304017022996924
+     },
+     {
+      "armed": 527,
+      "control": 1258,
+      "stolenShare": 0.06664612948474058
+     },
+     {
+      "armed": 496,
+      "control": 1239,
+      "stolenShare": 0.0642511023940421
+     },
+     {
+      "armed": 430,
+      "control": 1235,
+      "stolenShare": 0.07144447239766959
+     },
+     {
+      "armed": 519,
+      "control": 1234,
+      "stolenShare": 0.06636153454657437
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1290,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 1001,
+      "control": 1260,
+      "stolenShare": 0.02849847252629756
+     },
+     {
+      "armed": 962,
+      "control": 1276,
+      "stolenShare": 0.03544202568909416
+     },
+     {
+      "armed": 841,
+      "control": 1268,
+      "stolenShare": 0.04265796146038533
+     },
+     {
+      "armed": 1037,
+      "control": 1244,
+      "stolenShare": 0.02952691708031945
+     },
+     {
+      "armed": 1058,
+      "control": 1269,
+      "stolenShare": 0.023847187761007513
+     },
+     {
+      "armed": 914,
+      "control": 1283,
+      "stolenShare": 0.035205960271465664
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15032,
+   "finalTheft": 0.0016592719850730287,
+   "withTheft": 0.7767560376816164,
+   "withoutTheft": 0.8067448810787,
+   "theft": {
+    "population": 1223,
+    "finalTheft": 0.0016592719850730287,
+    "trials": [
+     {
+      "armed": 942,
+      "control": 1171,
+      "stolenShare": 0.02177061244212824
+     },
+     {
+      "armed": 937,
+      "control": 1170,
+      "stolenShare": 0.018290502411062164
+     },
+     {
+      "armed": 1006,
+      "control": 1159,
+      "stolenShare": 0.017159956292164612
+     },
+     {
+      "armed": 916,
+      "control": 1178,
+      "stolenShare": 0.023429658144684052
+     },
+     {
+      "armed": 899,
+      "control": 1197,
+      "stolenShare": 0.026509222510781905
+     },
+     {
+      "armed": 791,
+      "control": 1201,
+      "stolenShare": 0.029775592418157085
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1215,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 1037,
+      "control": 1214,
+      "stolenShare": 0.018542534718598305
+     },
+     {
+      "armed": 911,
+      "control": 1165,
+      "stolenShare": 0.022824024158568917
+     },
+     {
+      "armed": 948,
+      "control": 1155,
+      "stolenShare": 0.025294399710441708
+     },
+     {
+      "armed": 969,
+      "control": 1194,
+      "stolenShare": 0.024784399833778812
+     },
+     {
+      "armed": 859,
+      "control": 1179,
+      "stolenShare": 0.024304524752768453
+     },
+     {
+      "armed": 980,
+      "control": 1162,
+      "stolenShare": 0.024673644009886756
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15033,
+   "finalTheft": 0.012940711045865942,
+   "withTheft": 0.7658172872519754,
+   "withoutTheft": 0.7194873369351759,
+   "theft": {
+    "population": 1272,
+    "finalTheft": 0.012940711045865942,
+    "trials": [
+     {
+      "armed": 925,
+      "control": 1267,
+      "stolenShare": 0.03444074008142289
+     },
+     {
+      "armed": 981,
+      "control": 1279,
+      "stolenShare": 0.029784950078868895
+     },
+     {
+      "armed": 1015,
+      "control": 1257,
+      "stolenShare": 0.03173120378414203
+     },
+     {
+      "armed": 1044,
+      "control": 1298,
+      "stolenShare": 0.028533330545221034
+     },
+     {
+      "armed": 903,
+      "control": 1265,
+      "stolenShare": 0.03522286679936535
+     },
+     {
+      "armed": 1000,
+      "control": 1295,
+      "stolenShare": 0.029423651067459637
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1287,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 130,
+      "control": 185,
+      "stolenShare": 0.18642309479269187
+     },
+     {
+      "armed": 129,
+      "control": 188,
+      "stolenShare": 0.17877592740397769
+     },
+     {
+      "armed": 128,
+      "control": 200,
+      "stolenShare": 0.17935420897739876
+     },
+     {
+      "armed": 143,
+      "control": 201,
+      "stolenShare": 0.15382331858437076
+     },
+     {
+      "armed": 138,
+      "control": 166,
+      "stolenShare": 0.14428710775309905
+     },
+     {
+      "armed": 158,
+      "control": 212,
+      "stolenShare": 0.17608009316453901
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15034,
+   "finalTheft": 0.03197828414743804,
+   "withTheft": 0.8142371095531876,
+   "withoutTheft": 0.8572123490948201,
+   "theft": {
+    "population": 1235,
+    "finalTheft": 0.03197828414743804,
+    "trials": [
+     {
+      "armed": 968,
+      "control": 1287,
+      "stolenShare": 0.03652917028747397
+     },
+     {
+      "armed": 998,
+      "control": 1274,
+      "stolenShare": 0.03482443519700088
+     },
+     {
+      "armed": 1113,
+      "control": 1311,
+      "stolenShare": 0.025773476408948174
+     },
+     {
+      "armed": 1149,
+      "control": 1280,
+      "stolenShare": 0.022919259414564762
+     },
+     {
+      "armed": 1044,
+      "control": 1309,
+      "stolenShare": 0.030001609277998154
+     },
+     {
+      "armed": 1066,
+      "control": 1323,
+      "stolenShare": 0.02749902674286205
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1310,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 672,
+      "control": 772,
+      "stolenShare": 0.12817575313706167
+     },
+     {
+      "armed": 1041,
+      "control": 1419,
+      "stolenShare": 0.09514845860371753
+     },
+     {
+      "armed": 679,
+      "control": 826,
+      "stolenShare": 0.1396447112182571
+     },
+     {
+      "armed": 836,
+      "control": 910,
+      "stolenShare": 0.12314979521755172
+     },
+     {
+      "armed": 772,
+      "control": 869,
+      "stolenShare": 0.11837393090816557
+     },
+     {
+      "armed": 820,
+      "control": 901,
+      "stolenShare": 0.12111056719730184
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15035,
+   "finalTheft": 0.10330930992824362,
+   "withTheft": 0.7482986391189507,
+   "withoutTheft": 0.4552689232526154,
+   "theft": {
+    "population": 1134,
+    "finalTheft": 0.10330930992824362,
+    "trials": [
+     {
+      "armed": 1090,
+      "control": 1263,
+      "stolenShare": 0.029978333508565706
+     },
+     {
+      "armed": 980,
+      "control": 1303,
+      "stolenShare": 0.04314120674452502
+     },
+     {
+      "armed": 918,
+      "control": 1251,
+      "stolenShare": 0.03647463541304398
+     },
+     {
+      "armed": 897,
+      "control": 1277,
+      "stolenShare": 0.045357763812854716
+     },
+     {
+      "armed": 894,
+      "control": 1299,
+      "stolenShare": 0.0468337683527557
+     },
+     {
+      "armed": 964,
+      "control": 1285,
+      "stolenShare": 0.03558962109722604
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1368,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 541,
+      "control": 1252,
+      "stolenShare": 0.06837005765651864
+     },
+     {
+      "armed": 575,
+      "control": 1314,
+      "stolenShare": 0.07154393806413985
+     },
+     {
+      "armed": 560,
+      "control": 1245,
+      "stolenShare": 0.06808372906094283
+     },
+     {
+      "armed": 607,
+      "control": 1274,
+      "stolenShare": 0.06320318902333569
+     },
+     {
+      "armed": 583,
+      "control": 1272,
+      "stolenShare": 0.07357834441619174
+     },
+     {
+      "armed": 621,
+      "control": 1301,
+      "stolenShare": 0.062026080916358306
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15036,
+   "finalTheft": 0.1346122109412959,
+   "withTheft": 0.8518179695662665,
+   "withoutTheft": 0.3190897309988872,
+   "theft": {
+    "population": 1102,
+    "finalTheft": 0.1346122109412959,
+    "trials": [
+     {
+      "armed": 1069,
+      "control": 1307,
+      "stolenShare": 0.039229637217801705
+     },
+     {
+      "armed": 1133,
+      "control": 1299,
+      "stolenShare": 0.02998317237502521
+     },
+     {
+      "armed": 1072,
+      "control": 1270,
+      "stolenShare": 0.0376131469828596
+     },
+     {
+      "armed": 1107,
+      "control": 1275,
+      "stolenShare": 0.02937050166218568
+     },
+     {
+      "armed": 1141,
+      "control": 1308,
+      "stolenShare": 0.02715751622308871
+     },
+     {
+      "armed": 1092,
+      "control": 1306,
+      "stolenShare": 0.03920149842887645
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1202,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 339,
+      "control": 1133,
+      "stolenShare": 0.06265425329312435
+     },
+     {
+      "armed": 343,
+      "control": 1101,
+      "stolenShare": 0.06742450513674463
+     },
+     {
+      "armed": 351,
+      "control": 1159,
+      "stolenShare": 0.06088920746801969
+     },
+     {
+      "armed": 336,
+      "control": 1169,
+      "stolenShare": 0.061558309521415694
+     },
+     {
+      "armed": 347,
+      "control": 1055,
+      "stolenShare": 0.06695807883093434
+     },
+     {
+      "armed": 450,
+      "control": 1170,
+      "stolenShare": 0.06199998966204764
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15037,
+   "finalTheft": 0.07151879570368329,
+   "withTheft": 0.6430270247766497,
+   "withoutTheft": 0.6389178190595349,
+   "theft": {
+    "population": 1161,
+    "finalTheft": 0.07151879570368329,
+    "trials": [
+     {
+      "armed": 348,
+      "control": 558,
+      "stolenShare": 0.1741535708559959
+     },
+     {
+      "armed": 1131,
+      "control": 1585,
+      "stolenShare": 0.11602042214613026
+     },
+     {
+      "armed": 561,
+      "control": 1024,
+      "stolenShare": 0.15478246287728398
+     },
+     {
+      "armed": 336,
+      "control": 521,
+      "stolenShare": 0.17524205076590174
+     },
+     {
+      "armed": 949,
+      "control": 1343,
+      "stolenShare": 0.07560860298607644
+     },
+     {
+      "armed": 698,
+      "control": 1123,
+      "stolenShare": 0.14599666154459628
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1303,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 846,
+      "control": 1289,
+      "stolenShare": 0.05107963548036741
+     },
+     {
+      "armed": 654,
+      "control": 1254,
+      "stolenShare": 0.05948357160736906
+     },
+     {
+      "armed": 851,
+      "control": 1261,
+      "stolenShare": 0.04854543713766649
+     },
+     {
+      "armed": 812,
+      "control": 1280,
+      "stolenShare": 0.050335038238124595
+     },
+     {
+      "armed": 799,
+      "control": 1275,
+      "stolenShare": 0.04976409118073121
+     },
+     {
+      "armed": 922,
+      "control": 1281,
+      "stolenShare": 0.04284724202046731
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15038,
+   "finalTheft": 0.0006337558072210982,
+   "withTheft": 0.3855379136103812,
+   "withoutTheft": 0.12147164290367672,
+   "theft": {
+    "population": 1252,
+    "finalTheft": 0.0006337558072210982,
+    "trials": [
+     {
+      "armed": 416,
+      "control": 1228,
+      "stolenShare": 0.08274518364014131
+     },
+     {
+      "armed": 468,
+      "control": 1251,
+      "stolenShare": 0.06894151852871806
+     },
+     {
+      "armed": 424,
+      "control": 1236,
+      "stolenShare": 0.07931753108903708
+     },
+     {
+      "armed": 557,
+      "control": 1243,
+      "stolenShare": 0.05576819827975386
+     },
+     {
+      "armed": 518,
+      "control": 1247,
+      "stolenShare": 0.0698567652866239
+     },
+     {
+      "armed": 484,
+      "control": 1229,
+      "stolenShare": 0.0771855862046551
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1206,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 135,
+      "control": 992,
+      "stolenShare": 0.08252298887656856
+     },
+     {
+      "armed": 135,
+      "control": 975,
+      "stolenShare": 0.08644300210256879
+     },
+     {
+      "armed": 114,
+      "control": 1112,
+      "stolenShare": 0.08567911009608893
+     },
+     {
+      "armed": 143,
+      "control": 1014,
+      "stolenShare": 0.08530494604808612
+     },
+     {
+      "armed": 126,
+      "control": 1097,
+      "stolenShare": 0.08479725623547539
+     },
+     {
+      "armed": 100,
+      "control": 1043,
+      "stolenShare": 0.09637414384918075
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15039,
+   "finalTheft": 0.1473256225215861,
+   "withTheft": 0.5920418945245053,
+   "withoutTheft": 0.5803078348230203,
+   "theft": {
+    "population": 1062,
+    "finalTheft": 0.1473256225215861,
+    "trials": [
+     {
+      "armed": 321,
+      "control": 541,
+      "stolenShare": 0.1818167935635152
+     },
+     {
+      "armed": 317,
+      "control": 471,
+      "stolenShare": 0.16541046602798876
+     },
+     {
+      "armed": 306,
+      "control": 605,
+      "stolenShare": 0.17617024816225713
+     },
+     {
+      "armed": 378,
+      "control": 502,
+      "stolenShare": 0.1311991810368173
+     },
+     {
+      "armed": 295,
+      "control": 584,
+      "stolenShare": 0.1599159641764006
+     },
+     {
+      "armed": 309,
+      "control": 592,
+      "stolenShare": 0.17459448689846507
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1220,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 632,
+      "control": 1188,
+      "stolenShare": 0.043204876442466005
+     },
+     {
+      "armed": 710,
+      "control": 1157,
+      "stolenShare": 0.04092058982993531
+     },
+     {
+      "armed": 778,
+      "control": 1159,
+      "stolenShare": 0.032174013671754174
+     },
+     {
+      "armed": 574,
+      "control": 1145,
+      "stolenShare": 0.04269459472187436
+     },
+     {
+      "armed": 786,
+      "control": 1192,
+      "stolenShare": 0.030191644456377485
+     },
+     {
+      "armed": 596,
+      "control": 1182,
+      "stolenShare": 0.0480855306695124
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15040,
+   "finalTheft": 0.12324766889754275,
+   "withTheft": 0.8332776676123353,
+   "withoutTheft": 0.19302308955347577,
+   "theft": {
+    "population": 1075,
+    "finalTheft": 0.12324766889754275,
+    "trials": [
+     {
+      "armed": 994,
+      "control": 1249,
+      "stolenShare": 0.03196099175702506
+     },
+     {
+      "armed": 1100,
+      "control": 1297,
+      "stolenShare": 0.024226603265566814
+     },
+     {
+      "armed": 1055,
+      "control": 1301,
+      "stolenShare": 0.026958774864197746
+     },
+     {
+      "armed": 1052,
+      "control": 1273,
+      "stolenShare": 0.030735203077819073
+     },
+     {
+      "armed": 1069,
+      "control": 1259,
+      "stolenShare": 0.02375787751548603
+     },
+     {
+      "armed": 1091,
+      "control": 1255,
+      "stolenShare": 0.023094968610111344
+     }
+    ]
+   },
+   "harmless": {
+    "population": 1254,
+    "finalTheft": 0,
+    "trials": [
+     {
+      "armed": 180,
+      "control": 1052,
+      "stolenShare": 0.08085547336000691
+     },
+     {
+      "armed": 262,
+      "control": 1047,
+      "stolenShare": 0.07802416512922897
+     },
+     {
+      "armed": 214,
+      "control": 1132,
+      "stolenShare": 0.07780862709456701
+     },
+     {
+      "armed": 172,
+      "control": 1165,
+      "stolenShare": 0.07915696294640961
+     },
+     {
+      "armed": 190,
+      "control": 1054,
+      "stolenShare": 0.078045120894616
+     },
+     {
+      "armed": 257,
+      "control": 1169,
+      "stolenShare": 0.07011149791893975
+     }
+    ]
+   }
+  }
+ ]
+}

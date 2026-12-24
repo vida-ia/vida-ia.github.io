@@ -1,0 +1,21 @@
+{
+  "width": 128,
+  "height": 128,
+  "packetsPerTick": 400,
+  "packetEnergy": 10,
+  "cellCap": 100,
+  "founders": 100,
+  "founderEnergy": 200,
+  "basalCost": 1,
+  "moveCost": 1,
+  "eatCost": 1,
+  "attackCost": 3,
+  "reproduceBaseCost": 10,
+  "maxEat": 50,
+  "bite": 30,
+  "instructionsPerTurn": 16,
+  "byteMutationRate": 0.002,
+  "insertRate": 0.02,
+  "deleteRate": 0.02,
+  "duplicateRate": 0.02
+}

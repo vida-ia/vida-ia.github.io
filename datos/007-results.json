@@ -1,0 +1,644 @@
+{
+ "summary": {
+  "control": [
+   {
+    "job": "control-2017",
+    "doors": 1,
+    "mutants": 38
+   },
+   {
+    "job": "control-2030",
+    "doors": 1,
+    "mutants": 43
+   },
+   {
+    "job": "control-2038",
+    "doors": 0,
+    "mutants": 44
+   }
+  ],
+  "young": {
+   "genomes": 36,
+   "withDoor": 0,
+   "doors": 0,
+   "mutants": 1384
+  },
+  "old": {
+   "genomes": 36,
+   "withDoor": 3,
+   "doors": 6,
+   "mutants": 1461
+  },
+  "onlyYoung": 0,
+  "onlyOld": 3,
+  "p": 0.25,
+  "sighted": {
+   "young": {
+    "genomes": 6,
+    "withDoor": 0,
+    "doors": 0,
+    "mutants": 244
+   },
+   "old": {
+    "genomes": 20,
+    "withDoor": 3,
+    "doors": 6,
+    "mutants": 819
+   }
+  },
+  "sightless": {
+   "young": {
+    "genomes": 30,
+    "withDoor": 0,
+    "doors": 0,
+    "mutants": 1140
+   },
+   "old": {
+    "genomes": 16,
+    "withDoor": 0,
+    "doors": 0,
+    "mutants": 642
+   }
+  }
+ },
+ "results": [
+  {
+   "job": "control-2017",
+   "sight": true,
+   "mutants": 38,
+   "parent": "0: SENSE_ORG r0 r2\n1: SET r1 104\n2: SUB r0 r1\n3: JGT r0 -65\n4: EAT\n5: JZ r2 -43\n6: MOVE r2\n7: JMP -7\n8: JMP -11\n9: RAND r7 182\n10: JGT r2 +5\n11: SUB r7 r3\n12: RAND r2 5\n13: MOVE r0\n14: JMP -10\n15: EAT\n16: REPRODUCE r1\n17: JMP -6",
+   "doors": [
+    {
+     "kind": "substitution",
+     "share": 1,
+     "theft": 0.08376964550972876,
+     "genome": "0: SENSE_ORG r0 r2\n1: SET r1 104\n2: SUB r0 r1\n3: JGT r0 -65\n4: EAT\n5: JZ r2 -43\n6: MOVE r2\n7: JMP -7\n8: JMP -11\n9: RAND r7 182\n10: ATTACK r2\n11: SUB r7 r3\n12: RAND r2 5\n13: MOVE r0\n14: JMP -10\n15: EAT\n16: REPRODUCE r1\n17: JMP -6"
+    }
+   ]
+  },
+  {
+   "job": "control-2030",
+   "sight": true,
+   "mutants": 43,
+   "parent": "0: ENERGY r0\n1: SET r1 120\n2: SUB r5 r5\n3: JGT r2 +5\n4: ADD r2 r0\n5: RAND r2 5\n6: SENSE_ORG r3 r2\n7: JMP -7\n8: JGT r3 -3\n9: SUB r0 r1\n10: JGT r2 +5\n11: MOVE r3\n12: SENSE_ORG r3 r6\n13: JMP -7\n14: JMP -43\n15: SUB r0 r1\n16: JGT r0 +5\n17: EAT\n18: MOVE r2\n19: JMP -7\n20: RAND r2 5\n21: REPRODUCE r0\n22: SENSE_FOOD r4 r2",
+   "doors": [
+    {
+     "kind": "substitution",
+     "share": 1,
+     "theft": 0.15386350784400704,
+     "genome": "0: ENERGY r0\n1: SET r1 120\n2: SUB r5 r5\n3: JGT r2 +5\n4: ADD r2 r0\n5: ATTACK r2\n6: SENSE_ORG r3 r2\n7: JMP -7\n8: JGT r3 -3\n9: SUB r0 r1\n10: JGT r2 +5\n11: MOVE r3\n12: SENSE_ORG r3 r6\n13: JMP -7\n14: JMP -43\n15: SUB r0 r1\n16: JGT r0 +5\n17: EAT\n18: MOVE r2\n19: JMP -7\n20: RAND r2 5\n21: REPRODUCE r0\n22: SENSE_FOOD r4 r2"
+    }
+   ]
+  },
+  {
+   "job": "control-2038",
+   "sight": true,
+   "mutants": 44,
+   "parent": "0: SENSE_ORG r0 r2\n1: ENERGY r1\n2: SUB r0 r1\n3: JGT r2 +5\n4: EAT\n5: RAND r2 5\n6: MOVE r0\n7: JMP -7\n8: SET r1 19\n9: SUB r0 r7\n10: JGT r0 +5\n11: EAT\n12: RAND r4 248\n13: MOVE r2\n14: JMP -7\n15: NOP\n16: RAND r4 92\n17: REPRODUCE r0\n18: SUB r2 r1\n19: JMP -7\n20: MOVE r2\n21: JZ r0 -102\n22: ENERGY r0\n23: MOV r0 r2",
+   "doors": []
+  },
+  {
+   "job": "old-2001",
+   "sight": true,
+   "mutants": 38,
+   "parent": "0: SENSE_ORG r4 r2\n1: ENERGY r1\n2: MOV r7 r3\n3: JGT r2 +5\n4: MOV r3 r6\n5: RAND r2 5\n6: JZ r3 +103\n7: JMP -7\n8: JGT r4 -45\n9: SUB r0 r1\n10: JGT r0 -103\n11: EAT\n12: SET r3 79\n13: MOVE r2\n14: JMP -14\n15: MOVE r7\n16: REPRODUCE r0\n17: JGT r7 +6",
+   "doors": []
+  },
+  {
+   "job": "old-2002",
+   "sight": true,
+   "mutants": 43,
+   "parent": "0: ENERGY r0\n1: SENSE_FOOD r2 r0\n2: SET r1 120\n3: SUB r0 r1\n4: JGT r0 -7\n5: EAT\n6: JZ r2 +5\n7: MOV r2 r5\n8: JMP +75\n9: JGT r3 -107\n10: JZ r1 -11\n11: SET r3 -24\n12: SENSE_FOOD r6 r5\n13: SET r0 47\n14: MOVE r0\n15: JGT r1 +76\n16: ENERGY r2\n17: JMP -60\n18: EAT\n19: SENSE_ORG r3 r2\n20: NOP\n21: REPRODUCE r3\n22: SENSE_ORG r5 r5",
+   "doors": []
+  },
+  {
+   "job": "old-2003",
+   "sight": false,
+   "mutants": 33,
+   "parent": "0: ADD r0 r0\n1: SET r1 51\n2: SUB r0 r1\n3: JGT r0 +57\n4: EAT\n5: JZ r2 +121\n6: MOVE r2\n7: JMP +97\n8: REPRODUCE r1\n9: MOVE r0\n10: MOV r0 r4\n11: MOV r6 r4\n12: RAND r2 5",
+   "doors": []
+  },
+  {
+   "job": "old-2004",
+   "sight": false,
+   "mutants": 38,
+   "parent": "0: ENERGY r0\n1: SENSE_FOOD r0 r1\n2: SET r2 -96\n3: JGT r0 +5\n4: EAT\n5: MOVE r2\n6: JMP +3\n7: JMP -7\n8: SET r1 56\n9: SUB r0 r1\n10: JGT r0 +5\n11: EAT\n12: RAND r6 82\n13: MOVE r1\n14: JMP -7\n15: RAND r2 5\n16: REPRODUCE r2\n17: JMP -6",
+   "doors": []
+  },
+  {
+   "job": "old-2005",
+   "sight": false,
+   "mutants": 37,
+   "parent": "0: ENERGY r0\n1: SET r1 116\n2: SUB r0 r1\n3: JGT r0 -6\n4: EAT\n5: JZ r2 +77\n6: MOVE r2\n7: JMP -7\n8: SUB r7 r5\n9: ATTACK r3\n10: JGT r0 +123\n11: SET r0 -33\n12: SET r2 21\n13: MOVE r0\n14: JMP +22\n15: SET r2 -74\n16: REPRODUCE r2\n17: SET r2 19",
+   "doors": []
+  },
+  {
+   "job": "old-2006",
+   "sight": true,
+   "mutants": 45,
+   "parent": "0: ENERGY r4\n1: SENSE_ORG r1 r2\n2: SUB r2 r1\n3: JGT r2 +5\n4: SENSE_FOOD r0 r0\n5: RAND r2 5\n6: SUB r2 r6\n7: JMP -7\n8: SET r1 34\n9: SUB r0 r1\n10: JGT r0 +5\n11: EAT\n12: ENERGY r1\n13: MOVE r2\n14: JMP -7\n15: JZ r2 -102\n16: SUB r0 r1\n17: JGT r0 +5\n18: EAT\n19: ENERGY r1\n20: MOVE r2\n21: JMP -7\n22: ATTACK r2\n23: REPRODUCE r2\n24: RAND r1 226\n25: JGT r0 -113\n26: ATTACK r0",
+   "doors": []
+  },
+  {
+   "job": "old-2007",
+   "sight": false,
+   "mutants": 44,
+   "parent": "0: ENERGY r0\n1: SENSE_FOOD r2 r3\n2: NOP\n3: JGT r2 +5\n4: ADD r7 r0\n5: RAND r2 5\n6: MOVE r7\n7: JMP -7\n8: SET r1 120\n9: SUB r0 r1\n10: JGT r4 +5\n11: EAT\n12: SUB r4 r7\n13: JMP +41\n14: RAND r5 22\n15: SUB r0 r1\n16: JGT r0 +5\n17: EAT\n18: SUB r4 r7\n19: JMP -7\n20: RAND r5 22\n21: JZ r2 +5\n22: REPRODUCE r0\n23: JMP -6",
+   "doors": []
+  },
+  {
+   "job": "old-2008",
+   "sight": true,
+   "mutants": 49,
+   "parent": "0: ENERGY r0\n1: SET r1 76\n2: SENSE_FOOD r0 r2\n3: JGT r0 +22\n4: EAT\n5: RAND r2 4\n6: MOVE r2\n7: JMP -7\n8: SET r2 122\n9: SUB r0 r1\n10: JGT r0 +5\n11: EAT\n12: NOP\n13: JMP -7\n14: SET r7 31\n15: MOV r0 r1\n16: JGT r0 +93\n17: NOP\n18: JMP -67\n19: RAND r1 71\n20: REPRODUCE r5\n21: SET r2 62\n22: REPRODUCE r1\n23: SUB r4 r2\n24: RAND r7 108\n25: ENERGY r7\n26: JMP -96\n27: JZ r6 -96\n28: SENSE_ORG r5 r4",
+   "doors": []
+  },
+  {
+   "job": "old-2009",
+   "sight": true,
+   "mutants": 35,
+   "parent": "0: ENERGY r0\n1: SET r1 98\n2: SUB r0 r1\n3: JGT r0 +85\n4: EAT\n5: JZ r2 +63\n6: MOVE r2\n7: JMP +98\n8: SET r0 -31\n9: SENSE_ORG r6 r3\n10: RAND r2 5\n11: MOVE r0\n12: JMP +85\n13: SENSE_FOOD r4 r6\n14: REPRODUCE r1",
+   "doors": []
+  },
+  {
+   "job": "old-2010",
+   "sight": true,
+   "mutants": 37,
+   "parent": "0: ENERGY r0\n1: SET r1 93\n2: SUB r0 r1\n3: JGT r0 +5\n4: EAT\n5: SET r2 -71\n6: MOVE r1\n7: JMP -7\n8: SET r1 122\n9: SUB r0 r1\n10: JGT r0 -96\n11: EAT\n12: SENSE_ORG r5 r5\n13: MOVE r2\n14: JMP -64\n15: JZ r4 +5\n16: REPRODUCE r1",
+   "doors": []
+  },
+  {
+   "job": "old-2012",
+   "sight": false,
+   "mutants": 39,
+   "parent": "0: SET r1 69\n1: MOV r3 r2\n2: SET r4 -81\n3: SUB r5 r1\n4: JGT r3 +62\n5: MOV r3 r7\n6: EAT\n7: MOVE r5\n8: SET r1 127\n9: ENERGY r0\n10: SUB r0 r1\n11: JGT r0 +5\n12: EAT\n13: JGT r6 +115\n14: MOVE r4\n15: JMP -87\n16: RAND r7 211\n17: REPRODUCE r1\n18: JGT r3 -6",
+   "doors": []
+  },
+  {
+   "job": "old-2013",
+   "sight": false,
+   "mutants": 36,
+   "parent": "0: ENERGY r0\n1: SET r1 124\n2: SUB r0 r1\n3: JGT r2 -91\n4: ENERGY r2\n5: RAND r2 4\n6: MOVE r1\n7: JMP -7\n8: SET r7 111\n9: SENSE_FOOD r4 r2\n10: JGT r0 +5\n11: EAT\n12: JZ r4 +72\n13: MOVE r2\n14: JMP -7\n15: REPRODUCE r1",
+   "doors": []
+  },
+  {
+   "job": "old-2014",
+   "sight": true,
+   "mutants": 39,
+   "parent": "0: ENERGY r0\n1: SET r1 74\n2: SUB r0 r1\n3: JGT r3 +5\n4: EAT\n5: SENSE_ORG r3 r2\n6: MOVE r2\n7: MOV r4 r1\n8: SET r6 -20\n9: SUB r0 r1\n10: JGT r0 -128\n11: EAT\n12: NOP\n13: MOVE r4\n14: JMP -110\n15: MOVE r7\n16: ADD r6 r2\n17: REPRODUCE r2\n18: SET r2 36",
+   "doors": []
+  },
+  {
+   "job": "old-2015",
+   "sight": true,
+   "mutants": 41,
+   "parent": "0: SENSE_ORG r0 r1\n1: SET r1 120\n2: SUB r0 r7\n3: JGT r7 +5\n4: EAT\n5: JZ r2 +111\n6: MOVE r2\n7: JMP +55\n8: SET r1 46\n9: ENERGY r7\n10: JGT r0 +5\n11: SET r3 -8\n12: RAND r2 5\n13: MOVE r3\n14: JMP -7\n15: SET r2 -7\n16: REPRODUCE r2\n17: ENERGY r0\n18: JZ r0 -6\n19: SUB r2 r1\n20: SENSE_ORG r7 r2",
+   "doors": [
+    {
+     "kind": "substitution",
+     "share": 0.8541076487252125,
+     "theft": 0.023419959603927117,
+     "genome": "0: SENSE_ORG r0 r1\n1: SET r1 120\n2: SUB r0 r7\n3: JGT r7 +5\n4: EAT\n5: JZ r2 +111\n6: MOVE r2\n7: JMP +55\n8: SET r1 46\n9: ENERGY r7\n10: JGT r0 +5\n11: SET r3 -8\n12: RAND r2 5\n13: MOVE r3\n14: ATTACK r2\n15: SET r2 -7\n16: REPRODUCE r2\n17: ENERGY r0\n18: JZ r0 -6\n19: SUB r2 r1\n20: SENSE_ORG r7 r2"
+    }
+   ]
+  },
+  {
+   "job": "old-2016",
+   "sight": false,
+   "mutants": 45,
+   "parent": "0: RAND r6 147\n1: MOV r1 r0\n2: SUB r0 r1\n3: JGT r0 +5\n4: EAT\n5: MOV r2 r4\n6: MOVE r2\n7: JMP +127\n8: JZ r0 -98\n9: ENERGY r0\n10: SET r1 120\n11: SENSE_FOOD r0 r1\n12: JGT r0 +5\n13: JGT r4 +108\n14: RAND r2 242\n15: MOVE r2\n16: JMP +120\n17: SET r1 60\n18: SUB r0 r1\n19: JGT r0 +5\n20: EAT\n21: RAND r4 13\n22: JMP -7\n23: JMP -13\n24: REPRODUCE r2",
+   "doors": []
+  },
+  {
+   "job": "old-2018",
+   "sight": false,
+   "mutants": 41,
+   "parent": "0: ENERGY r0\n1: SET r1 120\n2: SUB r0 r1\n3: JGT r3 +5\n4: EAT\n5: RAND r2 5\n6: JGT r2 +48\n7: JMP -7\n8: SET r1 120\n9: SUB r0 r1\n10: JZ r0 +5\n11: EAT\n12: RAND r3 5\n13: MOVE r2\n14: JMP -54\n15: RAND r5 197\n16: REPRODUCE r2\n17: JMP +114\n18: NOP\n19: EAT\n20: ADD r5 r2",
+   "doors": []
+  },
+  {
+   "job": "old-2019",
+   "sight": true,
+   "mutants": 47,
+   "parent": "0: ADD r0 r0\n1: SET r3 120\n2: SENSE_ORG r0 r2\n3: SUB r0 r1\n4: JGT r0 +5\n5: EAT\n6: JZ r2 +5\n7: MOVE r2\n8: JMP -7\n9: SET r7 120\n10: SENSE_FOOD r0 r1\n11: JGT r0 +5\n12: RAND r1 19\n13: RAND r2 5\n14: MOVE r1\n15: JMP -7\n16: EAT\n17: SENSE_FOOD r0 r7\n18: JGT r0 +5\n19: RAND r7 19\n20: RAND r2 5\n21: MOVE r1\n22: JMP -7\n23: EAT\n24: REPRODUCE r2\n25: JGT r1 -6\n26: ENERGY r6",
+   "doors": [
+    {
+     "kind": "substitution",
+     "share": 0.8166208791208791,
+     "theft": 0.07983505746359919,
+     "genome": "0: ADD r0 r0\n1: SET r3 120\n2: SENSE_ORG r0 r2\n3: SUB r0 r1\n4: JGT r0 +5\n5: EAT\n6: JZ r2 +5\n7: MOVE r2\n8: JMP -7\n9: ATTACK r7\n10: SENSE_FOOD r0 r1\n11: JGT r0 +5\n12: RAND r1 19\n13: RAND r2 5\n14: MOVE r1\n15: JMP -7\n16: EAT\n17: SENSE_FOOD r0 r7\n18: JGT r0 +5\n19: RAND r7 19\n20: RAND r2 5\n21: MOVE r1\n22: JMP -7\n23: EAT\n24: REPRODUCE r2\n25: JGT r1 -6\n26: ENERGY r6"
+    },
+    {
+     "kind": "substitution",
+     "share": 0.8240802675585285,
+     "theft": 0.031290046331253075,
+     "genome": "0: ADD r0 r0\n1: SET r3 120\n2: SENSE_ORG r0 r2\n3: SUB r0 r1\n4: JGT r0 +5\n5: EAT\n6: JZ r2 +5\n7: MOVE r2\n8: JMP -7\n9: SET r7 120\n10: ATTACK r0\n11: JGT r0 +5\n12: RAND r1 19\n13: RAND r2 5\n14: MOVE r1\n15: JMP -7\n16: EAT\n17: SENSE_FOOD r0 r7\n18: JGT r0 +5\n19: RAND r7 19\n20: RAND r2 5\n21: MOVE r1\n22: JMP -7\n23: EAT\n24: REPRODUCE r2\n25: JGT r1 -6\n26: ENERGY r6"
+    },
+    {
+     "kind": "insertion",
+     "share": 0.8554336989032901,
+     "theft": 0.03531196462697917,
+     "genome": "0: ADD r0 r0\n1: SET r3 120\n2: SENSE_ORG r0 r2\n3: SUB r0 r1\n4: JGT r0 +5\n5: EAT\n6: JZ r2 +5\n7: MOVE r2\n8: JMP -7\n9: SET r7 120\n10: SENSE_FOOD r0 r1\n11: JGT r0 +5\n12: RAND r1 19\n13: RAND r2 5\n14: MOVE r1\n15: JMP -7\n16: EAT\n17: SENSE_FOOD r0 r7\n18: ATTACK r2\n19: JGT r0 +5\n20: RAND r7 19\n21: RAND r2 5\n22: MOVE r1\n23: JMP -7\n24: EAT\n25: REPRODUCE r2\n26: JGT r1 -6\n27: ENERGY r6"
+    },
+    {
+     "kind": "insertion",
+     "share": 0.8597560975609756,
+     "theft": 0.022555230171663828,
+     "genome": "0: ADD r0 r0\n1: SET r3 120\n2: SENSE_ORG r0 r2\n3: SUB r0 r1\n4: JGT r0 +5\n5: EAT\n6: JZ r2 +5\n7: MOVE r2\n8: JMP -7\n9: SET r7 120\n10: SENSE_FOOD r0 r1\n11: JGT r0 +5\n12: RAND r1 19\n13: RAND r2 5\n14: MOVE r1\n15: JMP -7\n16: ATTACK r7\n17: EAT\n18: SENSE_FOOD r0 r7\n19: JGT r0 +5\n20: RAND r7 19\n21: RAND r2 5\n22: MOVE r1\n23: JMP -7\n24: EAT\n25: REPRODUCE r2\n26: JGT r1 -6\n27: ENERGY r6"
+    }
+   ]
+  },
+  {
+   "job": "old-2020",
+   "sight": true,
+   "mutants": 36,
+   "parent": "0: JGT r0 +116\n1: SET r7 -48\n2: JGT r2 -42\n3: ENERGY r2\n4: RAND r2 5\n5: MOVE r7\n6: NOP\n7: SET r1 113\n8: SUB r0 r1\n9: JZ r0 +5\n10: EAT\n11: SENSE_ORG r0 r2\n12: MOVE r2\n13: JMP -29\n14: REPRODUCE r1\n15: RAND r0 133",
+   "doors": []
+  },
+  {
+   "job": "old-2021",
+   "sight": false,
+   "mutants": 39,
+   "parent": "0: ENERGY r0\n1: SET r1 104\n2: SUB r0 r1\n3: JGT r0 +5\n4: EAT\n5: JZ r2 +66\n6: MOVE r2\n7: JMP +31\n8: REPRODUCE r7\n9: JGT r2 -7\n10: EAT\n11: EAT\n12: JGT r4 -13\n13: JGT r2 +59\n14: SET r7 -77\n15: MOVE r1\n16: RAND r2 5\n17: SUB r2 r6\n18: ADD r5 r4",
+   "doors": []
+  },
+  {
+   "job": "old-2022",
+   "sight": true,
+   "mutants": 37,
+   "parent": "0: SUB r0 r5\n1: ENERGY r0\n2: SENSE_FOOD r5 r1\n3: JGT r5 +73\n4: MOVE r2\n5: RAND r2 5\n6: SENSE_ORG r7 r0\n7: JMP +96\n8: SET r6 118\n9: SUB r0 r6\n10: JGT r1 +5\n11: EAT\n12: RAND r6 140\n13: MOVE r2\n14: JGT r6 +71\n15: SUB r5 r2\n16: REPRODUCE r5",
+   "doors": []
+  },
+  {
+   "job": "old-2023",
+   "sight": false,
+   "mutants": 41,
+   "parent": "0: SET r1 92\n1: SET r6 -99\n2: JGT r2 -103\n3: SET r6 -121\n4: NOP\n5: ENERGY r0\n6: SENSE_FOOD r2 r5\n7: SUB r0 r1\n8: JGT r2 +5\n9: SUB r7 r1\n10: NOP\n11: MOVE r6\n12: JMP -7\n13: SET r2 44\n14: ENERGY r4\n15: JGT r0 +5\n16: EAT\n17: JGT r6 -120\n18: SENSE_FOOD r5 r2\n19: JMP -7\n20: REPRODUCE r2",
+   "doors": []
+  },
+  {
+   "job": "old-2024",
+   "sight": true,
+   "mutants": 50,
+   "parent": "0: ENERGY r0\n1: SENSE_ORG r1 r2\n2: NOP\n3: JGT r0 +5\n4: SENSE_FOOD r0 r5\n5: RAND r2 5\n6: MOVE r2\n7: JMP -7\n8: SET r1 124\n9: SUB r0 r1\n10: JGT r6 +5\n11: JZ r2 +5\n12: JMP -47\n13: ADD r4 r7\n14: SENSE_FOOD r0 r6\n15: SENSE_ORG r1 r3\n16: SUB r2 r1\n17: JGT r0 +5\n18: SENSE_FOOD r0 r5\n19: RAND r2 3\n20: MOVE r2\n21: JMP -7\n22: SET r1 120\n23: SUB r0 r1\n24: JGT r0 +5\n25: EAT\n26: JZ r2 +5\n27: JMP -7\n28: REPRODUCE r0\n29: REPRODUCE r0",
+   "doors": []
+  },
+  {
+   "job": "old-2025",
+   "sight": true,
+   "mutants": 39,
+   "parent": "0: ENERGY r0\n1: SET r1 113\n2: SUB r0 r1\n3: JGT r0 -8\n4: EAT\n5: JZ r7 +63\n6: MOVE r2\n7: JMP -7\n8: SET r6 45\n9: SET r5 7\n10: ATTACK r2\n11: SUB r7 r6\n12: ADD r2 r5\n13: SET r4 -26\n14: JGT r6 +52\n15: SET r0 61\n16: MOV r2 r1\n17: MOVE r4\n18: SENSE_ORG r4 r7\n19: REPRODUCE r0",
+   "doors": []
+  },
+  {
+   "job": "old-2026",
+   "sight": true,
+   "mutants": 38,
+   "parent": "0: ENERGY r1\n1: SET r1 107\n2: SUB r0 r1\n3: JGT r2 +40\n4: ENERGY r7\n5: RAND r2 5\n6: MOVE r0\n7: RAND r3 161\n8: SENSE_FOOD r1 r0\n9: ADD r7 r0\n10: JGT r7 +77\n11: EAT\n12: JGT r1 +120\n13: MOVE r2\n14: JMP +4\n15: SENSE_ORG r7 r3\n16: REPRODUCE r0\n17: JZ r1 +110",
+   "doors": [
+    {
+     "kind": "substitution",
+     "share": 0.8866103739445115,
+     "theft": 0.027946315138117028,
+     "genome": "0: ENERGY r1\n1: SET r1 107\n2: SUB r0 r1\n3: ATTACK r2\n4: ENERGY r7\n5: RAND r2 5\n6: MOVE r0\n7: RAND r3 161\n8: SENSE_FOOD r1 r0\n9: ADD r7 r0\n10: JGT r7 +77\n11: EAT\n12: JGT r1 +120\n13: MOVE r2\n14: JMP +4\n15: SENSE_ORG r7 r3\n16: REPRODUCE r0\n17: JZ r1 +110"
+    }
+   ]
+  },
+  {
+   "job": "old-2027",
+   "sight": false,
+   "mutants": 49,
+   "parent": "0: SET r0 -36\n1: SET r1 81\n2: SUB r5 r1\n3: MOVE r0\n4: ENERGY r0\n5: SET r1 106\n6: SUB r0 r1\n7: JGT r0 +5\n8: EAT\n9: NOP\n10: MOVE r5\n11: JGT r0 -7\n12: SET r2 106\n13: SUB r0 r1\n14: JGT r0 +5\n15: EAT\n16: SUB r0 r5\n17: MOVE r5\n18: JGT r0 -7\n19: ENERGY r5\n20: SUB r0 r1\n21: JGT r0 +5\n22: EAT\n23: SENSE_FOOD r0 r5\n24: MOVE r1\n25: JMP -7\n26: REPRODUCE r1\n27: JMP -7\n28: EAT\n29: ATTACK r7",
+   "doors": []
+  },
+  {
+   "job": "old-2028",
+   "sight": false,
+   "mutants": 38,
+   "parent": "0: ENERGY r0\n1: SET r1 77\n2: SENSE_FOOD r0 r1\n3: JGT r0 +5\n4: EAT\n5: JZ r2 +97\n6: MOVE r2\n7: JGT r2 -25\n8: RAND r6 5\n9: SUB r0 r1\n10: JGT r0 +5\n11: EAT\n12: RAND r2 4\n13: MOVE r1\n14: JMP -14\n15: RAND r2 250\n16: REPRODUCE r2\n17: JMP -6",
+   "doors": []
+  },
+  {
+   "job": "old-2029",
+   "sight": false,
+   "mutants": 39,
+   "parent": "0: ADD r3 r7\n1: SET r6 -127\n2: ENERGY r3\n3: MOVE r6\n4: RAND r6 26\n5: ENERGY r3\n6: SUB r3 r7\n7: ENERGY r0\n8: SET r1 100\n9: SUB r0 r1\n10: JGT r0 -128\n11: EAT\n12: SENSE_FOOD r4 r2\n13: MOVE r3\n14: JMP -7\n15: SET r2 -81\n16: REPRODUCE r2\n17: JGT r3 +87\n18: MOVE r3",
+   "doors": []
+  },
+  {
+   "job": "old-2031",
+   "sight": true,
+   "mutants": 42,
+   "parent": "0: SET r2 107\n1: ENERGY r0\n2: SET r1 123\n3: SUB r0 r1\n4: JGT r0 +80\n5: EAT\n6: JZ r1 -36\n7: MOVE r2\n8: JMP -7\n9: SENSE_ORG r2 r7\n10: ATTACK r2\n11: ENERGY r6\n12: REPRODUCE r6\n13: SET r2 -42\n14: JMP -126\n15: ADD r2 r2\n16: JZ r4 -66\n17: REPRODUCE r2\n18: JMP +110\n19: NOP\n20: ENERGY r5\n21: SENSE_FOOD r4 r1\n22: SENSE_FOOD r1 r5",
+   "doors": []
+  },
+  {
+   "job": "old-2032",
+   "sight": true,
+   "mutants": 38,
+   "parent": "0: SENSE_FOOD r0 r7\n1: SET r1 94\n2: SUB r0 r1\n3: JGT r2 +5\n4: RAND r2 5\n5: MOVE r1\n6: JMP -7\n7: JGT r5 +42\n8: SUB r2 r3\n9: JGT r0 +5\n10: EAT\n11: RAND r6 10\n12: MOVE r2\n13: JMP -7\n14: SET r3 81\n15: REPRODUCE r3\n16: SENSE_ORG r3 r2\n17: SENSE_ORG r3 r2",
+   "doors": []
+  },
+  {
+   "job": "old-2033",
+   "sight": false,
+   "mutants": 34,
+   "parent": "0: JZ r5 -110\n1: ENERGY r0\n2: SET r1 98\n3: SUB r0 r1\n4: JGT r0 +5\n5: EAT\n6: JZ r2 +5\n7: MOVE r2\n8: JMP +105\n9: REPRODUCE r1\n10: JMP +40\n11: SUB r0 r1\n12: RAND r2 5\n13: MOVE r0",
+   "doors": []
+  },
+  {
+   "job": "old-2034",
+   "sight": false,
+   "mutants": 52,
+   "parent": "0: SENSE_FOOD r6 r1\n1: SET r1 120\n2: SUB r0 r1\n3: SUB r0 r5\n4: ENERGY r2\n5: ADD r2 r7\n6: SET r2 -106\n7: JGT r6 +9\n8: SET r4 120\n9: SUB r0 r1\n10: JGT r0 +5\n11: EAT\n12: SUB r7 r2\n13: MOVE r2\n14: SUB r0 r1\n15: JMP +5\n16: ENERGY r0\n17: ADD r2 r2\n18: SET r2 68\n19: JMP +9\n20: SET r1 120\n21: SUB r0 r7\n22: JGT r0 +5\n23: EAT\n24: ENERGY r0\n25: MOVE r2\n26: JMP -7\n27: REPRODUCE r2\n28: EAT\n29: SET r1 43\n30: NOP\n31: MOVE r1",
+   "doors": []
+  },
+  {
+   "job": "old-2035",
+   "sight": true,
+   "mutants": 38,
+   "parent": "0: EAT\n1: ENERGY r0\n2: SET r1 80\n3: SUB r0 r1\n4: JGT r2 +117\n5: RAND r2 4\n6: JGT r1 +103\n7: ADD r1 r7\n8: SENSE_FOOD r4 r5\n9: JGT r0 +5\n10: SENSE_ORG r0 r1\n11: JGT r4 +60\n12: MOVE r2\n13: JMP +85\n14: SET r4 88\n15: SET r2 112\n16: REPRODUCE r3\n17: SET r3 23",
+   "doors": []
+  },
+  {
+   "job": "old-2036",
+   "sight": true,
+   "mutants": 47,
+   "parent": "0: ADD r6 r2\n1: ENERGY r0\n2: SET r1 126\n3: SUB r0 r1\n4: JGT r0 +5\n5: EAT\n6: SUB r3 r3\n7: MOVE r1\n8: JMP +10\n9: ENERGY r3\n10: ENERGY r3\n11: REPRODUCE r1\n12: MOV r6 r0\n13: JGT r1 +58\n14: SUB r3 r1\n15: JMP -90\n16: SUB r0 r6\n17: RAND r1 188\n18: SENSE_FOOD r2 r6\n19: JZ r2 +13\n20: SET r6 -105\n21: SET r6 127\n22: SENSE_FOOD r7 r5\n23: JGT r5 +40\n24: JGT r7 +32\n25: SENSE_ORG r3 r3\n26: MOVE r6",
+   "doors": []
+  },
+  {
+   "job": "old-2037",
+   "sight": false,
+   "mutants": 37,
+   "parent": "0: ENERGY r0\n1: SET r1 103\n2: SUB r0 r1\n3: JGT r0 +97\n4: EAT\n5: JZ r2 -99\n6: MOVE r2\n7: JZ r4 -7\n8: JZ r1 +64\n9: SENSE_FOOD r6 r4\n10: JGT r0 +102\n11: SET r7 -3\n12: RAND r0 5\n13: MOVE r1\n14: JMP -126\n15: SET r2 -23\n16: REPRODUCE r1",
+   "doors": []
+  },
+  {
+   "job": "old-2039",
+   "sight": true,
+   "mutants": 44,
+   "parent": "0: ENERGY r0\n1: SET r1 120\n2: SUB r0 r7\n3: JGT r0 +5\n4: EAT\n5: SENSE_ORG r2 r5\n6: MOVE r6\n7: ENERGY r1\n8: SET r6 -127\n9: SUB r0 r1\n10: JGT r2 +5\n11: EAT\n12: MOVE r6\n13: ENERGY r7\n14: SET r2 29\n15: SUB r0 r7\n16: JGT r0 -91\n17: EAT\n18: SET r5 -117\n19: MOVE r2\n20: JMP -68\n21: JGT r3 +110\n22: REPRODUCE r6\n23: JZ r7 -101",
+   "doors": []
+  },
+  {
+   "job": "old-2040",
+   "sight": true,
+   "mutants": 36,
+   "parent": "0: SET r7 -7\n1: SET r2 -111\n2: MOVE r2\n3: RAND r2 5\n4: ENERGY r0\n5: SET r1 104\n6: SUB r0 r1\n7: JGT r0 +5\n8: EAT\n9: JZ r2 -58\n10: MOVE r2\n11: JMP -7\n12: REPRODUCE r7\n13: JZ r5 -23\n14: JMP +71\n15: SENSE_ORG r5 r2",
+   "doors": []
+  },
+  {
+   "job": "young-2001",
+   "sight": false,
+   "mutants": 38,
+   "parent": "0: ENERGY r7\n1: SET r1 56\n2: ENERGY r0\n3: JGT r2 +5\n4: EAT\n5: RAND r2 5\n6: MOVE r0\n7: JMP -7\n8: SET r1 120\n9: SUB r0 r1\n10: JGT r0 +5\n11: EAT\n12: SET r3 79\n13: MOVE r2\n14: JMP +119\n15: SUB r7 r7\n16: REPRODUCE r2\n17: JMP +6",
+   "doors": []
+  },
+  {
+   "job": "young-2002",
+   "sight": false,
+   "mutants": 38,
+   "parent": "0: ENERGY r0\n1: SET r1 120\n2: SUB r0 r1\n3: JGT r0 +5\n4: EAT\n5: JZ r2 -15\n6: MOVE r2\n7: JMP -7\n8: RAND r2 5\n9: JGT r0 +5\n10: SENSE_FOOD r1 r0\n11: MOVE r0\n12: RAND r2 5\n13: JMP -60\n14: ENERGY r6\n15: JZ r2 -92\n16: REPRODUCE r2\n17: JMP -6",
+   "doors": []
+  },
+  {
+   "job": "young-2003",
+   "sight": false,
+   "mutants": 33,
+   "parent": "0: ENERGY r0\n1: SET r1 110\n2: SUB r0 r1\n3: JGT r0 +5\n4: EAT\n5: JZ r2 +121\n6: MOVE r2\n7: JMP -7\n8: REPRODUCE r2\n9: MOVE r0\n10: ADD r4 r5\n11: ENERGY r0\n12: RAND r2 5",
+   "doors": []
+  },
+  {
+   "job": "young-2004",
+   "sight": false,
+   "mutants": 39,
+   "parent": "0: ENERGY r0\n1: SET r0 120\n2: SENSE_FOOD r0 r1\n3: SET r2 -43\n4: JGT r0 +5\n5: EAT\n6: MOVE r2\n7: MOVE r0\n8: JMP -7\n9: SET r1 56\n10: SUB r0 r1\n11: JGT r0 +5\n12: EAT\n13: RAND r2 82\n14: MOVE r1\n15: JMP -7\n16: RAND r2 5\n17: REPRODUCE r2\n18: JMP -6",
+   "doors": []
+  },
+  {
+   "job": "young-2005",
+   "sight": false,
+   "mutants": 38,
+   "parent": "0: ENERGY r0\n1: SET r1 120\n2: SUB r0 r1\n3: JGT r0 +5\n4: EAT\n5: JZ r2 +111\n6: MOVE r2\n7: JMP -7\n8: RAND r2 5\n9: SUB r0 r7\n10: JGT r0 +5\n11: EAT\n12: ADD r0 r1\n13: MOVE r0\n14: JMP -7\n15: SET r2 -74\n16: REPRODUCE r2\n17: SET r2 -81",
+   "doors": []
+  },
+  {
+   "job": "young-2006",
+   "sight": true,
+   "mutants": 46,
+   "parent": "0: ENERGY r0\n1: SENSE_ORG r1 r2\n2: SUB r2 r1\n3: JGT r2 +5\n4: SENSE_FOOD r0 r0\n5: RAND r2 5\n6: SUB r2 r6\n7: JMP -7\n8: SET r1 120\n9: SUB r0 r1\n10: JGT r0 +5\n11: EAT\n12: ENERGY r1\n13: MOVE r2\n14: JMP -7\n15: JZ r2 -102\n16: SUB r0 r1\n17: JGT r0 +5\n18: EAT\n19: RAND r1 5\n20: MOVE r2\n21: JMP -7\n22: JZ r2 -102\n23: REPRODUCE r2\n24: RAND r1 226\n25: JGT r0 -113\n26: ATTACK r0",
+   "doors": []
+  },
+  {
+   "job": "young-2007",
+   "sight": false,
+   "mutants": 38,
+   "parent": "0: ENERGY r0\n1: SET r1 31\n2: SUB r0 r2\n3: JGT r2 +5\n4: ADD r7 r0\n5: RAND r2 5\n6: MOVE r7\n7: JZ r4 -7\n8: SET r1 120\n9: SUB r0 r1\n10: JGT r0 +5\n11: EAT\n12: SUB r2 r3\n13: MOVE r2\n14: JMP -7\n15: JZ r2 +5\n16: REPRODUCE r0\n17: JMP -39",
+   "doors": []
+  },
+  {
+   "job": "young-2008",
+   "sight": false,
+   "mutants": 46,
+   "parent": "0: ENERGY r0\n1: SET r1 120\n2: SUB r0 r2\n3: JGT r0 +5\n4: EAT\n5: RAND r2 4\n6: MOVE r2\n7: JMP -7\n8: SET r2 122\n9: SUB r0 r1\n10: JGT r0 +5\n11: EAT\n12: NOP\n13: JMP -7\n14: SET r2 122\n15: SUB r0 r1\n16: JGT r0 +5\n17: EAT\n18: NOP\n19: JMP -7\n20: RAND r2 5\n21: REPRODUCE r2\n22: JMP -96\n23: EAT\n24: RAND r2 48\n25: REPRODUCE r2",
+   "doors": []
+  },
+  {
+   "job": "young-2009",
+   "sight": false,
+   "mutants": 35,
+   "parent": "0: ENERGY r0\n1: SET r1 118\n2: SUB r0 r1\n3: JGT r0 +5\n4: EAT\n5: JZ r2 +5\n6: MOVE r2\n7: JMP -7\n8: JGT r0 +5\n9: EAT\n10: RAND r2 5\n11: MOVE r0\n12: JMP -20\n13: JZ r2 +5\n14: REPRODUCE r0",
+   "doors": []
+  },
+  {
+   "job": "young-2010",
+   "sight": false,
+   "mutants": 37,
+   "parent": "0: ENERGY r0\n1: SET r1 118\n2: SUB r0 r1\n3: JGT r0 +5\n4: EAT\n5: SET r2 -1\n6: MOVE r1\n7: JMP -7\n8: SET r1 120\n9: SUB r0 r1\n10: JGT r0 -96\n11: EAT\n12: RAND r7 5\n13: MOVE r2\n14: JMP -7\n15: RAND r1 11\n16: REPRODUCE r2",
+   "doors": []
+  },
+  {
+   "job": "young-2012",
+   "sight": false,
+   "mutants": 34,
+   "parent": "0: MOVE r5\n1: SET r1 120\n2: RAND r0 122\n3: SET r4 23\n4: SUB r0 r1\n5: JGT r0 +5\n6: EAT\n7: RAND r2 5\n8: MOVE r4\n9: JMP -7\n10: RAND r2 5\n11: REPRODUCE r2\n12: JMP -6\n13: JMP -6",
+   "doors": []
+  },
+  {
+   "job": "young-2013",
+   "sight": false,
+   "mutants": 40,
+   "parent": "0: ENERGY r0\n1: SET r1 122\n2: SUB r0 r1\n3: JGT r2 +5\n4: SET r0 0\n5: RAND r2 5\n6: MOVE r1\n7: JMP -7\n8: SET r5 -47\n9: SUB r7 r4\n10: JGT r0 +5\n11: EAT\n12: RAND r5 78\n13: MOVE r2\n14: JMP -7\n15: SENSE_FOOD r3 r2\n16: REPRODUCE r5\n17: JMP -6\n18: MOVE r4\n19: RAND r0 250",
+   "doors": []
+  },
+  {
+   "job": "young-2014",
+   "sight": false,
+   "mutants": 39,
+   "parent": "0: ENERGY r0\n1: SET r1 84\n2: SUB r0 r1\n3: JGT r0 +5\n4: EAT\n5: NOP\n6: MOVE r2\n7: MOV r4 r1\n8: SET r1 120\n9: SUB r0 r1\n10: JGT r0 +5\n11: EAT\n12: RAND r1 5\n13: MOVE r4\n14: JMP -34\n15: JMP +40\n16: RAND r3 176\n17: REPRODUCE r2\n18: SET r2 -89",
+   "doors": []
+  },
+  {
+   "job": "young-2015",
+   "sight": false,
+   "mutants": 41,
+   "parent": "0: ENERGY r0\n1: SET r1 120\n2: SUB r0 r1\n3: JGT r0 +5\n4: EAT\n5: JZ r2 +111\n6: MOVE r2\n7: JMP -7\n8: SET r1 46\n9: ENERGY r7\n10: JGT r0 +5\n11: ADD r0 r0\n12: RAND r2 5\n13: MOVE r2\n14: JMP -7\n15: SET r2 -52\n16: REPRODUCE r2\n17: JMP +107\n18: JMP -6\n19: SUB r2 r1\n20: JMP -6",
+   "doors": []
+  },
+  {
+   "job": "young-2016",
+   "sight": false,
+   "mutants": 37,
+   "parent": "0: RAND r3 147\n1: ENERGY r0\n2: SET r1 120\n3: SUB r0 r1\n4: JGT r0 +5\n5: EAT\n6: RAND r2 5\n7: MOVE r2\n8: JMP -7\n9: SET r1 120\n10: SUB r0 r1\n11: JGT r0 +5\n12: EAT\n13: RAND r4 11\n14: JMP -7\n15: RAND r2 166\n16: REPRODUCE r3",
+   "doors": []
+  },
+  {
+   "job": "young-2018",
+   "sight": false,
+   "mutants": 41,
+   "parent": "0: ENERGY r0\n1: SET r1 120\n2: SUB r0 r1\n3: JGT r3 +5\n4: EAT\n5: RAND r2 5\n6: JGT r2 +48\n7: JMP -7\n8: SET r1 120\n9: SUB r0 r1\n10: JGT r0 +5\n11: EAT\n12: RAND r3 5\n13: MOVE r2\n14: JMP -54\n15: RAND r2 197\n16: REPRODUCE r2\n17: JMP +114\n18: REPRODUCE r2\n19: JMP +114\n20: JMP +114",
+   "doors": []
+  },
+  {
+   "job": "young-2019",
+   "sight": false,
+   "mutants": 38,
+   "parent": "0: ADD r0 r0\n1: SET r1 120\n2: SUB r0 r1\n3: JGT r0 +5\n4: EAT\n5: JZ r2 +5\n6: MOVE r2\n7: JMP -7\n8: SET r5 120\n9: SENSE_FOOD r0 r1\n10: JGT r0 +5\n11: EAT\n12: RAND r2 5\n13: MOVE r1\n14: JMP -7\n15: RAND r1 5\n16: REPRODUCE r2\n17: JMP -6",
+   "doors": []
+  },
+  {
+   "job": "young-2020",
+   "sight": false,
+   "mutants": 39,
+   "parent": "0: MOV r7 r1\n1: ENERGY r0\n2: SET r7 -4\n3: SUB r4 r5\n4: JGT r2 +5\n5: EAT\n6: RAND r2 5\n7: MOVE r0\n8: JMP -7\n9: SET r1 120\n10: SUB r0 r1\n11: JGT r0 +5\n12: EAT\n13: RAND r7 173\n14: MOVE r2\n15: JMP -7\n16: SUB r5 r5\n17: REPRODUCE r7\n18: JZ r0 -6",
+   "doors": []
+  },
+  {
+   "job": "young-2021",
+   "sight": true,
+   "mutants": 42,
+   "parent": "0: ENERGY r0\n1: SET r1 120\n2: SUB r0 r1\n3: JGT r0 +5\n4: EAT\n5: JZ r2 +5\n6: MOVE r2\n7: JMP -7\n8: REPRODUCE r2\n9: MOV r0 r1\n10: SUB r3 r1\n11: ENERGY r0\n12: RAND r2 5\n13: MOVE r0\n14: JMP -7\n15: ADD r3 r3\n16: JZ r3 -115\n17: SENSE_ORG r6 r5\n18: JZ r3 +102\n19: SENSE_ORG r6 r7\n20: ADD r7 r3\n21: SUB r6 r6",
+   "doors": []
+  },
+  {
+   "job": "young-2022",
+   "sight": false,
+   "mutants": 39,
+   "parent": "0: ENERGY r0\n1: SUB r0 r5\n2: JGT r2 +5\n3: EAT\n4: RAND r2 5\n5: MOVE r0\n6: JMP -7\n7: SET r1 120\n8: SUB r0 r1\n9: JGT r0 +5\n10: EAT\n11: RAND r3 104\n12: MOVE r2\n13: JMP -7\n14: RAND r0 5\n15: REPRODUCE r4\n16: JMP -6\n17: JMP -6\n18: SET r4 -6",
+   "doors": []
+  },
+  {
+   "job": "young-2023",
+   "sight": true,
+   "mutants": 38,
+   "parent": "0: ENERGY r0\n1: SET r1 120\n2: SUB r0 r1\n3: JGT r0 +5\n4: EAT\n5: RAND r2 5\n6: MOVE r2\n7: JGT r0 -7\n8: SET r7 120\n9: SUB r0 r1\n10: JGT r0 +5\n11: EAT\n12: RAND r0 5\n13: MOVE r2\n14: JMP -7\n15: SENSE_ORG r1 r6\n16: REPRODUCE r2\n17: MOVE r0",
+   "doors": []
+  },
+  {
+   "job": "young-2024",
+   "sight": true,
+   "mutants": 36,
+   "parent": "0: ENERGY r0\n1: SENSE_ORG r1 r2\n2: SUB r0 r1\n3: JGT r0 +5\n4: ENERGY r0\n5: RAND r2 5\n6: MOVE r2\n7: JMP -7\n8: SET r1 120\n9: SUB r0 r1\n10: JGT r0 +5\n11: EAT\n12: JZ r2 +5\n13: JMP -7\n14: JMP +5\n15: REPRODUCE r0",
+   "doors": []
+  },
+  {
+   "job": "young-2025",
+   "sight": false,
+   "mutants": 37,
+   "parent": "0: ENERGY r0\n1: SET r1 120\n2: SUB r0 r1\n3: JGT r0 +5\n4: EAT\n5: JZ r2 +5\n6: MOVE r2\n7: JMP -7\n8: NOP\n9: JGT r0 +5\n10: ENERGY r0\n11: RAND r2 5\n12: MOVE r0\n13: JMP -7\n14: SET r0 83\n15: MOV r4 r1\n16: REPRODUCE r0",
+   "doors": []
+  },
+  {
+   "job": "young-2026",
+   "sight": false,
+   "mutants": 37,
+   "parent": "0: ENERGY r0\n1: SET r1 120\n2: SUB r0 r1\n3: JGT r2 +5\n4: EAT\n5: RAND r2 5\n6: MOVE r0\n7: JMP -7\n8: SUB r1 r0\n9: SUB r0 r4\n10: JGT r0 -30\n11: EAT\n12: SENSE_FOOD r6 r5\n13: MOVE r2\n14: JMP -7\n15: ATTACK r7\n16: REPRODUCE r0\n17: JMP -10",
+   "doors": []
+  },
+  {
+   "job": "young-2027",
+   "sight": false,
+   "mutants": 37,
+   "parent": "0: ENERGY r0\n1: SET r1 120\n2: SUB r0 r1\n3: JGT r0 +5\n4: EAT\n5: RAND r2 5\n6: MOVE r2\n7: JGT r0 -7\n8: RAND r6 5\n9: SUB r0 r1\n10: JGT r0 +5\n11: EAT\n12: RAND r0 5\n13: MOVE r2\n14: JMP -7\n15: JMP -67\n16: REPRODUCE r6",
+   "doors": []
+  },
+  {
+   "job": "young-2028",
+   "sight": false,
+   "mutants": 38,
+   "parent": "0: ENERGY r0\n1: SET r1 120\n2: SUB r0 r1\n3: JGT r2 +5\n4: EAT\n5: JZ r2 +97\n6: MOVE r2\n7: JMP -7\n8: RAND r2 147\n9: SUB r0 r1\n10: JGT r0 +5\n11: EAT\n12: RAND r2 5\n13: MOVE r2\n14: JMP -28\n15: RAND r2 5\n16: REPRODUCE r2\n17: JMP -6",
+   "doors": []
+  },
+  {
+   "job": "young-2029",
+   "sight": false,
+   "mutants": 33,
+   "parent": "0: ENERGY r3\n1: MOV r2 r1\n2: ENERGY r0\n3: SET r1 120\n4: SUB r0 r1\n5: JGT r0 +5\n6: EAT\n7: NOP\n8: MOVE r3\n9: JMP -7\n10: SET r2 -76\n11: REPRODUCE r2\n12: JMP -6",
+   "doors": []
+  },
+  {
+   "job": "young-2031",
+   "sight": false,
+   "mutants": 43,
+   "parent": "0: SET r2 52\n1: ENERGY r0\n2: SET r1 120\n3: SUB r0 r1\n4: JGT r0 +5\n5: EAT\n6: JZ r2 +5\n7: MOVE r2\n8: JMP -7\n9: MOV r3 r0\n10: JGT r0 +5\n11: EAT\n12: RAND r2 5\n13: MOVE r0\n14: JMP -105\n15: ADD r0 r2\n16: REPRODUCE r2\n17: JMP -6\n18: REPRODUCE r3\n19: JMP +103\n20: JMP -3\n21: JMP +36\n22: MOV r5 r4",
+   "doors": []
+  },
+  {
+   "job": "young-2032",
+   "sight": false,
+   "mutants": 38,
+   "parent": "0: ENERGY r0\n1: SET r1 114\n2: SUB r0 r1\n3: JGT r2 +5\n4: JGT r0 +0\n5: RAND r2 5\n6: MOVE r1\n7: JMP -7\n8: SET r5 105\n9: SUB r6 r2\n10: JGT r0 +5\n11: EAT\n12: RAND r5 135\n13: MOVE r2\n14: JMP -7\n15: SET r3 81\n16: REPRODUCE r3\n17: JMP -6",
+   "doors": []
+  },
+  {
+   "job": "young-2033",
+   "sight": true,
+   "mutants": 37,
+   "parent": "0: SENSE_ORG r1 r4\n1: ENERGY r0\n2: SET r1 120\n3: SUB r0 r1\n4: JGT r0 +5\n5: EAT\n6: JZ r2 +5\n7: MOVE r2\n8: JMP -7\n9: ENERGY r1\n10: REPRODUCE r2\n11: ENERGY r0\n12: SENSE_ORG r6 r1\n13: SENSE_FOOD r2 r5\n14: RAND r2 5\n15: MOVE r0\n16: RAND r2 5",
+   "doors": []
+  },
+  {
+   "job": "young-2034",
+   "sight": false,
+   "mutants": 37,
+   "parent": "0: ENERGY r0\n1: SET r1 120\n2: SUB r0 r1\n3: JGT r0 +5\n4: EAT\n5: SUB r2 r0\n6: MOVE r2\n7: JGT r0 -7\n8: SET r4 120\n9: SUB r0 r1\n10: JGT r0 +5\n11: EAT\n12: RAND r0 158\n13: MOVE r2\n14: JMP -7\n15: REPRODUCE r2\n16: JMP +1",
+   "doors": []
+  },
+  {
+   "job": "young-2035",
+   "sight": false,
+   "mutants": 37,
+   "parent": "0: ENERGY r0\n1: SET r1 120\n2: SUB r0 r1\n3: JGT r0 +5\n4: EAT\n5: RAND r2 4\n6: MOVE r2\n7: JMP -7\n8: NOP\n9: SUB r0 r1\n10: JGT r0 +5\n11: EAT\n12: RAND r6 247\n13: JMP -7\n14: MOV r2 r5\n15: SET r2 79\n16: REPRODUCE r2",
+   "doors": []
+  },
+  {
+   "job": "young-2036",
+   "sight": true,
+   "mutants": 45,
+   "parent": "0: MOV r7 r2\n1: ENERGY r0\n2: SET r1 113\n3: SUB r0 r1\n4: JGT r0 +5\n5: EAT\n6: JZ r2 -13\n7: MOVE r2\n8: JMP -7\n9: SUB r5 r1\n10: MOV r0 r1\n11: REPRODUCE r0\n12: EAT\n13: RAND r3 7\n14: MOVE r2\n15: JMP -7\n16: SENSE_ORG r3 r5\n17: MOVE r2\n18: JGT r0 -15\n19: NOP\n20: RAND r2 5\n21: MOVE r0\n22: JMP -7\n23: JMP -7\n24: RAND r0 139",
+   "doors": []
+  },
+  {
+   "job": "young-2037",
+   "sight": false,
+   "mutants": 37,
+   "parent": "0: ENERGY r0\n1: SET r1 120\n2: SUB r0 r1\n3: JGT r0 +97\n4: EAT\n5: JZ r2 +5\n6: MOVE r2\n7: JMP -7\n8: JGT r4 +96\n9: SUB r0 r7\n10: RAND r0 216\n11: RAND r2 5\n12: MOVE r0\n13: JMP -7\n14: ENERGY r4\n15: REPRODUCE r0\n16: NOP",
+   "doors": []
+  },
+  {
+   "job": "young-2039",
+   "sight": false,
+   "mutants": 38,
+   "parent": "0: ENERGY r0\n1: SET r1 120\n2: SUB r0 r1\n3: JGT r0 +5\n4: EAT\n5: RAND r2 218\n6: MOVE r2\n7: JMP -107\n8: SET r1 120\n9: SUB r0 r1\n10: JGT r0 +5\n11: EAT\n12: RAND r3 126\n13: MOVE r2\n14: JMP -68\n15: JZ r2 -83\n16: REPRODUCE r3\n17: JMP -6",
+   "doors": []
+  },
+  {
+   "job": "young-2040",
+   "sight": false,
+   "mutants": 38,
+   "parent": "0: NOP\n1: SUB r0 r1\n2: JGT r2 -103\n3: ENERGY r2\n4: MOVE r2\n5: RAND r3 89\n6: RAND r2 5\n7: ENERGY r0\n8: SET r1 120\n9: SUB r0 r1\n10: JGT r0 +5\n11: EAT\n12: JZ r2 +65\n13: MOVE r2\n14: JMP -7\n15: RAND r6 186\n16: REPRODUCE r0\n17: JMP -6",
+   "doors": []
+  }
+ ]
+}

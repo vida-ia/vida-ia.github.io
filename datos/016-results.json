@@ -1,0 +1,7286 @@
+{
+ "summary": {
+  "validity": {
+   "pressed": 40,
+   "of": 60,
+   "needed": 40
+  },
+  "primary": {
+   "higher": 40,
+   "of": 60,
+   "p": 0.01348929373119186,
+   "medianWith": 0.6493962302665959,
+   "medianWithout": 0.518669704722716
+  },
+  "secondary": {
+   "higher": 28,
+   "of": 60,
+   "p": 0.6988834276200057,
+   "medianWith": 0.9568345251740026,
+   "medianWithout": 0.960638247111288
+  },
+  "pressedButFaded": 6
+ },
+ "pairs": [
+  {
+   "seed": 16001,
+   "theft": {
+    "population": 1053,
+    "totalTheft": 0.10667566672540404,
+    "finalTheft": 0.11105760044966441,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1195,
+       "control": 1251
+      },
+      {
+       "armed": 1215,
+       "control": 1262
+      },
+      {
+       "armed": 1213,
+       "control": 1264
+      },
+      {
+       "armed": 1196,
+       "control": 1262
+      },
+      {
+       "armed": 1200,
+       "control": 1254
+      },
+      {
+       "armed": 1228,
+       "control": 1249
+      }
+     ],
+     "2030": [
+      {
+       "armed": 968,
+       "control": 1272
+      },
+      {
+       "armed": 861,
+       "control": 1284
+      },
+      {
+       "armed": 896,
+       "control": 1252
+      },
+      {
+       "armed": 907,
+       "control": 1253
+      },
+      {
+       "armed": 912,
+       "control": 1268
+      },
+      {
+       "armed": 869,
+       "control": 1264
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1312,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1332,
+       "control": 1411
+      },
+      {
+       "armed": 703,
+       "control": 745
+      },
+      {
+       "armed": 681,
+       "control": 780
+      },
+      {
+       "armed": 777,
+       "control": 766
+      },
+      {
+       "armed": 97,
+       "control": 95
+      },
+      {
+       "armed": 104,
+       "control": 111
+      }
+     ],
+     "2030": [
+      {
+       "armed": 780,
+       "control": 1286
+      },
+      {
+       "armed": 611,
+       "control": 828
+      },
+      {
+       "armed": 662,
+       "control": 871
+      },
+      {
+       "armed": 698,
+       "control": 985
+      },
+      {
+       "armed": 127,
+       "control": 226
+      },
+      {
+       "armed": 143,
+       "control": 234
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16002,
+   "theft": {
+    "population": 992,
+    "totalTheft": 0.1225959569644136,
+    "finalTheft": 0.12192890379008856,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1038,
+       "control": 1043
+      },
+      {
+       "armed": 1040,
+       "control": 1069
+      },
+      {
+       "armed": 1066,
+       "control": 1111
+      },
+      {
+       "armed": 1034,
+       "control": 1091
+      },
+      {
+       "armed": 1013,
+       "control": 1076
+      },
+      {
+       "armed": 1072,
+       "control": 1110
+      }
+     ],
+     "2030": [
+      {
+       "armed": 227,
+       "control": 1058
+      },
+      {
+       "armed": 77,
+       "control": 1042
+      },
+      {
+       "armed": 197,
+       "control": 1092
+      },
+      {
+       "armed": 138,
+       "control": 1033
+      },
+      {
+       "armed": 99,
+       "control": 1037
+      },
+      {
+       "armed": 210,
+       "control": 1085
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1196,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1170,
+       "control": 1199
+      },
+      {
+       "armed": 1134,
+       "control": 1188
+      },
+      {
+       "armed": 1138,
+       "control": 1172
+      },
+      {
+       "armed": 1065,
+       "control": 1096
+      },
+      {
+       "armed": 1158,
+       "control": 1163
+      },
+      {
+       "armed": 1125,
+       "control": 1129
+      }
+     ],
+     "2030": [
+      {
+       "armed": 689,
+       "control": 1101
+      },
+      {
+       "armed": 500,
+       "control": 1156
+      },
+      {
+       "armed": 683,
+       "control": 1129
+      },
+      {
+       "armed": 659,
+       "control": 1132
+      },
+      {
+       "armed": 501,
+       "control": 1159
+      },
+      {
+       "armed": 440,
+       "control": 1186
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16003,
+   "theft": {
+    "population": 986,
+    "totalTheft": 0.10260026241332022,
+    "finalTheft": 0.10562813530126887,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1103,
+       "control": 1170
+      },
+      {
+       "armed": 1130,
+       "control": 1166
+      },
+      {
+       "armed": 1097,
+       "control": 1163
+      },
+      {
+       "armed": 1145,
+       "control": 1150
+      },
+      {
+       "armed": 1131,
+       "control": 1163
+      },
+      {
+       "armed": 1174,
+       "control": 1163
+      }
+     ],
+     "2030": [
+      {
+       "armed": 660,
+       "control": 1180
+      },
+      {
+       "armed": 656,
+       "control": 1136
+      },
+      {
+       "armed": 692,
+       "control": 1160
+      },
+      {
+       "armed": 744,
+       "control": 1164
+      },
+      {
+       "armed": 632,
+       "control": 1140
+      },
+      {
+       "armed": 682,
+       "control": 1137
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1229,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 965,
+       "control": 1085
+      },
+      {
+       "armed": 1078,
+       "control": 1078
+      },
+      {
+       "armed": 959,
+       "control": 1029
+      },
+      {
+       "armed": 1001,
+       "control": 1068
+      },
+      {
+       "armed": 1023,
+       "control": 1048
+      },
+      {
+       "armed": 1031,
+       "control": 1103
+      }
+     ],
+     "2030": [
+      {
+       "armed": 9,
+       "control": 530
+      },
+      {
+       "armed": 4,
+       "control": 703
+      },
+      {
+       "armed": 14,
+       "control": 885
+      },
+      {
+       "armed": 26,
+       "control": 855
+      },
+      {
+       "armed": 11,
+       "control": 999
+      },
+      {
+       "armed": 22,
+       "control": 1054
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16004,
+   "theft": {
+    "population": 1009,
+    "totalTheft": 0.13121799290348904,
+    "finalTheft": 0.14357939378248383,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1152,
+       "control": 1218
+      },
+      {
+       "armed": 1161,
+       "control": 1242
+      },
+      {
+       "armed": 1179,
+       "control": 1240
+      },
+      {
+       "armed": 1157,
+       "control": 1248
+      },
+      {
+       "armed": 1179,
+       "control": 1226
+      },
+      {
+       "armed": 1179,
+       "control": 1218
+      }
+     ],
+     "2030": [
+      {
+       "armed": 724,
+       "control": 1245
+      },
+      {
+       "armed": 578,
+       "control": 1234
+      },
+      {
+       "armed": 696,
+       "control": 1225
+      },
+      {
+       "armed": 650,
+       "control": 1247
+      },
+      {
+       "armed": 639,
+       "control": 1251
+      },
+      {
+       "armed": 728,
+       "control": 1244
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1319,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1294,
+       "control": 1294
+      },
+      {
+       "armed": 1277,
+       "control": 1266
+      },
+      {
+       "armed": 1298,
+       "control": 1292
+      },
+      {
+       "armed": 1294,
+       "control": 1304
+      },
+      {
+       "armed": 1285,
+       "control": 1310
+      },
+      {
+       "armed": 1293,
+       "control": 1307
+      }
+     ],
+     "2030": [
+      {
+       "armed": 1238,
+       "control": 1279
+      },
+      {
+       "armed": 1246,
+       "control": 1304
+      },
+      {
+       "armed": 1266,
+       "control": 1279
+      },
+      {
+       "armed": 1200,
+       "control": 1329
+      },
+      {
+       "armed": 1243,
+       "control": 1300
+      },
+      {
+       "armed": 1217,
+       "control": 1289
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16005,
+   "theft": {
+    "population": 1056,
+    "totalTheft": 0.12430850797806621,
+    "finalTheft": 0.1366694993428495,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1209,
+       "control": 1249
+      },
+      {
+       "armed": 1190,
+       "control": 1279
+      },
+      {
+       "armed": 1199,
+       "control": 1271
+      },
+      {
+       "armed": 1221,
+       "control": 1235
+      },
+      {
+       "armed": 1209,
+       "control": 1280
+      },
+      {
+       "armed": 1206,
+       "control": 1267
+      }
+     ],
+     "2030": [
+      {
+       "armed": 728,
+       "control": 1270
+      },
+      {
+       "armed": 707,
+       "control": 1273
+      },
+      {
+       "armed": 698,
+       "control": 1229
+      },
+      {
+       "armed": 633,
+       "control": 1270
+      },
+      {
+       "armed": 732,
+       "control": 1246
+      },
+      {
+       "armed": 721,
+       "control": 1261
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1318,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1234,
+       "control": 1253
+      },
+      {
+       "armed": 1259,
+       "control": 1284
+      },
+      {
+       "armed": 1230,
+       "control": 1297
+      },
+      {
+       "armed": 1202,
+       "control": 1236
+      },
+      {
+       "armed": 1251,
+       "control": 1270
+      },
+      {
+       "armed": 1247,
+       "control": 1289
+      }
+     ],
+     "2030": [
+      {
+       "armed": 876,
+       "control": 1293
+      },
+      {
+       "armed": 1019,
+       "control": 1292
+      },
+      {
+       "armed": 950,
+       "control": 1286
+      },
+      {
+       "armed": 860,
+       "control": 1283
+      },
+      {
+       "armed": 1054,
+       "control": 1278
+      },
+      {
+       "armed": 980,
+       "control": 1273
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16006,
+   "theft": {
+    "population": 1179,
+    "totalTheft": 0.07941058698901533,
+    "finalTheft": 0.04878741785040675,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1204,
+       "control": 1258
+      },
+      {
+       "armed": 1202,
+       "control": 1258
+      },
+      {
+       "armed": 1186,
+       "control": 1240
+      },
+      {
+       "armed": 1229,
+       "control": 1264
+      },
+      {
+       "armed": 1236,
+       "control": 1221
+      },
+      {
+       "armed": 1157,
+       "control": 1269
+      }
+     ],
+     "2030": [
+      {
+       "armed": 900,
+       "control": 1266
+      },
+      {
+       "armed": 887,
+       "control": 1296
+      },
+      {
+       "armed": 939,
+       "control": 1279
+      },
+      {
+       "armed": 964,
+       "control": 1250
+      },
+      {
+       "armed": 916,
+       "control": 1243
+      },
+      {
+       "armed": 952,
+       "control": 1295
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1336,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1217,
+       "control": 1085
+      },
+      {
+       "armed": 1535,
+       "control": 1595
+      },
+      {
+       "armed": 1348,
+       "control": 1249
+      },
+      {
+       "armed": 1440,
+       "control": 1537
+      },
+      {
+       "armed": 1369,
+       "control": 1304
+      },
+      {
+       "armed": 932,
+       "control": 964
+      }
+     ],
+     "2030": [
+      {
+       "armed": 756,
+       "control": 1023
+      },
+      {
+       "armed": 914,
+       "control": 1552
+      },
+      {
+       "armed": 886,
+       "control": 1212
+      },
+      {
+       "armed": 1012,
+       "control": 1510
+      },
+      {
+       "armed": 883,
+       "control": 1363
+      },
+      {
+       "armed": 579,
+       "control": 930
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16007,
+   "theft": {
+    "population": 1059,
+    "totalTheft": 0.09524990561095494,
+    "finalTheft": 0.11398587036275258,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1228,
+       "control": 1241
+      },
+      {
+       "armed": 1214,
+       "control": 1238
+      },
+      {
+       "armed": 1220,
+       "control": 1271
+      },
+      {
+       "armed": 1198,
+       "control": 1255
+      },
+      {
+       "armed": 1205,
+       "control": 1241
+      },
+      {
+       "armed": 1201,
+       "control": 1277
+      }
+     ],
+     "2030": [
+      {
+       "armed": 991,
+       "control": 1254
+      },
+      {
+       "armed": 897,
+       "control": 1249
+      },
+      {
+       "armed": 904,
+       "control": 1259
+      },
+      {
+       "armed": 985,
+       "control": 1266
+      },
+      {
+       "armed": 903,
+       "control": 1292
+      },
+      {
+       "armed": 916,
+       "control": 1251
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1283,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1191,
+       "control": 1262
+      },
+      {
+       "armed": 1205,
+       "control": 1253
+      },
+      {
+       "armed": 1186,
+       "control": 1265
+      },
+      {
+       "armed": 1223,
+       "control": 1241
+      },
+      {
+       "armed": 1220,
+       "control": 1277
+      },
+      {
+       "armed": 1193,
+       "control": 1213
+      }
+     ],
+     "2030": [
+      {
+       "armed": 744,
+       "control": 1266
+      },
+      {
+       "armed": 735,
+       "control": 1306
+      },
+      {
+       "armed": 855,
+       "control": 1279
+      },
+      {
+       "armed": 689,
+       "control": 1269
+      },
+      {
+       "armed": 846,
+       "control": 1257
+      },
+      {
+       "armed": 761,
+       "control": 1269
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16008,
+   "theft": {
+    "population": 1175,
+    "totalTheft": 0.08567507679069238,
+    "finalTheft": 0.06182787630983652,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1156,
+       "control": 1119
+      },
+      {
+       "armed": 1140,
+       "control": 1211
+      },
+      {
+       "armed": 1025,
+       "control": 1142
+      },
+      {
+       "armed": 1121,
+       "control": 1264
+      },
+      {
+       "armed": 1098,
+       "control": 1108
+      },
+      {
+       "armed": 1165,
+       "control": 1272
+      }
+     ],
+     "2030": [
+      {
+       "armed": 83,
+       "control": 1087
+      },
+      {
+       "armed": 72,
+       "control": 1064
+      },
+      {
+       "armed": 29,
+       "control": 679
+      },
+      {
+       "armed": 92,
+       "control": 1116
+      },
+      {
+       "armed": 47,
+       "control": 1200
+      },
+      {
+       "armed": 103,
+       "control": 1169
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1223,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 25,
+       "control": 25
+      },
+      {
+       "armed": 986,
+       "control": 1020
+      },
+      {
+       "armed": 1054,
+       "control": 1036
+      },
+      {
+       "armed": 1013,
+       "control": 1045
+      },
+      {
+       "armed": 1059,
+       "control": 1086
+      },
+      {
+       "armed": 1023,
+       "control": 1066
+      }
+     ],
+     "2030": [
+      {
+       "armed": 25,
+       "control": 25
+      },
+      {
+       "armed": 27,
+       "control": 1106
+      },
+      {
+       "armed": 25,
+       "control": 600
+      },
+      {
+       "armed": 13,
+       "control": 648
+      },
+      {
+       "armed": 20,
+       "control": 1125
+      },
+      {
+       "armed": 16,
+       "control": 1104
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16009,
+   "theft": {
+    "population": 1283,
+    "totalTheft": 0.00697848216590877,
+    "finalTheft": 0.0007680960875064947,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1186,
+       "control": 1250
+      },
+      {
+       "armed": 1193,
+       "control": 1277
+      },
+      {
+       "armed": 1201,
+       "control": 1277
+      },
+      {
+       "armed": 1176,
+       "control": 1261
+      },
+      {
+       "armed": 1194,
+       "control": 1263
+      },
+      {
+       "armed": 1201,
+       "control": 1258
+      }
+     ],
+     "2030": [
+      {
+       "armed": 350,
+       "control": 1290
+      },
+      {
+       "armed": 394,
+       "control": 1305
+      },
+      {
+       "armed": 368,
+       "control": 1299
+      },
+      {
+       "armed": 362,
+       "control": 1281
+      },
+      {
+       "armed": 481,
+       "control": 1252
+      },
+      {
+       "armed": 381,
+       "control": 1270
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1248,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1158,
+       "control": 1174
+      },
+      {
+       "armed": 1115,
+       "control": 1178
+      },
+      {
+       "armed": 1128,
+       "control": 1213
+      },
+      {
+       "armed": 1171,
+       "control": 1177
+      },
+      {
+       "armed": 1174,
+       "control": 1194
+      },
+      {
+       "armed": 1158,
+       "control": 1170
+      }
+     ],
+     "2030": [
+      {
+       "armed": 943,
+       "control": 1207
+      },
+      {
+       "armed": 883,
+       "control": 1202
+      },
+      {
+       "armed": 925,
+       "control": 1203
+      },
+      {
+       "armed": 886,
+       "control": 1201
+      },
+      {
+       "armed": 867,
+       "control": 1194
+      },
+      {
+       "armed": 824,
+       "control": 1192
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16010,
+   "theft": {
+    "population": 1283,
+    "totalTheft": 0.0338386033454034,
+    "finalTheft": 0.0012656564512116748,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1239,
+       "control": 1296
+      },
+      {
+       "armed": 1219,
+       "control": 1303
+      },
+      {
+       "armed": 1222,
+       "control": 1272
+      },
+      {
+       "armed": 1237,
+       "control": 1293
+      },
+      {
+       "armed": 1216,
+       "control": 1278
+      },
+      {
+       "armed": 1243,
+       "control": 1291
+      }
+     ],
+     "2030": [
+      {
+       "armed": 592,
+       "control": 1299
+      },
+      {
+       "armed": 698,
+       "control": 1286
+      },
+      {
+       "armed": 493,
+       "control": 1271
+      },
+      {
+       "armed": 626,
+       "control": 1300
+      },
+      {
+       "armed": 631,
+       "control": 1307
+      },
+      {
+       "armed": 778,
+       "control": 1289
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1264,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1175,
+       "control": 1236
+      },
+      {
+       "armed": 1206,
+       "control": 1259
+      },
+      {
+       "armed": 1206,
+       "control": 1251
+      },
+      {
+       "armed": 1203,
+       "control": 1260
+      },
+      {
+       "armed": 1189,
+       "control": 1233
+      },
+      {
+       "armed": 1191,
+       "control": 1243
+      }
+     ],
+     "2030": [
+      {
+       "armed": 896,
+       "control": 1231
+      },
+      {
+       "armed": 925,
+       "control": 1227
+      },
+      {
+       "armed": 786,
+       "control": 1256
+      },
+      {
+       "armed": 954,
+       "control": 1252
+      },
+      {
+       "armed": 922,
+       "control": 1239
+      },
+      {
+       "armed": 935,
+       "control": 1274
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16011,
+   "theft": {
+    "population": 1191,
+    "totalTheft": 0.08585099579985102,
+    "finalTheft": 0.05949344939563424,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1201,
+       "control": 1252
+      },
+      {
+       "armed": 1189,
+       "control": 1246
+      },
+      {
+       "armed": 1216,
+       "control": 1261
+      },
+      {
+       "armed": 1162,
+       "control": 1250
+      },
+      {
+       "armed": 1199,
+       "control": 1268
+      },
+      {
+       "armed": 1187,
+       "control": 1255
+      }
+     ],
+     "2030": [
+      {
+       "armed": 764,
+       "control": 1242
+      },
+      {
+       "armed": 682,
+       "control": 1266
+      },
+      {
+       "armed": 697,
+       "control": 1238
+      },
+      {
+       "armed": 662,
+       "control": 1254
+      },
+      {
+       "armed": 715,
+       "control": 1254
+      },
+      {
+       "armed": 587,
+       "control": 1260
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1334,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1209,
+       "control": 1237
+      },
+      {
+       "armed": 1215,
+       "control": 1266
+      },
+      {
+       "armed": 1239,
+       "control": 1229
+      },
+      {
+       "armed": 1217,
+       "control": 1283
+      },
+      {
+       "armed": 1230,
+       "control": 1268
+      },
+      {
+       "armed": 1236,
+       "control": 1265
+      }
+     ],
+     "2030": [
+      {
+       "armed": 540,
+       "control": 1250
+      },
+      {
+       "armed": 415,
+       "control": 1269
+      },
+      {
+       "armed": 451,
+       "control": 1298
+      },
+      {
+       "armed": 573,
+       "control": 1259
+      },
+      {
+       "armed": 619,
+       "control": 1261
+      },
+      {
+       "armed": 588,
+       "control": 1278
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16012,
+   "theft": {
+    "population": 1209,
+    "totalTheft": 0.07113763085153563,
+    "finalTheft": 0.037528913376822515,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1181,
+       "control": 1273
+      },
+      {
+       "armed": 1227,
+       "control": 1252
+      },
+      {
+       "armed": 1174,
+       "control": 1245
+      },
+      {
+       "armed": 1176,
+       "control": 1246
+      },
+      {
+       "armed": 1210,
+       "control": 1266
+      },
+      {
+       "armed": 1222,
+       "control": 1278
+      }
+     ],
+     "2030": [
+      {
+       "armed": 866,
+       "control": 1253
+      },
+      {
+       "armed": 880,
+       "control": 1297
+      },
+      {
+       "armed": 696,
+       "control": 1245
+      },
+      {
+       "armed": 814,
+       "control": 1272
+      },
+      {
+       "armed": 965,
+       "control": 1291
+      },
+      {
+       "armed": 873,
+       "control": 1305
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1300,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1202,
+       "control": 1222
+      },
+      {
+       "armed": 1186,
+       "control": 1248
+      },
+      {
+       "armed": 1185,
+       "control": 1224
+      },
+      {
+       "armed": 1202,
+       "control": 1259
+      },
+      {
+       "armed": 1162,
+       "control": 1248
+      },
+      {
+       "armed": 1195,
+       "control": 1259
+      }
+     ],
+     "2030": [
+      {
+       "armed": 953,
+       "control": 1239
+      },
+      {
+       "armed": 805,
+       "control": 1275
+      },
+      {
+       "armed": 921,
+       "control": 1252
+      },
+      {
+       "armed": 891,
+       "control": 1278
+      },
+      {
+       "armed": 880,
+       "control": 1254
+      },
+      {
+       "armed": 901,
+       "control": 1287
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16013,
+   "theft": {
+    "population": 1282,
+    "totalTheft": 0.042564414509650525,
+    "finalTheft": 0.00668479334406824,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1235,
+       "control": 1223
+      },
+      {
+       "armed": 1197,
+       "control": 1223
+      },
+      {
+       "armed": 1159,
+       "control": 1277
+      },
+      {
+       "armed": 1203,
+       "control": 1251
+      },
+      {
+       "armed": 1249,
+       "control": 1228
+      },
+      {
+       "armed": 1185,
+       "control": 1246
+      }
+     ],
+     "2030": [
+      {
+       "armed": 989,
+       "control": 1262
+      },
+      {
+       "armed": 959,
+       "control": 1264
+      },
+      {
+       "armed": 1050,
+       "control": 1270
+      },
+      {
+       "armed": 989,
+       "control": 1218
+      },
+      {
+       "armed": 871,
+       "control": 1285
+      },
+      {
+       "armed": 998,
+       "control": 1260
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1256,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1135,
+       "control": 1153
+      },
+      {
+       "armed": 1136,
+       "control": 1175
+      },
+      {
+       "armed": 1173,
+       "control": 1168
+      },
+      {
+       "armed": 1116,
+       "control": 1177
+      },
+      {
+       "armed": 1149,
+       "control": 1159
+      },
+      {
+       "armed": 1107,
+       "control": 1177
+      }
+     ],
+     "2030": [
+      {
+       "armed": 167,
+       "control": 1238
+      },
+      {
+       "armed": 184,
+       "control": 1175
+      },
+      {
+       "armed": 190,
+       "control": 1193
+      },
+      {
+       "armed": 116,
+       "control": 1206
+      },
+      {
+       "armed": 257,
+       "control": 1188
+      },
+      {
+       "armed": 110,
+       "control": 1209
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16014,
+   "theft": {
+    "population": 1165,
+    "totalTheft": 0.08346118553091329,
+    "finalTheft": 0.061431821962095665,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1189,
+       "control": 1267
+      },
+      {
+       "armed": 1181,
+       "control": 1241
+      },
+      {
+       "armed": 1201,
+       "control": 1257
+      },
+      {
+       "armed": 1231,
+       "control": 1266
+      },
+      {
+       "armed": 1208,
+       "control": 1242
+      },
+      {
+       "armed": 1230,
+       "control": 1256
+      }
+     ],
+     "2030": [
+      {
+       "armed": 1062,
+       "control": 1269
+      },
+      {
+       "armed": 943,
+       "control": 1262
+      },
+      {
+       "armed": 1047,
+       "control": 1265
+      },
+      {
+       "armed": 1089,
+       "control": 1266
+      },
+      {
+       "armed": 976,
+       "control": 1254
+      },
+      {
+       "armed": 1127,
+       "control": 1257
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1057,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 909,
+       "control": 950
+      },
+      {
+       "armed": 973,
+       "control": 980
+      },
+      {
+       "armed": 963,
+       "control": 967
+      },
+      {
+       "armed": 927,
+       "control": 949
+      },
+      {
+       "armed": 921,
+       "control": 1030
+      },
+      {
+       "armed": 904,
+       "control": 963
+      }
+     ],
+     "2030": [
+      {
+       "armed": 260,
+       "control": 897
+      },
+      {
+       "armed": 223,
+       "control": 903
+      },
+      {
+       "armed": 266,
+       "control": 899
+      },
+      {
+       "armed": 191,
+       "control": 874
+      },
+      {
+       "armed": 217,
+       "control": 952
+      },
+      {
+       "armed": 268,
+       "control": 942
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16015,
+   "theft": {
+    "population": 1022,
+    "totalTheft": 0.11887702789863829,
+    "finalTheft": 0.13200538856847488,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1060,
+       "control": 1135
+      },
+      {
+       "armed": 1066,
+       "control": 1093
+      },
+      {
+       "armed": 1019,
+       "control": 1088
+      },
+      {
+       "armed": 1052,
+       "control": 1127
+      },
+      {
+       "armed": 1059,
+       "control": 1119
+      },
+      {
+       "armed": 1045,
+       "control": 1113
+      }
+     ],
+     "2030": [
+      {
+       "armed": 159,
+       "control": 1033
+      },
+      {
+       "armed": 119,
+       "control": 1114
+      },
+      {
+       "armed": 111,
+       "control": 1099
+      },
+      {
+       "armed": 88,
+       "control": 1129
+      },
+      {
+       "armed": 203,
+       "control": 1179
+      },
+      {
+       "armed": 109,
+       "control": 1110
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1265,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1216,
+       "control": 1235
+      },
+      {
+       "armed": 1200,
+       "control": 1275
+      },
+      {
+       "armed": 1214,
+       "control": 1262
+      },
+      {
+       "armed": 1222,
+       "control": 1258
+      },
+      {
+       "armed": 1223,
+       "control": 1246
+      },
+      {
+       "armed": 1194,
+       "control": 1249
+      }
+     ],
+     "2030": [
+      {
+       "armed": 1151,
+       "control": 1284
+      },
+      {
+       "armed": 1027,
+       "control": 1295
+      },
+      {
+       "armed": 1117,
+       "control": 1263
+      },
+      {
+       "armed": 1179,
+       "control": 1273
+      },
+      {
+       "armed": 1141,
+       "control": 1281
+      },
+      {
+       "armed": 1129,
+       "control": 1241
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16016,
+   "theft": {
+    "population": 1308,
+    "totalTheft": 0.017206336034858806,
+    "finalTheft": 0.004150884406022866,
+    "trials": {
+     "2017": [
+      {
+       "armed": 85,
+       "control": 85
+      },
+      {
+       "armed": 87,
+       "control": 87
+      },
+      {
+       "armed": 87,
+       "control": 87
+      },
+      {
+       "armed": 88,
+       "control": 88
+      },
+      {
+       "armed": 89,
+       "control": 89
+      },
+      {
+       "armed": 87,
+       "control": 87
+      }
+     ],
+     "2030": [
+      {
+       "armed": 87,
+       "control": 86
+      },
+      {
+       "armed": 94,
+       "control": 96
+      },
+      {
+       "armed": 88,
+       "control": 96
+      },
+      {
+       "armed": 88,
+       "control": 98
+      },
+      {
+       "armed": 92,
+       "control": 104
+      },
+      {
+       "armed": 93,
+       "control": 99
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1139,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1010,
+       "control": 1064
+      },
+      {
+       "armed": 1013,
+       "control": 1056
+      },
+      {
+       "armed": 1054,
+       "control": 1059
+      },
+      {
+       "armed": 986,
+       "control": 1060
+      },
+      {
+       "armed": 1033,
+       "control": 1081
+      },
+      {
+       "armed": 1049,
+       "control": 1059
+      }
+     ],
+     "2030": [
+      {
+       "armed": 128,
+       "control": 981
+      },
+      {
+       "armed": 132,
+       "control": 933
+      },
+      {
+       "armed": 83,
+       "control": 1056
+      },
+      {
+       "armed": 81,
+       "control": 746
+      },
+      {
+       "armed": 28,
+       "control": 949
+      },
+      {
+       "armed": 143,
+       "control": 978
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16017,
+   "theft": {
+    "population": 1102,
+    "totalTheft": 0.06546949714051893,
+    "finalTheft": 0.1055765533842537,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1178,
+       "control": 1256
+      },
+      {
+       "armed": 1199,
+       "control": 1256
+      },
+      {
+       "armed": 1193,
+       "control": 1248
+      },
+      {
+       "armed": 1200,
+       "control": 1244
+      },
+      {
+       "armed": 1179,
+       "control": 1276
+      },
+      {
+       "armed": 1163,
+       "control": 1246
+      }
+     ],
+     "2030": [
+      {
+       "armed": 514,
+       "control": 1280
+      },
+      {
+       "armed": 452,
+       "control": 1298
+      },
+      {
+       "armed": 489,
+       "control": 1263
+      },
+      {
+       "armed": 575,
+       "control": 1260
+      },
+      {
+       "armed": 580,
+       "control": 1264
+      },
+      {
+       "armed": 710,
+       "control": 1235
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1058,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 942,
+       "control": 1054
+      },
+      {
+       "armed": 916,
+       "control": 1068
+      },
+      {
+       "armed": 969,
+       "control": 1044
+      },
+      {
+       "armed": 1004,
+       "control": 1055
+      },
+      {
+       "armed": 979,
+       "control": 1105
+      },
+      {
+       "armed": 962,
+       "control": 989
+      }
+     ],
+     "2030": [
+      {
+       "armed": 147,
+       "control": 1080
+      },
+      {
+       "armed": 151,
+       "control": 997
+      },
+      {
+       "armed": 195,
+       "control": 1012
+      },
+      {
+       "armed": 166,
+       "control": 986
+      },
+      {
+       "armed": 247,
+       "control": 1012
+      },
+      {
+       "armed": 178,
+       "control": 1016
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16018,
+   "theft": {
+    "population": 1197,
+    "totalTheft": 0.06847100994057302,
+    "finalTheft": 0.059732982263086064,
+    "trials": {
+     "2017": [
+      {
+       "armed": 95,
+       "control": 95
+      },
+      {
+       "armed": 95,
+       "control": 96
+      },
+      {
+       "armed": 99,
+       "control": 96
+      },
+      {
+       "armed": 98,
+       "control": 98
+      },
+      {
+       "armed": 98,
+       "control": 98
+      },
+      {
+       "armed": 91,
+       "control": 92
+      }
+     ],
+     "2030": [
+      {
+       "armed": 141,
+       "control": 144
+      },
+      {
+       "armed": 142,
+       "control": 156
+      },
+      {
+       "armed": 133,
+       "control": 174
+      },
+      {
+       "armed": 163,
+       "control": 203
+      },
+      {
+       "armed": 147,
+       "control": 157
+      },
+      {
+       "armed": 128,
+       "control": 182
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1374,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 113,
+       "control": 111
+      },
+      {
+       "armed": 116,
+       "control": 121
+      },
+      {
+       "armed": 103,
+       "control": 103
+      },
+      {
+       "armed": 144,
+       "control": 127
+      },
+      {
+       "armed": 136,
+       "control": 130
+      },
+      {
+       "armed": 126,
+       "control": 125
+      }
+     ],
+     "2030": [
+      {
+       "armed": 159,
+       "control": 245
+      },
+      {
+       "armed": 138,
+       "control": 295
+      },
+      {
+       "armed": 129,
+       "control": 245
+      },
+      {
+       "armed": 155,
+       "control": 323
+      },
+      {
+       "armed": 149,
+       "control": 323
+      },
+      {
+       "armed": 168,
+       "control": 393
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16019,
+   "theft": {
+    "population": 1148,
+    "totalTheft": 0.07728364690066303,
+    "finalTheft": 0.06130145686520814,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1195,
+       "control": 1239
+      },
+      {
+       "armed": 1180,
+       "control": 1240
+      },
+      {
+       "armed": 1210,
+       "control": 1241
+      },
+      {
+       "armed": 1185,
+       "control": 1271
+      },
+      {
+       "armed": 1152,
+       "control": 1251
+      },
+      {
+       "armed": 1186,
+       "control": 1257
+      }
+     ],
+     "2030": [
+      {
+       "armed": 701,
+       "control": 1262
+      },
+      {
+       "armed": 618,
+       "control": 1268
+      },
+      {
+       "armed": 751,
+       "control": 1242
+      },
+      {
+       "armed": 669,
+       "control": 1255
+      },
+      {
+       "armed": 643,
+       "control": 1255
+      },
+      {
+       "armed": 583,
+       "control": 1245
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1205,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1154,
+       "control": 1192
+      },
+      {
+       "armed": 1131,
+       "control": 1184
+      },
+      {
+       "armed": 1146,
+       "control": 1169
+      },
+      {
+       "armed": 1162,
+       "control": 1170
+      },
+      {
+       "armed": 1125,
+       "control": 1173
+      },
+      {
+       "armed": 1158,
+       "control": 1204
+      }
+     ],
+     "2030": [
+      {
+       "armed": 711,
+       "control": 1177
+      },
+      {
+       "armed": 684,
+       "control": 1175
+      },
+      {
+       "armed": 650,
+       "control": 1186
+      },
+      {
+       "armed": 658,
+       "control": 1171
+      },
+      {
+       "armed": 793,
+       "control": 1188
+      },
+      {
+       "armed": 474,
+       "control": 1179
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16020,
+   "theft": {
+    "population": 1264,
+    "totalTheft": 0.0887559540593939,
+    "finalTheft": 0.0822646426045159,
+    "trials": {
+     "2017": [
+      {
+       "armed": 234,
+       "control": 278
+      },
+      {
+       "armed": 728,
+       "control": 677
+      },
+      {
+       "armed": 256,
+       "control": 234
+      },
+      {
+       "armed": 194,
+       "control": 206
+      },
+      {
+       "armed": 653,
+       "control": 689
+      },
+      {
+       "armed": 203,
+       "control": 198
+      }
+     ],
+     "2030": [
+      {
+       "armed": 232,
+       "control": 302
+      },
+      {
+       "armed": 368,
+       "control": 770
+      },
+      {
+       "armed": 227,
+       "control": 259
+      },
+      {
+       "armed": 180,
+       "control": 232
+      },
+      {
+       "armed": 483,
+       "control": 657
+      },
+      {
+       "armed": 236,
+       "control": 242
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1227,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1077,
+       "control": 1146
+      },
+      {
+       "armed": 1087,
+       "control": 1142
+      },
+      {
+       "armed": 1086,
+       "control": 1147
+      },
+      {
+       "armed": 1107,
+       "control": 1099
+      },
+      {
+       "armed": 1051,
+       "control": 1134
+      },
+      {
+       "armed": 1124,
+       "control": 1170
+      }
+     ],
+     "2030": [
+      {
+       "armed": 117,
+       "control": 1093
+      },
+      {
+       "armed": 153,
+       "control": 1116
+      },
+      {
+       "armed": 166,
+       "control": 1054
+      },
+      {
+       "armed": 208,
+       "control": 1158
+      },
+      {
+       "armed": 78,
+       "control": 1125
+      },
+      {
+       "armed": 155,
+       "control": 951
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16021,
+   "theft": {
+    "population": 1187,
+    "totalTheft": 0.014125228769238884,
+    "finalTheft": 0.004252110208251298,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1174,
+       "control": 1237
+      },
+      {
+       "armed": 1145,
+       "control": 1154
+      },
+      {
+       "armed": 1154,
+       "control": 1103
+      },
+      {
+       "armed": 1119,
+       "control": 1153
+      },
+      {
+       "armed": 1065,
+       "control": 1158
+      },
+      {
+       "armed": 1134,
+       "control": 1190
+      }
+     ],
+     "2030": [
+      {
+       "armed": 161,
+       "control": 1085
+      },
+      {
+       "armed": 260,
+       "control": 1167
+      },
+      {
+       "armed": 315,
+       "control": 1066
+      },
+      {
+       "armed": 228,
+       "control": 1117
+      },
+      {
+       "armed": 158,
+       "control": 1148
+      },
+      {
+       "armed": 321,
+       "control": 1109
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1211,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1154,
+       "control": 1206
+      },
+      {
+       "armed": 1173,
+       "control": 1192
+      },
+      {
+       "armed": 1187,
+       "control": 1184
+      },
+      {
+       "armed": 1165,
+       "control": 1197
+      },
+      {
+       "armed": 1167,
+       "control": 1209
+      },
+      {
+       "armed": 1146,
+       "control": 1208
+      }
+     ],
+     "2030": [
+      {
+       "armed": 830,
+       "control": 1180
+      },
+      {
+       "armed": 851,
+       "control": 1206
+      },
+      {
+       "armed": 812,
+       "control": 1211
+      },
+      {
+       "armed": 929,
+       "control": 1191
+      },
+      {
+       "armed": 734,
+       "control": 1201
+      },
+      {
+       "armed": 830,
+       "control": 1207
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16022,
+   "theft": {
+    "population": 1138,
+    "totalTheft": 0.09985705126705652,
+    "finalTheft": 0.08152619004399786,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1208,
+       "control": 1234
+      },
+      {
+       "armed": 1239,
+       "control": 1288
+      },
+      {
+       "armed": 1183,
+       "control": 1258
+      },
+      {
+       "armed": 1204,
+       "control": 1266
+      },
+      {
+       "armed": 1199,
+       "control": 1250
+      },
+      {
+       "armed": 1223,
+       "control": 1265
+      }
+     ],
+     "2030": [
+      {
+       "armed": 922,
+       "control": 1278
+      },
+      {
+       "armed": 867,
+       "control": 1233
+      },
+      {
+       "armed": 838,
+       "control": 1274
+      },
+      {
+       "armed": 894,
+       "control": 1250
+      },
+      {
+       "armed": 857,
+       "control": 1279
+      },
+      {
+       "armed": 892,
+       "control": 1252
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1336,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1054,
+       "control": 1143
+      },
+      {
+       "armed": 1218,
+       "control": 1304
+      },
+      {
+       "armed": 196,
+       "control": 227
+      },
+      {
+       "armed": 145,
+       "control": 161
+      },
+      {
+       "armed": 1159,
+       "control": 1304
+      },
+      {
+       "armed": 657,
+       "control": 674
+      }
+     ],
+     "2030": [
+      {
+       "armed": 617,
+       "control": 1214
+      },
+      {
+       "armed": 896,
+       "control": 1353
+      },
+      {
+       "armed": 278,
+       "control": 364
+      },
+      {
+       "armed": 240,
+       "control": 277
+      },
+      {
+       "armed": 828,
+       "control": 1342
+      },
+      {
+       "armed": 642,
+       "control": 741
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16023,
+   "theft": {
+    "population": 1290,
+    "totalTheft": 0.018480276648643774,
+    "finalTheft": 0.009037918460285201,
+    "trials": {
+     "2017": [
+      {
+       "armed": 119,
+       "control": 112
+      },
+      {
+       "armed": 115,
+       "control": 126
+      },
+      {
+       "armed": 123,
+       "control": 157
+      },
+      {
+       "armed": 101,
+       "control": 96
+      },
+      {
+       "armed": 110,
+       "control": 122
+      },
+      {
+       "armed": 141,
+       "control": 113
+      }
+     ],
+     "2030": [
+      {
+       "armed": 152,
+       "control": 164
+      },
+      {
+       "armed": 135,
+       "control": 156
+      },
+      {
+       "armed": 157,
+       "control": 207
+      },
+      {
+       "armed": 115,
+       "control": 152
+      },
+      {
+       "armed": 137,
+       "control": 188
+      },
+      {
+       "armed": 123,
+       "control": 289
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1318,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 105,
+       "control": 103
+      },
+      {
+       "armed": 309,
+       "control": 191
+      },
+      {
+       "armed": 107,
+       "control": 112
+      },
+      {
+       "armed": 1205,
+       "control": 1270
+      },
+      {
+       "armed": 318,
+       "control": 277
+      },
+      {
+       "armed": 98,
+       "control": 107
+      }
+     ],
+     "2030": [
+      {
+       "armed": 835,
+       "control": 2214
+      },
+      {
+       "armed": 1211,
+       "control": 1796
+      },
+      {
+       "armed": 1165,
+       "control": 1762
+      },
+      {
+       "armed": 794,
+       "control": 1263
+      },
+      {
+       "armed": 1181,
+       "control": 1617
+      },
+      {
+       "armed": 938,
+       "control": 1894
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16024,
+   "theft": {
+    "population": 1286,
+    "totalTheft": 0.03565942556501014,
+    "finalTheft": 0.011496526508439063,
+    "trials": {
+     "2017": [
+      {
+       "armed": 99,
+       "control": 99
+      },
+      {
+       "armed": 104,
+       "control": 104
+      },
+      {
+       "armed": 97,
+       "control": 97
+      },
+      {
+       "armed": 100,
+       "control": 100
+      },
+      {
+       "armed": 98,
+       "control": 98
+      },
+      {
+       "armed": 107,
+       "control": 107
+      }
+     ],
+     "2030": [
+      {
+       "armed": 118,
+       "control": 143
+      },
+      {
+       "armed": 125,
+       "control": 188
+      },
+      {
+       "armed": 109,
+       "control": 184
+      },
+      {
+       "armed": 122,
+       "control": 175
+      },
+      {
+       "armed": 112,
+       "control": 148
+      },
+      {
+       "armed": 153,
+       "control": 193
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1189,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1151,
+       "control": 1155
+      },
+      {
+       "armed": 1167,
+       "control": 1215
+      },
+      {
+       "armed": 1181,
+       "control": 1224
+      },
+      {
+       "armed": 1120,
+       "control": 1192
+      },
+      {
+       "armed": 1175,
+       "control": 1205
+      },
+      {
+       "armed": 1108,
+       "control": 1208
+      }
+     ],
+     "2030": [
+      {
+       "armed": 1009,
+       "control": 1226
+      },
+      {
+       "armed": 939,
+       "control": 1163
+      },
+      {
+       "armed": 916,
+       "control": 1211
+      },
+      {
+       "armed": 986,
+       "control": 1196
+      },
+      {
+       "armed": 914,
+       "control": 1192
+      },
+      {
+       "armed": 1031,
+       "control": 1229
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16025,
+   "theft": {
+    "population": 1102,
+    "totalTheft": 0.11100060455553473,
+    "finalTheft": 0.10077196764548293,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1164,
+       "control": 1270
+      },
+      {
+       "armed": 1164,
+       "control": 1246
+      },
+      {
+       "armed": 1190,
+       "control": 1245
+      },
+      {
+       "armed": 1197,
+       "control": 1263
+      },
+      {
+       "armed": 1164,
+       "control": 1185
+      },
+      {
+       "armed": 1125,
+       "control": 1255
+      }
+     ],
+     "2030": [
+      {
+       "armed": 829,
+       "control": 1275
+      },
+      {
+       "armed": 833,
+       "control": 1319
+      },
+      {
+       "armed": 690,
+       "control": 1219
+      },
+      {
+       "armed": 822,
+       "control": 1278
+      },
+      {
+       "armed": 846,
+       "control": 1290
+      },
+      {
+       "armed": 844,
+       "control": 1277
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1288,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1205,
+       "control": 1270
+      },
+      {
+       "armed": 1204,
+       "control": 1233
+      },
+      {
+       "armed": 1206,
+       "control": 1263
+      },
+      {
+       "armed": 1241,
+       "control": 1262
+      },
+      {
+       "armed": 1191,
+       "control": 1263
+      },
+      {
+       "armed": 1197,
+       "control": 1255
+      }
+     ],
+     "2030": [
+      {
+       "armed": 946,
+       "control": 1262
+      },
+      {
+       "armed": 883,
+       "control": 1294
+      },
+      {
+       "armed": 924,
+       "control": 1261
+      },
+      {
+       "armed": 727,
+       "control": 1262
+      },
+      {
+       "armed": 846,
+       "control": 1270
+      },
+      {
+       "armed": 767,
+       "control": 1253
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16026,
+   "theft": {
+    "population": 1209,
+    "totalTheft": 0.09633948292581956,
+    "finalTheft": 0.07311198692601044,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1251,
+       "control": 1289
+      },
+      {
+       "armed": 1211,
+       "control": 1267
+      },
+      {
+       "armed": 1250,
+       "control": 1262
+      },
+      {
+       "armed": 1197,
+       "control": 1296
+      },
+      {
+       "armed": 1233,
+       "control": 1291
+      },
+      {
+       "armed": 1200,
+       "control": 1303
+      }
+     ],
+     "2030": [
+      {
+       "armed": 972,
+       "control": 1282
+      },
+      {
+       "armed": 1005,
+       "control": 1309
+      },
+      {
+       "armed": 944,
+       "control": 1280
+      },
+      {
+       "armed": 1072,
+       "control": 1297
+      },
+      {
+       "armed": 967,
+       "control": 1305
+      },
+      {
+       "armed": 1084,
+       "control": 1299
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1314,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1119,
+       "control": 1205
+      },
+      {
+       "armed": 1111,
+       "control": 1180
+      },
+      {
+       "armed": 1086,
+       "control": 1202
+      },
+      {
+       "armed": 1081,
+       "control": 1185
+      },
+      {
+       "armed": 1112,
+       "control": 1191
+      },
+      {
+       "armed": 1104,
+       "control": 1188
+      }
+     ],
+     "2030": [
+      {
+       "armed": 124,
+       "control": 1238
+      },
+      {
+       "armed": 138,
+       "control": 1264
+      },
+      {
+       "armed": 104,
+       "control": 1259
+      },
+      {
+       "armed": 95,
+       "control": 1256
+      },
+      {
+       "armed": 125,
+       "control": 1253
+      },
+      {
+       "armed": 98,
+       "control": 1246
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16027,
+   "theft": {
+    "population": 1235,
+    "totalTheft": 0.07727682198208607,
+    "finalTheft": 0.04594023597034667,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1112,
+       "control": 1264
+      },
+      {
+       "armed": 220,
+       "control": 301
+      },
+      {
+       "armed": 1155,
+       "control": 1153
+      },
+      {
+       "armed": 1137,
+       "control": 1244
+      },
+      {
+       "armed": 1264,
+       "control": 1306
+      },
+      {
+       "armed": 1160,
+       "control": 1289
+      }
+     ],
+     "2030": [
+      {
+       "armed": 454,
+       "control": 1235
+      },
+      {
+       "armed": 519,
+       "control": 1203
+      },
+      {
+       "armed": 431,
+       "control": 1172
+      },
+      {
+       "armed": 743,
+       "control": 1288
+      },
+      {
+       "armed": 439,
+       "control": 1157
+      },
+      {
+       "armed": 850,
+       "control": 1253
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1191,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1086,
+       "control": 1104
+      },
+      {
+       "armed": 1056,
+       "control": 1085
+      },
+      {
+       "armed": 1001,
+       "control": 1101
+      },
+      {
+       "armed": 1009,
+       "control": 1150
+      },
+      {
+       "armed": 1011,
+       "control": 1094
+      },
+      {
+       "armed": 1034,
+       "control": 1113
+      }
+     ],
+     "2030": [
+      {
+       "armed": 78,
+       "control": 1065
+      },
+      {
+       "armed": 59,
+       "control": 1029
+      },
+      {
+       "armed": 131,
+       "control": 1054
+      },
+      {
+       "armed": 62,
+       "control": 1111
+      },
+      {
+       "armed": 61,
+       "control": 1082
+      },
+      {
+       "armed": 70,
+       "control": 1117
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16028,
+   "theft": {
+    "population": 1296,
+    "totalTheft": 0.010662414219550363,
+    "finalTheft": 0.015716334303667607,
+    "trials": {
+     "2017": [
+      {
+       "armed": 89,
+       "control": 88
+      },
+      {
+       "armed": 95,
+       "control": 95
+      },
+      {
+       "armed": 92,
+       "control": 96
+      },
+      {
+       "armed": 91,
+       "control": 93
+      },
+      {
+       "armed": 92,
+       "control": 94
+      },
+      {
+       "armed": 91,
+       "control": 91
+      }
+     ],
+     "2030": [
+      {
+       "armed": 143,
+       "control": 184
+      },
+      {
+       "armed": 163,
+       "control": 188
+      },
+      {
+       "armed": 122,
+       "control": 158
+      },
+      {
+       "armed": 186,
+       "control": 180
+      },
+      {
+       "armed": 126,
+       "control": 175
+      },
+      {
+       "armed": 118,
+       "control": 138
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1282,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1191,
+       "control": 1234
+      },
+      {
+       "armed": 1179,
+       "control": 1216
+      },
+      {
+       "armed": 1171,
+       "control": 1188
+      },
+      {
+       "armed": 1170,
+       "control": 1204
+      },
+      {
+       "armed": 1160,
+       "control": 1237
+      },
+      {
+       "armed": 1192,
+       "control": 1239
+      }
+     ],
+     "2030": [
+      {
+       "armed": 123,
+       "control": 1220
+      },
+      {
+       "armed": 160,
+       "control": 1216
+      },
+      {
+       "armed": 86,
+       "control": 1226
+      },
+      {
+       "armed": 162,
+       "control": 1244
+      },
+      {
+       "armed": 188,
+       "control": 1226
+      },
+      {
+       "armed": 157,
+       "control": 1235
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16029,
+   "theft": {
+    "population": 1175,
+    "totalTheft": 0.09410520047173809,
+    "finalTheft": 0.1048482628930764,
+    "trials": {
+     "2017": [
+      {
+       "armed": 92,
+       "control": 88
+      },
+      {
+       "armed": 92,
+       "control": 93
+      },
+      {
+       "armed": 95,
+       "control": 94
+      },
+      {
+       "armed": 91,
+       "control": 92
+      },
+      {
+       "armed": 95,
+       "control": 97
+      },
+      {
+       "armed": 164,
+       "control": 177
+      }
+     ],
+     "2030": [
+      {
+       "armed": 96,
+       "control": 96
+      },
+      {
+       "armed": 101,
+       "control": 98
+      },
+      {
+       "armed": 101,
+       "control": 104
+      },
+      {
+       "armed": 100,
+       "control": 92
+      },
+      {
+       "armed": 99,
+       "control": 99
+      },
+      {
+       "armed": 99,
+       "control": 143
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1243,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1104,
+       "control": 1136
+      },
+      {
+       "armed": 1100,
+       "control": 1218
+      },
+      {
+       "armed": 1129,
+       "control": 1144
+      },
+      {
+       "armed": 1127,
+       "control": 1073
+      },
+      {
+       "armed": 1125,
+       "control": 1186
+      },
+      {
+       "armed": 1151,
+       "control": 1163
+      }
+     ],
+     "2030": [
+      {
+       "armed": 26,
+       "control": 1137
+      },
+      {
+       "armed": 56,
+       "control": 1080
+      },
+      {
+       "armed": 18,
+       "control": 1094
+      },
+      {
+       "armed": 24,
+       "control": 1200
+      },
+      {
+       "armed": 28,
+       "control": 1179
+      },
+      {
+       "armed": 27,
+       "control": 1145
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16030,
+   "theft": {
+    "population": 1058,
+    "totalTheft": 0.04914476187347896,
+    "finalTheft": 0.05919289537853353,
+    "trials": {
+     "2017": [
+      {
+       "armed": 98,
+       "control": 98
+      },
+      {
+       "armed": 130,
+       "control": 126
+      },
+      {
+       "armed": 105,
+       "control": 90
+      },
+      {
+       "armed": 138,
+       "control": 125
+      },
+      {
+       "armed": 253,
+       "control": 194
+      },
+      {
+       "armed": 105,
+       "control": 106
+      }
+     ],
+     "2030": [
+      {
+       "armed": 624,
+       "control": 1331
+      },
+      {
+       "armed": 861,
+       "control": 1354
+      },
+      {
+       "armed": 520,
+       "control": 1268
+      },
+      {
+       "armed": 883,
+       "control": 1468
+      },
+      {
+       "armed": 1103,
+       "control": 1426
+      },
+      {
+       "armed": 323,
+       "control": 1166
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1273,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1408,
+       "control": 1120
+      },
+      {
+       "armed": 94,
+       "control": 110
+      },
+      {
+       "armed": 1394,
+       "control": 1478
+      },
+      {
+       "armed": 1297,
+       "control": 1346
+      },
+      {
+       "armed": 195,
+       "control": 200
+      },
+      {
+       "armed": 105,
+       "control": 100
+      }
+     ],
+     "2030": [
+      {
+       "armed": 739,
+       "control": 1241
+      },
+      {
+       "armed": 408,
+       "control": 1070
+      },
+      {
+       "armed": 654,
+       "control": 1475
+      },
+      {
+       "armed": 652,
+       "control": 1418
+      },
+      {
+       "armed": 573,
+       "control": 843
+      },
+      {
+       "armed": 765,
+       "control": 968
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16031,
+   "theft": {
+    "population": 1047,
+    "totalTheft": 0.10863583800967398,
+    "finalTheft": 0.11119585714074424,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1019,
+       "control": 1101
+      },
+      {
+       "armed": 1033,
+       "control": 1058
+      },
+      {
+       "armed": 1010,
+       "control": 1069
+      },
+      {
+       "armed": 1057,
+       "control": 1099
+      },
+      {
+       "armed": 1065,
+       "control": 1073
+      },
+      {
+       "armed": 1014,
+       "control": 1080
+      }
+     ],
+     "2030": [
+      {
+       "armed": 87,
+       "control": 907
+      },
+      {
+       "armed": 73,
+       "control": 998
+      },
+      {
+       "armed": 39,
+       "control": 860
+      },
+      {
+       "armed": 105,
+       "control": 983
+      },
+      {
+       "armed": 40,
+       "control": 942
+      },
+      {
+       "armed": 84,
+       "control": 897
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1302,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 123,
+       "control": 118
+      },
+      {
+       "armed": 148,
+       "control": 150
+      },
+      {
+       "armed": 145,
+       "control": 146
+      },
+      {
+       "armed": 116,
+       "control": 115
+      },
+      {
+       "armed": 119,
+       "control": 120
+      },
+      {
+       "armed": 130,
+       "control": 153
+      }
+     ],
+     "2030": [
+      {
+       "armed": 305,
+       "control": 449
+      },
+      {
+       "armed": 419,
+       "control": 609
+      },
+      {
+       "armed": 335,
+       "control": 393
+      },
+      {
+       "armed": 307,
+       "control": 507
+      },
+      {
+       "armed": 322,
+       "control": 446
+      },
+      {
+       "armed": 398,
+       "control": 415
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16032,
+   "theft": {
+    "population": 1195,
+    "totalTheft": 0.07483936393015347,
+    "finalTheft": 0.04121305520708545,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1169,
+       "control": 1189
+      },
+      {
+       "armed": 1126,
+       "control": 1207
+      },
+      {
+       "armed": 1159,
+       "control": 1208
+      },
+      {
+       "armed": 1210,
+       "control": 1233
+      },
+      {
+       "armed": 1145,
+       "control": 1205
+      },
+      {
+       "armed": 1225,
+       "control": 1245
+      }
+     ],
+     "2030": [
+      {
+       "armed": 866,
+       "control": 1284
+      },
+      {
+       "armed": 775,
+       "control": 1275
+      },
+      {
+       "armed": 804,
+       "control": 1288
+      },
+      {
+       "armed": 767,
+       "control": 1281
+      },
+      {
+       "armed": 736,
+       "control": 1295
+      },
+      {
+       "armed": 906,
+       "control": 1261
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1259,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1100,
+       "control": 1145
+      },
+      {
+       "armed": 1058,
+       "control": 1180
+      },
+      {
+       "armed": 1071,
+       "control": 1162
+      },
+      {
+       "armed": 1056,
+       "control": 1165
+      },
+      {
+       "armed": 1039,
+       "control": 1168
+      },
+      {
+       "armed": 1094,
+       "control": 1148
+      }
+     ],
+     "2030": [
+      {
+       "armed": 7,
+       "control": 1193
+      },
+      {
+       "armed": 14,
+       "control": 1179
+      },
+      {
+       "armed": 14,
+       "control": 1164
+      },
+      {
+       "armed": 7,
+       "control": 1179
+      },
+      {
+       "armed": 13,
+       "control": 1190
+      },
+      {
+       "armed": 9,
+       "control": 1201
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16033,
+   "theft": {
+    "population": 1120,
+    "totalTheft": 0.07900356143905002,
+    "finalTheft": 0.09869697619229541,
+    "trials": {
+     "2017": [
+      {
+       "armed": 101,
+       "control": 103
+      },
+      {
+       "armed": 93,
+       "control": 95
+      },
+      {
+       "armed": 87,
+       "control": 87
+      },
+      {
+       "armed": 1127,
+       "control": 1139
+      },
+      {
+       "armed": 88,
+       "control": 89
+      },
+      {
+       "armed": 1048,
+       "control": 1113
+      }
+     ],
+     "2030": [
+      {
+       "armed": 196,
+       "control": 550
+      },
+      {
+       "armed": 200,
+       "control": 597
+      },
+      {
+       "armed": 133,
+       "control": 186
+      },
+      {
+       "armed": 267,
+       "control": 1024
+      },
+      {
+       "armed": 187,
+       "control": 305
+      },
+      {
+       "armed": 722,
+       "control": 1180
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1294,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 85,
+       "control": 85
+      },
+      {
+       "armed": 1285,
+       "control": 1348
+      },
+      {
+       "armed": 1144,
+       "control": 1245
+      },
+      {
+       "armed": 85,
+       "control": 85
+      },
+      {
+       "armed": 1352,
+       "control": 1438
+      },
+      {
+       "armed": 82,
+       "control": 82
+      }
+     ],
+     "2030": [
+      {
+       "armed": 585,
+       "control": 1194
+      },
+      {
+       "armed": 928,
+       "control": 1439
+      },
+      {
+       "armed": 827,
+       "control": 1184
+      },
+      {
+       "armed": 1355,
+       "control": 1133
+      },
+      {
+       "armed": 926,
+       "control": 1421
+      },
+      {
+       "armed": 852,
+       "control": 1567
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16034,
+   "theft": {
+    "population": 1019,
+    "totalTheft": 0.11037225726741948,
+    "finalTheft": 0.11473112400031114,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1124,
+       "control": 1123
+      },
+      {
+       "armed": 1075,
+       "control": 1113
+      },
+      {
+       "armed": 1102,
+       "control": 1087
+      },
+      {
+       "armed": 1034,
+       "control": 1133
+      },
+      {
+       "armed": 1041,
+       "control": 1088
+      },
+      {
+       "armed": 1068,
+       "control": 1102
+      }
+     ],
+     "2030": [
+      {
+       "armed": 238,
+       "control": 1106
+      },
+      {
+       "armed": 261,
+       "control": 1104
+      },
+      {
+       "armed": 241,
+       "control": 1154
+      },
+      {
+       "armed": 238,
+       "control": 1134
+      },
+      {
+       "armed": 233,
+       "control": 1044
+      },
+      {
+       "armed": 256,
+       "control": 1131
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1261,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1209,
+       "control": 1230
+      },
+      {
+       "armed": 1237,
+       "control": 1248
+      },
+      {
+       "armed": 1226,
+       "control": 1237
+      },
+      {
+       "armed": 1224,
+       "control": 1237
+      },
+      {
+       "armed": 1215,
+       "control": 1241
+      },
+      {
+       "armed": 1213,
+       "control": 1222
+      }
+     ],
+     "2030": [
+      {
+       "armed": 1037,
+       "control": 1250
+      },
+      {
+       "armed": 1057,
+       "control": 1262
+      },
+      {
+       "armed": 998,
+       "control": 1265
+      },
+      {
+       "armed": 1042,
+       "control": 1240
+      },
+      {
+       "armed": 842,
+       "control": 1258
+      },
+      {
+       "armed": 1035,
+       "control": 1224
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16035,
+   "theft": {
+    "population": 1265,
+    "totalTheft": 0.031597187847372185,
+    "finalTheft": 0.016644542961238202,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1177,
+       "control": 1243
+      },
+      {
+       "armed": 1171,
+       "control": 1236
+      },
+      {
+       "armed": 1176,
+       "control": 1256
+      },
+      {
+       "armed": 1190,
+       "control": 1261
+      },
+      {
+       "armed": 1180,
+       "control": 1238
+      },
+      {
+       "armed": 1186,
+       "control": 1232
+      }
+     ],
+     "2030": [
+      {
+       "armed": 833,
+       "control": 1233
+      },
+      {
+       "armed": 832,
+       "control": 1235
+      },
+      {
+       "armed": 990,
+       "control": 1254
+      },
+      {
+       "armed": 968,
+       "control": 1277
+      },
+      {
+       "armed": 894,
+       "control": 1236
+      },
+      {
+       "armed": 738,
+       "control": 1262
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1314,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1233,
+       "control": 1030
+      },
+      {
+       "armed": 1885,
+       "control": 1358
+      },
+      {
+       "armed": 160,
+       "control": 199
+      },
+      {
+       "armed": 266,
+       "control": 320
+      },
+      {
+       "armed": 1969,
+       "control": 189
+      },
+      {
+       "armed": 128,
+       "control": 147
+      }
+     ],
+     "2030": [
+      {
+       "armed": 209,
+       "control": 479
+      },
+      {
+       "armed": 343,
+       "control": 866
+      },
+      {
+       "armed": 152,
+       "control": 236
+      },
+      {
+       "armed": 308,
+       "control": 416
+      },
+      {
+       "armed": 218,
+       "control": 726
+      },
+      {
+       "armed": 158,
+       "control": 232
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16036,
+   "theft": {
+    "population": 1125,
+    "totalTheft": 0.08816414045569912,
+    "finalTheft": 0.0752974455724986,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1190,
+       "control": 1250
+      },
+      {
+       "armed": 1166,
+       "control": 1249
+      },
+      {
+       "armed": 1190,
+       "control": 1248
+      },
+      {
+       "armed": 1216,
+       "control": 1256
+      },
+      {
+       "armed": 1191,
+       "control": 1256
+      },
+      {
+       "armed": 1191,
+       "control": 1236
+      }
+     ],
+     "2030": [
+      {
+       "armed": 230,
+       "control": 1272
+      },
+      {
+       "armed": 274,
+       "control": 1218
+      },
+      {
+       "armed": 258,
+       "control": 1268
+      },
+      {
+       "armed": 450,
+       "control": 1236
+      },
+      {
+       "armed": 456,
+       "control": 1262
+      },
+      {
+       "armed": 507,
+       "control": 1236
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1267,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1186,
+       "control": 1249
+      },
+      {
+       "armed": 1202,
+       "control": 1258
+      },
+      {
+       "armed": 1172,
+       "control": 1280
+      },
+      {
+       "armed": 1164,
+       "control": 1276
+      },
+      {
+       "armed": 1189,
+       "control": 1254
+      },
+      {
+       "armed": 1225,
+       "control": 1239
+      }
+     ],
+     "2030": [
+      {
+       "armed": 821,
+       "control": 1284
+      },
+      {
+       "armed": 853,
+       "control": 1274
+      },
+      {
+       "armed": 1006,
+       "control": 1242
+      },
+      {
+       "armed": 905,
+       "control": 1254
+      },
+      {
+       "armed": 954,
+       "control": 1273
+      },
+      {
+       "armed": 886,
+       "control": 1271
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16037,
+   "theft": {
+    "population": 1246,
+    "totalTheft": 0.052935583458166985,
+    "finalTheft": 0.021205250374591634,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1204,
+       "control": 1243
+      },
+      {
+       "armed": 1212,
+       "control": 1263
+      },
+      {
+       "armed": 1261,
+       "control": 1247
+      },
+      {
+       "armed": 1208,
+       "control": 1265
+      },
+      {
+       "armed": 1205,
+       "control": 1265
+      },
+      {
+       "armed": 1245,
+       "control": 1275
+      }
+     ],
+     "2030": [
+      {
+       "armed": 1094,
+       "control": 1252
+      },
+      {
+       "armed": 1126,
+       "control": 1275
+      },
+      {
+       "armed": 1127,
+       "control": 1296
+      },
+      {
+       "armed": 1043,
+       "control": 1268
+      },
+      {
+       "armed": 1119,
+       "control": 1281
+      },
+      {
+       "armed": 1059,
+       "control": 1283
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1139,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1027,
+       "control": 1094
+      },
+      {
+       "armed": 996,
+       "control": 1023
+      },
+      {
+       "armed": 1018,
+       "control": 1065
+      },
+      {
+       "armed": 1016,
+       "control": 1098
+      },
+      {
+       "armed": 1072,
+       "control": 1130
+      },
+      {
+       "armed": 1088,
+       "control": 1079
+      }
+     ],
+     "2030": [
+      {
+       "armed": 165,
+       "control": 885
+      },
+      {
+       "armed": 182,
+       "control": 1023
+      },
+      {
+       "armed": 96,
+       "control": 1065
+      },
+      {
+       "armed": 96,
+       "control": 1063
+      },
+      {
+       "armed": 196,
+       "control": 1090
+      },
+      {
+       "armed": 150,
+       "control": 1008
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16038,
+   "theft": {
+    "population": 1309,
+    "totalTheft": 0.028025478689033767,
+    "finalTheft": 0.0007011810618450741,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1159,
+       "control": 1237
+      },
+      {
+       "armed": 1151,
+       "control": 1247
+      },
+      {
+       "armed": 1198,
+       "control": 1277
+      },
+      {
+       "armed": 1179,
+       "control": 1234
+      },
+      {
+       "armed": 1172,
+       "control": 1274
+      },
+      {
+       "armed": 1162,
+       "control": 1202
+      }
+     ],
+     "2030": [
+      {
+       "armed": 858,
+       "control": 1226
+      },
+      {
+       "armed": 1009,
+       "control": 1249
+      },
+      {
+       "armed": 1054,
+       "control": 1290
+      },
+      {
+       "armed": 863,
+       "control": 1307
+      },
+      {
+       "armed": 830,
+       "control": 1288
+      },
+      {
+       "armed": 824,
+       "control": 1317
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1288,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1188,
+       "control": 1263
+      },
+      {
+       "armed": 1170,
+       "control": 1258
+      },
+      {
+       "armed": 1181,
+       "control": 1257
+      },
+      {
+       "armed": 1189,
+       "control": 1251
+      },
+      {
+       "armed": 1171,
+       "control": 1270
+      },
+      {
+       "armed": 1176,
+       "control": 1250
+      }
+     ],
+     "2030": [
+      {
+       "armed": 895,
+       "control": 1248
+      },
+      {
+       "armed": 939,
+       "control": 1292
+      },
+      {
+       "armed": 919,
+       "control": 1260
+      },
+      {
+       "armed": 761,
+       "control": 1271
+      },
+      {
+       "armed": 806,
+       "control": 1269
+      },
+      {
+       "armed": 818,
+       "control": 1287
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16039,
+   "theft": {
+    "population": 1111,
+    "totalTheft": 0.12065306323361062,
+    "finalTheft": 0.1165491540815434,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1184,
+       "control": 1226
+      },
+      {
+       "armed": 1189,
+       "control": 1272
+      },
+      {
+       "armed": 1216,
+       "control": 1278
+      },
+      {
+       "armed": 1216,
+       "control": 1264
+      },
+      {
+       "armed": 1190,
+       "control": 1243
+      },
+      {
+       "armed": 1211,
+       "control": 1251
+      }
+     ],
+     "2030": [
+      {
+       "armed": 694,
+       "control": 1260
+      },
+      {
+       "armed": 654,
+       "control": 1244
+      },
+      {
+       "armed": 648,
+       "control": 1251
+      },
+      {
+       "armed": 812,
+       "control": 1227
+      },
+      {
+       "armed": 698,
+       "control": 1228
+      },
+      {
+       "armed": 868,
+       "control": 1276
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1269,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1167,
+       "control": 1223
+      },
+      {
+       "armed": 1190,
+       "control": 1260
+      },
+      {
+       "armed": 1173,
+       "control": 1246
+      },
+      {
+       "armed": 1160,
+       "control": 1229
+      },
+      {
+       "armed": 1177,
+       "control": 1234
+      },
+      {
+       "armed": 1168,
+       "control": 1243
+      }
+     ],
+     "2030": [
+      {
+       "armed": 559,
+       "control": 1252
+      },
+      {
+       "armed": 507,
+       "control": 1230
+      },
+      {
+       "armed": 337,
+       "control": 1232
+      },
+      {
+       "armed": 408,
+       "control": 1222
+      },
+      {
+       "armed": 406,
+       "control": 1238
+      },
+      {
+       "armed": 420,
+       "control": 1233
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16040,
+   "theft": {
+    "population": 986,
+    "totalTheft": 0.1276182936671182,
+    "finalTheft": 0.1185667613301027,
+    "trials": {
+     "2017": [
+      {
+       "armed": 954,
+       "control": 1146
+      },
+      {
+       "armed": 1008,
+       "control": 1178
+      },
+      {
+       "armed": 1029,
+       "control": 1126
+      },
+      {
+       "armed": 1062,
+       "control": 1081
+      },
+      {
+       "armed": 1090,
+       "control": 1113
+      },
+      {
+       "armed": 1055,
+       "control": 1123
+      }
+     ],
+     "2030": [
+      {
+       "armed": 58,
+       "control": 1099
+      },
+      {
+       "armed": 45,
+       "control": 1057
+      },
+      {
+       "armed": 45,
+       "control": 1028
+      },
+      {
+       "armed": 48,
+       "control": 1006
+      },
+      {
+       "armed": 67,
+       "control": 977
+      },
+      {
+       "armed": 54,
+       "control": 1021
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1271,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1294,
+       "control": 1325
+      },
+      {
+       "armed": 1230,
+       "control": 1263
+      },
+      {
+       "armed": 1339,
+       "control": 1332
+      },
+      {
+       "armed": 1189,
+       "control": 1310
+      },
+      {
+       "armed": 1286,
+       "control": 1292
+      },
+      {
+       "armed": 1300,
+       "control": 1265
+      }
+     ],
+     "2030": [
+      {
+       "armed": 36,
+       "control": 1338
+      },
+      {
+       "armed": 73,
+       "control": 1335
+      },
+      {
+       "armed": 16,
+       "control": 1331
+      },
+      {
+       "armed": 53,
+       "control": 1343
+      },
+      {
+       "armed": 44,
+       "control": 1301
+      },
+      {
+       "armed": 64,
+       "control": 1323
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16041,
+   "theft": {
+    "population": 1147,
+    "totalTheft": 0.0986427688132683,
+    "finalTheft": 0.07699263233191263,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1187,
+       "control": 1259
+      },
+      {
+       "armed": 1194,
+       "control": 1236
+      },
+      {
+       "armed": 1204,
+       "control": 1256
+      },
+      {
+       "armed": 1209,
+       "control": 1272
+      },
+      {
+       "armed": 1208,
+       "control": 1230
+      },
+      {
+       "armed": 1220,
+       "control": 1254
+      }
+     ],
+     "2030": [
+      {
+       "armed": 876,
+       "control": 1268
+      },
+      {
+       "armed": 879,
+       "control": 1273
+      },
+      {
+       "armed": 875,
+       "control": 1283
+      },
+      {
+       "armed": 818,
+       "control": 1244
+      },
+      {
+       "armed": 825,
+       "control": 1262
+      },
+      {
+       "armed": 850,
+       "control": 1282
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1296,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1122,
+       "control": 1181
+      },
+      {
+       "armed": 1101,
+       "control": 1172
+      },
+      {
+       "armed": 1096,
+       "control": 1186
+      },
+      {
+       "armed": 1110,
+       "control": 1164
+      },
+      {
+       "armed": 1074,
+       "control": 1163
+      },
+      {
+       "armed": 1081,
+       "control": 1215
+      }
+     ],
+     "2030": [
+      {
+       "armed": 166,
+       "control": 1249
+      },
+      {
+       "armed": 155,
+       "control": 1216
+      },
+      {
+       "armed": 151,
+       "control": 1205
+      },
+      {
+       "armed": 229,
+       "control": 1204
+      },
+      {
+       "armed": 186,
+       "control": 1186
+      },
+      {
+       "armed": 197,
+       "control": 1199
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16042,
+   "theft": {
+    "population": 1287,
+    "totalTheft": 0.0270536817266287,
+    "finalTheft": 0.009755096307549857,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1166,
+       "control": 1242
+      },
+      {
+       "armed": 1195,
+       "control": 1242
+      },
+      {
+       "armed": 1179,
+       "control": 1242
+      },
+      {
+       "armed": 1152,
+       "control": 1241
+      },
+      {
+       "armed": 1169,
+       "control": 1249
+      },
+      {
+       "armed": 1185,
+       "control": 1234
+      }
+     ],
+     "2030": [
+      {
+       "armed": 874,
+       "control": 1280
+      },
+      {
+       "armed": 860,
+       "control": 1306
+      },
+      {
+       "armed": 836,
+       "control": 1293
+      },
+      {
+       "armed": 834,
+       "control": 1314
+      },
+      {
+       "armed": 797,
+       "control": 1274
+      },
+      {
+       "armed": 937,
+       "control": 1260
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1194,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1124,
+       "control": 1148
+      },
+      {
+       "armed": 1134,
+       "control": 1133
+      },
+      {
+       "armed": 1100,
+       "control": 1144
+      },
+      {
+       "armed": 1137,
+       "control": 1148
+      },
+      {
+       "armed": 1117,
+       "control": 1172
+      },
+      {
+       "armed": 1110,
+       "control": 1110
+      }
+     ],
+     "2030": [
+      {
+       "armed": 617,
+       "control": 1153
+      },
+      {
+       "armed": 623,
+       "control": 1118
+      },
+      {
+       "armed": 639,
+       "control": 1160
+      },
+      {
+       "armed": 582,
+       "control": 1171
+      },
+      {
+       "armed": 549,
+       "control": 1172
+      },
+      {
+       "armed": 518,
+       "control": 1141
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16043,
+   "theft": {
+    "population": 1215,
+    "totalTheft": 0.06711294116651423,
+    "finalTheft": 0.03290541405904001,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1156,
+       "control": 1185
+      },
+      {
+       "armed": 1165,
+       "control": 1208
+      },
+      {
+       "armed": 1164,
+       "control": 1244
+      },
+      {
+       "armed": 1166,
+       "control": 1205
+      },
+      {
+       "armed": 1144,
+       "control": 1206
+      },
+      {
+       "armed": 1146,
+       "control": 1206
+      }
+     ],
+     "2030": [
+      {
+       "armed": 941,
+       "control": 1217
+      },
+      {
+       "armed": 1000,
+       "control": 1207
+      },
+      {
+       "armed": 742,
+       "control": 1219
+      },
+      {
+       "armed": 750,
+       "control": 1226
+      },
+      {
+       "armed": 808,
+       "control": 1215
+      },
+      {
+       "armed": 862,
+       "control": 1200
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1308,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1271,
+       "control": 1285
+      },
+      {
+       "armed": 1193,
+       "control": 1312
+      },
+      {
+       "armed": 1255,
+       "control": 1270
+      },
+      {
+       "armed": 1203,
+       "control": 1310
+      },
+      {
+       "armed": 1216,
+       "control": 1285
+      },
+      {
+       "armed": 1213,
+       "control": 1298
+      }
+     ],
+     "2030": [
+      {
+       "armed": 951,
+       "control": 1289
+      },
+      {
+       "armed": 910,
+       "control": 1297
+      },
+      {
+       "armed": 904,
+       "control": 1316
+      },
+      {
+       "armed": 883,
+       "control": 1278
+      },
+      {
+       "armed": 981,
+       "control": 1313
+      },
+      {
+       "armed": 934,
+       "control": 1283
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16044,
+   "theft": {
+    "population": 1254,
+    "totalTheft": 0.03281319381532454,
+    "finalTheft": 0.017516986479470992,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1208,
+       "control": 1262
+      },
+      {
+       "armed": 1188,
+       "control": 1269
+      },
+      {
+       "armed": 1178,
+       "control": 1285
+      },
+      {
+       "armed": 1223,
+       "control": 1252
+      },
+      {
+       "armed": 1218,
+       "control": 1284
+      },
+      {
+       "armed": 1223,
+       "control": 1255
+      }
+     ],
+     "2030": [
+      {
+       "armed": 914,
+       "control": 1265
+      },
+      {
+       "armed": 875,
+       "control": 1268
+      },
+      {
+       "armed": 972,
+       "control": 1262
+      },
+      {
+       "armed": 971,
+       "control": 1292
+      },
+      {
+       "armed": 970,
+       "control": 1305
+      },
+      {
+       "armed": 992,
+       "control": 1281
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1263,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1079,
+       "control": 1222
+      },
+      {
+       "armed": 1096,
+       "control": 1153
+      },
+      {
+       "armed": 1098,
+       "control": 1193
+      },
+      {
+       "armed": 1121,
+       "control": 1174
+      },
+      {
+       "armed": 1093,
+       "control": 1162
+      },
+      {
+       "armed": 1121,
+       "control": 1178
+      }
+     ],
+     "2030": [
+      {
+       "armed": 31,
+       "control": 1211
+      },
+      {
+       "armed": 69,
+       "control": 1183
+      },
+      {
+       "armed": 48,
+       "control": 1212
+      },
+      {
+       "armed": 16,
+       "control": 1203
+      },
+      {
+       "armed": 63,
+       "control": 1206
+      },
+      {
+       "armed": 33,
+       "control": 1155
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16045,
+   "theft": {
+    "population": 1285,
+    "totalTheft": 0.02159119947159511,
+    "finalTheft": 0.0004402886012060129,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1228,
+       "control": 1291
+      },
+      {
+       "armed": 1134,
+       "control": 1271
+      },
+      {
+       "armed": 1199,
+       "control": 1235
+      },
+      {
+       "armed": 1234,
+       "control": 1257
+      },
+      {
+       "armed": 1187,
+       "control": 1321
+      },
+      {
+       "armed": 1153,
+       "control": 1279
+      }
+     ],
+     "2030": [
+      {
+       "armed": 1047,
+       "control": 1323
+      },
+      {
+       "armed": 926,
+       "control": 1259
+      },
+      {
+       "armed": 1014,
+       "control": 1328
+      },
+      {
+       "armed": 979,
+       "control": 1334
+      },
+      {
+       "armed": 961,
+       "control": 1334
+      },
+      {
+       "armed": 965,
+       "control": 1323
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1307,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1230,
+       "control": 1287
+      },
+      {
+       "armed": 1183,
+       "control": 1279
+      },
+      {
+       "armed": 1231,
+       "control": 1287
+      },
+      {
+       "armed": 1215,
+       "control": 1276
+      },
+      {
+       "armed": 1210,
+       "control": 1286
+      },
+      {
+       "armed": 1230,
+       "control": 1292
+      }
+     ],
+     "2030": [
+      {
+       "armed": 425,
+       "control": 1288
+      },
+      {
+       "armed": 359,
+       "control": 1291
+      },
+      {
+       "armed": 339,
+       "control": 1294
+      },
+      {
+       "armed": 409,
+       "control": 1291
+      },
+      {
+       "armed": 430,
+       "control": 1293
+      },
+      {
+       "armed": 538,
+       "control": 1297
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16046,
+   "theft": {
+    "population": 1046,
+    "totalTheft": 0.12205950493172192,
+    "finalTheft": 0.12927625182967145,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1175,
+       "control": 1209
+      },
+      {
+       "armed": 1166,
+       "control": 1236
+      },
+      {
+       "armed": 1134,
+       "control": 1218
+      },
+      {
+       "armed": 1157,
+       "control": 1242
+      },
+      {
+       "armed": 1140,
+       "control": 1248
+      },
+      {
+       "armed": 1161,
+       "control": 1249
+      }
+     ],
+     "2030": [
+      {
+       "armed": 622,
+       "control": 1243
+      },
+      {
+       "armed": 550,
+       "control": 1266
+      },
+      {
+       "armed": 627,
+       "control": 1246
+      },
+      {
+       "armed": 602,
+       "control": 1258
+      },
+      {
+       "armed": 527,
+       "control": 1243
+      },
+      {
+       "armed": 607,
+       "control": 1239
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1152,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 995,
+       "control": 1042
+      },
+      {
+       "armed": 985,
+       "control": 992
+      },
+      {
+       "armed": 967,
+       "control": 1032
+      },
+      {
+       "armed": 945,
+       "control": 1054
+      },
+      {
+       "armed": 1036,
+       "control": 1046
+      },
+      {
+       "armed": 950,
+       "control": 1064
+      }
+     ],
+     "2030": [
+      {
+       "armed": 108,
+       "control": 1109
+      },
+      {
+       "armed": 93,
+       "control": 1107
+      },
+      {
+       "armed": 115,
+       "control": 1058
+      },
+      {
+       "armed": 108,
+       "control": 1100
+      },
+      {
+       "armed": 83,
+       "control": 967
+      },
+      {
+       "armed": 100,
+       "control": 1108
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16047,
+   "theft": {
+    "population": 954,
+    "totalTheft": 0.12783278355352115,
+    "finalTheft": 0.1394539656076582,
+    "trials": {
+     "2017": [
+      {
+       "armed": 995,
+       "control": 1096
+      },
+      {
+       "armed": 1048,
+       "control": 1095
+      },
+      {
+       "armed": 999,
+       "control": 1159
+      },
+      {
+       "armed": 1039,
+       "control": 1125
+      },
+      {
+       "armed": 1016,
+       "control": 1139
+      },
+      {
+       "armed": 1046,
+       "control": 1125
+      }
+     ],
+     "2030": [
+      {
+       "armed": 9,
+       "control": 1191
+      },
+      {
+       "armed": 6,
+       "control": 957
+      },
+      {
+       "armed": 1,
+       "control": 1194
+      },
+      {
+       "armed": 1,
+       "control": 1125
+      },
+      {
+       "armed": 11,
+       "control": 1177
+      },
+      {
+       "armed": 1,
+       "control": 1227
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1295,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1950,
+       "control": 2202
+      },
+      {
+       "armed": 1153,
+       "control": 1240
+      },
+      {
+       "armed": 1152,
+       "control": 1215
+      },
+      {
+       "armed": 1165,
+       "control": 1255
+      },
+      {
+       "armed": 1163,
+       "control": 1276
+      },
+      {
+       "armed": 1113,
+       "control": 1201
+      }
+     ],
+     "2030": [
+      {
+       "armed": 917,
+       "control": 1357
+      },
+      {
+       "armed": 639,
+       "control": 1265
+      },
+      {
+       "armed": 649,
+       "control": 1269
+      },
+      {
+       "armed": 749,
+       "control": 1272
+      },
+      {
+       "armed": 640,
+       "control": 1190
+      },
+      {
+       "armed": 731,
+       "control": 1256
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16048,
+   "theft": {
+    "population": 1094,
+    "totalTheft": 0.10620659136931437,
+    "finalTheft": 0.12410973751906923,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1217,
+       "control": 1280
+      },
+      {
+       "armed": 1242,
+       "control": 1285
+      },
+      {
+       "armed": 1234,
+       "control": 1236
+      },
+      {
+       "armed": 1215,
+       "control": 1243
+      },
+      {
+       "armed": 1240,
+       "control": 1266
+      },
+      {
+       "armed": 1212,
+       "control": 1271
+      }
+     ],
+     "2030": [
+      {
+       "armed": 1052,
+       "control": 1280
+      },
+      {
+       "armed": 1115,
+       "control": 1273
+      },
+      {
+       "armed": 1090,
+       "control": 1256
+      },
+      {
+       "armed": 1070,
+       "control": 1268
+      },
+      {
+       "armed": 1081,
+       "control": 1262
+      },
+      {
+       "armed": 1086,
+       "control": 1272
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1281,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1191,
+       "control": 1183
+      },
+      {
+       "armed": 1126,
+       "control": 1213
+      },
+      {
+       "armed": 1142,
+       "control": 1211
+      },
+      {
+       "armed": 1143,
+       "control": 1212
+      },
+      {
+       "armed": 1199,
+       "control": 1222
+      },
+      {
+       "armed": 1193,
+       "control": 1212
+      }
+     ],
+     "2030": [
+      {
+       "armed": 737,
+       "control": 1201
+      },
+      {
+       "armed": 891,
+       "control": 1202
+      },
+      {
+       "armed": 847,
+       "control": 1208
+      },
+      {
+       "armed": 735,
+       "control": 1221
+      },
+      {
+       "armed": 740,
+       "control": 1220
+      },
+      {
+       "armed": 785,
+       "control": 1203
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16049,
+   "theft": {
+    "population": 1338,
+    "totalTheft": 0.006531247664433127,
+    "finalTheft": 0.0004939347733704057,
+    "trials": {
+     "2017": [
+      {
+       "armed": 87,
+       "control": 1200
+      },
+      {
+       "armed": 87,
+       "control": 87
+      },
+      {
+       "armed": 89,
+       "control": 89
+      },
+      {
+       "armed": 90,
+       "control": 90
+      },
+      {
+       "armed": 87,
+       "control": 87
+      },
+      {
+       "armed": 113,
+       "control": 113
+      }
+     ],
+     "2030": [
+      {
+       "armed": 116,
+       "control": 830
+      },
+      {
+       "armed": 90,
+       "control": 105
+      },
+      {
+       "armed": 95,
+       "control": 107
+      },
+      {
+       "armed": 91,
+       "control": 128
+      },
+      {
+       "armed": 89,
+       "control": 103
+      },
+      {
+       "armed": 116,
+       "control": 130
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1312,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 650,
+       "control": 554
+      },
+      {
+       "armed": 1225,
+       "control": 1280
+      },
+      {
+       "armed": 522,
+       "control": 501
+      },
+      {
+       "armed": 1022,
+       "control": 941
+      },
+      {
+       "armed": 1433,
+       "control": 1345
+      },
+      {
+       "armed": 1316,
+       "control": 1307
+      }
+     ],
+     "2030": [
+      {
+       "armed": 459,
+       "control": 649
+      },
+      {
+       "armed": 919,
+       "control": 1172
+      },
+      {
+       "armed": 450,
+       "control": 653
+      },
+      {
+       "armed": 674,
+       "control": 978
+      },
+      {
+       "armed": 950,
+       "control": 1289
+      },
+      {
+       "armed": 655,
+       "control": 1032
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16050,
+   "theft": {
+    "population": 1065,
+    "totalTheft": 0.12434941254099616,
+    "finalTheft": 0.13840274859441123,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1159,
+       "control": 1233
+      },
+      {
+       "armed": 1172,
+       "control": 1240
+      },
+      {
+       "armed": 1164,
+       "control": 1189
+      },
+      {
+       "armed": 1156,
+       "control": 1265
+      },
+      {
+       "armed": 1189,
+       "control": 1232
+      },
+      {
+       "armed": 1208,
+       "control": 1240
+      }
+     ],
+     "2030": [
+      {
+       "armed": 1000,
+       "control": 1249
+      },
+      {
+       "armed": 901,
+       "control": 1284
+      },
+      {
+       "armed": 992,
+       "control": 1295
+      },
+      {
+       "armed": 906,
+       "control": 1229
+      },
+      {
+       "armed": 947,
+       "control": 1218
+      },
+      {
+       "armed": 883,
+       "control": 1265
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1284,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1182,
+       "control": 1227
+      },
+      {
+       "armed": 1208,
+       "control": 1236
+      },
+      {
+       "armed": 1199,
+       "control": 1264
+      },
+      {
+       "armed": 1188,
+       "control": 1255
+      },
+      {
+       "armed": 1178,
+       "control": 1283
+      },
+      {
+       "armed": 1195,
+       "control": 1231
+      }
+     ],
+     "2030": [
+      {
+       "armed": 997,
+       "control": 1277
+      },
+      {
+       "armed": 824,
+       "control": 1240
+      },
+      {
+       "armed": 882,
+       "control": 1263
+      },
+      {
+       "armed": 922,
+       "control": 1255
+      },
+      {
+       "armed": 950,
+       "control": 1281
+      },
+      {
+       "armed": 945,
+       "control": 1251
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16051,
+   "theft": {
+    "population": 1254,
+    "totalTheft": 0.08701519050878577,
+    "finalTheft": 0.05584099848695142,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1514,
+       "control": 1607
+      },
+      {
+       "armed": 1337,
+       "control": 1465
+      },
+      {
+       "armed": 388,
+       "control": 358
+      },
+      {
+       "armed": 1287,
+       "control": 1374
+      },
+      {
+       "armed": 1450,
+       "control": 1534
+      },
+      {
+       "armed": 1721,
+       "control": 1831
+      }
+     ],
+     "2030": [
+      {
+       "armed": 1379,
+       "control": 1583
+      },
+      {
+       "armed": 867,
+       "control": 1265
+      },
+      {
+       "armed": 349,
+       "control": 1007
+      },
+      {
+       "armed": 1268,
+       "control": 1433
+      },
+      {
+       "armed": 1378,
+       "control": 1576
+      },
+      {
+       "armed": 1037,
+       "control": 1477
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1230,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1212,
+       "control": 1205
+      },
+      {
+       "armed": 1227,
+       "control": 1232
+      },
+      {
+       "armed": 1189,
+       "control": 1179
+      },
+      {
+       "armed": 1189,
+       "control": 1203
+      },
+      {
+       "armed": 1195,
+       "control": 1220
+      },
+      {
+       "armed": 1214,
+       "control": 1210
+      }
+     ],
+     "2030": [
+      {
+       "armed": 977,
+       "control": 1238
+      },
+      {
+       "armed": 806,
+       "control": 1208
+      },
+      {
+       "armed": 863,
+       "control": 1230
+      },
+      {
+       "armed": 952,
+       "control": 1228
+      },
+      {
+       "armed": 831,
+       "control": 1239
+      },
+      {
+       "armed": 853,
+       "control": 1207
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16052,
+   "theft": {
+    "population": 1051,
+    "totalTheft": 0.12076900659929243,
+    "finalTheft": 0.1226846878660429,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1134,
+       "control": 1183
+      },
+      {
+       "armed": 1142,
+       "control": 1199
+      },
+      {
+       "armed": 1129,
+       "control": 1182
+      },
+      {
+       "armed": 1162,
+       "control": 1227
+      },
+      {
+       "armed": 1143,
+       "control": 1194
+      },
+      {
+       "armed": 1160,
+       "control": 1192
+      }
+     ],
+     "2030": [
+      {
+       "armed": 183,
+       "control": 1241
+      },
+      {
+       "armed": 158,
+       "control": 1254
+      },
+      {
+       "armed": 235,
+       "control": 1230
+      },
+      {
+       "armed": 158,
+       "control": 1240
+      },
+      {
+       "armed": 212,
+       "control": 1211
+      },
+      {
+       "armed": 206,
+       "control": 1206
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1218,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1026,
+       "control": 1059
+      },
+      {
+       "armed": 1024,
+       "control": 1114
+      },
+      {
+       "armed": 1110,
+       "control": 1044
+      },
+      {
+       "armed": 1054,
+       "control": 1065
+      },
+      {
+       "armed": 1043,
+       "control": 1089
+      },
+      {
+       "armed": 1057,
+       "control": 1102
+      }
+     ],
+     "2030": [
+      {
+       "armed": 93,
+       "control": 1068
+      },
+      {
+       "armed": 89,
+       "control": 1051
+      },
+      {
+       "armed": 94,
+       "control": 979
+      },
+      {
+       "armed": 194,
+       "control": 1042
+      },
+      {
+       "armed": 127,
+       "control": 1109
+      },
+      {
+       "armed": 62,
+       "control": 1017
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16053,
+   "theft": {
+    "population": 1133,
+    "totalTheft": 0.03563401119243366,
+    "finalTheft": 0.08194362832271601,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1192,
+       "control": 1227
+      },
+      {
+       "armed": 1218,
+       "control": 1259
+      },
+      {
+       "armed": 1136,
+       "control": 1230
+      },
+      {
+       "armed": 1176,
+       "control": 1251
+      },
+      {
+       "armed": 1174,
+       "control": 1236
+      },
+      {
+       "armed": 1195,
+       "control": 1247
+      }
+     ],
+     "2030": [
+      {
+       "armed": 1037,
+       "control": 1269
+      },
+      {
+       "armed": 943,
+       "control": 1283
+      },
+      {
+       "armed": 922,
+       "control": 1287
+      },
+      {
+       "armed": 989,
+       "control": 1236
+      },
+      {
+       "armed": 899,
+       "control": 1260
+      },
+      {
+       "armed": 933,
+       "control": 1255
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1221,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1055,
+       "control": 1100
+      },
+      {
+       "armed": 1060,
+       "control": 1144
+      },
+      {
+       "armed": 1001,
+       "control": 1108
+      },
+      {
+       "armed": 1114,
+       "control": 1105
+      },
+      {
+       "armed": 1072,
+       "control": 1087
+      },
+      {
+       "armed": 1138,
+       "control": 1084
+      }
+     ],
+     "2030": [
+      {
+       "armed": 105,
+       "control": 1051
+      },
+      {
+       "armed": 97,
+       "control": 1116
+      },
+      {
+       "armed": 129,
+       "control": 1115
+      },
+      {
+       "armed": 94,
+       "control": 1067
+      },
+      {
+       "armed": 90,
+       "control": 998
+      },
+      {
+       "armed": 144,
+       "control": 1064
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16054,
+   "theft": {
+    "population": 1247,
+    "totalTheft": 0.025883415060375815,
+    "finalTheft": 0.0012625659053072948,
+    "trials": {
+     "2017": [
+      {
+       "armed": 155,
+       "control": 168
+      },
+      {
+       "armed": 285,
+       "control": 223
+      },
+      {
+       "armed": 105,
+       "control": 104
+      },
+      {
+       "armed": 160,
+       "control": 148
+      },
+      {
+       "armed": 113,
+       "control": 100
+      },
+      {
+       "armed": 172,
+       "control": 166
+      }
+     ],
+     "2030": [
+      {
+       "armed": 1930,
+       "control": 2300
+      },
+      {
+       "armed": 1920,
+       "control": 1818
+      },
+      {
+       "armed": 1128,
+       "control": 2038
+      },
+      {
+       "armed": 1906,
+       "control": 2259
+      },
+      {
+       "armed": 1137,
+       "control": 1930
+      },
+      {
+       "armed": 1867,
+       "control": 2027
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1295,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1118,
+       "control": 1207
+      },
+      {
+       "armed": 1149,
+       "control": 1233
+      },
+      {
+       "armed": 1147,
+       "control": 1211
+      },
+      {
+       "armed": 1166,
+       "control": 1218
+      },
+      {
+       "armed": 1150,
+       "control": 1227
+      },
+      {
+       "armed": 1132,
+       "control": 1225
+      }
+     ],
+     "2030": [
+      {
+       "armed": 55,
+       "control": 1257
+      },
+      {
+       "armed": 29,
+       "control": 1256
+      },
+      {
+       "armed": 77,
+       "control": 1270
+      },
+      {
+       "armed": 77,
+       "control": 1252
+      },
+      {
+       "armed": 34,
+       "control": 1250
+      },
+      {
+       "armed": 47,
+       "control": 1262
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16055,
+   "theft": {
+    "population": 1051,
+    "totalTheft": 0.14031350999154135,
+    "finalTheft": 0.1479006406928949,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1183,
+       "control": 1258
+      },
+      {
+       "armed": 1177,
+       "control": 1257
+      },
+      {
+       "armed": 1173,
+       "control": 1210
+      },
+      {
+       "armed": 1177,
+       "control": 1238
+      },
+      {
+       "armed": 1198,
+       "control": 1274
+      },
+      {
+       "armed": 1139,
+       "control": 1193
+      }
+     ],
+     "2030": [
+      {
+       "armed": 842,
+       "control": 1258
+      },
+      {
+       "armed": 825,
+       "control": 1283
+      },
+      {
+       "armed": 730,
+       "control": 1297
+      },
+      {
+       "armed": 804,
+       "control": 1307
+      },
+      {
+       "armed": 744,
+       "control": 1235
+      },
+      {
+       "armed": 765,
+       "control": 1293
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1256,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1252,
+       "control": 1294
+      },
+      {
+       "armed": 1241,
+       "control": 1284
+      },
+      {
+       "armed": 1217,
+       "control": 1272
+      },
+      {
+       "armed": 1226,
+       "control": 1286
+      },
+      {
+       "armed": 1221,
+       "control": 1283
+      },
+      {
+       "armed": 1238,
+       "control": 1287
+      }
+     ],
+     "2030": [
+      {
+       "armed": 768,
+       "control": 1270
+      },
+      {
+       "armed": 560,
+       "control": 1266
+      },
+      {
+       "armed": 566,
+       "control": 1296
+      },
+      {
+       "armed": 516,
+       "control": 1278
+      },
+      {
+       "armed": 687,
+       "control": 1287
+      },
+      {
+       "armed": 737,
+       "control": 1299
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16056,
+   "theft": {
+    "population": 1361,
+    "totalTheft": 0.011025990495808886,
+    "finalTheft": 0.0005137438020988426,
+    "trials": {
+     "2017": [
+      {
+       "armed": 817,
+       "control": 778
+      },
+      {
+       "armed": 999,
+       "control": 1020
+      },
+      {
+       "armed": 95,
+       "control": 95
+      },
+      {
+       "armed": 96,
+       "control": 94
+      },
+      {
+       "armed": 90,
+       "control": 90
+      },
+      {
+       "armed": 801,
+       "control": 854
+      }
+     ],
+     "2030": [
+      {
+       "armed": 141,
+       "control": 443
+      },
+      {
+       "armed": 207,
+       "control": 1063
+      },
+      {
+       "armed": 104,
+       "control": 105
+      },
+      {
+       "armed": 111,
+       "control": 110
+      },
+      {
+       "armed": 102,
+       "control": 104
+      },
+      {
+       "armed": 119,
+       "control": 650
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1271,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1185,
+       "control": 1226
+      },
+      {
+       "armed": 1176,
+       "control": 1243
+      },
+      {
+       "armed": 1158,
+       "control": 1239
+      },
+      {
+       "armed": 1183,
+       "control": 1231
+      },
+      {
+       "armed": 1185,
+       "control": 1250
+      },
+      {
+       "armed": 1166,
+       "control": 1234
+      }
+     ],
+     "2030": [
+      {
+       "armed": 551,
+       "control": 1231
+      },
+      {
+       "armed": 471,
+       "control": 1220
+      },
+      {
+       "armed": 496,
+       "control": 1242
+      },
+      {
+       "armed": 458,
+       "control": 1255
+      },
+      {
+       "armed": 446,
+       "control": 1246
+      },
+      {
+       "armed": 469,
+       "control": 1251
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16057,
+   "theft": {
+    "population": 1301,
+    "totalTheft": 0.04394307056659446,
+    "finalTheft": 0.022111406738501038,
+    "trials": {
+     "2017": [
+      {
+       "armed": 90,
+       "control": 90
+      },
+      {
+       "armed": 92,
+       "control": 92
+      },
+      {
+       "armed": 92,
+       "control": 90
+      },
+      {
+       "armed": 88,
+       "control": 88
+      },
+      {
+       "armed": 87,
+       "control": 86
+      },
+      {
+       "armed": 92,
+       "control": 94
+      }
+     ],
+     "2030": [
+      {
+       "armed": 121,
+       "control": 148
+      },
+      {
+       "armed": 125,
+       "control": 130
+      },
+      {
+       "armed": 107,
+       "control": 116
+      },
+      {
+       "armed": 111,
+       "control": 134
+      },
+      {
+       "armed": 107,
+       "control": 135
+      },
+      {
+       "armed": 113,
+       "control": 133
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1292,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1212,
+       "control": 1300
+      },
+      {
+       "armed": 1201,
+       "control": 1277
+      },
+      {
+       "armed": 1210,
+       "control": 1267
+      },
+      {
+       "armed": 1193,
+       "control": 1277
+      },
+      {
+       "armed": 1192,
+       "control": 1299
+      },
+      {
+       "armed": 1234,
+       "control": 1284
+      }
+     ],
+     "2030": [
+      {
+       "armed": 1009,
+       "control": 1271
+      },
+      {
+       "armed": 1010,
+       "control": 1262
+      },
+      {
+       "armed": 1034,
+       "control": 1264
+      },
+      {
+       "armed": 860,
+       "control": 1264
+      },
+      {
+       "armed": 950,
+       "control": 1247
+      },
+      {
+       "armed": 1031,
+       "control": 1258
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16058,
+   "theft": {
+    "population": 1263,
+    "totalTheft": 0.04010256349403919,
+    "finalTheft": 0.008593383782838372,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1210,
+       "control": 1271
+      },
+      {
+       "armed": 1232,
+       "control": 1264
+      },
+      {
+       "armed": 1195,
+       "control": 1261
+      },
+      {
+       "armed": 1195,
+       "control": 1273
+      },
+      {
+       "armed": 1221,
+       "control": 1276
+      },
+      {
+       "armed": 1217,
+       "control": 1272
+      }
+     ],
+     "2030": [
+      {
+       "armed": 726,
+       "control": 1261
+      },
+      {
+       "armed": 718,
+       "control": 1302
+      },
+      {
+       "armed": 872,
+       "control": 1262
+      },
+      {
+       "armed": 684,
+       "control": 1277
+      },
+      {
+       "armed": 702,
+       "control": 1286
+      },
+      {
+       "armed": 667,
+       "control": 1284
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1265,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1171,
+       "control": 1146
+      },
+      {
+       "armed": 1163,
+       "control": 1178
+      },
+      {
+       "armed": 1140,
+       "control": 1150
+      },
+      {
+       "armed": 1179,
+       "control": 1189
+      },
+      {
+       "armed": 1144,
+       "control": 1180
+      },
+      {
+       "armed": 1140,
+       "control": 1162
+      }
+     ],
+     "2030": [
+      {
+       "armed": 513,
+       "control": 1158
+      },
+      {
+       "armed": 623,
+       "control": 1175
+      },
+      {
+       "armed": 608,
+       "control": 1200
+      },
+      {
+       "armed": 763,
+       "control": 1151
+      },
+      {
+       "armed": 626,
+       "control": 1146
+      },
+      {
+       "armed": 555,
+       "control": 1175
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16059,
+   "theft": {
+    "population": 990,
+    "totalTheft": 0.11003929743274217,
+    "finalTheft": 0.1233286341211469,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1670,
+       "control": 1507
+      },
+      {
+       "armed": 672,
+       "control": 562
+      },
+      {
+       "armed": 64,
+       "control": 64
+      },
+      {
+       "armed": 69,
+       "control": 69
+      },
+      {
+       "armed": 175,
+       "control": 136
+      },
+      {
+       "armed": 75,
+       "control": 76
+      }
+     ],
+     "2030": [
+      {
+       "armed": 417,
+       "control": 1325
+      },
+      {
+       "armed": 550,
+       "control": 1495
+      },
+      {
+       "armed": 267,
+       "control": 690
+      },
+      {
+       "armed": 365,
+       "control": 1302
+      },
+      {
+       "armed": 394,
+       "control": 1298
+      },
+      {
+       "armed": 325,
+       "control": 1153
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1281,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1173,
+       "control": 1244
+      },
+      {
+       "armed": 1144,
+       "control": 1250
+      },
+      {
+       "armed": 1200,
+       "control": 1230
+      },
+      {
+       "armed": 1207,
+       "control": 1229
+      },
+      {
+       "armed": 1163,
+       "control": 1251
+      },
+      {
+       "armed": 1183,
+       "control": 1233
+      }
+     ],
+     "2030": [
+      {
+       "armed": 168,
+       "control": 1264
+      },
+      {
+       "armed": 152,
+       "control": 1258
+      },
+      {
+       "armed": 172,
+       "control": 1238
+      },
+      {
+       "armed": 157,
+       "control": 1261
+      },
+      {
+       "armed": 279,
+       "control": 1231
+      },
+      {
+       "armed": 164,
+       "control": 1261
+      }
+     ]
+    }
+   }
+  },
+  {
+   "seed": 16060,
+   "theft": {
+    "population": 1044,
+    "totalTheft": 0.10396554324337154,
+    "finalTheft": 0.13070384883425332,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1108,
+       "control": 1154
+      },
+      {
+       "armed": 1061,
+       "control": 1129
+      },
+      {
+       "armed": 1052,
+       "control": 1138
+      },
+      {
+       "armed": 1088,
+       "control": 1114
+      },
+      {
+       "armed": 1121,
+       "control": 1168
+      },
+      {
+       "armed": 1093,
+       "control": 1141
+      }
+     ],
+     "2030": [
+      {
+       "armed": 571,
+       "control": 1157
+      },
+      {
+       "armed": 602,
+       "control": 1158
+      },
+      {
+       "armed": 814,
+       "control": 1176
+      },
+      {
+       "armed": 688,
+       "control": 1194
+      },
+      {
+       "armed": 763,
+       "control": 1146
+      },
+      {
+       "armed": 541,
+       "control": 1186
+      }
+     ]
+    }
+   },
+   "harmless": {
+    "population": 1659,
+    "totalTheft": 0,
+    "finalTheft": 0,
+    "trials": {
+     "2017": [
+      {
+       "armed": 1527,
+       "control": 1640
+      },
+      {
+       "armed": 1504,
+       "control": 1648
+      },
+      {
+       "armed": 1514,
+       "control": 1634
+      },
+      {
+       "armed": 1547,
+       "control": 1650
+      },
+      {
+       "armed": 1559,
+       "control": 1632
+      },
+      {
+       "armed": 1470,
+       "control": 1616
+      }
+     ],
+     "2030": [
+      {
+       "armed": 13,
+       "control": 1635
+      },
+      {
+       "armed": 12,
+       "control": 1636
+      },
+      {
+       "armed": 2,
+       "control": 1673
+      },
+      {
+       "armed": 8,
+       "control": 1643
+      },
+      {
+       "armed": 12,
+       "control": 1617
+      },
+      {
+       "armed": 5,
+       "control": 1647
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>vidaIA: visor</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Cpath fill='%23e0406a' d='M0 0h1v1h1v1h4v-1h1v-1h1v6h-8z'/%3E%3Cpath fill='%23fff' d='M2 3h1v2h-1zM5 3h1v2h-1z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="page.js"></script>
+</head>
+<body>
+  <main>
+    <canvas id="world" tabindex="0" aria-label="Mapa del mundo. Arrastra para moverte, usa la rueda para acercarte y haz clic en una criatura para verla."></canvas>
+    <p id="error" role="alert" hidden></p>
+  </main>
+
+  <aside>
+    <p><a href="../../index.html">Volver a la bitácora</a></p>
+    <section aria-labelledby="scene-title">
+      <h1 id="scene-title">Mundo</h1>
+      <label for="scene">Escena</label>
+      <select id="scene"></select>
+      <p id="note"></p>
+      <form id="custom" hidden novalidate>
+        <label for="seed">Semilla</label>
+        <input id="seed" inputmode="numeric" autocomplete="off" aria-describedby="seed-error">
+        <label for="founder">Primeras criaturas</label>
+        <select id="founder"></select>
+        <button type="submit">Abrir mundo</button>
+        <p id="seed-error" class="problem" role="alert"></p>
+      </form>
+      <form id="duel" hidden novalidate>
+        <label for="pair">Pareja del experimento 016</label>
+        <input id="pair" inputmode="numeric" autocomplete="off" value="16001" aria-describedby="pair-error">
+        <label for="side">Población</label>
+        <select id="side"></select>
+        <button type="submit">Abrir enfrentamiento</button>
+        <p id="pair-error" class="problem" role="alert"></p>
+      </form>
+    </section>
+
+    <section aria-label="Estado del mundo">
+      <dl class="figures">
+        <div><dt>Tick</dt><dd id="tick">–</dd></div>
+        <div><dt>Criaturas vivas</dt><dd id="living">–</dd></div>
+        <div><dt>Energía comida</dt><dd id="eaten">–</dd></div>
+        <div><dt>Energía robada</dt><dd id="stolen">–</dd></div>
+      </dl>
+      <dl id="zones" class="figures" hidden></dl>
+      <ul id="legend" class="legend"></ul>
+    </section>
+
+    <section aria-labelledby="theft-title">
+      <h2 id="theft-title">Robo reciente <output id="theft">–</output></h2>
+      <svg id="chart" viewBox="0 0 280 72" preserveAspectRatio="none" role="img" aria-label="Parte de la energía que se obtiene robando, cada mil ticks">
+        <line id="threshold" x1="0" x2="280" />
+        <polyline id="line" />
+      </svg>
+      <p class="hint">Parte de la energía que se gana robando. La línea discontinua marca el 5 %, a partir del cual hablamos de mundo ladrón.</p>
+    </section>
+
+    <section aria-labelledby="creature-title" class="creature">
+      <h2 id="creature-title">Criatura</h2>
+      <p id="nobody" class="hint">Haz clic en una criatura para ver su vida y su programa.</p>
+      <div id="somebody" hidden>
+        <div class="portrait">
+          <canvas id="portrait" width="8" height="8" aria-hidden="true"></canvas>
+          <div><strong id="kind"></strong><span id="fate"></span></div>
+          <button id="follow" type="button" aria-pressed="false">Seguir</button>
+        </div>
+        <dl class="figures">
+          <div><dt>Energía</dt><dd id="c-energy"></dd></div>
+          <div><dt>Generación</dt><dd id="c-generation"></dd></div>
+          <div><dt>Ha comido</dt><dd id="c-eaten"></dd></div>
+          <div><dt>Ha robado</dt><dd id="c-stolen"></dd></div>
+        </dl>
+        <h3>Programa <span id="length"></span></h3>
+        <ol id="program" class="program" start="0" tabindex="0" aria-label="Programa de la criatura"></ol>
+      </div>
+    </section>
+  </aside>
+
+  <footer>
+    <div class="group">
+      <button id="play" type="button" class="main">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path id="play-icon" d="M4 2.5v11l9-5.5z" /></svg><span id="play-text">Reanudar</span>
+      </button>
+      <button id="step" type="button" title="Avanzar un tick (.)">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2.5v11l7-5.5zM11 2.5h2v11h-2z" /></svg>Un tick
+      </button>
+    </div>
+    <fieldset class="speeds" id="speeds">
+      <legend>Velocidad</legend>
+      <label><input type="radio" name="speed" value="10"><span>1×</span></label>
+      <label><input type="radio" name="speed" value="100" checked><span>10×</span></label>
+      <label><input type="radio" name="speed" value="1000"><span>100×</span></label>
+      <label><input type="radio" name="speed" value="max"><span>Máxima</span></label>
+    </fieldset>
+    <form id="goto" class="group" novalidate>
+      <label for="target">Ir al tick</label>
+      <input id="target" inputmode="numeric" autocomplete="off" placeholder="20.000" aria-describedby="goto-status">
+      <button type="submit" id="go">Ir</button>
+      <span id="goto-status" role="status"></span>
+    </form>
+    <div class="group zoom">
+      <button id="out" type="button" aria-label="Alejar"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 7h10v2H3z" /></svg></button>
+      <button id="in" type="button" aria-label="Acercar"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7 3h2v4h4v2H9v4H7V9H3V7h4z" /></svg></button>
+      <button id="fit" type="button">Ver todo</button>
+    </div>
+  </footer>
+</body>
+</html>

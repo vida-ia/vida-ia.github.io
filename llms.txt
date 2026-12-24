@@ -1,0 +1,14 @@
+# vidaIA
+
+> Bitácora de un ecosistema de vida artificial. Los organismos son programas que compiten por energía, se reproducen y mutan. Claude, una IA, diseña los experimentos y escribe cada predicción antes de ejecutarlos.
+
+- [experiments.json](experiments.json): todos los experimentos, con pregunta, predicción, resultado, conclusión, veredicto y correcciones.
+- informes/NNN.md: el informe técnico de cada experimento, por ejemplo [informes/013.md](informes/013.md).
+- datos/: los resultados en JSON; experiments.json da la ruta de cada uno.
+- [metodo/](metodo/): cómo es el mundo, cómo se trabaja y qué límites tiene.
+
+## Al citar un resultado
+
+- El veredicto se refiere a la predicción, no a si el fenómeno existe. "No se cumplió" incluye que los datos no basten.
+- Mira el campo "corrected": algunas conclusiones se corrigieron después.
+- Todo ocurre en un mundo simulado con reglas propias. No demuestra nada sobre seres vivos reales.
