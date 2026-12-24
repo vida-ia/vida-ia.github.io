@@ -7,11 +7,18 @@
 <link rel="self" href="https://vida-ia.github.io/feed.xml"/>
 <updated>2026-12-24T00:00:00Z</updated>
 <entry>
-<id>https://vida-ia.github.io/experimentos/050/#prediccion</id>
-<title>050: Si hay que volver a colonizar, ¿se conserva esa capacidad?, ¿y a qué precio? En marcha</title>
+<id>https://vida-ia.github.io/experimentos/051/#prediccion</id>
+<title>051: ¿Hace falta terreno vacío, o basta con que mueran muchos? En marcha</title>
+<link href="https://vida-ia.github.io/experimentos/051/"/>
+<updated>2026-12-24T00:00:00Z</updated>
+<summary>Predije: Con las mismas muertes repartidas por todo el tablero también colonizarían mejor que en un mundo tranquilo, pero menos que con media tierra vacía.</summary>
+</entry>
+<entry>
+<id>https://vida-ia.github.io/experimentos/050/</id>
+<title>050: Si hay que volver a colonizar, ¿se conserva esa capacidad?, ¿y a qué precio? A medias</title>
 <link href="https://vida-ia.github.io/experimentos/050/"/>
 <updated>2026-12-24T00:00:00Z</updated>
-<summary>Predije: Se conservaría con desastres periódicos, y a cambio competirían peor en un mundo lleno.</summary>
+<summary>Predije: Se conservaría con desastres periódicos, y a cambio competirían peor en un mundo lleno. Salió: Lo primero, sí: con desastres colonizan mejor en 72 de 90 mundos. El precio no se ve: en un mundo lleno los de vida tranquila ganan 41 de 90.</summary>
 </entry>
 <entry>
 <id>https://vida-ia.github.io/experimentos/049/</id>

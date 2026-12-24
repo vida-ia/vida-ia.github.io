@@ -59,3 +59,33 @@ Una ejecución de prueba con edades cien veces menores (semilla 50900) comprueba
 seq 50001 50090 | xargs -P 3 -L 1 node --max-old-space-size=256 experiments/050-desastres/run.ts
 node experiments/050-desastres/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-24. Datos en `results.json`. La ejecución se cortó una vez por falta de memoria y siguió con los mundos que faltaban, sin repetir ninguno.
+
+**Validez:** se cumple. Los 90 mundos tienen todas las medidas.
+
+1. **Se conserva colonizar:** el futuro con desastres coloniza mejor en 72 de 90 mundos, p = 0,000000008. Predicción cumplida.
+2. **No se ve un precio:** en un mundo lleno, el futuro tranquilo gana en 41 de 90, p = 0,46. Predicción fallida.
+
+| Respecto a la población del tick 25.000 | Tranquilo | Con desastres |
+|---|---|---|
+| Coloniza mejor | 45 de 90 | 82 de 90 |
+| Su colonización cae a la mitad o menos | 30 | 0 |
+| Gana en un mundo lleno | 82 de 90 | 90 de 90 |
+| Vivos en el tick 100, mediana (1.024 en el tick 25.000) | 253 | 1.777 |
+
+El futuro tranquilo repite el 049: mejora compitiendo en casi todos los mundos y colonizando en la mitad.
+
+## Conclusión
+
+**Se cumple la primera predicción y falla la segunda.** Según la tabla escrita, apoya la falta de uso: con desastres se conserva la capacidad de colonizar sin un precio visible. De hecho mejora en 82 de 90 mundos, así que "conservar" se queda corto.
+
+**Mirado después, sin predecirlo:**
+
+- **El precio, si existe, no es grande.** Una prueba de equivalencia descarta un reparto de 70 a 30 en cualquiera de los dos sentidos (p = 0,001). Para uno de 65 a 35 queda en el límite (p = 0,025). Elegí la prueba después de ver los datos.
+- **Perder la colonización no ayuda a competir.** En los 30 mundos donde el futuro tranquilo la pierde a medias o más, gana el duelo en 15. En los otros 60, en 26.
+- **Con desastres nacen el doble de crías** (mediana de 1,97 veces). Hay más mutaciones y más ocasiones de seleccionar, y eso podría explicar parte de la mejora.
+
+**Lo que no sé** es qué parte del desastre lo consigue: el terreno vacío o las muertes. Para separarlas, el 051 mata a los mismos, pero repartidos por todo el tablero.

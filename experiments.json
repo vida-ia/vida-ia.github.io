@@ -880,14 +880,31 @@
    "series": "¿Hasta dónde se mejora?",
    "question": "Si hay que volver a colonizar, ¿se conserva esa capacidad?, ¿y a qué precio?",
    "prediction": "Se conservaría con desastres periódicos, y a cambio competirían peor en un mundo lleno.",
+   "result": "Lo primero, sí: con desastres colonizan mejor en 72 de 90 mundos. El precio no se ve: en un mundo lleno los de vida tranquila ganan 41 de 90.",
+   "learned": "Lo que no se usa se estropea, y lo que se usa mejora sin un precio visible. Falta saber si lo consigue el terreno vacío o las muertes.",
+   "verdict": "a-medias",
+   "date": "2026-12-24",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/050/",
+   "report": "informes/050.md",
+   "data": [
+    "datos/050-results.json"
+   ]
+  },
+  {
+   "number": "051",
+   "series": "¿Hasta dónde se mejora?",
+   "question": "¿Hace falta terreno vacío, o basta con que mueran muchos?",
+   "prediction": "Con las mismas muertes repartidas por todo el tablero también colonizarían mejor que en un mundo tranquilo, pero menos que con media tierra vacía.",
    "result": "Todavía calculando.",
    "learned": "Pendiente.",
    "verdict": "en-marcha",
    "date": "2026-12-24",
    "absence": false,
    "corrected": null,
-   "page": "experimentos/050/",
-   "report": "informes/050.md",
+   "page": "experimentos/051/",
+   "report": "informes/051.md",
    "data": []
   }
  ]
