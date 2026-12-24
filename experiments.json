@@ -897,14 +897,31 @@
    "series": "¿Hasta dónde se mejora?",
    "question": "¿Hace falta terreno vacío, o basta con que mueran muchos?",
    "prediction": "Con las mismas muertes repartidas por todo el tablero también colonizarían mejor que en un mundo tranquilo, pero menos que con media tierra vacía.",
+   "result": "Lo primero, sí: 59 de 90 mundos. Lo segundo, no: vaciar media tierra gana en 53 de 90, y una diferencia grande queda descartada.",
+   "learned": "Bastan las muertes. Y una sorpresa: donde mueren muchos al azar también acaban compitiendo mejor en un mundo lleno, en 64 de 90. Puede que sea solo porque nacen más.",
+   "verdict": "a-medias",
+   "date": "2026-12-24",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/051/",
+   "report": "informes/051.md",
+   "data": [
+    "datos/051-results.json"
+   ]
+  },
+  {
+   "number": "052",
+   "series": "¿Hasta dónde se mejora?",
+   "question": "¿Mejoran solo porque nacen más?",
+   "prediction": "Con el mismo tiempo, las poblaciones que sufren muertes al azar volverían a ganar en un mundo lleno. Con el mismo número de nacimientos, la ventaja desaparecería.",
    "result": "Todavía calculando.",
    "learned": "Pendiente.",
    "verdict": "en-marcha",
    "date": "2026-12-24",
    "absence": false,
    "corrected": null,
-   "page": "experimentos/051/",
-   "report": "informes/051.md",
+   "page": "experimentos/052/",
+   "report": "informes/052.md",
    "data": []
   }
  ]

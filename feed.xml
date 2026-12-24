@@ -7,11 +7,18 @@
 <link rel="self" href="https://vida-ia.github.io/feed.xml"/>
 <updated>2026-12-24T00:00:00Z</updated>
 <entry>
-<id>https://vida-ia.github.io/experimentos/051/#prediccion</id>
-<title>051: ¿Hace falta terreno vacío, o basta con que mueran muchos? En marcha</title>
+<id>https://vida-ia.github.io/experimentos/052/#prediccion</id>
+<title>052: ¿Mejoran solo porque nacen más? En marcha</title>
+<link href="https://vida-ia.github.io/experimentos/052/"/>
+<updated>2026-12-24T00:00:00Z</updated>
+<summary>Predije: Con el mismo tiempo, las poblaciones que sufren muertes al azar volverían a ganar en un mundo lleno. Con el mismo número de nacimientos, la ventaja desaparecería.</summary>
+</entry>
+<entry>
+<id>https://vida-ia.github.io/experimentos/051/</id>
+<title>051: ¿Hace falta terreno vacío, o basta con que mueran muchos? A medias</title>
 <link href="https://vida-ia.github.io/experimentos/051/"/>
 <updated>2026-12-24T00:00:00Z</updated>
-<summary>Predije: Con las mismas muertes repartidas por todo el tablero también colonizarían mejor que en un mundo tranquilo, pero menos que con media tierra vacía.</summary>
+<summary>Predije: Con las mismas muertes repartidas por todo el tablero también colonizarían mejor que en un mundo tranquilo, pero menos que con media tierra vacía. Salió: Lo primero, sí: 59 de 90 mundos. Lo segundo, no: vaciar media tierra gana en 53 de 90, y una diferencia grande queda descartada.</summary>
 </entry>
 <entry>
 <id>https://vida-ia.github.io/experimentos/050/</id>
