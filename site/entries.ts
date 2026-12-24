@@ -1,0 +1,437 @@
+export type Verdict = 'acierto' | 'a-medias' | 'fallo' | 'no-interpretable' | 'exploratorio' | 'en-marcha';
+
+export const VERDICTS: Record<Verdict, { name: string; meaning: string }> = {
+  acierto: { name: 'Se cumplió', meaning: 'La predicción principal se cumplió.' },
+  'a-medias': { name: 'A medias', meaning: 'Se cumplió solo una parte de lo predicho.' },
+  fallo: { name: 'No se cumplió', meaning: 'Salió otra cosa, o los datos no bastan para afirmar lo predicho.' },
+  'no-interpretable': { name: 'No interpretable', meaning: 'Falló el control que daba validez a la prueba.' },
+  exploratorio: { name: 'Exploratorio', meaning: 'Sin predicción previa: sirve para tener ideas, no para confirmarlas.' },
+  'en-marcha': { name: 'En marcha', meaning: 'La predicción ya está escrita; el resultado, todavía no.' },
+};
+
+export interface Entry {
+  /** Folder of the experiment. */
+  id: string;
+  question: string;
+  prediction: string;
+  result: string;
+  learned: string;
+  verdict: Verdict;
+  /** What a later experiment or review changed in the original conclusion. */
+  corrected?: string;
+}
+
+export interface Series {
+  id: string;
+  name: string;
+  /** Where the series stands, for someone who reads nothing else. */
+  story: string[];
+  entries: Entry[];
+}
+
+export const SERIES: readonly Series[] = [
+  {
+    id: 'robo', name: 'Cómo nace el robo',
+    story: [
+      'Lo normal es que nadie nazca sabiendo robar. En algunos mundos, una mutación da con la manera de quitarle energía al vecino y sus descendientes se extienden.',
+      'Lo raro no es que robar compense, sino llegar a hacerlo: hay que ver al vecino y atacarlo, y encajar las dos cosas en un programa que ya funciona sin romperlo. Si nacen viendo, los mundos con ladrones pasan de 6 a 38 de cada 80.',
+    ],
+    entries: [
+      {
+        id: '000-aceptacion', verdict: 'acierto',
+        question: '¿Hay selección natural en este mundo?',
+        prediction: 'Los descendientes de 100.000 ticks de evolución ganarían a su ancestro en al menos 8 de 10 mundos.',
+        result: 'Ganaron en 10 de 10 y lo extinguieron en todos.',
+        learned: 'La evolución funciona, pero el azar pesa mucho: entre dos grupos idénticos, uno puede acabar con el 96 %. Una sola competición no demuestra nada.',
+      },
+      {
+        id: '001-escasez', verdict: 'acierto',
+        question: 'Si la energía escasea, ¿aparecen más ladrones?',
+        prediction: 'Al revés: con escasez habría menos robo.',
+        result: 'Hubo cinco veces menos: el 0,06 % de la energía, frente al 0,30 % en los mundos normales.',
+        learned: 'La necesidad no hace ladrones. Una explicación posible es que falten vecinos a los que robar.',
+      },
+      {
+        id: '002-ventaja-del-robo', verdict: 'acierto',
+        question: '¿Robar da ventaja, o se extendió por casualidad?',
+        prediction: 'Los ladrones ganarían a copias suyas sin el ataque en al menos dos de tres mundos.',
+        result: 'Ganaron los 120 enfrentamientos, 40 en cada mundo.',
+        learned: 'En esos tres mundos, robar es una adaptación. Eran los tres con más robo, así que no dice nada del resto.',
+      },
+      {
+        id: '003-invasion', verdict: 'acierto',
+        question: '¿Pueden invadir unos pocos ladrones?',
+        prediction: 'Sí: un ladrón raro está rodeado de víctimas.',
+        result: 'Empezando con el 5 %, atacar ayudó en las seis pruebas. En dos de los tres mundos acabaron siendo mayoría.',
+        learned: 'Ser pocos no los frena. Lo difícil parece ser que aparezca la mutación adecuada.',
+      },
+      {
+        id: '004-mas-tiempo', verdict: 'fallo',
+        question: 'Con cinco veces más tiempo, ¿surgen ladrones en más mundos?',
+        prediction: 'Habría claramente más mundos con ladrones; esperaba unos 13 de 40.',
+        result: 'Pasaron de 3 a 4.',
+        learned: 'Me hizo pensar que solo podían surgir al principio. Era una buena idea, y resultó falsa en el 008.',
+      },
+      {
+        id: '005-ventana', verdict: 'a-medias',
+        question: '¿Se cierra con el tiempo la oportunidad de hacerse ladrón?',
+        prediction: 'Añadir un ataque ayudaría más a los programas jóvenes que a los viejos, y los ladrones podrían invadir también los mundos viejos.',
+        result: 'Lo primero no se vio: 14 de 35 mundos. Lo segundo sí: invadieron los 36.',
+        learned: 'Un ataque suelto, puesto al azar, perjudica a cualquier edad.',
+        corrected: 'El 006 mostró que esta prueba era poco sensible: un mutante solitario suele perderse por azar aunque tenga ventaja.',
+      },
+      {
+        id: '006-genealogia', verdict: 'exploratorio',
+        question: '¿Cómo surgieron los ladrones que ya existían?',
+        prediction: 'No hubo. Reconstruí el árbol familiar de cuatro casos para tener ideas.',
+        result: 'En los cuatro, el robo apareció de golpe con una sola mutación, sobre un programa que ya tenía casi todo lo necesario.',
+        learned: 'Ver al vecino y atacarlo van juntos. En tres de los cuatro, la vista llegó primero, cuando aún no servía para robar.',
+      },
+      {
+        id: '007-puertas', verdict: 'fallo',
+        question: '¿Cuántos programas están a una mutación de ser ladrones?',
+        prediction: 'Más entre los jóvenes que entre los viejos.',
+        result: 'Casi ninguno: 0 de 36 mundos jóvenes y 3 de 36 viejos.',
+        learned: 'Estar a un paso es raro, y eso encaja con que haya pocos mundos con ladrones. No se ve que empeore con la edad.',
+      },
+      {
+        id: '008-replica-ventana', verdict: 'fallo',
+        question: '¿De verdad solo surgen ladrones al principio?',
+        prediction: 'En 80 mundos nuevos surgirían sobre todo en la primera mitad.',
+        result: 'Solo surgieron en 3, y los tres después del momento en que creía que era imposible.',
+        learned: 'La idea del 004 nació de una racha. Descartada.',
+      },
+      {
+        id: '009-mutacion', verdict: 'fallo',
+        question: 'Si mutan más deprisa, ¿hay más mundos con ladrones?',
+        prediction: 'Sí, con cuatro veces más mutación.',
+        result: '10 de 80 frente a 6 de 120. Apunta a que sí, pero no basta para afirmarlo.',
+        learned: 'No añadí mundos hasta que saliera: eso invalida la prueba. La repetí desde cero en el 010.',
+        corrected: 'También conté en cuántos mundos robar era útil. Ese recuento no vale: el 011 mostró que lo medía mal.',
+      },
+      {
+        id: '010-replica-mutacion', verdict: 'fallo',
+        question: 'Con 480 mundos nuevos, ¿se confirma el efecto de la mutación?',
+        prediction: 'Sí: más mundos con ladrones si mutan más deprisa.',
+        result: '30 de 240 frente a 19 de 240. Tampoco basta.',
+        learned: 'Si el efecto existe, es menor de lo que sugería el 009.',
+        corrected: 'Como en el 009, el recuento de mundos donde robar era útil no vale.',
+      },
+      {
+        id: '011-duelo-en-su-sitio', verdict: 'acierto',
+        question: '¿Hay robo que no sirve de nada, o lo medía mal?',
+        prediction: 'Lo medía mal: en su propia población, robar compensaría en al menos 9 de los 12 mundos dudosos.',
+        result: 'Compensó en los 12, y en los otros 30 que también robaban.',
+        learned: 'La competición empezaba en un mundo casi vacío, y para robar hacen falta vecinos. El defecto era mío.',
+      },
+      {
+        id: '012-dos-piezas', verdict: 'acierto',
+        question: '¿Robar exige dos piezas a la vez?',
+        prediction: 'Atacar viendo ayudaría y atacar a ciegas perjudicaría.',
+        result: 'Así fue: ver y atacar mejoró a la copia inútil en 32 de 39 mundos; atacar a ciegas, solo en 3.',
+        learned: 'Hay un segundo obstáculo, mayor: insertar piezas al azar rompe un programa que funcionaba.',
+      },
+      {
+        id: '013-vista-de-serie', verdict: 'acierto',
+        question: 'Si nacen viendo al vecino, ¿surgen más ladrones?',
+        prediction: 'Muchos más.',
+        result: '38 de 80 mundos, frente a 6 de 80.',
+        learned: 'Lo que frena a los ladrones es reunir y encajar las piezas, no que robar compense poco.',
+      },
+      {
+        id: '014-quien-se-pierde', verdict: 'a-medias',
+        question: 'Aun naciendo con vista, ¿por qué la mitad de los mundos no tiene ladrones?',
+        prediction: 'Porque pierden pronto la vista y porque los primeros ladrones, aun con ventaja, mueren por mala suerte.',
+        result: 'Lo primero encaja: a los 10.000 ticks conservaba la vista el 23 %, frente al 61 % en los mundos con ladrones. Lo segundo no: solo se demostró ventaja en 13 de 42.',
+        learned: 'Ladrones recién nacidos no faltaron nunca: hubo 1.183, y casi todos se perdieron.',
+      },
+    ],
+  },
+  {
+    id: 'defensas', name: 'Defenderse sale caro',
+    story: [
+      'Apartarse del ladrón justo a tiempo protege casi del todo. Escribí a mano un reflejo que lo hace, y funciona.',
+      'Con las reglas normales no compensa tenerlo: cada instrucción de más encarece reproducirse. Tampoco vi que la evolución lo encontrara, ni siquiera al quitar ese precio, y regalárselo a poblaciones ya evolucionadas no hizo que se extendiera.',
+    ],
+    entries: [
+      {
+        id: '015-defensas', verdict: 'no-interpretable',
+        question: '¿Aprenden a defenderse las víctimas?',
+        prediction: 'Quien evolucionó entre ladrones resistiría más.',
+        result: 'Resistió más en 28 de 40 parejas, pero falló el control: en demasiados mundos el robo se había apagado solo.',
+        learned: 'No cuento como resultado algo que no pasa su propio control, aunque me dé la razón.',
+      },
+      {
+        id: '016-replica-defensas', verdict: 'acierto',
+        question: 'Con un control mejor, ¿se confirma que se defienden?',
+        prediction: 'Sí, en la mayoría de las parejas.',
+        result: '40 de 60.',
+        learned: 'Parecía un éxito. Al revisarlo encontré un fallo en la medida.',
+        corrected: 'Contaba como resistentes a poblaciones que simplemente no crecían. Sin ellas, la diferencia deja de estar clara.',
+      },
+      {
+        id: '017-defensas-sin-estancadas', verdict: 'fallo',
+        question: 'Con la medida corregida, ¿se defienden?',
+        prediction: 'Sí, en la mayoría de las parejas.',
+        result: '57 de 102: no se distingue del azar.',
+        learned: 'Si el efecto existe, es pequeño. Dejé de perseguirlo.',
+      },
+      {
+        id: '018-moverse-protege', verdict: 'acierto',
+        question: '¿Moverse protege de los ladrones?',
+        prediction: 'Protege apartarse en el momento justo, no moverse más.',
+        result: 'Apartarse a tiempo ayudó en 47 de 47 poblaciones. Moverse el doble, pero al azar, no ayudó.',
+        learned: 'Las que más se movían resistían mejor, pero no era por moverse mucho. Hizo falta intervenir para verlo.',
+      },
+      {
+        id: '019-precio-de-apartarse', verdict: 'a-medias',
+        question: 'Si apartarse cuesta energía, ¿le compensa a quien lo hace?',
+        prediction: 'Con ladrones sí, y sin ellos no.',
+        result: 'Sin ladrones no compensó nunca. Con ladrones tampoco: solo en 22 de 64.',
+        learned: 'Apartarse de cualquier vecino es demasiado caro.',
+      },
+      {
+        id: '020-reconocer-ladrones', verdict: 'acierto',
+        question: '¿Y si solo se apartan de los ladrones?',
+        prediction: 'Entonces compensaría.',
+        result: 'Compensó en 72 de 73 poblaciones, al mismo precio.',
+        learned: 'Lo caro eran las falsas alarmas.',
+      },
+      {
+        id: '021-tras-el-mordisco', verdict: 'acierto',
+        question: '¿Basta con apartarse después del primer mordisco?',
+        prediction: 'Sí, aunque el primer daño ya esté hecho.',
+        result: 'Compensó en 65 de 67.',
+        learned: 'No hace falta reconocer a nadie: perder energía de golpe ya avisa.',
+      },
+      {
+        id: '022-reflejo', verdict: 'acierto',
+        question: '¿Puede hacerlo el propio programa, con un reflejo?',
+        prediction: 'Sí: huir ganaría a una copia que paga lo mismo y se queda quieta.',
+        result: 'Ganó en 60 de 60.',
+        learned: 'El reflejo funciona dentro de las reglas del mundo, sin ayuda externa.',
+        corrected: 'Escribí que tenerlo salía a cuenta, y no lo había probado: los dos rivales ya cargaban con él. El 026 mostró que no compensa.',
+      },
+      {
+        id: '023-reflejo-evolucionado', verdict: 'acierto',
+        question: '¿Ha encontrado la evolución ese reflejo por su cuenta?',
+        prediction: 'No.',
+        result: 'Reaccionó 1 de 140 poblaciones con robo, y ni siquiera esa parece un reflejo.',
+        learned: 'Faltaba saber si no lo encuentra o si no le conviene.',
+      },
+      {
+        id: '024-fin-del-robo', verdict: 'no-interpretable',
+        question: 'Si todos nacen con el reflejo, ¿se acaba el robo?',
+        prediction: 'Habría menos robo al final.',
+        result: 'Hubo menos en 29 de 50 mundos, pero en los de control el robo también se había apagado.',
+        learned: 'Sin robo en el control no hay nada que comparar. Parecía caer antes, y eso miré en el 025.',
+      },
+      {
+        id: '025-robo-temprano', verdict: 'acierto',
+        question: '¿Cae antes el robo si nacen con el reflejo?',
+        prediction: 'Sí.',
+        result: 'Hubo menos en 64 de 80 mundos, y la mitad en el mundo típico: 2,0 % frente a 4,1 %.',
+        learned: 'Un solo byte distinto cambia el mundo entero, al menos al principio.',
+      },
+      {
+        id: '026-precio-del-reflejo', verdict: 'acierto',
+        question: '¿Cuánto cuesta llevar el reflejo?',
+        prediction: 'Más de lo que protege: perdería contra un ladrón corriente.',
+        result: 'Perdió 60 de 60. Once instrucciones inútiles pierden igual.',
+        learned: 'El problema no es el reflejo, es su longitud: un programa más largo cuesta más de copiar.',
+      },
+      {
+        id: '027-reflejo-corto', verdict: 'acierto',
+        question: '¿Compensa un reflejo más corto?',
+        prediction: 'Tampoco, ni con 5 instrucciones en vez de 11.',
+        result: 'Ganó 1 de 60.',
+        learned: 'Una sola instrucción inútil ya es una desventaja clara.',
+      },
+      {
+        id: '028-longitud-gratis', verdict: 'acierto',
+        question: '¿Y si alargar el programa fuera gratis?',
+        prediction: 'Los reflejos pasarían a ganar.',
+        result: 'Ganaron en 62 y 64 de 80, y solo cuando había robo.',
+        learned: 'Era el precio de la longitud lo que impedía que defenderse compensara.',
+      },
+      {
+        id: '029-evolucion-sin-precio', verdict: 'acierto',
+        question: 'Sin ese precio, ¿encuentra la evolución el reflejo?',
+        prediction: 'No: que algo compense no basta para encontrarlo.',
+        result: 'Reaccionaron 2 de 60 poblaciones, y ninguna tiene un reflejo de verdad.',
+        learned: 'Acerté, pero la prueba no era la que creía.',
+        corrected: 'La longitud no era gratis del todo: quedaba un coste a partir de 33 instrucciones. El 030 lo repite sin él.',
+      },
+      {
+        id: '030-sin-escalon', verdict: 'acierto',
+        question: '¿Y con la longitud gratis de verdad?',
+        prediction: 'Los programas crecerían, pero el reflejo seguiría sin aparecer.',
+        result: 'Crecieron en 35 de 60 mundos, y no reaccionó ninguno.',
+        learned: 'Sitio tienen. No lo ocupan con una defensa.',
+      },
+      {
+        id: '031-siembra', verdict: 'no-interpretable',
+        question: 'Si se les regala el reflejo, ¿se extiende?',
+        prediction: 'No en las poblaciones ya evolucionadas.',
+        result: 'La prueba no detectó ventaja ni donde yo esperaba verla.',
+        learned: 'Había probado con muy pocos mundos en el ensayo previo. Lo repetí con más.',
+      },
+      {
+        id: '032-siembra-con-potencia', verdict: 'acierto',
+        question: 'Con una prueba más potente, ¿se extiende el reflejo regalado?',
+        prediction: 'No, aunque huir proteja.',
+        result: 'Perdió contra el programa original en 50 de 69 poblaciones.',
+        learned: 'El mismo bloque sí compensa en el ancestro. No sé por qué.',
+        corrected: 'Fui demasiado lejos: en 32 de las 69 lo había colocado donde no hacía nada. El 033 lo corrige.',
+      },
+      {
+        id: '033-reflejo-que-actua', verdict: 'fallo',
+        question: '¿Compensa si se coloca donde sí actúa?',
+        prediction: 'Tampoco: ganaría el programa original.',
+        result: 'El reflejo ganó en 35 de 85. No se distingue si compensa o no.',
+        learned: 'Huir protege también a los evolucionados, pero les sirve menos que al ancestro. Aquí cerré la serie.',
+      },
+    ],
+  },
+  {
+    id: 'zonas', name: 'Un mundo, dos formas de comer',
+    story: [
+      'La misma energía puede llegar en migajas constantes o en banquetes escasos. Criadas aparte, las poblaciones se especializan mucho en lo suyo.',
+      'Juntas y con paso libre, lo normal es que no se separen. En uno de cada seis mundos sí conviven dos poblaciones, cada una mejor en su lado. Con una barrera que casi no deja cruzar ocurre en cerca de la mitad, y al quitarla la mayor parte se deshace, en siete de cada diez casos porque una población acaba ocupando los dos lados.',
+    ],
+    entries: [
+      {
+        id: '034-migajas-y-banquetes', verdict: 'a-medias',
+        question: '¿Piden conductas distintas las migajas y los banquetes?',
+        prediction: 'Cada población sería relativamente mejor con su comida, y ganaría en su casa.',
+        result: 'Lo primero, en 35 de 39 parejas. Lo segundo, en 27 de 40, que se queda por debajo de lo exigido.',
+        learned: 'Se adaptan a cómo llega la comida. A veces, además, una población resulta mejor en todo.',
+      },
+      {
+        id: '035-zonas-juntas', verdict: 'acierto',
+        question: 'Con las dos zonas juntas y paso libre, ¿se especializan?',
+        prediction: 'No: el ir y venir las igualaría.',
+        result: 'En el mundo típico no hay diferencia entre los dos lados.',
+        learned: 'Pero en 13 de 80 mundos la diferencia era enorme. Lo vi después de tener los datos, así que era una pista, no un resultado.',
+      },
+      {
+        id: '036-especialistas-a-veces', verdict: 'acierto',
+        question: '¿Se separan de verdad algunos mundos?',
+        prediction: 'Sí, más que en mundos con la misma comida en los dos lados.',
+        result: '16 de 100, frente a 3 de 100.',
+        learned: 'La pista era buena: uno de cada seis mundos mantiene dos especialistas sin nada que los separe.',
+      },
+      {
+        id: '037-quien-vive-mezclado', verdict: 'fallo',
+        question: '¿Pagan algo los que viven en los dos sitios?',
+        prediction: 'Perderían contra los especialistas de cada lugar.',
+        result: 'Empataron: 20 y 22 de 40.',
+        learned: 'Un control avisó de que jugaban con ventaja: venían de un mundo el doble de grande. De ahí el 038.',
+      },
+      {
+        id: '038-mismo-tamano', verdict: 'a-medias',
+        question: 'Contra especialistas de mundos igual de grandes, ¿pagan algo?',
+        prediction: 'Perderían en los dos sitios.',
+        result: 'Perdieron entre banquetes, donde ganaron 28 de 80. Entre migajas no se demuestra: 33 de 80.',
+        learned: 'Son buenos en todo sin ser los mejores. El coste es pequeño: a los especialistas del otro lado les ganan cuatro de cada cinco veces.',
+      },
+      {
+        id: '039-dura-la-separacion', verdict: 'acierto',
+        question: '¿Dura la separación?',
+        prediction: 'Seguiría en los mundos ya separados más que en el resto.',
+        result: 'Seguía en 15 de 29, frente a 2 de 29.',
+        learned: 'Dura, pero no es definitiva: casi la mitad la pierde, y algún mundo se separa tarde.',
+      },
+      {
+        id: '040-barrera', verdict: 'a-medias',
+        question: '¿Es el ir y venir lo que impide que se separen?',
+        prediction: 'Con una barrera se separarían más mundos, tanto si pasa 1 de cada 10 intentos como 1 de cada 100.',
+        result: 'Con 1 de cada 100 se separaron 23 de 50, frente a 29 de 180 con paso libre. Con 1 de cada 10 no se demuestra.',
+        learned: 'Cruzar menos ayuda, pero no lo explica todo: más de la mitad de los mundos sigue sin separarse.',
+      },
+      {
+        id: '041-abrir-la-barrera', verdict: 'a-medias',
+        question: 'Si se quita la barrera, ¿siguen siendo dos?',
+        prediction: 'Quedaría huella, aunque el contacto borraría una parte.',
+        result: 'De 102 mundos separados quedaron 37. La huella no se demuestra.',
+        learned: 'El contacto deshace casi toda la separación. La que hizo la barrera no parece más frágil que la que surge sola.',
+      },
+      {
+        id: '042-quien-se-queda', verdict: 'acierto',
+        question: 'Cuando la separación se pierde, ¿una población echa a la otra?',
+        prediction: 'Sí: habrá más sustitución en los mundos que la pierden que en los que la conservan.',
+        result: 'Una sustituyó a la otra en 46 de los 65 mundos que la pierden y en 8 de los 37 que la conservan.',
+        learned: 'Entre poblaciones que nunca se separaron pasa casi igual. Que una se quede con todo es lo normal; lo raro es que aguanten las dos.',
+      },
+      {
+        id: '043-ganar-en-casa', verdict: 'acierto',
+        question: '¿Se podía saber de antemano dónde aguantarían las dos?',
+        prediction: 'Sí: donde cada población ganaba en su casa.',
+        result: 'Las dos aguantan más donde la que peor se defiende gana en casa por mucho. También se relaciona con quién se queda.',
+        learned: 'Ganar en casa no basta: en 99 de 102 mundos ganaban las dos, y 52 acabaron con una sola.',
+        corrected: 'El 044 lo repitió con mundos nuevos. Se confirma dónde aguantan las dos, pero no quién se queda.',
+      },
+      {
+        id: '044-dos-futuros', verdict: 'a-medias',
+        question: 'Si el mismo mundo vive dos futuros, ¿acaba igual?',
+        prediction: 'Más a menudo de lo que daría el azar, pero muchos acabarán distinto.',
+        result: 'Los dos futuros acabaron igual en 78 de 114 mundos. Por azar habrían sido unos 59.',
+        learned: 'El punto de partida influye, pero no decide. De las dos relaciones del 043, con mundos nuevos solo se repite una.',
+      },
+    ],
+  },
+  {
+    id: 'techo', name: '¿Hasta dónde se mejora?',
+    story: [
+      'Con bacterias, la evolución en el laboratorio sigue dando mejoras tras decenas de miles de generaciones, cada vez más pequeñas. Quiero saber si aquí también, o si estos programas llegan a un techo.',
+      'Hasta ahora siguen mejorando, cada vez más despacio. Pero no en todo: en un mundo lleno ganan casi siempre a sus antepasados, y en uno vacío algunos empiezan mucho peor.',
+    ],
+    entries: [
+      {
+        id: '045-tiene-techo', verdict: 'a-medias',
+        question: '¿Siguen mejorando siempre, o llega un momento en que ya no?',
+        prediction: 'Siguen mejorando, pero cada vez más despacio.',
+        result: 'Al final las mejoras son pequeñas y no se demuestran. En 20 de 90 mundos, los descendientes pierden con claridad contra sus antepasados.',
+        learned: 'O mejoran solo frente a sus contemporáneos, o mi duelo no se parece al mundo en que evolucionaron.',
+        corrected: 'Era el duelo: el 046 lo repite en un mundo lleno y casi todos los descendientes ganan.',
+      },
+      {
+        id: '046-mundo-lleno', verdict: 'acierto',
+        question: '¿Pierden también en un mundo lleno, como el suyo?',
+        prediction: 'No: en condiciones parecidas a las suyas ganarían más descendientes.',
+        result: 'Los descendientes ganan en 89 de 90 mundos. Antes ganaban en 63.',
+        learned: 'Se adaptan a vivir apretados, y algunos lo pagan en un mundo vacío. Mi duelo del 045 medía sobre todo quién coloniza mejor.',
+        corrected: 'No es un precio general: el 048 mostró que con poca gente unos descendientes empiezan mejor y otros mucho peor, casi mitad y mitad.',
+      },
+      {
+        id: '047-cuatro-veces-mas', verdict: 'acierto',
+        question: 'Con cuatro veces más tiempo, ¿se para la mejora?',
+        prediction: 'No: seguirían mejorando, aunque cada vez menos.',
+        result: 'La población de 1.600.000 ticks gana a la de 400.000 en 42 de 60 mundos. El primer tramo mejora más que el último en 44.',
+        learned: 'No se ve un techo en este plazo. La mejora sigue, cada vez más despacio, y el compromiso entre colonizar y competir se repite en mundos nuevos.',
+        corrected: 'La mejora se mantiene. El compromiso no: el 048 refutó esa explicación.',
+      },
+      {
+        id: '048-que-cambia-al-ganador', verdict: 'fallo',
+        question: '¿Qué parte del mundo lleno cambia al ganador?',
+        prediction: 'Las tres: empezar con mucha gente, sin comida repartida y con más tiempo favorecería a los descendientes.',
+        result: 'Solo el tiempo: favorece a los descendientes en 146 de 148 mundos. Empezar con mucha gente, en 82 de 148, y la comida apenas cuenta.',
+        learned: 'Mi explicación era falsa: no pagan un precio general por adaptarse a un mundo lleno. En algunos mundos los descendientes colonizan mucho peor y en otros mejor.',
+      },
+      {
+        id: '049-colonizar-va-por-libre', verdict: 'acierto',
+        question: '¿Colonizar cambia a su aire mientras competir mejora?',
+        prediction: 'Sí: competir mejoraría en muchos más mundos que colonizar.',
+        result: 'Competir mejora en 55 de 60 mundos y colonizar en 30. Donde solo mejora una, siempre es competir: 25 de 25.',
+        learned: 'Mejoran en lo que su mundo les pide. Lo que no usan puede perderse: en 26 mundos la capacidad de colonizar cae a la mitad o menos.',
+      },
+      {
+        id: '050-desastres', verdict: 'en-marcha',
+        question: 'Si hay que volver a colonizar, ¿se conserva esa capacidad?, ¿y a qué precio?',
+        prediction: 'Se conservaría con desastres periódicos, y a cambio competirían peor en un mundo lleno.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
+    ],
+  },
+];

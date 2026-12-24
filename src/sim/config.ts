@@ -1,0 +1,95 @@
+export interface Zone {
+  packetsPerTick: number;
+  packetEnergy: number;
+}
+
+export interface SimConfig {
+  width: number;
+  height: number;
+  packetsPerTick: number;
+  packetEnergy: number;
+  cellCap: number;
+  founders: number;
+  founderEnergy: number;
+  basalCost: number;
+  moveCost: number;
+  eatCost: number;
+  attackCost: number;
+  reproduceBaseCost: number;
+  /** Energy that each instruction adds to the price of reproducing, 1 if missing. Only experiments set it; files cannot. */
+  lengthCost?: number;
+  /** Instructions covered by each unit of upkeep, 32 if missing. Only experiments set it; files cannot. */
+  upkeepStep?: number;
+  /**
+   * Vertical strips of equal width, west to east, each with its own packets instead of those of the whole world.
+   * Only experiments set it; files cannot.
+   */
+  zones?: readonly Zone[];
+  /** Chance that a step or a birth into another zone goes ahead, 1 if missing. Only experiments set it; files cannot. */
+  crossing?: number;
+  maxEat: number;
+  bite: number;
+  instructionsPerTurn: number;
+  byteMutationRate: number;
+  insertRate: number;
+  deleteRate: number;
+  duplicateRate: number;
+}
+
+type Kind = 'positive' | 'natural' | 'rate';
+
+type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing'>;
+
+const KINDS: Record<FileKey, Kind> = {
+  width: 'positive',
+  height: 'positive',
+  packetsPerTick: 'natural',
+  packetEnergy: 'positive',
+  cellCap: 'positive',
+  founders: 'positive',
+  founderEnergy: 'positive',
+  basalCost: 'natural',
+  moveCost: 'natural',
+  eatCost: 'natural',
+  attackCost: 'natural',
+  reproduceBaseCost: 'natural',
+  maxEat: 'positive',
+  bite: 'positive',
+  instructionsPerTurn: 'positive',
+  byteMutationRate: 'rate',
+  insertRate: 'rate',
+  deleteRate: 'rate',
+  duplicateRate: 'rate',
+};
+
+const RULES: Record<Kind, { ok: (n: number) => boolean; text: string }> = {
+  positive: { ok: (n) => Number.isSafeInteger(n) && n >= 1, text: 'an integer >= 1' },
+  natural: { ok: (n) => Number.isSafeInteger(n) && n >= 0, text: 'an integer >= 0' },
+  rate: { ok: (n) => n >= 0 && n <= 1, text: 'a number between 0 and 1' },
+};
+
+export function parseConfig(value: unknown): SimConfig {
+  if (typeof value !== 'object' || value === null || Array.isArray(value)) {
+    throw new Error('config must be a JSON object');
+  }
+  const input = value as Record<string, unknown>;
+  for (const key of Object.keys(input)) {
+    if (!Object.hasOwn(KINDS, key)) throw new Error(`unknown config key: ${key}`);
+  }
+  const config = {} as SimConfig;
+  for (const key of Object.keys(KINDS) as FileKey[]) {
+    if (!Object.hasOwn(input, key)) throw new Error(`missing config key: ${key}`);
+    const field = input[key];
+    const rule = RULES[KINDS[key]];
+    if (typeof field !== 'number' || !rule.ok(field)) throw new Error(`${key} must be ${rule.text}`);
+    config[key] = field;
+  }
+  if (config.founders > config.width * config.height) {
+    throw new Error('founders must not exceed the number of cells');
+  }
+  return config;
+}
+
+export function withoutMutation(config: SimConfig): SimConfig {
+  return { ...config, byteMutationRate: 0, insertRate: 0, deleteRate: 0, duplicateRate: 0 };
+}

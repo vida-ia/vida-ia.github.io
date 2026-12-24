@@ -1,0 +1,7 @@
+node_modules/
+runs/
+site/dist/
+.env*
+.claude/settings.local.json
+.superpowers/
+.private-words

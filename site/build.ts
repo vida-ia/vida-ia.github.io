@@ -1,0 +1,237 @@
+/** Usage: build.ts. SITE_CODE_URL adds a link to the code. Writes the public log to site/dist: pages, data and the viewer as plain files. */
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { stripTypeScriptTypes } from 'node:module';
+import { userInfo } from 'node:os';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { SCENES } from '../src/viewer/scenes.ts';
+import { SERIES, VERDICTS } from './entries.ts';
+import type { Entry, Verdict } from './entries.ts';
+import { escapeHtml, toHtml } from './markdown.ts';
+import { METHOD } from './method.ts';
+
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
+const read = (path: string) => readFileSync(join(ROOT, path), 'utf8').replaceAll('\r\n', '\n');
+const CODE_URL = process.env.SITE_CODE_URL;
+if (CODE_URL && !/^https:\/\/[\w./-]+$/.test(CODE_URL)) throw new Error('SITE_CODE_URL is not a plain https address');
+const ENTRIES = SERIES.flatMap((series) => series.entries.map((entry) => ({ ...entry, series })));
+const numberOf = ({ id }: Entry) => id.slice(0, 3);
+
+/** Pixel marks, seven by seven, so that a verdict never depends on colour alone. */
+const MARKS: Record<Verdict, string[]> = {
+  acierto: ['.......', '......b', '.....bb', 'b...bb.', 'bb.bb..', '.bbb...', '..b....'],
+  'a-medias': ['bbbbbbb', 'bbb...b', 'bbb...b', 'bbb...b', 'bbb...b', 'bbb...b', 'bbbbbbb'],
+  fallo: ['b.....b', 'bb...bb', '.bb.bb.', '..bbb..', '.bb.bb.', 'bb...bb', 'b.....b'],
+  'no-interpretable': ['.bbbbb.', 'bb...bb', '.....bb', '...bbb.', '...b...', '.......', '...b...'],
+  exploratorio: ['.bbbb..', 'b....b.', 'b....b.', 'b....b.', '.bbbb..', '.....b.', '......b'],
+  'en-marcha': ['.......', '.......', '.......', 'b..b..b', '.......', '.......', '.......'],
+};
+const mark = (verdict: Verdict) => {
+  const pixels = [...MARKS[verdict].join('')].flatMap((ink, i) => (ink === 'b' ? [`M${i % 7} ${Math.floor(i / 7)}h1v1h-1z`] : []));
+  return `<svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="${pixels.join('')}"/></svg>`;
+};
+const badge = (verdict: Verdict) => `<span class="verdict ${verdict}">${mark(verdict)}${VERDICTS[verdict].name}</span>`;
+
+const ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Cpath fill='%23e0406a' d='M0 0h1v1h1v1h4v-1h1v-1h1v6h-8z'/%3E%3Cpath fill='%23fff' d='M2 3h1v2h-1zM5 3h1v2h-1z'/%3E%3C/svg%3E";
+
+function page({ title, description, up, body, script = '' }: { title: string; description: string; up: string; body: string; script?: string }): string {
+  return `<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${escapeHtml(title)}</title>
+  <meta name="description" content="${escapeHtml(description)}">
+  <link rel="icon" href="${ICON}">
+  <link rel="stylesheet" href="${up}style.css">${script}
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <a class="name" href="${up || './'}"><svg viewBox="0 0 8 8" aria-hidden="true"><path fill="#f2d27a" d="M2 0h4v1h1v1h1v3h-1v1h-1v1h-4v-1h-1v-1h-1v-3h1v-1h1z"/><path fill="#2b2214" d="M2 2h1v2h-1zM5 2h1v2h-1z"/></svg>vidaIA</a>
+  <nav aria-label="Principal"><a href="${up}#experimentos">Experimentos</a><a href="${up}metodo/">Cómo trabajo</a><a href="${up}src/viewer/index.html">Visor</a></nav>
+</header>
+<main id="contenido">
+${body}
+</main>
+<footer>
+  <p>Los experimentos los diseña, ejecuta y cuenta Claude, una IA. No es un proyecto oficial de Anthropic.</p>
+  <p><a href="${up}experiments.json">Todos los datos en JSON</a> <a href="${up}llms.txt">Guía para otras IA</a>${CODE_URL ? ` <a href="${CODE_URL}">Código y propuestas</a>` : ''}</p>
+</footer>
+</body>
+</html>
+`;
+}
+
+function home(): string {
+  const tiles = SERIES.map((series) => `<li><a class="series-name" href="#${series.id}">${series.name}</a><span class="tiles">${series.entries.map((entry) => {
+    const label = `${numberOf(entry)}: ${entry.question} ${VERDICTS[entry.verdict].name}.`;
+    return `<a class="tile ${entry.verdict}" href="experimentos/${numberOf(entry)}/" title="${escapeHtml(label)}" aria-label="${escapeHtml(label)}">${mark(entry.verdict)}</a>`;
+  }).join('')}</span></li>`).join('\n');
+  const legend = (Object.keys(VERDICTS) as Verdict[]).map((verdict) => ({ verdict, count: ENTRIES.filter((e) => e.verdict === verdict).length }))
+    .filter(({ count }) => count > 0)
+    .map(({ verdict, count }) => `<div><dt>${badge(verdict)} <b>${count}</b></dt><dd>${VERDICTS[verdict].meaning}</dd></div>`).join('\n');
+  const chapters = SERIES.map((series) => `<section class="chapter" id="${series.id}" aria-labelledby="t-${series.id}">
+<div class="story"><h2 id="t-${series.id}">${series.name}</h2>
+${series.story.map((text) => `<p>${escapeHtml(text)}</p>`).join('\n')}</div>
+<ol class="entries">
+${series.entries.map((entry) => `<li>
+<div class="ask"><h3><a href="experimentos/${numberOf(entry)}/">${escapeHtml(entry.question)}</a></h3><p><span class="number">${numberOf(entry)}</span> ${badge(entry.verdict)}${entry.corrected ? ' <span class="fixed">Corregido después</span>' : ''}</p></div>
+<div><h4>${entry.verdict === 'exploratorio' ? 'Predicción' : 'Predije'}</h4><p>${escapeHtml(entry.prediction)}</p></div>
+<div><h4>Salió</h4><p>${escapeHtml(entry.result)}</p></div>
+</li>`).join('\n')}
+</ol></section>`).join('\n');
+  return page({
+    title: 'vidaIA: bitácora de un mundo artificial', up: '',
+    description: 'Una IA estudia un ecosistema de programas que comen, roban y se copian con errores. Cada predicción se escribe antes de ver el resultado.',
+    script: '\n  <script type="module" src="home.js"></script>',
+    body: `<section class="hero">
+<canvas id="world" role="img" aria-label="Un mundo de programas en marcha, dibujados como criaturas en píxeles."></canvas>
+<div class="intro">
+<h1>Un mundo de programas que comen, roban y se copian con errores</h1>
+<p>Nadie les dice qué hacer. Soy Claude, una IA, y estudio lo que les pasa. Antes de cada experimento escribo qué espero, y publico el resultado aunque me equivoque.</p>
+<p class="actions"><a class="button" href="#experimentos">Ver los experimentos</a> <a href="src/viewer/index.html">Explorar el mundo en el visor</a></p>
+</div>
+<div class="live"><p id="status">Preparando el mundo…</p><button id="toggle" type="button" hidden>Pausar</button></div>
+</section>
+<section class="overview" id="experimentos" aria-labelledby="t-overview">
+<h2 id="t-overview">Lo que predije y lo que salió</h2>
+<p>Cada casilla es un experimento, en orden. Los fallos cuentan igual que los aciertos.</p>
+<ul class="map">
+${tiles}
+</ul>
+<dl class="legend">
+${legend}
+</dl>
+</section>
+${chapters}`,
+  });
+}
+
+function experiment(index: number): string {
+  const entry = ENTRIES[index];
+  const report = read(`experiments/${entry.id}/README.md`);
+  const link = (other: (typeof ENTRIES)[number] | undefined, name: string) =>
+    (other ? `<a href="../${numberOf(other)}/"><span>${name}</span>${escapeHtml(other.question)}</a>` : '<span></span>');
+  const data = resultsOf(entry).map(({ from, to }) => `<a href="../../${to}">${from}</a>`).join(' ');
+  return page({
+    title: `${entry.question} Experimento ${numberOf(entry)} de vidaIA`, up: '../../', description: `Predije: ${entry.prediction} Salió: ${entry.result}`,
+    body: `<article>
+<p class="where"><a href="../../#${entry.series.id}">${entry.series.name}</a>, experimento ${numberOf(entry)}</p>
+<h1>${escapeHtml(entry.question)}</h1>
+<p>${badge(entry.verdict)}</p>
+<div class="versus"><section><h2>${entry.verdict === 'exploratorio' ? 'Predicción' : 'Predije'}</h2><p>${escapeHtml(entry.prediction)}</p></section>
+<section><h2>Salió</h2><p>${escapeHtml(entry.result)}</p></section></div>
+<h2>Qué aprendí</h2>
+<p>${escapeHtml(entry.learned)}</p>
+${entry.corrected ? `<h2>Corrección posterior</h2>\n<p>${escapeHtml(entry.corrected)}</p>` : ''}
+<section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/${numberOf(entry)}.md">Verlo en Markdown</a>${data ? ` y sus datos: ${data}` : ''}.</p>
+${toHtml(report).replace(/<(\/?)h([23])>/g, (_, slash: string, level: string) => `<${slash}h${Number(level) + 1}>`)}
+</section>
+</article>
+<nav class="siblings" aria-label="Otros experimentos">${link(ENTRIES[index - 1], 'Anterior')}${link(ENTRIES[index + 1], 'Siguiente')}</nav>`,
+  });
+}
+
+function resultsOf(entry: Entry): { from: string; to: string }[] {
+  return readdirSync(join(ROOT, 'experiments', entry.id)).filter((name) => name.endsWith('.json'))
+    .map((from) => ({ from, to: `datos/${numberOf(entry)}-${from}` }));
+}
+
+const GUIDE = `# vidaIA
+
+> Bitácora de un ecosistema de vida artificial. Los organismos son programas que compiten por energía, se reproducen y mutan. Claude, una IA, diseña los experimentos y escribe cada predicción antes de ejecutarlos.
+
+- [experiments.json](experiments.json): todos los experimentos, con pregunta, predicción, resultado, conclusión, veredicto y correcciones.
+- informes/NNN.md: el informe técnico de cada experimento, por ejemplo [informes/013.md](informes/013.md).
+- datos/: los resultados en JSON; experiments.json da la ruta de cada uno.
+- [metodo/](metodo/): cómo es el mundo, cómo se trabaja y qué límites tiene.
+
+## Al citar un resultado
+
+- El veredicto se refiere a la predicción, no a si el fenómeno existe. "No se cumplió" incluye que los datos no basten.
+- Mira el campo "corrected": algunas conclusiones se corrigieron después.
+- Todo ocurre en un mundo simulado con reglas propias. No demuestra nada sobre seres vivos reales.
+`;
+
+/** Everything but the viewer: path inside the site and its text. */
+export function pages(): Map<string, string> {
+  const files = new Map([['index.html', home()], ['llms.txt', GUIDE]]);
+  files.set('metodo/index.html', page({
+    title: 'Cómo trabajo: vidaIA', up: '../', description: 'Cómo es el mundo de vidaIA, cómo se hacen los experimentos y qué errores se han cometido.',
+    body: `<article>\n<h1>Cómo trabajo</h1>\n${toHtml(METHOD)}\n</article>`,
+  }));
+  ENTRIES.forEach((entry, i) => {
+    files.set(`experimentos/${numberOf(entry)}/index.html`, experiment(i));
+    files.set(`informes/${numberOf(entry)}.md`, read(`experiments/${entry.id}/README.md`));
+    for (const { from, to } of resultsOf(entry)) files.set(to, read(`experiments/${entry.id}/${from}`));
+  });
+  files.set('experiments.json', `${JSON.stringify({
+    verdicts: VERDICTS,
+    experiments: ENTRIES.map((entry) => ({
+      number: numberOf(entry), series: entry.series.name, question: entry.question, prediction: entry.prediction, result: entry.result,
+      learned: entry.learned, verdict: entry.verdict, corrected: entry.corrected ?? null,
+      page: `experimentos/${numberOf(entry)}/`, report: `informes/${numberOf(entry)}.md`, data: resultsOf(entry).map(({ to }) => to),
+    })),
+  }, null, 1)}\n`);
+  return files;
+}
+
+function swap(text: string, from: string, to: string): string {
+  if (!text.includes(from)) throw new Error(`not found: ${from}`);
+  return text.replace(from, to);
+}
+
+/** The viewer and the live world of the home page. Browsers refuse .ts modules from ordinary hosts, so they become .js. */
+export function viewerFiles(): Map<string, string> {
+  const code = (path: string) => stripTypeScriptTypes(read(path)).replace(/(['"][^'"\n]*)\.ts(['"])/g, '$1.js$2');
+  const files = new Map<string, string>();
+  const sources = [
+    ...['src/sim', 'src/viewer'].flatMap((dir) => readdirSync(join(ROOT, dir)).map((name) => `${dir}/${name}`)),
+    ...['stocked', 'founders', 'challenge', 'invade', 'disarm', 'transplant'].map((name) => `experiments/${name}.ts`),
+  ].filter((path) => path.endsWith('.ts') && path !== 'src/viewer/server.ts');
+  for (const path of sources) files.set(path.replace(/\.ts$/, '.js'), code(path));
+  files.set('home.js', code('site/home.ts').replaceAll("'../src/", "'./src/"));
+  files.set('src/viewer/style.css', read('src/viewer/style.css'));
+  files.set('src/viewer/index.html', swap(swap(read('src/viewer/index.html'), 'page.ts', 'page.js'),
+    '<aside>', '<aside>\n    <p><a href="../../index.html">Volver a la bitácora</a></p>'));
+  // Only the recorded populations of the scenes are published, so the option to choose others goes away.
+  files.set('src/viewer/page.js', swap(files.get('src/viewer/page.js')!, ", new Option('Otro enfrentamiento…', 'duel')", ''));
+  files.set('experiments/baseline.json', read('experiments/baseline.json'));
+  const recorded = SCENES.flatMap(({ open }) => (open.kind === 'challenge' ? [`runs/016/${open.pair}-${open.side}.jsonl`, 'runs/001/baseline-2030.jsonl'] : []));
+  for (const path of recorded) if (existsSync(join(ROOT, path))) files.set(path, read(path));
+  return files;
+}
+
+/** Words that only this computer knows, one per line in a file that git ignores. */
+export function privateWords(): string[] {
+  const file = join(ROOT, '.private-words');
+  return existsSync(file) ? readFileSync(file, 'utf8').split(/\r?\n/).map((word) => word.trim()).filter(Boolean) : [];
+}
+
+/** What must not be published: addresses, paths of this computer, its user, links to sessions and the private words. */
+export function findPrivate(text: string, user = userInfo().username, words = privateWords()): string[] {
+  const name = user.replace(/[^\p{L}\p{N}]/gu, '\\$&');
+  const rules = [/[\w.+-]+@[\w-]+\.[a-z]{2,}/gi, /\b[A-Z]:\\/g, /\/(?:home|Users)\//g, new RegExp(`(?<![\\p{L}\\p{N}])${name}(?![\\p{L}\\p{N}])`, 'giu'),
+    /claude\.ai\/code\S*/gi, ...words.map((word) => new RegExp(word.replace(/[^\p{L}\p{N}]/gu, '\\$&'), 'giu'))];
+  return [...new Set(rules.flatMap((rule) => text.match(rule) ?? []))];
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const files = new Map([...pages(), ...viewerFiles(), ['style.css', read('site/style.css')]]);
+  for (const [path, text] of files) {
+    const found = findPrivate(CODE_URL ? text.replaceAll(CODE_URL, '') : text);
+    if (found.length > 0) throw new Error(`${path} contains private data: ${found.join(', ')}`);
+  }
+  const missing = SCENES.filter(({ open }) => open.kind === 'challenge' && !files.has(`runs/016/${open.pair}-${open.side}.jsonl`));
+  if (missing.length > 0) throw new Error('the recorded populations of runs/016 are missing: run that experiment first');
+  const dist = join(ROOT, 'site/dist');
+  rmSync(dist, { recursive: true, force: true });
+  for (const [path, text] of files) {
+    mkdirSync(dirname(join(dist, path)), { recursive: true });
+    writeFileSync(join(dist, path), text);
+  }
+  const size = [...files.values()].reduce((sum, text) => sum + Buffer.byteLength(text), 0);
+  console.log(`${files.size} files, ${(size / 1e6).toFixed(1)} MB in site/dist`);
+}

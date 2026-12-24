@@ -1,0 +1,21 @@
+{
+  "name": "vida-ia",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc",
+    "viewer": "node src/viewer/server.ts",
+    "site": "node site/build.ts && node site/serve.ts",
+    "accept": "node experiments/accept.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
+  }
+}
