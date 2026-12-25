@@ -1084,15 +1084,17 @@
    "series": "Tener dos padres",
    "question": "Si el mundo cambia, ¿compensa tener dos padres?",
    "prediction": "Cuando la forma de repartir la comida cambia cada cierto tiempo, a la mezcla le iría mejor que en un mundo quieto. Aun así, las poblaciones de un solo padre seguirían ganando.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Lo segundo, sí: la mezcla gana en 16 mundos y pierde en 39, con 33 empates. Lo primero, no: no le va mejor que en el mundo quieto, y una diferencia grande queda descartada.",
+   "learned": "Este cambio no paga el coste de tener dos padres. Una pista: la mezcla pierde sobre todo con la comida del momento, como si se adaptara más despacio.",
+   "verdict": "a-medias",
    "date": "2026-12-25",
    "absence": false,
    "corrected": null,
    "page": "experimentos/062/",
    "report": "informes/062.md",
-   "data": []
+   "data": [
+    "datos/062-results.json"
+   ]
   }
  ]
 }
