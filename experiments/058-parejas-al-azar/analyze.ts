@@ -31,6 +31,12 @@ const summary = {
   accepted: median(rows.filter((r) => r.parents).map((r) => r.accepted! / r.parents!)),
   random: above(valid.map((r) => share(r.mothers!, 0) - share(r.mothers!, 1))),
   matched: above(valid.map((r) => share(matched(r), 0) - share(matched(r), 2))),
+  // Post hoc: every world where mothers could be paired, whatever its reason to be excluded.
+  postHoc: {
+    noBirthsAtTheEnd: rows.filter((r) => r.parents === 0).length,
+    random: above(rows.filter((r) => r.mothers).map((r) => share(r.mothers!, 0) - share(r.mothers!, 1))),
+    matched: above(rows.filter((r) => matched(r).length > 0).map((r) => share(matched(r), 0) - share(matched(r), 2))),
+  },
   secondary: {
     sterileChildren: {
       sterilePartner: median(valid.map((r) => share(r.mothers!, 0))),
