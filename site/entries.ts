@@ -459,7 +459,8 @@ export const SERIES: readonly Series[] = [
       'Aquí cada cría hereda de un solo padre. Si dos mejoras aparecen en familias distintas, no pueden juntarse. Quiero saber qué pasa si una cría puede llevarse un trozo del programa de un vecino.',
       'Mezclarse con los vecinos da casi igual. Mezclarse con cualquiera es un desastre: casi todos viven, pero casi nadie se reproduce.',
       'La culpa no es de la mezcla, sino de quién puede ser pareja. Si solo prestan los que crían, los nacimientos se recuperan, aunque tener un solo padre sigue siendo mejor.',
-      'Creía que los estériles se adueñaban de la población prestando su programa, que es gratis. No les basta: aguantan más, pero no invaden. Falta por entender de dónde salen tantos.',
+      'La mezcla estropea algún programa de vez en cuando, el trozo roto se contagia y los estériles no mueren nunca. Si todos pueden morir por accidente, la esterilidad casi desaparece.',
+      'Ni así compensa: un solo padre sigue compitiendo mejor. Ahora pruebo en un mundo que cambia, donde se supone que tener dos padres ayuda.',
     ],
     entries: [
       {
@@ -527,6 +528,13 @@ export const SERIES: readonly Series[] = [
         prediction: 'Con accidentes, los nacimientos ya no se hundirían al mezclarse con cualquiera. Aun así, las poblaciones de un solo padre competirían mejor.',
         result: 'Mezclándose nacen casi las mismas crías (0,90 veces, frente a 0,05 sin accidentes). Pero un solo padre gana en 62 de 90 mundos.',
         learned: 'Los accidentes curan la esterilidad, no el coste de mezclarse. Queda una desventaja menor que todavía no sé explicar.',
+      },
+      {
+        id: '062-un-mundo-que-cambia', verdict: 'en-marcha', date: '2026-12-25',
+        question: 'Si el mundo cambia, ¿compensa tener dos padres?',
+        prediction: 'Cuando la forma de repartir la comida cambia cada cierto tiempo, a la mezcla le iría mejor que en un mundo quieto. Aun así, las poblaciones de un solo padre seguirían ganando.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
       },
     ],
   },
