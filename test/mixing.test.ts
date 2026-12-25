@@ -69,6 +69,25 @@ test('every mixed birth is told to the observer, with both parents', () => {
   assert.ok(mixed > 0 && mixed < world.totals.births);
 });
 
+test('with partners from the whole world, a parent without neighbours also mixes', () => {
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 9, height: 9, packetsPerTick: 0, mixRate: 1 };
+  const program = (padding: number): Genome => Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(padding)]);
+  const partners = (mixAnywhere?: true) => seeds.map((seed) => {
+    const world = new World({ ...quiet, ...(mixAnywhere ? { mixAnywhere } : {}) }, seed, []);
+    const parent = world.place(program(0), 40, 200, 0);
+    for (const cell of [0, 8, 72]) world.place(program(16), cell, 200, 1);
+    const found: number[] = [];
+    world.observer = { ate: () => {}, attacked: () => {}, mixed: (_, partner) => { found.push(partner.cell); } };
+    world.act(parent);
+    assert.equal(world.totals.births, 1);
+    return found[0] ?? null;
+  });
+  assert.deepEqual(new Set(partners()), new Set([null]));
+  // It can also pick itself, and then there is no partner.
+  assert.deepEqual(new Set(partners(true)), new Set([0, 8, 72, null]));
+  assert.throws(() => parseConfig({ ...baseline, mixAnywhere: true }), /unknown config key: mixAnywhere/);
+});
+
 test('without the option nothing changes, and files cannot set it', () => {
   const run = (extra: object) => {
     const world = new World({ ...parseConfig(baseline), ...extra }, 7, Array(20).fill(ANCESTOR));

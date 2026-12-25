@@ -67,3 +67,29 @@ Si salen a la vez diferencia y equivalencia, hay un efecto, y es pequeño.
 seq 53001 53090 | xargs -P 2 -L 1 node --max-old-space-size=256 experiments/053-mezclar/run.ts
 node experiments/053-mezclar/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-25. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. Los 90 mundos tienen todas las medidas, y el futuro de un padre gana a su población del tick 25.000 en 88 de 90.
+
+**Mezclar pierde:** el futuro con mezcla gana en 33 de 90 mundos, p = 0,015. Predicción fallida, y en sentido contrario. No hay equivalencia (p = 0,10).
+
+| Secundarias, sin umbral | Mundos | p |
+|---|---|---|
+| La mezcla gana en el tick 100.000 | 43 de 90 | 0,75 |
+| Coloniza mejor | 39 de 90 | 0,25 |
+| Tiene programas más largos | 43 de 90 | 0,75 |
+
+Se mezcla el 5,7 % de los nacimientos, y nacen casi los mismos: 0,98 veces (medianas).
+
+## Conclusión
+
+**Se cumple la lectura escrita para este caso: así, mezclar estropea más de lo que junta.** Las poblaciones de un solo padre acaban compitiendo mejor en 57 de 90 mundos.
+
+**Lo que me hace dudar:** a mitad de camino no había diferencia, y el resultado es más pequeño que el efecto mínimo que me importaba. Un valor de p de 0,015 en una sola prueba, contra lo que esperaba, pide repetirlo antes de darlo por bueno.
+
+**No contradice a los trabajos con levaduras.** Allí se cruzan genes que encajan en su sitio. Aquí se pega un bloque por posición, aunque los dos programas estén desplazados.
+
+**Siguiente paso:** el 054 lo repite en mundos nuevos y añade una dosis mucho mayor, con pareja de cualquier parte del mundo.

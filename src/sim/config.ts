@@ -29,6 +29,8 @@ export interface SimConfig {
   crossing?: number;
   /** Chance that a birth mixes the parent with a neighbour, 0 if missing. Only experiments set it; files cannot. */
   mixRate?: number;
+  /** Partners come from the whole world instead of the cell next to the parent. Only experiments set it; files cannot. */
+  mixAnywhere?: true;
   maxEat: number;
   bite: number;
   instructionsPerTurn: number;
@@ -40,7 +42,7 @@ export interface SimConfig {
 
 type Kind = 'positive' | 'natural' | 'rate';
 
-type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate'>;
+type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere'>;
 
 const KINDS: Record<FileKey, Kind> = {
   width: 'positive',
