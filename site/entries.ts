@@ -507,6 +507,13 @@ export const SERIES: readonly Series[] = [
         result: 'Se cumple en los 64 mundos válidos: 34 % de crías estériles frente a 0,3 %. Pero había exigido 75 mundos válidos y no llegué, en parte por un criterio mal escrito.',
         learned: 'Se contagia: el trozo prestado lleva lo que está roto. En los 84 mundos donde se pudo medir pasa lo mismo.',
       },
+      {
+        id: '059-aguantar-la-mezcla', verdict: 'en-marcha', date: '2026-12-25',
+        question: '¿Aprenden a aguantar la mezcla?',
+        prediction: 'Los programas que evolucionaron mezclándose tendrían más crías fértiles al mezclarse con un extraño, pero menos cuando se les cambia una instrucción al azar.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
