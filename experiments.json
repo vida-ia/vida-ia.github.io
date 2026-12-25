@@ -931,14 +931,31 @@
    "series": "Tener dos padres",
    "question": "¿Mejoran más deprisa si heredan de dos?",
    "prediction": "Con el mismo tiempo, las poblaciones que se mezclan ganarían a las de un solo padre en más de la mitad de los mundos.",
+   "result": "Ganan en 33 de 90 mundos: compiten peor que las de un solo padre. A mitad de camino no había diferencia.",
+   "learned": "Mezclar a ciegas parece estropear más de lo que junta. Es un solo resultado y contra lo que esperaba, así que lo repito.",
+   "verdict": "fallo",
+   "date": "2026-12-25",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/053/",
+   "report": "informes/053.md",
+   "data": [
+    "datos/053-results.json"
+   ]
+  },
+  {
+   "number": "054",
+   "series": "Tener dos padres",
+   "question": "¿Y si cualquiera puede mezclarse con cualquiera?",
+   "prediction": "Las poblaciones de un solo padre volverían a ganar a las que se mezclan con sus vecinos, y también a las que se mezclan con cualquiera.",
    "result": "Todavía calculando.",
    "learned": "Pendiente.",
    "verdict": "en-marcha",
    "date": "2026-12-25",
    "absence": false,
    "corrected": null,
-   "page": "experimentos/053/",
-   "report": "informes/053.md",
+   "page": "experimentos/054/",
+   "report": "informes/054.md",
    "data": []
   }
  ]

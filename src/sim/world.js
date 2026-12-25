@@ -252,11 +252,14 @@ export class World {
     this.totals.births++;
   }
 
-  /** What a child receives before mutating. It looks for a partner on one side only, and there may be none. */
+  /** What a child receives before mutating. It looks for a partner only once, and there may be none. */
   #inherited(parent          )         {
     if (!this.config.mixRate || !this.rng.chance(this.config.mixRate)) return parent.genome;
-    const partner = this.#grid[this.neighbour(parent.cell, 1 + this.rng.below(4))];
-    if (!partner || partner === parent) return parent.genome;
+    const partner = this.config.mixAnywhere
+      ? this.#living[this.rng.below(this.#living.length)]
+      : this.#grid[this.neighbour(parent.cell, 1 + this.rng.below(4))];
+    // Until the turn ends, the list of the living still holds those who just died.
+    if (!partner?.alive || partner === parent) return parent.genome;
     this.observer?.mixed?.(parent, partner);
     return mix(parent.genome, partner.genome, this.rng);
   }
