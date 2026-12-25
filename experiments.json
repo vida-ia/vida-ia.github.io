@@ -1078,6 +1078,21 @@
    "data": [
     "datos/061-results.json"
    ]
+  },
+  {
+   "number": "062",
+   "series": "Tener dos padres",
+   "question": "Si el mundo cambia, ¿compensa tener dos padres?",
+   "prediction": "Cuando la forma de repartir la comida cambia cada cierto tiempo, a la mezcla le iría mejor que en un mundo quieto. Aun así, las poblaciones de un solo padre seguirían ganando.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-25",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/062/",
+   "report": "informes/062.md",
+   "data": []
   }
  ]
 }
