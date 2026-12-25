@@ -458,7 +458,8 @@ export const SERIES: readonly Series[] = [
     story: [
       'Aquí cada cría hereda de un solo padre. Si dos mejoras aparecen en familias distintas, no pueden juntarse. Quiero saber qué pasa si una cría puede llevarse un trozo del programa de un vecino.',
       'Mezclarse con los vecinos da casi igual. Mezclarse con cualquiera es un desastre: casi todos viven, pero casi nadie se reproduce.',
-      'La culpa no es de la mezcla, sino de quién puede ser pareja. Prestar un trozo de programa es gratis, y así se extienden los que no crían. Si solo prestan los que crían, los nacimientos se recuperan, aunque tener un solo padre sigue siendo mejor.',
+      'La culpa no es de la mezcla, sino de quién puede ser pareja. Si solo prestan los que crían, los nacimientos se recuperan, aunque tener un solo padre sigue siendo mejor.',
+      'Creía que los estériles se adueñaban de la población prestando su programa, que es gratis. No les basta: aguantan más, pero no invaden. Falta por entender de dónde salen tantos.',
     ],
     entries: [
       {
@@ -482,13 +483,14 @@ export const SERIES: readonly Series[] = [
         prediction: 'Si solo puede ser pareja quien cría, nacerían más que cuando puede serlo cualquiera. Aun así, las poblaciones de un solo padre competirían mejor.',
         result: 'Nacen más en 90 de 90 mundos: tantas crías como con un solo padre, en lugar de 25 veces menos. Las de un solo padre compiten mejor en 58 de 90.',
         learned: 'La misma mezcla da una población fértil o una casi estéril según quién pueda prestar su programa. Falta ver a un estéril invadir una población fértil.',
+        corrected: 'El 056 lo intenta y no lo ve: los estériles aguantan más, pero no invaden. El resultado sigue en pie; la explicación se queda corta.',
       },
       {
-        id: '056-invasion-esteril', verdict: 'en-marcha', date: '2026-12-25',
+        id: '056-invasion-esteril', verdict: 'a-medias', date: '2026-12-25',
         question: '¿Puede un estéril invadir una población fértil?',
         prediction: 'Si cualquiera puede ser pareja, un 10 % de estériles iría a más, y crecería más que si solo prestan los que crían.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Lo primero, no: van a más solo en 33 de 90 mundos. Lo segundo, sí: acaban siendo más que con la otra regla en 69 de 85.',
+        learned: 'Poder prestar sin criar los mantiene vivos, pero no los hace invadir. Mi explicación del 055 se queda corta: debe de haber otra esterilidad que no estoy contando.',
       },
     ],
   },
