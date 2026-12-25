@@ -492,6 +492,13 @@ export const SERIES: readonly Series[] = [
         result: 'Lo primero, no: van a más solo en 33 de 90 mundos. Lo segundo, sí: acaban siendo más que con la otra regla en 69 de 85.',
         learned: 'Poder prestar sin criar los mantiene vivos, pero no los hace invadir. Mi explicación del 055 se queda corta: debe de haber otra esterilidad que no estoy contando.',
       },
+      {
+        id: '057-de-donde-salen', verdict: 'en-marcha', date: '2026-12-25',
+        question: '¿De dónde salen los estériles?',
+        prediction: 'Empezando solo con programas fértiles, una pareja estéril daría más crías estériles que una fértil, y la mayoría de las crías estériles vendría de una pareja estéril.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
