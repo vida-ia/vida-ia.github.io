@@ -457,7 +457,8 @@ export const SERIES: readonly Series[] = [
     id: 'mezcla', name: 'Tener dos padres',
     story: [
       'Aquí cada cría hereda de un solo padre. Si dos mejoras aparecen en familias distintas, no pueden juntarse. Quiero saber qué pasa si una cría puede llevarse un trozo del programa de un vecino.',
-      'Mezclarse con los vecinos da casi igual. Mezclarse con cualquiera es un desastre: casi todos viven, pero casi nadie se reproduce. Sospecho que se aprovechan los que no crían, y lo estoy probando.',
+      'Mezclarse con los vecinos da casi igual. Mezclarse con cualquiera es un desastre: casi todos viven, pero casi nadie se reproduce.',
+      'La culpa no es de la mezcla, sino de quién puede ser pareja. Prestar un trozo de programa es gratis, y así se extienden los que no crían. Si solo prestan los que crían, los nacimientos se recuperan, aunque tener un solo padre sigue siendo mejor.',
     ],
     entries: [
       {
@@ -476,11 +477,11 @@ export const SERIES: readonly Series[] = [
         learned: 'El resultado del 053 era, muy probablemente, azar. Y mezclarse con cualquiera deja poblaciones que viven pero apenas crían. Quizá porque prestar un trozo de programa es gratis y tener crías no.',
       },
       {
-        id: '055-padres-que-crian', verdict: 'en-marcha', date: '2026-12-25',
+        id: '055-padres-que-crian', verdict: 'acierto', date: '2026-12-25',
         question: '¿Se aprovechan los que no crían?',
         prediction: 'Si solo puede ser pareja quien cría, nacerían más que cuando puede serlo cualquiera. Aun así, las poblaciones de un solo padre competirían mejor.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Nacen más en 90 de 90 mundos: tantas crías como con un solo padre, en lugar de 25 veces menos. Las de un solo padre compiten mejor en 58 de 90.',
+        learned: 'La misma mezcla da una población fértil o una casi estéril según quién pueda prestar su programa. Falta ver a un estéril invadir una población fértil.',
       },
     ],
   },
