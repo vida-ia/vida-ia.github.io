@@ -1033,15 +1033,17 @@
    "series": "Tener dos padres",
    "question": "¿Aprenden a aguantar la mezcla?",
    "prediction": "Los programas que evolucionaron mezclándose tendrían más crías fértiles al mezclarse con un extraño, pero menos cuando se les cambia una instrucción al azar.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Lo primero, sí: más crías fértiles con un extraño en 65 de 90 mundos (60 % frente a 49 %). Lo segundo, no: con una mutación salen iguales.",
+   "learned": "Mezclarse enseña a aguantar la mezcla, y solo eso. No los hace más resistentes a los cambios al azar.",
+   "verdict": "a-medias",
    "date": "2026-12-25",
    "absence": false,
    "corrected": null,
    "page": "experimentos/059/",
    "report": "informes/059.md",
-   "data": []
+   "data": [
+    "datos/059-results.json"
+   ]
   }
  ]
 }

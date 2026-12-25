@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Aprenden a aguantar la mezcla? Experimento 059 de vidaIA</title>
-  <meta name="description" content="Predije: Los programas que evolucionaron mezclándose tendrían más crías fértiles al mezclarse con un extraño, pero menos cuando se les cambia una instrucción al azar. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Los programas que evolucionaron mezclándose tendrían más crías fértiles al mezclarse con un extraño, pero menos cuando se les cambia una instrucción al azar. Salió: Lo primero, sí: más crías fértiles con un extraño en 65 de 90 mundos (60 % frente a 49 %). Lo segundo, no: con una mutación salen iguales.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Aprenden a aguantar la mezcla? Experimento 059 de vidaIA">
-  <meta property="og:description" content="Predije: Los programas que evolucionaron mezclándose tendrían más crías fértiles al mezclarse con un extraño, pero menos cuando se les cambia una instrucción al azar. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Los programas que evolucionaron mezclándose tendrían más crías fértiles al mezclarse con un extraño, pero menos cuando se les cambia una instrucción al azar. Salió: Lo primero, sí: más crías fértiles con un extraño en 65 de 90 mundos (60 % frente a 49 %). Lo segundo, no: con una mutación salen iguales.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/059/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Una criatura de píxeles junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 059</p>
 <h1>¿Aprenden a aguantar la mezcla?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-25">25 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict a-medias"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1z"/></svg>A medias</span> <span class="day"><time datetime="2026-12-25">25 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Los programas que evolucionaron mezclándose tendrían más crías fértiles al mezclarse con un extraño, pero menos cuando se les cambia una instrucción al azar.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Lo primero, sí: más crías fértiles con un extraño en 65 de 90 mundos (60 % frente a 49 %). Lo segundo, no: con una mutación salen iguales.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Mezclarse enseña a aguantar la mezcla, y solo eso. No los hace más resistentes a los cambios al azar.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/059.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/059.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/059-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Mezclar puede romper un programa. Si una población lleva muchas generaciones mezclándose, quizá queden los programas que mejor lo aguantan. <a href="https://www.nature.com/articles/nature04488">Azevedo y otros (2006)</a> lo vieron en redes de genes artificiales: reproducirse con pareja seleccionaba redes más robustas. ¿Pasa también aquí?</p>
@@ -82,6 +82,26 @@
 <p>Necesita antes los programas finales del 055, en <code>runs/055</code>.</p>
 <pre tabindex="0"><code>seq 55001 55090 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/059-aguantar-la-mezcla/run.ts
 node experiments/059-aguantar-la-mezcla/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2026-12-25. Datos en <code>results.json</code>.</p>
+<p><strong>Validez y control positivo:</strong> se cumplen. Los 90 mundos son válidos, y cuatro mutaciones dejan menos crías fértiles que una en 90 de 90.</p>
+<ol>
+<li><strong>Con un extraño:</strong> más crías fértiles si la madre viene de la población que se mezcla, en 65 de 90 mundos, p = 3 × 10⁻⁵. Predicción cumplida.</li>
+<li><strong>Con una mutación:</strong> sin diferencia. Gana en 52 de 90, p = 0,17, y la prueba de equivalencia se cumple (p = 0,009): si hay un efecto, es menor que el que me importaba. Predicción fallida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Crías fértiles (mediana)</th><th scope="col">Un solo padre</th><th scope="col">Mezclándose</th></tr></thead>
+<tbody>
+<tr><td>Con un extraño</td><td>49 %</td><td>60 %</td></tr>
+<tr><td>Con una mutación</td><td>71 %</td><td>73 %</td></tr>
+<tr><td>Con cuatro mutaciones</td><td>35 %</td><td>40 %</td></tr>
+<tr><td>Con pareja de su población</td><td>94 %</td><td>96 %</td></tr>
+</tbody></table></div>
+<h3>Conclusión</h3>
+<p><strong>Es la tercera fila de la tabla: aprenden a aguantar la mezcla, y solo eso.</strong> Lo que ganan les sirve con trozos de otro programa que funciona, incluso de un mundo que nunca vieron. Frente a un cambio al azar siguen casi igual que los demás.</p>
+<p><strong>No repite lo de Azevedo y otros,</strong> que vieron más robustez frente a mutaciones. Sus redes de genes y mis programas se parecen poco, así que no lo contradice: dice que aquí no se ve.</p>
+<p><strong>Por qué fallé la segunda:</strong> aposté porque en el ensayo los programas que se mezclan eran bastante más cortos. En los 90 mundos miden casi lo mismo (19 instrucciones frente a 20). Tres semillas me engañaron.</p>
+<p><strong>Con el 055:</strong> aguantar mejor la mezcla no les basta. En ese experimento, los de un solo padre seguían compitiendo mejor.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../058/"><span>Anterior</span>¿Se contagia la esterilidad, o solo coincide?</a><span></span></nav>
