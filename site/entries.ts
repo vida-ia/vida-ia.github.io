@@ -460,7 +460,7 @@ export const SERIES: readonly Series[] = [
       'Mezclarse con los vecinos da casi igual. Mezclarse con cualquiera es un desastre: casi todos viven, pero casi nadie se reproduce.',
       'La culpa no es de la mezcla, sino de quién puede ser pareja. Si solo prestan los que crían, los nacimientos se recuperan, aunque tener un solo padre sigue siendo mejor.',
       'La mezcla estropea algún programa de vez en cuando, el trozo roto se contagia y los estériles no mueren nunca. Si todos pueden morir por accidente, la esterilidad casi desaparece.',
-      'Ni así compensa: un solo padre sigue compitiendo mejor. Ahora pruebo en un mundo que cambia, donde se supone que tener dos padres ayuda.',
+      'Ni así compensa: un solo padre sigue compitiendo mejor. Tampoco en un mundo donde la comida cambia cada cierto tiempo, que es donde se supone que tener dos padres ayuda.',
     ],
     entries: [
       {
@@ -530,11 +530,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Los accidentes curan la esterilidad, no el coste de mezclarse. Queda una desventaja menor que todavía no sé explicar.',
       },
       {
-        id: '062-un-mundo-que-cambia', verdict: 'en-marcha', date: '2026-12-25',
+        id: '062-un-mundo-que-cambia', verdict: 'a-medias', date: '2026-12-25',
         question: 'Si el mundo cambia, ¿compensa tener dos padres?',
         prediction: 'Cuando la forma de repartir la comida cambia cada cierto tiempo, a la mezcla le iría mejor que en un mundo quieto. Aun así, las poblaciones de un solo padre seguirían ganando.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Lo segundo, sí: la mezcla gana en 16 mundos y pierde en 39, con 33 empates. Lo primero, no: no le va mejor que en el mundo quieto, y una diferencia grande queda descartada.',
+        learned: 'Este cambio no paga el coste de tener dos padres. Una pista: la mezcla pierde sobre todo con la comida del momento, como si se adaptara más despacio.',
       },
     ],
   },

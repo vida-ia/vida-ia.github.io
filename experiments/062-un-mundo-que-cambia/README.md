@@ -59,3 +59,42 @@ Dos pruebas principales, binomiales sobre los mundos, bilaterales, umbral p < 0,
 seq 62001 62090 | xargs -P 7 -L 1 node --max-old-space-size=256 experiments/062-un-mundo-que-cambia/run.ts
 node experiments/062-un-mundo-que-cambia/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-25, en 80 minutos. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. Hay 88 mundos válidos: en uno se extinguió la mezcla del mundo que cambia y en otro algún duelo acabó vacío. El cambio importa: con banquetes, los de un solo padre del mundo que cambia ganan a los del quieto en 79 de 88.
+
+1. **En el mundo que cambia gana un solo padre:** la mezcla gana en 16 de 55 mundos, p = 0,003. Los otros 33 son empates exactos y quedan fuera, como estaba escrito. Predicción cumplida.
+2. **A la mezcla no le va mejor porque el mundo cambie:** su nota es más alta que en el mundo quieto en 41 de 83, p = 1. La prueba de equivalencia da p = 0,0002, así que una diferencia de 7 de cada 10 mundos queda descartada. Predicción fallada.
+
+| Mundos en los que gana la mezcla | Mundo quieto | Mundo que cambia |
+|---|---|---|
+| Media de las dos comidas | 32 de 85 | 16 de 55 |
+| Solo con migajas | 24 de 88 | 47 de 86 |
+| Solo con banquetes | 39 de 87 | 21 de 87 |
+
+| Al final (mediana) | Quieto, un padre | Quieto, mezcla | Cambia, un padre | Cambia, mezcla |
+|---|---|---|---|---|
+| Estériles | 4,5 % | 7,8 % | 3,5 % | 8,3 % |
+| Vivos | 948 | 936 | 848 | 859 |
+
+Mezclándose nacen 0,90 veces las crías de un solo padre en el mundo quieto y 0,87 en el que cambia.
+
+## Visto después de tener los datos
+
+No estaba previsto, así que son pistas y no conclusiones.
+
+- **De dónde salen los empates.** En los 33, una población se lo lleva todo con una comida y la otra con la otra: la media da justo la mitad. En 26 de los 33, la mezcla gana con migajas y pierde con banquetes.
+- **La mezcla pierde con la comida del momento.** En el mundo quieto, siempre de migajas, pierde con migajas. En el que cambia, que acaba en banquetes, pierde con banquetes. Con la otra comida no se ve diferencia en ninguno de los dos.
+
+Eso encaja con que mezclarse haga adaptarse más despacio, o peor, a lo que toca en cada momento: lo contrario de lo que se suele proponer.
+
+## Conclusión
+
+**Es la tercera fila de la tabla: este tipo de cambio no ayuda a la mezcla.** Tener dos padres cuesta lo mismo en un mundo que cambia que en uno quieto.
+
+**Lo que no prueba:** que no ayude ningún cambio. Este va y viene entre dos comidas, a un solo ritmo. Tampoco dice nada de otras formas de mezclar: aquí se copia un trozo a ciegas, sin buscar el sitio equivalente en el otro programa.
+
+**Siguiente paso posible:** medir la velocidad. Cambiar la comida una sola vez y enfrentar a las dos poblaciones poco después y mucho después. Si la mezcla se adapta más despacio, perderá más al principio que al final.
