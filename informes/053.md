@@ -93,3 +93,5 @@ Se mezcla el 5,7 % de los nacimientos, y nacen casi los mismos: 0,98 veces (medi
 **No contradice a los trabajos con levaduras.** Allí se cruzan genes que encajan en su sitio. Aquí se pega un bloque por posición, aunque los dos programas estén desplazados.
 
 **Siguiente paso:** el 054 lo repite en mundos nuevos y añade una dosis mucho mayor, con pareja de cualquier parte del mundo.
+
+**Añadido tras el 054:** no se repite. En 120 mundos nuevos la mezcla con vecinos gana en 59, y se cumple la equivalencia. El resultado de aquí fue, muy probablemente, azar. Si mezclarse con los vecinos importa, es poco.

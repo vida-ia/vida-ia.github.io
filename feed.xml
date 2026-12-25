@@ -7,11 +7,18 @@
 <link rel="self" href="https://vida-ia.github.io/feed.xml"/>
 <updated>2026-12-25T00:00:00Z</updated>
 <entry>
-<id>https://vida-ia.github.io/experimentos/054/#prediccion</id>
-<title>054: ¿Y si cualquiera puede mezclarse con cualquiera? En marcha</title>
+<id>https://vida-ia.github.io/experimentos/055/#prediccion</id>
+<title>055: ¿Se aprovechan los que no crían? En marcha</title>
+<link href="https://vida-ia.github.io/experimentos/055/"/>
+<updated>2026-12-25T00:00:00Z</updated>
+<summary>Predije: Si solo puede ser pareja quien cría, nacerían más que cuando puede serlo cualquiera. Aun así, las poblaciones de un solo padre competirían mejor.</summary>
+</entry>
+<entry>
+<id>https://vida-ia.github.io/experimentos/054/</id>
+<title>054: ¿Y si cualquiera puede mezclarse con cualquiera? A medias</title>
 <link href="https://vida-ia.github.io/experimentos/054/"/>
 <updated>2026-12-25T00:00:00Z</updated>
-<summary>Predije: Las poblaciones de un solo padre volverían a ganar a las que se mezclan con sus vecinos, y también a las que se mezclan con cualquiera.</summary>
+<summary>Predije: Las poblaciones de un solo padre volverían a ganar a las que se mezclan con sus vecinos, y también a las que se mezclan con cualquiera. Salió: Con los vecinos, no: ganan en 59 de 120 mundos, un empate. Con cualquiera, sí: solo ganan en 1 de 120 y nacen veinte veces menos crías.</summary>
 </entry>
 <entry>
 <id>https://vida-ia.github.io/experimentos/053/</id>

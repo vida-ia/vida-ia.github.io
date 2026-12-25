@@ -37,6 +37,9 @@ import { Rng } from './rng.js';
                                                     
  
 
+/** How many of the latest births are remembered when partners are chosen among the breeders. */
+const REMEMBERED = 1_000;
+
 export class World {
            config           ;
            rng     ;
@@ -49,6 +52,8 @@ export class World {
   #living             = [];
   #grid                     ;
   #nextId = 0;
+  /** Parents of the latest births, once per birth; only kept when partners are chosen among them. */
+  #breeders             = [];
 
   constructor(config           , seed        , founders                   ) {
     const cells = config.width * config.height;
@@ -249,17 +254,26 @@ export class World {
     organism.energy -= energy;
     const genome = mutate(this.#inherited(organism), this.config, this.rng);
     this.#add(genome, target, energy, organism.founder, organism.id, organism.generation + 1);
+    if (this.config.mixAnywhere === 'breeders') this.#breeders[this.totals.births % REMEMBERED] = organism;
     this.totals.births++;
+  }
+
+  #partner(parent          )                  {
+    const { mixAnywhere } = this.config;
+    if (mixAnywhere === 'breeders') {
+      return this.#breeders.length ? this.#breeders[this.rng.below(this.#breeders.length)] : null;
+    }
+    if (!mixAnywhere) return this.#grid[this.neighbour(parent.cell, 1 + this.rng.below(4))];
+    const chosen = this.#living[this.rng.below(this.#living.length)];
+    // Until the turn ends, the list of the living still holds those who just died.
+    return chosen.alive ? chosen : null;
   }
 
   /** What a child receives before mutating. It looks for a partner only once, and there may be none. */
   #inherited(parent          )         {
     if (!this.config.mixRate || !this.rng.chance(this.config.mixRate)) return parent.genome;
-    const partner = this.config.mixAnywhere
-      ? this.#living[this.rng.below(this.#living.length)]
-      : this.#grid[this.neighbour(parent.cell, 1 + this.rng.below(4))];
-    // Until the turn ends, the list of the living still holds those who just died.
-    if (!partner?.alive || partner === parent) return parent.genome;
+    const partner = this.#partner(parent);
+    if (!partner || partner === parent) return parent.genome;
     this.observer?.mixed?.(parent, partner);
     return mix(parent.genome, partner.genome, this.rng);
   }

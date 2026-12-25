@@ -936,7 +936,7 @@
    "verdict": "fallo",
    "date": "2026-12-25",
    "absence": false,
-   "corrected": null,
+   "corrected": "No se repite: en los 120 mundos nuevos del 054, mezclarse con los vecinos da casi igual.",
    "page": "experimentos/053/",
    "report": "informes/053.md",
    "data": [
@@ -948,14 +948,31 @@
    "series": "Tener dos padres",
    "question": "¿Y si cualquiera puede mezclarse con cualquiera?",
    "prediction": "Las poblaciones de un solo padre volverían a ganar a las que se mezclan con sus vecinos, y también a las que se mezclan con cualquiera.",
+   "result": "Con los vecinos, no: ganan en 59 de 120 mundos, un empate. Con cualquiera, sí: solo ganan en 1 de 120 y nacen veinte veces menos crías.",
+   "learned": "El resultado del 053 era, muy probablemente, azar. Y mezclarse con cualquiera deja poblaciones que viven pero apenas crían. Quizá porque prestar un trozo de programa es gratis y tener crías no.",
+   "verdict": "a-medias",
+   "date": "2026-12-25",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/054/",
+   "report": "informes/054.md",
+   "data": [
+    "datos/054-results.json"
+   ]
+  },
+  {
+   "number": "055",
+   "series": "Tener dos padres",
+   "question": "¿Se aprovechan los que no crían?",
+   "prediction": "Si solo puede ser pareja quien cría, nacerían más que cuando puede serlo cualquiera. Aun así, las poblaciones de un solo padre competirían mejor.",
    "result": "Todavía calculando.",
    "learned": "Pendiente.",
    "verdict": "en-marcha",
    "date": "2026-12-25",
    "absence": false,
    "corrected": null,
-   "page": "experimentos/054/",
-   "report": "informes/054.md",
+   "page": "experimentos/055/",
+   "report": "informes/055.md",
    "data": []
   }
  ]

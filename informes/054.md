@@ -54,3 +54,32 @@ Dos pruebas principales, binomiales sobre los mundos, bilaterales, umbral p < 0,
 seq 54001 54120 | xargs -P 2 -L 1 node --max-old-space-size=256 experiments/054-mezclar-lejos/run.ts
 node experiments/054-mezclar-lejos/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-25. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. Los 120 mundos tienen todas las medidas, ninguna población se extinguió, y el futuro de un padre gana a su población del tick 25.000 en 116 de 120.
+
+1. **El 053 no se repite:** los que se mezclan con vecinos ganan al de un padre en 59 de 120 mundos, p = 0,93. La equivalencia se cumple, p = 0,000008. Predicción fallida.
+2. **Mezclarse con cualquiera es un desastre:** ganan en 1 de 120, p = 2 × 10⁻³⁴. Predicción cumplida.
+
+| Secundarias, sin umbral | Vecino | Cualquiera |
+|---|---|---|
+| Coloniza mejor que un padre | 51 de 119 | 14 de 119 |
+| Nacimientos respecto a un padre (mediana) | 0,96 | 0,05 |
+| Vivos al final respecto a un padre (mediana) | 1,00 | 0,77 |
+
+Los que se mezclan con cualquiera pierden incluso contra la población del tick 25.000: ganan en 6 de 120. No es que mejoren más despacio, es que empeoran.
+
+## Conclusión
+
+**Mezclarse con los vecinos, a esta dosis, da casi igual. El 053 no se confirma.** Repetirlo ha servido.
+
+**Mezclarse con cualquiera hunde a las poblaciones.** Nacen veinte veces menos crías y compiten peor que sus propios antepasados.
+
+**Visto después (`explore.ts`):** probé los programas finales de uno en uno, solos, con comida y sin mezcla. Con mezcla entre cualquiera viven casi todos (97,5 %), pero solo cría el 1 % en 300 ticks. Con un padre cría el 67 %. Son medianas de los 120 mundos, con 150 programas por población.
+
+**Una idea, sin probar:** ser pareja es gratis y basta con estar vivo. Quien no cría ahorra energía y aun así coloca trozos de su programa en los hijos de otros. La alternativa es más simple: mezclar programas distintos los rompe.
+
+**Siguiente paso:** el 055 separa las dos ideas. La misma mezcla, pero solo puede ser pareja quien cría.
