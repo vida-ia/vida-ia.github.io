@@ -976,6 +976,21 @@
    "data": [
     "datos/055-results.json"
    ]
+  },
+  {
+   "number": "056",
+   "series": "Tener dos padres",
+   "question": "¿Puede un estéril invadir una población fértil?",
+   "prediction": "Si cualquiera puede ser pareja, un 10 % de estériles iría a más, y crecería más que si solo prestan los que crían.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-25",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/056/",
+   "report": "informes/056.md",
+   "data": []
   }
  ]
 }

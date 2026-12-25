@@ -84,3 +84,7 @@ Encaja con la idea de los aprovechados: ser pareja es gratis, y vivir mucho sin 
 **Lo que no demuestra:** no he visto a un estéril invadir una población fértil. Además, elegir entre quienes crían premia a los que crían mucho, y parte de la recuperación puede venir de ahí.
 
 **Mezclar sigue sin ayudar.** Pierde contra un solo padre en 58 de 90 mundos. Es menos de los 7 de cada 10 que me había marcado como importante, y habla de esta forma tosca de mezclar, por posición.
+
+**Visto después (`explore.ts`):** los estériles no son ahorradores que esperan. Aunque empiecen con 10.000 de energía, en las poblaciones de "cualquiera" solo cría el 8 % (mediana), frente al 73 % con un padre. El 90 % conserva la instrucción de reproducirse, pero su programa ya no llega a ella.
+
+**Siguiente paso:** el 056 suelta unos pocos estériles en poblaciones fértiles.
