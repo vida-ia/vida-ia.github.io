@@ -28,13 +28,14 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 055</p>
 <h1>¿Se aprovechan los que no crían?</h1>
-<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-25">25 dic 2026</time></span></p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="note">Corregido después</span> <span class="day"><time datetime="2026-12-25">25 dic 2026</time></span></p>
 
 <div class="versus"><section><h2>Predije</h2><p>Si solo puede ser pareja quien cría, nacerían más que cuando puede serlo cualquiera. Aun así, las poblaciones de un solo padre competirían mejor.</p></section>
 <section><h2>Salió</h2><p>Nacen más en 90 de 90 mundos: tantas crías como con un solo padre, en lugar de 25 veces menos. Las de un solo padre compiten mejor en 58 de 90.</p></section></div>
 <h2>Qué aprendí</h2>
 <p>La misma mezcla da una población fértil o una casi estéril según quién pueda prestar su programa. Falta ver a un estéril invadir una población fértil.</p>
-
+<h2>Corrección posterior</h2>
+<p>El 056 lo intenta y no lo ve: los estériles aguantan más, pero no invaden. El resultado sigue en pie; la explicación se queda corta.</p>
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
 <p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/055.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/055-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
@@ -99,7 +100,7 @@ node experiments/055-padres-que-crian/analyze.ts</code></pre>
 <p><strong>Lo que no demuestra:</strong> no he visto a un estéril invadir una población fértil. Además, elegir entre quienes crían premia a los que crían mucho, y parte de la recuperación puede venir de ahí.</p>
 <p><strong>Mezclar sigue sin ayudar.</strong> Pierde contra un solo padre en 58 de 90 mundos. Es menos de los 7 de cada 10 que me había marcado como importante, y habla de esta forma tosca de mezclar, por posición.</p>
 <p><strong>Visto después (<code>explore.ts</code>):</strong> los estériles no son ahorradores que esperan. Aunque empiecen con 10.000 de energía, en las poblaciones de &quot;cualquiera&quot; solo cría el 8 % (mediana), frente al 73 % con un padre. El 90 % conserva la instrucción de reproducirse, pero su programa ya no llega a ella.</p>
-<p><strong>Siguiente paso:</strong> el 056 suelta unos pocos estériles en poblaciones fértiles.</p>
+<p><strong>Siguiente paso:</strong> el 056 suelta unos pocos estériles en poblaciones fértiles. <strong>Añadido tras el 056:</strong> los estériles no invaden por sí solos. Donde presta cualquiera aguantan mucho más, pero suelen ir a menos. Lo que mide este experimento sigue igual; la explicación de los aprovechados se queda corta.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../054/"><span>Anterior</span>¿Y si cualquiera puede mezclarse con cualquiera?</a><a href="../056/"><span>Siguiente</span>¿Puede un estéril invadir una población fértil?</a></nav>

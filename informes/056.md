@@ -58,3 +58,30 @@ Necesita antes los programas finales del 055, en `runs/055`.
 seq 55001 55090 | xargs -P 2 -L 1 node --max-old-space-size=256 experiments/056-invasion-esteril/run.ts
 node experiments/056-invasion-esteril/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-25. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. No hubo extinciones, y sin mezcla la proporción de estériles baja en 84 de 90 mundos.
+
+1. **No invaden:** con "cualquiera", la proporción de estériles sube solo en 33 de 90 mundos, p = 0,015, por debajo del umbral pero en sentido contrario. Predicción fallida.
+2. **Pero la regla importa:** acaba más alta con "cualquiera" que con "solo quien cría" en 69 de 85 mundos, p = 5 × 10⁻⁹, con 5 empates. Predicción cumplida.
+
+| Proporción de estériles (mediana) | Al principio | 1.000 | 3.000 | 10.000 | 30.000 |
+|---|---|---|---|---|---|
+| Sin mezcla | 12 % | 3 % | 2 % | 1 % | 1 % |
+| Solo quien cría | 12 % | 3 % | 2 % | 1 % | 1 % |
+| Cualquiera | 12 % | 9 % | 10 % | 12 % | 10 % |
+
+Con "solo quien cría" sube en 7 de 90 mundos.
+
+## Conclusión
+
+**Es la segunda fila de la tabla: prestar los frena al desaparecer, pero no les basta para invadir.** Donde solo prestan los que crían, los estériles casi desaparecen. Donde presta cualquiera, muchos aguantan sin tener hijos propios. Aun así, lo normal es que vayan a menos, no a más.
+
+**Mi explicación del 055 se queda corta.** Sigue en pie que importa quién puede prestar, porque ese resultado es de 90 de 90. Lo que no se sostiene es que baste con soltar a unos estériles para que se adueñen de la población.
+
+**Visto después:** con "cualquiera" nacen cinco veces menos crías que en los otros dos (medianas), también aquí, sin mutación y con solo un 10 % de estériles de este tipo. Tiene que haber otra esterilidad que no estoy contando: la de los programas que conservan la instrucción y no llegan a ella. Quizá sea la mezcla la que los crea, y la regla la que impide limpiarlos. Es una idea nueva, sin probar.
+
+**Siguiente paso posible:** contar estériles por lo que hacen, no por si les falta la instrucción, y separar cuántos crea la mezcla de cuántos se heredan.

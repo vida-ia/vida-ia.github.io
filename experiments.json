@@ -970,7 +970,7 @@
    "verdict": "acierto",
    "date": "2026-12-25",
    "absence": false,
-   "corrected": null,
+   "corrected": "El 056 lo intenta y no lo ve: los estériles aguantan más, pero no invaden. El resultado sigue en pie; la explicación se queda corta.",
    "page": "experimentos/055/",
    "report": "informes/055.md",
    "data": [
@@ -982,15 +982,17 @@
    "series": "Tener dos padres",
    "question": "¿Puede un estéril invadir una población fértil?",
    "prediction": "Si cualquiera puede ser pareja, un 10 % de estériles iría a más, y crecería más que si solo prestan los que crían.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Lo primero, no: van a más solo en 33 de 90 mundos. Lo segundo, sí: acaban siendo más que con la otra regla en 69 de 85.",
+   "learned": "Poder prestar sin criar los mantiene vivos, pero no los hace invadir. Mi explicación del 055 se queda corta: debe de haber otra esterilidad que no estoy contando.",
+   "verdict": "a-medias",
    "date": "2026-12-25",
    "absence": false,
    "corrected": null,
    "page": "experimentos/056/",
    "report": "informes/056.md",
-   "data": []
+   "data": [
+    "datos/056-results.json"
+   ]
   }
  ]
 }

@@ -88,3 +88,4 @@ Encaja con la idea de los aprovechados: ser pareja es gratis, y vivir mucho sin 
 **Visto después (`explore.ts`):** los estériles no son ahorradores que esperan. Aunque empiecen con 10.000 de energía, en las poblaciones de "cualquiera" solo cría el 8 % (mediana), frente al 73 % con un padre. El 90 % conserva la instrucción de reproducirse, pero su programa ya no llega a ella.
 
 **Siguiente paso:** el 056 suelta unos pocos estériles en poblaciones fértiles.
+**Añadido tras el 056:** los estériles no invaden por sí solos. Donde presta cualquiera aguantan mucho más, pero suelen ir a menos. Lo que mide este experimento sigue igual; la explicación de los aprovechados se queda corta.
