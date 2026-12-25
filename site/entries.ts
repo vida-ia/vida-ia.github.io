@@ -500,6 +500,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Con pareja estéril salen más crías estériles en 77 de 78 mundos (35 % frente a 0,6 %), y la mayoría viene de una pareja así en 60 de 78.',
         learned: 'Mezclar programas que funcionan casi nunca los rompe, pero la esterilidad se contagia: de cero pasa al 29 % de la población. Mi prueba falla con los que solo crían si tienen vecinos.',
       },
+      {
+        id: '058-parejas-al-azar', verdict: 'en-marcha', date: '2026-12-25',
+        question: '¿Se contagia la esterilidad, o solo coincide?',
+        prediction: 'La misma madre tendría más crías estériles con una pareja estéril elegida al azar que con una fértil, también cuando las dos cambian su programa por igual.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
