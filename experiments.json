@@ -993,6 +993,21 @@
    "data": [
     "datos/056-results.json"
    ]
+  },
+  {
+   "number": "057",
+   "series": "Tener dos padres",
+   "question": "¿De dónde salen los estériles?",
+   "prediction": "Empezando solo con programas fértiles, una pareja estéril daría más crías estériles que una fértil, y la mayoría de las crías estériles vendría de una pareja estéril.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-25",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/057/",
+   "report": "informes/057.md",
+   "data": []
   }
  ]
 }
