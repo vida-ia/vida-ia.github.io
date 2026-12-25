@@ -28,7 +28,7 @@ const get = (path: string) => new Promise<{ status: number; type: string; body: 
 });
 
 test('serves the simulator as JavaScript that behaves like the original', async () => {
-  const files = ['rng', 'config', 'genome', 'ancestor', 'interpreter', 'mutation', 'world'].map((n) => `src/sim/${n}.ts`);
+  const files = ['rng', 'config', 'genome', 'ancestor', 'interpreter', 'mixing', 'mutation', 'world'].map((n) => `src/sim/${n}.ts`);
   const dir = mkdtempSync(join(tmpdir(), 'vidaia-'));
   try {
     writeFileSync(join(dir, 'package.json'), '{"type":"module"}');

@@ -1,0 +1,81 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { test } from 'node:test';
+import { ANCESTOR } from '../src/sim/ancestor.ts';
+import { parseConfig, withoutMutation } from '../src/sim/config.ts';
+import type { Genome } from '../src/sim/genome.ts';
+import { mix } from '../src/sim/mixing.ts';
+import { Rng } from '../src/sim/rng.ts';
+import { World } from '../src/sim/world.ts';
+
+const baseline = JSON.parse(readFileSync(new URL('../experiments/baseline.json', import.meta.url), 'utf8'));
+const seeds = Array.from({ length: 300 }, (_, i) => i);
+const filled = (instructions: number, byte: number): Genome => new Uint8Array(instructions * 3).fill(byte);
+
+test('mixing copies one block of whole instructions from the same place of the partner', () => {
+  const [parent, partner] = [filled(10, 1), filled(6, 2)];
+  const starts = new Set<number>();
+  const sizes = new Set<number>();
+  for (const seed of seeds) {
+    const child = mix(parent, partner, new Rng(seed));
+    assert.equal(child.length, parent.length);
+    const text = Array.from({ length: 10 }, (_, i) => new Set(child.slice(i * 3, i * 3 + 3)))
+      .map((bytes) => { assert.equal(bytes.size, 1); return [...bytes][0]; }).join('');
+    assert.match(text, /^1*2+1*$/);
+    assert.equal(text.slice(6), '1111');
+    starts.add(text.indexOf('2'));
+    sizes.add(text.split('2').length - 1);
+  }
+  assert.deepEqual([...starts].sort(), [0, 1, 2, 3, 4, 5]);
+  assert.deepEqual([...sizes].sort(), [1, 2, 3, 4, 5, 6]);
+  assert.deepEqual([parent, partner], [filled(10, 1), filled(6, 2)]);
+});
+
+test('a longer partner only lends what fits, and an equal one changes nothing', () => {
+  for (const seed of seeds) {
+    assert.equal(mix(filled(4, 1), filled(9, 2), new Rng(seed)).length, 12);
+    assert.deepEqual(mix(ANCESTOR, ANCESTOR, new Rng(seed)), ANCESTOR);
+  }
+});
+
+test('a birth mixes with a neighbour of the parent, only if there is one and as often as asked', () => {
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 5, height: 5, packetsPerTick: 0 };
+  // Always tries to reproduce to the north; the padding tells the two programs apart.
+  const program = (padding: number): Genome => Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(padding)]);
+  const child = (seed: number, mixRate?: number, company = true) => {
+    const world = new World({ ...quiet, ...(mixRate === undefined ? {} : { mixRate }) }, seed, []);
+    const parent = world.place(program(0), 12, 200, 0);
+    if (company) for (const cell of [11, 13, 17]) world.place(program(16), cell, 200, 1);
+    world.act(parent);
+    return world.organismAt(7)!.genome;
+  };
+  const changed = (mixRate?: number, company?: boolean) =>
+    seeds.filter((seed) => child(seed, mixRate, company).some((byte, i) => byte !== program(0)[i])).length;
+  assert.equal(changed(), 0);
+  assert.equal(changed(0), 0);
+  assert.equal(changed(1, false), 0);
+  assert.ok(changed(1) > 150);
+  assert.ok(changed(0.2) > 15 && changed(0.2) < 100);
+});
+
+test('every mixed birth is told to the observer, with both parents', () => {
+  const world = new World({ ...parseConfig(baseline), mixRate: 1 }, 7, Array(100).fill(ANCESTOR));
+  let mixed = 0;
+  world.observer = {
+    ate: () => {}, attacked: () => {},
+    mixed: (parent, partner) => { mixed++; assert.notEqual(parent, partner); assert.ok(partner.alive); },
+  };
+  for (let i = 0; i < 300; i++) world.step();
+  assert.ok(mixed > 0 && mixed < world.totals.births);
+});
+
+test('without the option nothing changes, and files cannot set it', () => {
+  const run = (extra: object) => {
+    const world = new World({ ...parseConfig(baseline), ...extra }, 7, Array(20).fill(ANCESTOR));
+    for (let i = 0; i < 300; i++) world.step();
+    return [world.totals, world.organisms().length];
+  };
+  assert.deepEqual(run({ mixRate: undefined }), run({}));
+  assert.throws(() => run({ mixRate: 1.5 }), /mixRate/);
+  assert.throws(() => parseConfig({ ...baseline, mixRate: 0 }), /unknown config key: mixRate/);
+});

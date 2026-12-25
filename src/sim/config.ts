@@ -27,6 +27,8 @@ export interface SimConfig {
   zones?: readonly Zone[];
   /** Chance that a step or a birth into another zone goes ahead, 1 if missing. Only experiments set it; files cannot. */
   crossing?: number;
+  /** Chance that a birth mixes the parent with a neighbour, 0 if missing. Only experiments set it; files cannot. */
+  mixRate?: number;
   maxEat: number;
   bite: number;
   instructionsPerTurn: number;
@@ -38,7 +40,7 @@ export interface SimConfig {
 
 type Kind = 'positive' | 'natural' | 'rate';
 
-type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing'>;
+type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate'>;
 
 const KINDS: Record<FileKey, Kind> = {
   width: 'positive',

@@ -3,6 +3,7 @@ import { OP } from './genome.ts';
 import type { Genome } from './genome.ts';
 import { runTurn } from './interpreter.ts';
 import type { Action, Cpu, Senses } from './interpreter.ts';
+import { mix } from './mixing.ts';
 import { mutate } from './mutation.ts';
 import { Rng } from './rng.ts';
 
@@ -28,10 +29,12 @@ export interface Totals {
   killed: number;
 }
 
-/** Told about every meal and every attack that finds a victim. It must not change the world. */
+/** Told about every meal, every attack that finds a victim and every mixed birth. It must not change the world. */
 export interface Observer {
   ate(eater: Organism, amount: number): void;
   attacked(attacker: Organism, victim: Organism, lost: number, gained: number): void;
+  /** A birth is about to take a block of the partner's program. */
+  mixed?(parent: Organism, partner: Organism): void;
 }
 
 export class World {
@@ -55,6 +58,9 @@ export class World {
     }
     if (config.crossing !== undefined && !(config.crossing >= 0 && config.crossing <= 1)) {
       throw new Error('crossing must be between 0 and 1');
+    }
+    if (config.mixRate !== undefined && !(config.mixRate >= 0 && config.mixRate <= 1)) {
+      throw new Error('mixRate must be between 0 and 1');
     }
     this.config = config;
     this.rng = new Rng(seed);
@@ -241,9 +247,18 @@ export class World {
     const energy = Math.floor(organism.energy / 2);
     if (energy === 0 || this.#grid[target] || !this.#passes(organism.cell, target)) return;
     organism.energy -= energy;
-    const genome = mutate(organism.genome, this.config, this.rng);
+    const genome = mutate(this.#inherited(organism), this.config, this.rng);
     this.#add(genome, target, energy, organism.founder, organism.id, organism.generation + 1);
     this.totals.births++;
+  }
+
+  /** What a child receives before mutating. It looks for a partner on one side only, and there may be none. */
+  #inherited(parent: Organism): Genome {
+    if (!this.config.mixRate || !this.rng.chance(this.config.mixRate)) return parent.genome;
+    const partner = this.#grid[this.neighbour(parent.cell, 1 + this.rng.below(4))];
+    if (!partner || partner === parent) return parent.genome;
+    this.observer?.mixed?.(parent, partner);
+    return mix(parent.genome, partner.genome, this.rng);
   }
 
   #add(

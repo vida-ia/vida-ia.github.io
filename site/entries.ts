@@ -453,4 +453,20 @@ export const SERIES: readonly Series[] = [
       },
     ],
   },
+  {
+    id: 'mezcla', name: 'Tener dos padres',
+    story: [
+      'Aquí cada cría hereda de un solo padre. Si dos mejoras aparecen en familias distintas, no pueden juntarse. Quiero saber qué pasa si una cría puede llevarse un trozo del programa de un vecino.',
+      'La primera prueba está en marcha.',
+    ],
+    entries: [
+      {
+        id: '053-mezclar', verdict: 'en-marcha', date: '2026-12-25',
+        question: '¿Mejoran más deprisa si heredan de dos?',
+        prediction: 'Con el mismo tiempo, las poblaciones que se mezclan ganarían a las de un solo padre en más de la mitad de los mundos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
+    ],
+  },
 ];
