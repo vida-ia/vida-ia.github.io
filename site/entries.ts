@@ -536,6 +536,13 @@ export const SERIES: readonly Series[] = [
         result: 'Lo segundo, sí: la mezcla gana en 16 mundos y pierde en 39, con 33 empates. Lo primero, no: no le va mejor que en el mundo quieto, y una diferencia grande queda descartada.',
         learned: 'Este cambio no paga el coste de tener dos padres. Una pista: la mezcla pierde sobre todo con la comida del momento, como si se adaptara más despacio.',
       },
+      {
+        id: '063-quien-se-adapta-antes', verdict: 'en-marcha', date: '2026-12-25',
+        question: '¿Se adapta más despacio quien tiene dos padres?',
+        prediction: 'Un tiempo después de cambiar la comida, un solo padre ganaría a la mezcla. Y la mezcla tardaría más en superar a su propia población de antes del cambio.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
