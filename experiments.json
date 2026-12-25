@@ -1050,15 +1050,17 @@
    "series": "Tener dos padres",
    "question": "¿Se cura la esterilidad si nadie vive para siempre?",
    "prediction": "Con una muerte al azar igual para todos, los estériles acabarían siendo menos que sin ella, y no llegarían al 5 % de la población.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Se cura en 83 de 84 mundos. Sin accidentes, los estériles llegan al 47 % de la población; con muchos, casi siempre a cero. Seis poblaciones no aguantaron tantos accidentes.",
+   "learned": "El contagio solo se mantiene porque aquí nadie muere de viejo. Con eso se entiende por qué se hundían los nacimientos en el 054.",
+   "verdict": "acierto",
    "date": "2026-12-25",
    "absence": false,
    "corrected": null,
    "page": "experimentos/060/",
    "report": "informes/060.md",
-   "data": []
+   "data": [
+    "datos/060-results.json"
+   ]
   }
  ]
 }

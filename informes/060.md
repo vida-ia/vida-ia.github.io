@@ -58,3 +58,32 @@ Dos pruebas principales, binomiales sobre los mundos, bilaterales, umbral p < 0,
 seq 60001 60090 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/060-morir-al-azar/run.ts
 node experiments/060-morir-al-azar/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-25. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. Quedan 84 mundos válidos de los 75 necesarios, y sin accidentes los estériles llegan al 5 % en 76 de ellos. Los otros 6 mundos no cuentan porque alguna población se extinguió: las 6 con muchos accidentes, y en uno de esos mundos también con pocos.
+
+1. **¿Mejora?** Con muchos accidentes hay menos estériles en 81 de 81 mundos, con 3 empates, p = 8 × 10⁻²⁵. Predicción cumplida.
+2. **¿Se cura?** Se quedan por debajo del 5 % en 83 de 84 mundos, p = 9 × 10⁻²⁴. Predicción cumplida.
+
+| Proporción de estériles (mediana) | Al principio | 1.000 | 3.000 | 10.000 | 30.000 |
+|---|---|---|---|---|---|
+| Sin accidentes | 0 % | 4 % | 12 % | 38 % | 47 % |
+| Pocos (1 entre 1.000) | 0 % | 2 % | 3 % | 2 % | 0,2 % |
+| Muchos (1 entre 100) | 0 % | 0 % | 0 % | 0 % | 0 % |
+
+También con pocos accidentes hay menos estériles que sin ellos, en 72 de 81 mundos. Pero no siempre basta: en uno de cada cuatro mundos siguen siendo más del 25 %.
+
+Nacen más crías cuantos más accidentes hay: 164.000 sin ellos, 335.000 con pocos y 515.000 con muchos (medianas). Sin accidentes, en 5 mundos casi dejan de nacer; con accidentes, en ninguno.
+
+## Conclusión
+
+**Es la primera fila de la tabla: la inmortalidad es parte del problema.** Contagiar a una de cada tres crías no basta para mantenerse. Hace falta, además, que los estériles duren mucho más que los fértiles, y aquí duran porque nadie muere de viejo. En cuanto todos pueden morir por accidente, el contagio se apaga, como decía la cuenta.
+
+**Lo que no separa:** los accidentes también dejan sitio y comida libres. Y curarse tiene un precio: 6 de 90 poblaciones no aguantaron tantos accidentes.
+
+**Con esto se cierra la pregunta que abrió el 054.** Los nacimientos se hundían al mezclarse con cualquiera porque de vez en cuando la mezcla estropea un programa, el trozo estropeado se presta y se contagia, y quien no cría no muere.
+
+**Siguiente paso posible:** en un mundo con accidentes, ¿sigue siendo mejor tener un solo padre?
