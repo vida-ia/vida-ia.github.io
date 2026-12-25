@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Si todos pueden morir por accidente, ¿sigue siendo mejor tener un solo padre? Experimento 061 de vidaIA</title>
-  <meta name="description" content="Predije: Con accidentes, los nacimientos ya no se hundirían al mezclarse con cualquiera. Aun así, las poblaciones de un solo padre competirían mejor. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Con accidentes, los nacimientos ya no se hundirían al mezclarse con cualquiera. Aun así, las poblaciones de un solo padre competirían mejor. Salió: Mezclándose nacen casi las mismas crías (0,90 veces, frente a 0,05 sin accidentes). Pero un solo padre gana en 62 de 90 mundos.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="Si todos pueden morir por accidente, ¿sigue siendo mejor tener un solo padre? Experimento 061 de vidaIA">
-  <meta property="og:description" content="Predije: Con accidentes, los nacimientos ya no se hundirían al mezclarse con cualquiera. Aun así, las poblaciones de un solo padre competirían mejor. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Con accidentes, los nacimientos ya no se hundirían al mezclarse con cualquiera. Aun así, las poblaciones de un solo padre competirían mejor. Salió: Mezclándose nacen casi las mismas crías (0,90 veces, frente a 0,05 sin accidentes). Pero un solo padre gana en 62 de 90 mundos.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/061/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Una criatura de píxeles junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 061</p>
 <h1>Si todos pueden morir por accidente, ¿sigue siendo mejor tener un solo padre?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-25">25 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-25">25 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Con accidentes, los nacimientos ya no se hundirían al mezclarse con cualquiera. Aun así, las poblaciones de un solo padre competirían mejor.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Mezclándose nacen casi las mismas crías (0,90 veces, frente a 0,05 sin accidentes). Pero un solo padre gana en 62 de 90 mundos.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Los accidentes curan la esterilidad, no el coste de mezclarse. Queda una desventaja menor que todavía no sé explicar.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/061.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/061.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/061-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 054, mezclarse con cualquiera hundía los nacimientos a una vigésima parte y perdía casi siempre contra un solo padre (ganaba en 1 de 120 mundos). El 060 encontró por qué: los estériles contagian y no mueren nunca. Con accidentes, el contagio se apaga. ¿Deja entonces de ser malo mezclarse?</p>
@@ -77,6 +77,24 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 61001 61090 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/061-dos-padres-con-accidentes/run.ts
 node experiments/061-dos-padres-con-accidentes/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2026-12-25. Datos en <code>results.json</code>.</p>
+<p><strong>Validez y control positivo:</strong> se cumplen. Los 90 mundos son válidos, nadie se extinguió y el futuro de un solo padre gana a su propio pasado en 90 de 90.</p>
+<ol>
+<li><strong>Los nacimientos aguantan:</strong> mezclándose nacen más de la mitad de crías que con un solo padre en 90 de 90 mundos, p = 2 × 10⁻²⁷. La mediana es 0,90 veces; en el 054, sin accidentes, era 0,05. Predicción cumplida.</li>
+<li><strong>Un solo padre compite mejor:</strong> la mezcla gana en 28 de 90 mundos, p = 0,0004. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Al final (mediana)</th><th scope="col">Un solo padre</th><th scope="col">Mezclándose</th></tr></thead>
+<tbody>
+<tr><td>Estériles</td><td>3,5 %</td><td>7,8 %</td></tr>
+<tr><td>Vivos</td><td>964</td><td>933</td></tr>
+</tbody></table></div>
+<h3>Conclusión</h3>
+<p><strong>Es la primera fila de la tabla: los accidentes curan los nacimientos, pero mezclarse sigue teniendo un coste.</strong> La mezcla pasa de ganar en 1 de 120 mundos (054) a ganar en 28 de 90. Es más o menos lo mismo que en el 055, donde solo prestaban los que crían (32 de 90). Son experimentos distintos y no los he comparado con una prueba, pero apuntan a lo mismo: quitada la esterilidad contagiosa, queda una desventaja menor.</p>
+<p><strong>De dónde viene esa desventaja, no lo sé.</strong> Mezclándose hay el doble de estériles también con accidentes, así que parte de las crías se pierde. Pero el duelo es sin mezcla, y ahí esa pérdida no cuenta: los programas en sí son peores rivales.</p>
+<p><strong>Lo que no prueba:</strong> que mezclarse nunca compense. Aquí el mundo no cambia. En la naturaleza, una de las razones que se proponen para tener dos padres es justo adaptarse a un ambiente que cambia.</p>
+<p><strong>Siguiente paso posible:</strong> el mismo duelo en un mundo que cambia.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../060/"><span>Anterior</span>¿Se cura la esterilidad si nadie vive para siempre?</a><span></span></nav>

@@ -1067,15 +1067,17 @@
    "series": "Tener dos padres",
    "question": "Si todos pueden morir por accidente, ¿sigue siendo mejor tener un solo padre?",
    "prediction": "Con accidentes, los nacimientos ya no se hundirían al mezclarse con cualquiera. Aun así, las poblaciones de un solo padre competirían mejor.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Mezclándose nacen casi las mismas crías (0,90 veces, frente a 0,05 sin accidentes). Pero un solo padre gana en 62 de 90 mundos.",
+   "learned": "Los accidentes curan la esterilidad, no el coste de mezclarse. Queda una desventaja menor que todavía no sé explicar.",
+   "verdict": "acierto",
    "date": "2026-12-25",
    "absence": false,
    "corrected": null,
    "page": "experimentos/061/",
    "report": "informes/061.md",
-   "data": []
+   "data": [
+    "datos/061-results.json"
+   ]
   }
  ]
 }
