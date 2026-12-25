@@ -64,3 +64,29 @@ Una ejecución de prueba con edades diez veces menores (semilla 52900) comprueba
 seq 52001 52090 | xargs -P 2 -L 1 node --max-old-space-size=256 experiments/052-solo-nacen-mas/run.ts
 node experiments/052-solo-nacen-mas/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado entre el 2026-12-24 y el 2026-12-25. Datos en `results.json`. La falta de memoria lo cortó con 61 mundos hechos; se reanudó sin mirar resultados y sin perder ninguno.
+
+**Validez:** se cumple. Hay 89 mundos con todas las medidas. En el otro (semilla 52050) la población con muertes se extinguió antes de igualar los nacimientos, así que queda fuera de las dos pruebas.
+
+1. **La sorpresa no se confirma:** con el mismo tiempo, el futuro con muertes gana en un mundo lleno en 55 de 89 mundos, p = 0,033. El umbral era 0,025. Predicción fallida.
+2. **Con los mismos nacimientos:** gana en 38 de 89, p = 0,20, y la prueba de equivalencia se cumple, p = 0,007. Es lo que predije, pero la tabla dice que, si falla la primera, esta no se interpreta.
+
+| Secundarias, sin umbral | Mundos | p |
+|---|---|---|
+| Con el mismo tiempo, el futuro con muertes coloniza mejor que el tranquilo | 65 de 89 | 0,00002 |
+| Con los mismos nacimientos, también | 67 de 89 | 0,000002 |
+
+Los nacimientos se igualan hacia el tick 264.000 (mediana). En 10 mundos hizo falta pasar del 400.000. Con el mismo tiempo nacen 1,6 veces las crías del futuro tranquilo (mediana).
+
+## Conclusión
+
+**No se confirma que las muertes al azar hagan competir mejor en un mundo lleno.** Tampoco queda descartado: con el mismo tiempo no hay equivalencia (p = 0,06), y el resultado va en la misma dirección que en el 051. Si el efecto existe, es probable que sea menor que los 64 de 90 de entonces. Suele pasar cuando se elige una medida porque sorprendió: parte de lo que llamó la atención era suerte.
+
+**Lo que sí se repite es la colonización.** El 051 la probó como medida principal, y aquí vuelve a salir en mundos nuevos.
+
+**Visto como medida secundaria:** esa mejora sigue ahí con los mismos nacimientos, así que nacer más no parece ser la causa. Pero en ese momento han pasado menos ticks, y colonizar se estropea con el tiempo si no se usa. Haría falta una prueba propia.
+
+**La pregunta del título se queda sin respuesta:** no se puede explicar una ventaja que no se ha confirmado.
