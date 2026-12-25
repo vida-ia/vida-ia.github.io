@@ -1010,6 +1010,21 @@
    "data": [
     "datos/057-results.json"
    ]
+  },
+  {
+   "number": "058",
+   "series": "Tener dos padres",
+   "question": "¿Se contagia la esterilidad, o solo coincide?",
+   "prediction": "La misma madre tendría más crías estériles con una pareja estéril elegida al azar que con una fértil, también cuando las dos cambian su programa por igual.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-25",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/058/",
+   "report": "informes/058.md",
+   "data": []
   }
  ]
 }
