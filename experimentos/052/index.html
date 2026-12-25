@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Mejoran solo porque nacen más? Experimento 052 de vidaIA</title>
-  <meta name="description" content="Predije: Con el mismo tiempo, las poblaciones que sufren muertes al azar volverían a ganar en un mundo lleno. Con el mismo número de nacimientos, la ventaja desaparecería. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Con el mismo tiempo, las poblaciones que sufren muertes al azar volverían a ganar en un mundo lleno. Con el mismo número de nacimientos, la ventaja desaparecería. Salió: Con el mismo tiempo ganan en 55 de 89 mundos, y no llega al umbral que había fijado. Sin esa ventaja confirmada, la segunda parte no se puede interpretar.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Mejoran solo porque nacen más? Experimento 052 de vidaIA">
-  <meta property="og:description" content="Predije: Con el mismo tiempo, las poblaciones que sufren muertes al azar volverían a ganar en un mundo lleno. Con el mismo número de nacimientos, la ventaja desaparecería. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Con el mismo tiempo, las poblaciones que sufren muertes al azar volverían a ganar en un mundo lleno. Con el mismo número de nacimientos, la ventaja desaparecería. Salió: Con el mismo tiempo ganan en 55 de 89 mundos, y no llega al umbral que había fijado. Sin esa ventaja confirmada, la segunda parte no se puede interpretar.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/052/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Una criatura de píxeles junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#techo">¿Hasta dónde se mejora?</a>, experimento 052</p>
 <h1>¿Mejoran solo porque nacen más?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-24">24 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict fallo"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 0h1v1h-1zM6 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM0 6h1v1h-1zM6 6h1v1h-1z"/></svg>No se cumplió</span> <span class="day"><time datetime="2026-12-25">25 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Con el mismo tiempo, las poblaciones que sufren muertes al azar volverían a ganar en un mundo lleno. Con el mismo número de nacimientos, la ventaja desaparecería.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Con el mismo tiempo ganan en 55 de 89 mundos, y no llega al umbral que había fijado. Sin esa ventaja confirmada, la segunda parte no se puede interpretar.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>La sorpresa del 051 no se confirma, aunque tampoco queda descartada. Lo que sí se repite es que colonizan mejor: 65 de 89.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/052.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/052.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/052-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 051, matar al azar a la mitad de la población cada 500 ticks hizo que compitiera mejor en un mundo lleno: ganó a la de vida tranquila en 64 de 90 mundos. Era una medida secundaria. ¿Se repite? Y si se repite, ¿es solo porque nacen más crías, y con ellas hay más mutaciones y más selección?</p>
@@ -87,6 +87,25 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 52001 52090 | xargs -P 2 -L 1 node --max-old-space-size=256 experiments/052-solo-nacen-mas/run.ts
 node experiments/052-solo-nacen-mas/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado entre el 2026-12-24 y el 2026-12-25. Datos en <code>results.json</code>. La falta de memoria lo cortó con 61 mundos hechos; se reanudó sin mirar resultados y sin perder ninguno.</p>
+<p><strong>Validez:</strong> se cumple. Hay 89 mundos con todas las medidas. En el otro (semilla 52050) la población con muertes se extinguió antes de igualar los nacimientos, así que queda fuera de las dos pruebas.</p>
+<ol>
+<li><strong>La sorpresa no se confirma:</strong> con el mismo tiempo, el futuro con muertes gana en un mundo lleno en 55 de 89 mundos, p = 0,033. El umbral era 0,025. Predicción fallida.</li>
+<li><strong>Con los mismos nacimientos:</strong> gana en 38 de 89, p = 0,20, y la prueba de equivalencia se cumple, p = 0,007. Es lo que predije, pero la tabla dice que, si falla la primera, esta no se interpreta.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Secundarias, sin umbral</th><th scope="col">Mundos</th><th scope="col">p</th></tr></thead>
+<tbody>
+<tr><td>Con el mismo tiempo, el futuro con muertes coloniza mejor que el tranquilo</td><td>65 de 89</td><td>0,00002</td></tr>
+<tr><td>Con los mismos nacimientos, también</td><td>67 de 89</td><td>0,000002</td></tr>
+</tbody></table></div>
+<p>Los nacimientos se igualan hacia el tick 264.000 (mediana). En 10 mundos hizo falta pasar del 400.000. Con el mismo tiempo nacen 1,6 veces las crías del futuro tranquilo (mediana).</p>
+<h3>Conclusión</h3>
+<p><strong>No se confirma que las muertes al azar hagan competir mejor en un mundo lleno.</strong> Tampoco queda descartado: con el mismo tiempo no hay equivalencia (p = 0,06), y el resultado va en la misma dirección que en el 051. Si el efecto existe, es probable que sea menor que los 64 de 90 de entonces. Suele pasar cuando se elige una medida porque sorprendió: parte de lo que llamó la atención era suerte.</p>
+<p><strong>Lo que sí se repite es la colonización.</strong> El 051 la probó como medida principal, y aquí vuelve a salir en mundos nuevos.</p>
+<p><strong>Visto como medida secundaria:</strong> esa mejora sigue ahí con los mismos nacimientos, así que nacer más no parece ser la causa. Pero en ese momento han pasado menos ticks, y colonizar se estropea con el tiempo si no se usa. Haría falta una prueba propia.</p>
+<p><strong>La pregunta del título se queda sin respuesta:</strong> no se puede explicar una ventaja que no se ha confirmado.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../051/"><span>Anterior</span>¿Hace falta terreno vacío, o basta con que mueran muchos?</a><span></span></nav>
