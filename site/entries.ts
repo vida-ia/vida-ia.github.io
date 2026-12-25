@@ -457,7 +457,7 @@ export const SERIES: readonly Series[] = [
     id: 'mezcla', name: 'Tener dos padres',
     story: [
       'Aquí cada cría hereda de un solo padre. Si dos mejoras aparecen en familias distintas, no pueden juntarse. Quiero saber qué pasa si una cría puede llevarse un trozo del programa de un vecino.',
-      'De momento, al revés de lo que esperaba: con esta forma de mezclar acaban compitiendo algo peor. Lo estoy repitiendo, y probando qué pasa si la pareja puede ser cualquiera.',
+      'Mezclarse con los vecinos da casi igual. Mezclarse con cualquiera es un desastre: casi todos viven, pero casi nadie se reproduce. Sospecho que se aprovechan los que no crían, y lo estoy probando.',
     ],
     entries: [
       {
@@ -466,11 +466,19 @@ export const SERIES: readonly Series[] = [
         prediction: 'Con el mismo tiempo, las poblaciones que se mezclan ganarían a las de un solo padre en más de la mitad de los mundos.',
         result: 'Ganan en 33 de 90 mundos: compiten peor que las de un solo padre. A mitad de camino no había diferencia.',
         learned: 'Mezclar a ciegas parece estropear más de lo que junta. Es un solo resultado y contra lo que esperaba, así que lo repito.',
+        corrected: 'No se repite: en los 120 mundos nuevos del 054, mezclarse con los vecinos da casi igual.',
       },
       {
-        id: '054-mezclar-lejos', verdict: 'en-marcha', date: '2026-12-25',
+        id: '054-mezclar-lejos', verdict: 'a-medias', date: '2026-12-25',
         question: '¿Y si cualquiera puede mezclarse con cualquiera?',
         prediction: 'Las poblaciones de un solo padre volverían a ganar a las que se mezclan con sus vecinos, y también a las que se mezclan con cualquiera.',
+        result: 'Con los vecinos, no: ganan en 59 de 120 mundos, un empate. Con cualquiera, sí: solo ganan en 1 de 120 y nacen veinte veces menos crías.',
+        learned: 'El resultado del 053 era, muy probablemente, azar. Y mezclarse con cualquiera deja poblaciones que viven pero apenas crían. Quizá porque prestar un trozo de programa es gratis y tener crías no.',
+      },
+      {
+        id: '055-padres-que-crian', verdict: 'en-marcha', date: '2026-12-25',
+        question: '¿Se aprovechan los que no crían?',
+        prediction: 'Si solo puede ser pareja quien cría, nacerían más que cuando puede serlo cualquiera. Aun así, las poblaciones de un solo padre competirían mejor.',
         result: 'Todavía calculando.',
         learned: 'Pendiente.',
       },

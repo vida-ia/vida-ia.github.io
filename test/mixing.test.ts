@@ -88,6 +88,26 @@ test('with partners from the whole world, a parent without neighbours also mixes
   assert.throws(() => parseConfig({ ...baseline, mixAnywhere: true }), /unknown config key: mixAnywhere/);
 });
 
+test('with partners among the breeders, only those who had a child lend their program, once per child', () => {
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 9, height: 9, packetsPerTick: 0, mixRate: 1, mixAnywhere: 'breeders' as const };
+  const breeder = (padding: number): Genome => Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(padding)]);
+  const partners = seeds.map((seed) => {
+    const world = new World(quiet, seed, []);
+    const found: string[] = [];
+    world.observer = { ate: () => {}, attacked: () => {}, mixed: (_, partner) => { found.push(`${partner.cell} ${partner.alive}`); } };
+    // The first one has nobody to choose; someone sterile is also around.
+    world.place(new Uint8Array(30), 80, 200, 2);
+    const first = world.place(breeder(16), 40, 200, 0);
+    world.act(first);
+    assert.deepEqual(found, []);
+    if (seed % 2) world.clear((cell) => cell === 40);
+    world.act(world.place(breeder(0), 20, 200, 1));
+    return found.join();
+  });
+  // Someone who died after having a child still counts.
+  assert.deepEqual(new Set(partners), new Set(['40 true', '40 false']));
+});
+
 test('without the option nothing changes, and files cannot set it', () => {
   const run = (extra: object) => {
     const world = new World({ ...parseConfig(baseline), ...extra }, 7, Array(20).fill(ANCESTOR));
