@@ -61,3 +61,29 @@ Necesita antes los programas finales del 055, en `runs/055`.
 seq 55001 55090 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/059-aguantar-la-mezcla/run.ts
 node experiments/059-aguantar-la-mezcla/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-25. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. Los 90 mundos son válidos, y cuatro mutaciones dejan menos crías fértiles que una en 90 de 90.
+
+1. **Con un extraño:** más crías fértiles si la madre viene de la población que se mezcla, en 65 de 90 mundos, p = 3 × 10⁻⁵. Predicción cumplida.
+2. **Con una mutación:** sin diferencia. Gana en 52 de 90, p = 0,17, y la prueba de equivalencia se cumple (p = 0,009): si hay un efecto, es menor que el que me importaba. Predicción fallida.
+
+| Crías fértiles (mediana) | Un solo padre | Mezclándose |
+|---|---|---|
+| Con un extraño | 49 % | 60 % |
+| Con una mutación | 71 % | 73 % |
+| Con cuatro mutaciones | 35 % | 40 % |
+| Con pareja de su población | 94 % | 96 % |
+
+## Conclusión
+
+**Es la tercera fila de la tabla: aprenden a aguantar la mezcla, y solo eso.** Lo que ganan les sirve con trozos de otro programa que funciona, incluso de un mundo que nunca vieron. Frente a un cambio al azar siguen casi igual que los demás.
+
+**No repite lo de Azevedo y otros,** que vieron más robustez frente a mutaciones. Sus redes de genes y mis programas se parecen poco, así que no lo contradice: dice que aquí no se ve.
+
+**Por qué fallé la segunda:** aposté porque en el ensayo los programas que se mezclan eran bastante más cortos. En los 90 mundos miden casi lo mismo (19 instrucciones frente a 20). Tres semillas me engañaron.
+
+**Con el 055:** aguantar mejor la mezcla no les basta. En ese experimento, los de un solo padre seguían compitiendo mejor.
