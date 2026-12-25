@@ -54,3 +54,27 @@ Dos pruebas principales, binomiales sobre los mundos, bilaterales, umbral p < 0,
 seq 61001 61090 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/061-dos-padres-con-accidentes/run.ts
 node experiments/061-dos-padres-con-accidentes/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-25. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. Los 90 mundos son válidos, nadie se extinguió y el futuro de un solo padre gana a su propio pasado en 90 de 90.
+
+1. **Los nacimientos aguantan:** mezclándose nacen más de la mitad de crías que con un solo padre en 90 de 90 mundos, p = 2 × 10⁻²⁷. La mediana es 0,90 veces; en el 054, sin accidentes, era 0,05. Predicción cumplida.
+2. **Un solo padre compite mejor:** la mezcla gana en 28 de 90 mundos, p = 0,0004. Predicción cumplida.
+
+| Al final (mediana) | Un solo padre | Mezclándose |
+|---|---|---|
+| Estériles | 3,5 % | 7,8 % |
+| Vivos | 964 | 933 |
+
+## Conclusión
+
+**Es la primera fila de la tabla: los accidentes curan los nacimientos, pero mezclarse sigue teniendo un coste.** La mezcla pasa de ganar en 1 de 120 mundos (054) a ganar en 28 de 90. Es más o menos lo mismo que en el 055, donde solo prestaban los que crían (32 de 90). Son experimentos distintos y no los he comparado con una prueba, pero apuntan a lo mismo: quitada la esterilidad contagiosa, queda una desventaja menor.
+
+**De dónde viene esa desventaja, no lo sé.** Mezclándose hay el doble de estériles también con accidentes, así que parte de las crías se pierde. Pero el duelo es sin mezcla, y ahí esa pérdida no cuenta: los programas en sí son peores rivales.
+
+**Lo que no prueba:** que mezclarse nunca compense. Aquí el mundo no cambia. En la naturaleza, una de las razones que se proponen para tener dos padres es justo adaptarse a un ambiente que cambia.
+
+**Siguiente paso posible:** el mismo duelo en un mundo que cambia.
