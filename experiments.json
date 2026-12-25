@@ -970,7 +970,7 @@
    "verdict": "acierto",
    "date": "2026-12-25",
    "absence": false,
-   "corrected": "El 056 lo intenta y no lo ve: los estériles aguantan más, pero no invaden. El resultado sigue en pie; la explicación se queda corta.",
+   "corrected": "El 056 no vio invadir a los estériles y puso en duda la explicación. El 057 los cuenta por lo que hacen, y ahí sí se extienden: la idea se recupera en parte.",
    "page": "experimentos/055/",
    "report": "informes/055.md",
    "data": [
@@ -987,7 +987,7 @@
    "verdict": "a-medias",
    "date": "2026-12-25",
    "absence": false,
-   "corrected": null,
+   "corrected": "La había. Aquí solo contaba a los que no tienen la instrucción de reproducirse. El 057 cuenta a todos los que no crían, y esos sí se extienden.",
    "page": "experimentos/056/",
    "report": "informes/056.md",
    "data": [
@@ -999,15 +999,17 @@
    "series": "Tener dos padres",
    "question": "¿De dónde salen los estériles?",
    "prediction": "Empezando solo con programas fértiles, una pareja estéril daría más crías estériles que una fértil, y la mayoría de las crías estériles vendría de una pareja estéril.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Con pareja estéril salen más crías estériles en 77 de 78 mundos (35 % frente a 0,6 %), y la mayoría viene de una pareja así en 60 de 78.",
+   "learned": "Mezclar programas que funcionan casi nunca los rompe, pero la esterilidad se contagia: de cero pasa al 29 % de la población. Mi prueba falla con los que solo crían si tienen vecinos.",
+   "verdict": "acierto",
    "date": "2026-12-25",
    "absence": false,
    "corrected": null,
    "page": "experimentos/057/",
    "report": "informes/057.md",
-   "data": []
+   "data": [
+    "datos/057-results.json"
+   ]
   }
  ]
 }
