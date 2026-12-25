@@ -483,6 +483,13 @@ export const SERIES: readonly Series[] = [
         result: 'Nacen más en 90 de 90 mundos: tantas crías como con un solo padre, en lugar de 25 veces menos. Las de un solo padre compiten mejor en 58 de 90.',
         learned: 'La misma mezcla da una población fértil o una casi estéril según quién pueda prestar su programa. Falta ver a un estéril invadir una población fértil.',
       },
+      {
+        id: '056-invasion-esteril', verdict: 'en-marcha', date: '2026-12-25',
+        question: '¿Puede un estéril invadir una población fértil?',
+        prediction: 'Si cualquiera puede ser pareja, un 10 % de estériles iría a más, y crecería más que si solo prestan los que crían.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
