@@ -1095,6 +1095,21 @@
    "data": [
     "datos/062-results.json"
    ]
+  },
+  {
+   "number": "063",
+   "series": "Tener dos padres",
+   "question": "¿Se adapta más despacio quien tiene dos padres?",
+   "prediction": "Un tiempo después de cambiar la comida, un solo padre ganaría a la mezcla. Y la mezcla tardaría más en superar a su propia población de antes del cambio.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-25",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/063/",
+   "report": "informes/063.md",
+   "data": []
   }
  ]
 }

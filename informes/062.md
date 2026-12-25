@@ -93,8 +93,8 @@ Eso encaja con que mezclarse haga adaptarse más despacio, o peor, a lo que toca
 
 ## Conclusión
 
-**Es la tercera fila de la tabla: este tipo de cambio no ayuda a la mezcla.** Tener dos padres cuesta lo mismo en un mundo que cambia que en uno quieto.
+**Es la tercera fila de la tabla: este tipo de cambio no ayuda a la mezcla.** No veo que tener dos padres salga más a cuenta en un mundo que cambia que en uno quieto.
 
-**Lo que no prueba:** que no ayude ningún cambio. Este va y viene entre dos comidas, a un solo ritmo. Tampoco dice nada de otras formas de mezclar: aquí se copia un trozo a ciegas, sin buscar el sitio equivalente en el otro programa.
+**Lo que no prueba:** que no ayude ningún cambio. Este va y viene entre dos comidas, a un solo ritmo. Tampoco dice nada de otras formas de mezclar: aquí se copia un trozo de la misma posición del otro programa, sin comprobar que allí haga lo mismo.
 
 **Siguiente paso posible:** medir la velocidad. Cambiar la comida una sola vez y enfrentar a las dos poblaciones poco después y mucho después. Si la mezcla se adapta más despacio, perderá más al principio que al final.
