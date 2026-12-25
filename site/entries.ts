@@ -514,6 +514,13 @@ export const SERIES: readonly Series[] = [
         result: 'Lo primero, sí: más crías fértiles con un extraño en 65 de 90 mundos (60 % frente a 49 %). Lo segundo, no: con una mutación salen iguales.',
         learned: 'Mezclarse enseña a aguantar la mezcla, y solo eso. No los hace más resistentes a los cambios al azar.',
       },
+      {
+        id: '060-morir-al-azar', verdict: 'en-marcha', date: '2026-12-25',
+        question: '¿Se cura la esterilidad si nadie vive para siempre?',
+        prediction: 'Con una muerte al azar igual para todos, los estériles acabarían siendo menos que sin ella, y no llegarían al 5 % de la población.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
