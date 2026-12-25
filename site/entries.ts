@@ -521,6 +521,13 @@ export const SERIES: readonly Series[] = [
         result: 'Se cura en 83 de 84 mundos. Sin accidentes, los estériles llegan al 47 % de la población; con muchos, casi siempre a cero. Seis poblaciones no aguantaron tantos accidentes.',
         learned: 'El contagio solo se mantiene porque aquí nadie muere de viejo. Con eso se entiende por qué se hundían los nacimientos en el 054.',
       },
+      {
+        id: '061-dos-padres-con-accidentes', verdict: 'en-marcha', date: '2026-12-25',
+        question: 'Si todos pueden morir por accidente, ¿sigue siendo mejor tener un solo padre?',
+        prediction: 'Con accidentes, los nacimientos ya no se hundirían al mezclarse con cualquiera. Aun así, las poblaciones de un solo padre competirían mejor.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
