@@ -74,7 +74,7 @@ Ejecutado el 2026-12-25. Datos en `results.json`.
 | Pocos (1 entre 1.000) | 0 % | 2 % | 3 % | 2 % | 0,2 % |
 | Muchos (1 entre 100) | 0 % | 0 % | 0 % | 0 % | 0 % |
 
-También con pocos accidentes hay menos estériles que sin ellos, en 72 de 81 mundos. Pero no siempre basta: en uno de cada cuatro mundos siguen siendo más del 25 %.
+También con pocos accidentes hay menos estériles que sin ellos, en 72 de 81 mundos. Pero no siempre basta: en 24 de 84 mundos siguen siendo más del 25 %.
 
 Nacen más crías cuantos más accidentes hay: 164.000 sin ellos, 335.000 con pocos y 515.000 con muchos (medianas). Sin accidentes, en 5 mundos casi dejan de nacer; con accidentes, en ninguno.
 

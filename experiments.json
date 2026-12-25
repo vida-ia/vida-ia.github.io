@@ -1061,6 +1061,21 @@
    "data": [
     "datos/060-results.json"
    ]
+  },
+  {
+   "number": "061",
+   "series": "Tener dos padres",
+   "question": "Si todos pueden morir por accidente, ¿sigue siendo mejor tener un solo padre?",
+   "prediction": "Con accidentes, los nacimientos ya no se hundirían al mezclarse con cualquiera. Aun así, las poblaciones de un solo padre competirían mejor.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-25",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/061/",
+   "report": "informes/061.md",
+   "data": []
   }
  ]
 }
