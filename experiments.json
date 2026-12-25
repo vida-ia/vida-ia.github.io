@@ -1027,6 +1027,21 @@
    "data": [
     "datos/058-results.json"
    ]
+  },
+  {
+   "number": "059",
+   "series": "Tener dos padres",
+   "question": "¿Aprenden a aguantar la mezcla?",
+   "prediction": "Los programas que evolucionaron mezclándose tendrían más crías fértiles al mezclarse con un extraño, pero menos cuando se les cambia una instrucción al azar.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-25",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/059/",
+   "report": "informes/059.md",
+   "data": []
   }
  ]
 }
