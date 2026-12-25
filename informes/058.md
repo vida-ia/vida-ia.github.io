@@ -57,3 +57,34 @@ Dos pruebas principales, binomiales sobre los mundos, bilaterales, umbral p < 0,
 seq 58001 58090 | xargs -P 3 -L 1 node --max-old-space-size=256 experiments/058-parejas-al-azar/run.ts
 node experiments/058-parejas-al-azar/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-25. Datos en `results.json`.
+
+**Validez: no se cumple.** Quedan 64 mundos válidos y había fijado 75. Por eso cuenta como "a medias", aunque las dos predicciones se cumplan.
+
+- **17 mundos** caen porque la prueba no acepta al 90 % de los padres. Pero en 16 de ellos no había ningún padre que mirar: nadie crió en los últimos 1.000 ticks. Escribí mal el criterio, que cuenta "no hay padres" como "la prueba falla". Solo en uno falla de verdad (acepta a 135 de 200).
+- **11 mundos** tienen menos de 20 estériles o menos de 20 fértiles, y 6 no llegan a 100 madres con pareja igualada. Algunos fallan por más de un motivo.
+
+En los 64 válidos:
+
+1. **Al azar:** más crías estériles con la pareja estéril en 64 de 64 mundos, p = 10⁻¹⁹.
+2. **Igualada:** también en 64 de 64, p = 10⁻¹⁹.
+
+| Crías estériles (mediana de los mundos) | Pareja estéril | Pareja fértil |
+|---|---|---|
+| Al azar | 34 % | 0,3 % |
+| Igualada: las dos cambian lo mismo | 39 % | 0,6 % |
+
+**Visto después:** contando los 84 mundos donde se pudo emparejar a las madres, sin excluir ninguno, sale 84 de 84 en las dos.
+
+Al final del seguimiento, los estériles son el 44 % de los vivos (mediana). En el 057 eran el 29 %, con otras poblaciones y otra prueba.
+
+## Conclusión
+
+**Es la primera fila de la tabla: la esterilidad se contagia.** Con la misma madre, el mismo sorteo y el mismo número de instrucciones cambiadas, una pareja estéril deja estéril a una de cada tres crías. Una fértil, casi a ninguna. No es que las estériles se parezcan menos: es que el trozo que prestan lleva dentro lo que está roto.
+
+El mínimo de mundos no se cumplió, pero no por algo que favorezca el resultado: en los mundos excluidos donde se pudo medir pasa lo mismo.
+
+**Visto después, sin explicar:** en 16 de 90 mundos dejan de nacer crías al final, y en algunos la mayoría de los vivos pasa la prueba de fertilidad. Podrían criar y no lo hacen.
