@@ -965,15 +965,17 @@
    "series": "Tener dos padres",
    "question": "¿Se aprovechan los que no crían?",
    "prediction": "Si solo puede ser pareja quien cría, nacerían más que cuando puede serlo cualquiera. Aun así, las poblaciones de un solo padre competirían mejor.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Nacen más en 90 de 90 mundos: tantas crías como con un solo padre, en lugar de 25 veces menos. Las de un solo padre compiten mejor en 58 de 90.",
+   "learned": "La misma mezcla da una población fértil o una casi estéril según quién pueda prestar su programa. Falta ver a un estéril invadir una población fértil.",
+   "verdict": "acierto",
    "date": "2026-12-25",
    "absence": false,
    "corrected": null,
    "page": "experimentos/055/",
    "report": "informes/055.md",
-   "data": []
+   "data": [
+    "datos/055-results.json"
+   ]
   }
  ]
 }

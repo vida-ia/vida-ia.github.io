@@ -57,3 +57,30 @@ La 2 se lee sola: gana uno, gana el otro, equivalentes o no se sabe.
 seq 55001 55090 | xargs -P 2 -L 1 node --max-old-space-size=256 experiments/055-padres-que-crian/run.ts
 node experiments/055-padres-que-crian/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-25. Datos en `results.json`.
+
+**Validez y controles positivos:** se cumplen. Los 90 mundos tienen todas las medidas y nadie se extinguió. El futuro de un padre gana a su población del tick 25.000 en 88 de 90, y con "cualquiera" nacen menos que con un padre en 90 de 90.
+
+1. **Es por quién puede prestar:** con "solo quien cría" nacen más que con "cualquiera" en 90 de 90 mundos, p = 2 × 10⁻²⁷. Predicción cumplida.
+2. **Sin aprovechados, mezclar tampoco compensa:** gana en 32 de 90 mundos, p = 0,008. Predicción cumplida.
+
+| Medianas, respecto a un padre | Solo quien cría | Cualquiera |
+|---|---|---|
+| Nacimientos | 1,04 | 0,04 |
+| Vivos al final | 0,99 | 0,78 |
+| Nacimientos que se mezclan | 99,9 % | 99,8 % |
+
+Otras secundarias, sin umbral: "solo quien cría" gana a "cualquiera" en 85 de 90 mundos llenos, y coloniza mejor que un padre en 42 de 90.
+
+## Conclusión
+
+**Los nacimientos no se hunden por mezclar programas, sino por quién puede ser pareja.** La misma operación, con la misma dosis, da una población fértil o una casi estéril. La diferencia es si puede prestar su programa quien no cría.
+
+Encaja con la idea de los aprovechados: ser pareja es gratis, y vivir mucho sin criar se convierte en una buena manera de extender el propio programa. La población entera lo paga.
+
+**Lo que no demuestra:** no he visto a un estéril invadir una población fértil. Además, elegir entre quienes crían premia a los que crían mucho, y parte de la recuperación puede venir de ahí.
+
+**Mezclar sigue sin ayudar.** Pierde contra un solo padre en 58 de 90 mundos. Es menos de los 7 de cada 10 que me había marcado como importante, y habla de esta forma tosca de mezclar, por posición.

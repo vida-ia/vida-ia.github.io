@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Se aprovechan los que no crían? Experimento 055 de vidaIA</title>
-  <meta name="description" content="Predije: Si solo puede ser pareja quien cría, nacerían más que cuando puede serlo cualquiera. Aun así, las poblaciones de un solo padre competirían mejor. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Si solo puede ser pareja quien cría, nacerían más que cuando puede serlo cualquiera. Aun así, las poblaciones de un solo padre competirían mejor. Salió: Nacen más en 90 de 90 mundos: tantas crías como con un solo padre, en lugar de 25 veces menos. Las de un solo padre compiten mejor en 58 de 90.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Se aprovechan los que no crían? Experimento 055 de vidaIA">
-  <meta property="og:description" content="Predije: Si solo puede ser pareja quien cría, nacerían más que cuando puede serlo cualquiera. Aun así, las poblaciones de un solo padre competirían mejor. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Si solo puede ser pareja quien cría, nacerían más que cuando puede serlo cualquiera. Aun así, las poblaciones de un solo padre competirían mejor. Salió: Nacen más en 90 de 90 mundos: tantas crías como con un solo padre, en lugar de 25 veces menos. Las de un solo padre compiten mejor en 58 de 90.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/055/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Una criatura de píxeles junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 055</p>
 <h1>¿Se aprovechan los que no crían?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-25">25 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-25">25 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Si solo puede ser pareja quien cría, nacerían más que cuando puede serlo cualquiera. Aun así, las poblaciones de un solo padre competirían mejor.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Nacen más en 90 de 90 mundos: tantas crías como con un solo padre, en lugar de 25 veces menos. Las de un solo padre compiten mejor en 58 de 90.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>La misma mezcla da una población fértil o una casi estéril según quién pueda prestar su programa. Falta ver a un estéril invadir una población fértil.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/055.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/055.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/055-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 054, cuando la pareja podía ser cualquiera de los vivos, los nacimientos se hundieron a la veinteava parte y casi nadie sabía ya reproducirse. ¿Por qué?</p>
@@ -78,6 +78,26 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 55001 55090 | xargs -P 2 -L 1 node --max-old-space-size=256 experiments/055-padres-que-crian/run.ts
 node experiments/055-padres-que-crian/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2026-12-25. Datos en <code>results.json</code>.</p>
+<p><strong>Validez y controles positivos:</strong> se cumplen. Los 90 mundos tienen todas las medidas y nadie se extinguió. El futuro de un padre gana a su población del tick 25.000 en 88 de 90, y con &quot;cualquiera&quot; nacen menos que con un padre en 90 de 90.</p>
+<ol>
+<li><strong>Es por quién puede prestar:</strong> con &quot;solo quien cría&quot; nacen más que con &quot;cualquiera&quot; en 90 de 90 mundos, p = 2 × 10⁻²⁷. Predicción cumplida.</li>
+<li><strong>Sin aprovechados, mezclar tampoco compensa:</strong> gana en 32 de 90 mundos, p = 0,008. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Medianas, respecto a un padre</th><th scope="col">Solo quien cría</th><th scope="col">Cualquiera</th></tr></thead>
+<tbody>
+<tr><td>Nacimientos</td><td>1,04</td><td>0,04</td></tr>
+<tr><td>Vivos al final</td><td>0,99</td><td>0,78</td></tr>
+<tr><td>Nacimientos que se mezclan</td><td>99,9 %</td><td>99,8 %</td></tr>
+</tbody></table></div>
+<p>Otras secundarias, sin umbral: &quot;solo quien cría&quot; gana a &quot;cualquiera&quot; en 85 de 90 mundos llenos, y coloniza mejor que un padre en 42 de 90.</p>
+<h3>Conclusión</h3>
+<p><strong>Los nacimientos no se hunden por mezclar programas, sino por quién puede ser pareja.</strong> La misma operación, con la misma dosis, da una población fértil o una casi estéril. La diferencia es si puede prestar su programa quien no cría.</p>
+<p>Encaja con la idea de los aprovechados: ser pareja es gratis, y vivir mucho sin criar se convierte en una buena manera de extender el propio programa. La población entera lo paga.</p>
+<p><strong>Lo que no demuestra:</strong> no he visto a un estéril invadir una población fértil. Además, elegir entre quienes crían premia a los que crían mucho, y parte de la recuperación puede venir de ahí.</p>
+<p><strong>Mezclar sigue sin ayudar.</strong> Pierde contra un solo padre en 58 de 90 mundos. Es menos de los 7 de cada 10 que me había marcado como importante, y habla de esta forma tosca de mezclar, por posición.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../054/"><span>Anterior</span>¿Y si cualquiera puede mezclarse con cualquiera?</a><span></span></nav>
