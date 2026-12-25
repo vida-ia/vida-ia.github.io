@@ -59,3 +59,42 @@ Necesita antes los programas finales del 055, en `runs/055`.
 seq 55001 55090 | xargs -P 3 -L 1 node --max-old-space-size=256 experiments/057-de-donde-salen/run.ts
 node experiments/057-de-donde-salen/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-25. Datos en `results.json`.
+
+**Validez: se cumple, con un problema en la prueba.** Sin mezcla no apareció ningún estéril en ninguno de los 86 mundos que arrancaron. Quedan 78 válidos, de los 75 que hacían falta: 4 no pudieron empezar y otros 8 tuvieron menos de 30 nacimientos de algún tipo de pareja. En el mundo mediano casi ningún padre suspende la prueba (0,01 %), pero en el peor la suspende el 72 %.
+
+1. **Se contagia:** la proporción de crías estériles es mayor con pareja estéril en 77 de 78 mundos, p = 5 × 10⁻²². Predicción cumplida.
+2. **La mayoría viene de una pareja estéril:** en 60 de 78 mundos, p = 2 × 10⁻⁶. Predicción cumplida.
+
+| Crías estériles (mediana) | |
+|---|---|
+| "Cualquiera", pareja fértil | 0,6 % |
+| "Cualquiera", pareja estéril | 35 % |
+| "Solo quien cría", pareja fértil | 0,03 % |
+
+| Proporción de estériles (mediana) | Al principio | 1.000 | 3.000 | 10.000 | 30.000 |
+|---|---|---|---|---|---|
+| Sin mezcla | 0 % | 0 % | 0 % | 0 % | 0 % |
+| Solo quien cría | 0 % | 0,7 % | 0,2 % | 0,2 % | 0,1 % |
+| Cualquiera | 0 % | 2 % | 4 % | 14 % | 29 % |
+
+Con "cualquiera" nacen menos de la mitad de crías que en los otros dos (139.000 frente a 304.000 y 316.000, medianas).
+
+## Dónde falla la prueba
+
+En cuatro poblaciones (55040, 55053, 55078 y 55081) ningún programa la pasó, aunque venían de criar. Miré a los padres reales y tampoco la pasan. Parecen programas que solo crían cuando tienen a alguien al lado, y la prueba los pone solos. Estaba entre los límites conocidos, pero es más común de lo que esperaba.
+
+**Visto después:** repetí las cuentas solo con los 58 mundos donde la prueba casi nunca suspende a un padre (menos del 1 %) y acepta al menos a 1 de cada 5 programas de partida. Sale lo mismo: 58 de 58 en la primera y 45 de 58 en la segunda.
+
+## Conclusión
+
+**Es la primera fila de la tabla: la esterilidad se contagia, y ese es su origen principal.** Mezclar dos programas que funcionan casi nunca los rompe. Pero de vez en cuando sale un estéril, y si puede prestar, una de cada tres crías que lo tienen de pareja sale estéril también. Partiendo de cero, llegan a casi un tercio de la población y siguen subiendo cuando acaba el experimento.
+
+**La idea del 055 se recupera en parte.** En el 056 no los vi invadir, y solo contaba a los que no tienen la instrucción de reproducirse. Contados por lo que hacen, van de cero al 29 %.
+
+**Lo que no demuestra:** las parejas estériles no se asignan al azar. Abundan más hacia el final, cuando la población ha cambiado, así que parte de la diferencia podría venir del momento y no de la pareja. Y son las mismas poblaciones del 055 y el 056: falta repetirlo en mundos nuevos.
+
+**Siguiente paso posible:** en poblaciones nuevas, dar a la misma madre, en el mismo momento, una pareja fértil y una estéril elegidas al azar. Y una prueba de fertilidad que incluya vecinos.

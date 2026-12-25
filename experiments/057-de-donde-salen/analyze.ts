@@ -1,5 +1,5 @@
 /** Preregistered analysis: needs seeds 55001 to 55090 of runs/057; writes results.json next to this file. */
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { equivalenceP } from '../equivalence.ts';
 import { binomialP, median } from '../stats.ts';
@@ -10,7 +10,9 @@ interface Births { births: number; sterile: number }
 interface Followed { moments: Moment[]; tally: Record<'fertile' | 'sterile' | 'alone', Births>; doubtful: number }
 type Rule = 'none' | 'breeders' | 'anyone';
 type Row = { seed: number; at: number[]; working: number } & Record<Rule, Followed>;
-const rows = Array.from({ length: 90 }, (_, i): Row => JSON.parse(readFileSync(path(`../../runs/057/${55_001 + i}.json`), 'utf8')));
+// Changed after running: four populations had no program that passed the test, so their worlds could not start.
+const files = Array.from({ length: 90 }, (_, i) => path(`../../runs/057/${55_001 + i}.json`));
+const rows = files.filter((file) => existsSync(file)).map((file): Row => JSON.parse(readFileSync(file, 'utf8')));
 const RULES: Rule[] = ['none', 'breeders', 'anyone'];
 const MIN_BIRTHS = 30;
 const alive = rows.filter((r) => RULES.every((rule) => r[rule].moments.every((m) => m.living > 0)));
@@ -28,7 +30,10 @@ const each = <T>(measure: (rule: Rule) => T) => Object.fromEntries(RULES.map((ru
 /** Share of the sterile children of mixed births whose partner was sterile too. */
 const fromSterile = (f: Followed) => f.tally.sterile.sterile / (f.tally.sterile.sterile + f.tally.fertile.sterile || 1);
 const doubtful = (f: Followed) => f.doubtful / (f.tally.fertile.births + f.tally.sterile.births);
+// Post hoc: only worlds where the test rarely fails a program that is having children, and where it accepts a fair part of the population.
+const trusted = valid.filter((r) => doubtful(r.anyone) < 0.01 && doubtful(r.breeders) < 0.01 && r.working >= 0.2);
 const summary = {
+  notStarted: files.length - rows.length,
   alive: alive.length,
   valid: valid.length,
   // Without mixing or mutation nobody can become sterile.
@@ -37,6 +42,16 @@ const summary = {
   worstMiss: Math.max(...valid.map((r) => doubtful(r.anyone))),
   contagious: above(valid.map((r) => rate(r.anyone.tally.sterile) - rate(r.anyone.tally.fertile))),
   mostlyFromSterile: above(valid.map((r) => fromSterile(r.anyone) - 0.5)),
+  postHoc: {
+    trusted: trusted.length,
+    contagious: above(trusted.map((r) => rate(r.anyone.tally.sterile) - rate(r.anyone.tally.fertile))),
+    mostlyFromSterile: above(trusted.map((r) => fromSterile(r.anyone) - 0.5)),
+    sterileShare: each((rule) => median(trusted.map((r) => share(r[rule].moments.at(-1)!)))),
+    sterileChildren: ['fertile', 'sterile'].map((_, i) => median(trusted.map((r) => rate(r.anyone.tally[i ? 'sterile' : 'fertile'])))),
+    breedersFertilePartner: median(trusted.map((r) => rate(r.breeders.tally.fertile))),
+    fromSterile: median(trusted.map((r) => fromSterile(r.anyone))),
+    sterilePartners: median(trusted.map((r) => r.anyone.tally.sterile.births / (r.anyone.tally.sterile.births + r.anyone.tally.fertile.births))),
+  },
   secondary: {
     working: median(rows.map((r) => r.working)),
     sterileShare: each((rule) => rows[0].at.map((_, i) => median(alive.map((r) => share(r[rule].moments[i]))))),
