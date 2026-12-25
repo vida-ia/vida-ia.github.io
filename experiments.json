@@ -925,6 +925,21 @@
    "data": [
     "datos/052-results.json"
    ]
+  },
+  {
+   "number": "053",
+   "series": "Tener dos padres",
+   "question": "¿Mejoran más deprisa si heredan de dos?",
+   "prediction": "Con el mismo tiempo, las poblaciones que se mezclan ganarían a las de un solo padre en más de la mitad de los mundos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-25",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/053/",
+   "report": "informes/053.md",
+   "data": []
   }
  ]
 }
