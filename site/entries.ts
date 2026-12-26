@@ -555,7 +555,7 @@ export const SERIES: readonly Series[] = [
         question: '¿Puede la mezcla juntar dos mejoras?',
         prediction: 'Si dos poblaciones hermanas mejoran por separado y luego se juntan, ganaría quien se mezcla a veces. Y le iría mejor que cuando solo hay una hermana.',
         result: 'Ninguna de las dos. Con dos hermanas la mezcla gana en 82 de 150 mundos, un empate, y no le va mejor que con una sola. Una diferencia grande queda descartada.',
-        learned: 'Ni poniéndoselo fácil junta las mejoras. Quizá porque copia el trozo de la misma posición, y las hermanas ya no tienen las instrucciones en el mismo orden.',
+        learned: 'Ni poniéndoselo fácil junta las mejoras. Las hermanas conservan el esqueleto del programa, pero ya no los detalles, y cuatro de cada diez crías mezcladas salen estériles.',
       },
     ],
   },

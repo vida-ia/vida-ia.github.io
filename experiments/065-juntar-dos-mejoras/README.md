@@ -95,4 +95,19 @@ Con esto respondo, para este mundo, a la idea con la que empezó la serie. Mezcl
 - una barre a la otra antes de que dé tiempo a mezclarlas;
 - el trozo cae en mal sitio, porque se copia de la misma posición y las hermanas ya no tienen las instrucciones en el mismo orden.
 
-**Siguiente paso posible:** mirar la tercera. En los seres vivos, los cromosomas se emparejan por su parecido antes de cruzarse. Aquí nadie los alinea.
+## Exploración posterior: ¿cuánto comparten las dos hermanas?
+
+Hecha después de publicar el resultado, sin prerregistro, con 24 semillas de fuera (65980 a 66003) y `sisters.ts`. Comparo pares de programas fértiles, alineándolos lo mejor posible. Medianas:
+
+| | Dentro de una hermana | Entre las dos hermanas |
+|---|---|---|
+| Instrucciones idénticas | 56 % | 15 % |
+| Instrucciones del mismo tipo | 89 % | 72 % |
+| Del mismo tipo, con una de las dos barajada | 43 % | 41 % |
+| Crías fértiles al mezclarlos | 94 % | 60 % |
+
+**Las hermanas conservan el esqueleto del programa, pero no los detalles.** Hacen las mismas clases de cosas en un orden parecido, con otros registros y otros números. Un trozo de una puede usar un registro que en la otra guarda algo distinto. Encaja con que cuatro de cada diez crías mezcladas salgan estériles.
+
+Así que la tercera salida, tal como la escribí, se queda corta: alinear los programas no bastaría. La cifra de instrucciones idénticas es un mínimo, porque cuenta como distintos también los números que el programa no usa.
+
+**Siguiente paso posible:** separar a las hermanas menos tiempo, para que haya dos mejoras y todavía se entiendan.
