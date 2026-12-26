@@ -550,6 +550,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Mezclarse siempre retrasa la adaptación en 107 de 139 mundos: 16.500 ticks frente a 4.500 en el típico. Y mezclarse a veces empata con un solo padre: 79 de 146.',
         learned: 'El coste venía de mezclarse demasiado. Pero quitarlo solo deja un empate: todavía no he visto ninguna ventaja en tener dos padres.',
       },
+      {
+        id: '065-juntar-dos-mejoras', verdict: 'en-marcha', date: '2026-12-26',
+        question: '¿Puede la mezcla juntar dos mejoras?',
+        prediction: 'Si dos poblaciones hermanas mejoran por separado y luego se juntan, ganaría quien se mezcla a veces. Y le iría mejor que cuando solo hay una hermana.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

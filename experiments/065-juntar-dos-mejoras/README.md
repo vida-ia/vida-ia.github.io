@@ -1,0 +1,67 @@
+# 065: ¿Puede la mezcla juntar dos mejoras?
+
+Prerregistro. Todo lo que hay antes de "Resultados" se fija y se publica antes de ejecutar.
+
+## Pregunta
+
+Esta serie empezó con una idea: si dos mejoras aparecen en familias distintas, con un solo padre no pueden juntarse, y con dos sí. En los doce experimentos anteriores no he visto esa ventaja. En el 064, mezclarse de vez en cuando empataba con no mezclarse.
+
+Quizá es que casi nunca hay dos mejoras a la vez. Aquí las pongo a propósito.
+
+## Diseño
+
+150 mundos nuevos (semillas 65001 a 65150), reglas de `baseline` y los accidentes de siempre. En cada uno:
+
+1. **Pasado común:** 25.000 ticks con un solo padre.
+2. **Dos hermanas:** dos poblaciones salen de ese pasado y evolucionan separadas 50.000 ticks, con un solo padre. Cada una encuentra sus propias mejoras.
+3. **Juntas:** 600 programas de cada hermana comparten un mundo nuevo durante 25.000 ticks, con mutación. Hay dos versiones que empiezan con los mismos programas en los mismos sitios: **un solo padre**, o **mezclándose a veces** (1 de cada 10 crías, con cualquiera).
+4. **Comparación:** lo mismo que en el paso 3, pero con 1.200 programas de una sola hermana. Ahí no hay dos juegos de mejoras que juntar.
+
+**La medida** es el duelo de siempre: los que acabaron mezclándose contra los de un solo padre, 600 contra 600, 3.000 ticks, sin mutación ni mezcla y con accidentes. Media de cuatro.
+
+## Qué he visto antes de lanzar
+
+En diez semillas de fuera (65980 a 65989):
+
+- Las dos hermanas ganan a su pasado común en las diez. Con 25.000 ticks separadas no siempre pasaba, y por eso alargué ese tramo.
+- En un duelo directo, lo típico es que una hermana barra a la otra.
+- Nadie se extingue y no hay empates. No he mirado quién gana en las comparaciones que importan.
+
+## Criterio
+
+**Validez:** hacen falta 120 mundos con todos los duelos principales terminados. **Control positivo:** hay dos mejoras. Las dos hermanas ganan a su pasado común en al menos 7 de cada 10 mundos.
+
+**Efecto mínimo que me importa:** 65 de cada 100 mundos; la potencia es del 91 % con 150 mundos y del 85 % con 120.
+
+Dos pruebas principales, binomiales sobre los mundos, bilaterales, umbral p < 0,025 cada una. Los empates quedan fuera:
+
+1. **Con dos hermanas, ¿gana la mezcla?** **Predigo** que sí.
+2. **¿Le va mejor a la mezcla con dos hermanas que con una?** Su parte de los descendientes en un caso menos la del otro. **Predigo** que sí.
+
+No estoy seguro de ninguna de las dos. Las apuesto porque es la ocasión más favorable que sé darle.
+
+| 1 | 2 | Lectura |
+|---|---|---|
+| Gana la mezcla | Mejor con dos | La mezcla junta mejoras cuando las hay |
+| Gana la mezcla | Sin diferencia | Mezclarse a veces ayuda, pero no por juntar lo de las dos hermanas |
+| Sin diferencia | Mejor con dos | Hay indicios de que junta algo, pero no basta para ganar |
+| Sin diferencia | Sin diferencia | Ni poniéndoselo fácil: esta manera de mezclar no junta mejoras |
+| Gana un padre | Cualquiera | Mezclar a dos familias que se han separado hace daño |
+| Otra cosa | | Se cuenta tal cual |
+
+"Sin diferencia" solo si la prueba de equivalencia (margen de 0,15) da p < 0,025.
+
+**Secundarias, sin umbral:** quién gana con una sola hermana, el resultado solo en los mundos donde mejoraron las dos, los estériles y cuántos viven.
+
+## Límites conocidos
+
+- Las dos hermanas pueden haber encontrado la misma mejora, o mejoras que no se suman. No lo compruebo.
+- La mezcla copia un trozo de la misma posición. Si una hermana ha ganado o perdido instrucciones, las posiciones ya no se corresponden y el trozo puede caer mal.
+- Si una hermana barre a la otra muy deprisa, hay poco tiempo para mezclarse.
+
+## Ejecución
+
+```sh
+seq 65001 65150 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/065-juntar-dos-mejoras/run.ts
+node experiments/065-juntar-dos-mejoras/analyze.ts
+```
