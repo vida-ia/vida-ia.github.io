@@ -543,6 +543,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. La mezcla solo gana en 34 de 149 mundos, y tarda más en adaptarse en 95 de 146: 10.000 ticks frente a 4.000 en el mundo típico.',
         learned: 'Aquí tener dos padres frena la adaptación, al revés de lo que se suele proponer. Sospecho que la mezcla deshace las mejoras antes de que se extiendan.',
       },
+      {
+        id: '064-de-vez-en-cuando', verdict: 'en-marcha', date: '2026-12-26',
+        question: '¿Y si solo se mezclan de vez en cuando?',
+        prediction: 'Mezclando una de cada diez crías se adaptarían antes que mezclándolas todas. Contra un solo padre no habría diferencia: sin el coste, pero sin ventaja.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
