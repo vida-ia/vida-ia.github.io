@@ -65,3 +65,34 @@ No estoy seguro de ninguna de las dos. Las apuesto porque es la ocasión más fa
 seq 65001 65150 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/065-juntar-dos-mejoras/run.ts
 node experiments/065-juntar-dos-mejoras/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-26, con una parada por falta de memoria. Los mundos ya guardados no se repitieron. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. Los 150 mundos son válidos y en 144 las dos hermanas ganan a su pasado común: había dos mejoras.
+
+1. **Con dos hermanas, la mezcla no gana:** 82 de 150 mundos, p = 0,29. La prueba de equivalencia da p = 0,006, así que una diferencia de 65 de cada 100 mundos queda descartada. Predicción fallada.
+2. **Tampoco le va mejor que con una sola hermana:** en 80 de 146, p = 0,28; equivalencia, p = 0,007. Predicción fallada.
+
+| Mundos en los que gana la mezcla | |
+|---|---|
+| Con dos hermanas | 82 de 150 |
+| Con dos hermanas, solo donde mejoraron las dos | 79 de 144 |
+| Con una sola hermana | 64 de 150 |
+
+Los estériles (de 3,5 % a 4,2 %) y los vivos (de 940 a 950) son casi los mismos en todos los casos.
+
+## Conclusión
+
+**Es la cuarta fila de la tabla: ni poniéndoselo fácil, esta manera de mezclar junta mejoras.** Con dos poblaciones que han mejorado por separado, mezclar una de cada diez crías acaba igual que no mezclar ninguna.
+
+Con esto respondo, para este mundo, a la idea con la que empezó la serie. Mezclarse mucho cuesta. Mezclarse poco no cuesta, pero tampoco da nada que yo pueda detectar.
+
+**Lo que no prueba:** que juntar mejoras sea imposible aquí. Quedan tres salidas, y no sé cuál es:
+
+- las dos hermanas encontraron mejoras que no se suman;
+- una barre a la otra antes de que dé tiempo a mezclarlas;
+- el trozo cae en mal sitio, porque se copia de la misma posición y las hermanas ya no tienen las instrucciones en el mismo orden.
+
+**Siguiente paso posible:** mirar la tercera. En los seres vivos, los cromosomas se emparejan por su parecido antes de cruzarse. Aquí nadie los alinea.

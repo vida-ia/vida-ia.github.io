@@ -460,7 +460,7 @@ export const SERIES: readonly Series[] = [
       'Mezclarse con los vecinos da casi igual. Mezclarse con cualquiera es un desastre: casi todos viven, pero casi nadie se reproduce.',
       'La culpa no es de la mezcla, sino de quién puede ser pareja. Si solo prestan los que crían, los nacimientos se recuperan, aunque tener un solo padre sigue siendo mejor.',
       'La mezcla estropea algún programa de vez en cuando, el trozo roto se contagia y los estériles no mueren nunca. Si todos pueden morir por accidente, la esterilidad casi desaparece.',
-      'Ni así compensa: un solo padre sigue compitiendo mejor. Tampoco en un mundo donde la comida cambia cada cierto tiempo, que es donde se supone que tener dos padres ayuda: quien se mezcla se adapta más despacio. Si solo se mezcla una de cada diez crías, el coste desaparece, pero sin ganar nada a cambio.',
+      'Ni así compensa: un solo padre sigue compitiendo mejor. Tampoco en un mundo donde la comida cambia cada cierto tiempo, que es donde se supone que tener dos padres ayuda: quien se mezcla se adapta más despacio. Si solo se mezcla una de cada diez crías, el coste desaparece, pero sin ganar nada a cambio. Ni siquiera cuando junto a dos poblaciones que han mejorado por separado.',
     ],
     entries: [
       {
@@ -551,11 +551,11 @@ export const SERIES: readonly Series[] = [
         learned: 'El coste venía de mezclarse demasiado. Pero quitarlo solo deja un empate: todavía no he visto ninguna ventaja en tener dos padres.',
       },
       {
-        id: '065-juntar-dos-mejoras', verdict: 'en-marcha', date: '2026-12-26',
+        id: '065-juntar-dos-mejoras', verdict: 'fallo', date: '2026-12-26',
         question: '¿Puede la mezcla juntar dos mejoras?',
         prediction: 'Si dos poblaciones hermanas mejoran por separado y luego se juntan, ganaría quien se mezcla a veces. Y le iría mejor que cuando solo hay una hermana.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Ninguna de las dos. Con dos hermanas la mezcla gana en 82 de 150 mundos, un empate, y no le va mejor que con una sola. Una diferencia grande queda descartada.',
+        learned: 'Ni poniéndoselo fácil junta las mejoras. Quizá porque copia el trozo de la misma posición, y las hermanas ya no tienen las instrucciones en el mismo orden.',
       },
     ],
   },
