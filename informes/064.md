@@ -57,3 +57,35 @@ Dos pruebas principales, binomiales sobre los mundos, bilaterales, umbral p < 0,
 seq 64001 64150 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/064-de-vez-en-cuando/run.ts
 node experiments/064-de-vez-en-cuando/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-26, con una parada por falta de memoria. Los mundos ya guardados no se repitieron. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. Hay 146 mundos válidos; en los otros cuatro, algún duelo de antes del cambio acabó vacío. Se repite el 063: "siempre" tarda más que "nunca" en 107 de 139 mundos, p = 1 × 10⁻¹⁰.
+
+1. **"Siempre" tarda más que "a veces":** en 107 de 139 mundos, p = 1 × 10⁻¹⁰. Predicción cumplida.
+2. **"A veces" compite igual que "nunca":** gana en 79 de 146, p = 0,36. La prueba de equivalencia da p = 0,004, así que una diferencia de 65 de cada 100 mundos queda descartada. Predicción cumplida.
+
+Los números del control y de la primera prueba coinciden por casualidad. Lo he comprobado: en 38 de los 146 mundos las dos comparaciones salen distintas.
+
+| | Nunca | A veces | Siempre |
+|---|---|---|---|
+| Se superan a sí mismas en 50.000 ticks | 140 de 146 | 142 de 146 | 106 de 146 |
+| Tiempo mediano | 4.000 | 4.500 | 16.500 |
+| Estériles (mediana) | 4,5 % | 5 % | 9,5 % |
+| Vivos (mediana) | 868 | 883 | 866 |
+
+**Secundarias:** "a veces" gana a "siempre" en 115 de 146 encuentros, y "siempre" gana a "nunca" en 41 de 146. En tiempo, "a veces" y "nunca" tampoco se distinguen (74 de 136).
+
+En el 063, la mezcla ya perdía con banquetes antes del cambio. Aquí no se ve: gana en 67 de 142.
+
+## Conclusión
+
+**Es la segunda fila de la tabla: el coste venía de mezclarse demasiado, pero sigo sin ver ventajas.** Con una de cada diez crías mezcladas, las poblaciones se adaptan y compiten como las de un solo padre.
+
+Con el trabajo de Green y Noakes solo encaja a medias. Mezclarse poco sale mejor que mezclarse mucho, pero aquí no aparece la ventaja que en sus modelos tiene el sexo.
+
+**Lo que no prueba:** que la causa sea la que sospecho, que la mezcla deshace las mejoras. Cualquier daño por mezclar bajaría igual al mezclar menos. Tampoco descarta una ventaja pequeña, menor que la que podía detectar.
+
+**Siguiente paso posible:** darle a la mezcla la ocasión más favorable, con dos mejoras distintas repartidas entre dos grupos, y ver si es capaz de juntarlas en un mismo programa.

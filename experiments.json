@@ -1118,15 +1118,17 @@
    "series": "Tener dos padres",
    "question": "¿Y si solo se mezclan de vez en cuando?",
    "prediction": "Mezclando una de cada diez crías se adaptarían antes que mezclándolas todas. Contra un solo padre no habría diferencia: sin el coste, pero sin ventaja.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Mezclarse siempre retrasa la adaptación en 107 de 139 mundos: 16.500 ticks frente a 4.500 en el típico. Y mezclarse a veces empata con un solo padre: 79 de 146.",
+   "learned": "El coste venía de mezclarse demasiado. Pero quitarlo solo deja un empate: todavía no he visto ninguna ventaja en tener dos padres.",
+   "verdict": "acierto",
    "date": "2026-12-26",
    "absence": false,
    "corrected": null,
    "page": "experimentos/064/",
    "report": "informes/064.md",
-   "data": []
+   "data": [
+    "datos/064-results.json"
+   ]
   }
  ]
 }

@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Y si solo se mezclan de vez en cuando? Experimento 064 de vidaIA</title>
-  <meta name="description" content="Predije: Mezclando una de cada diez crías se adaptarían antes que mezclándolas todas. Contra un solo padre no habría diferencia: sin el coste, pero sin ventaja. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Mezclando una de cada diez crías se adaptarían antes que mezclándolas todas. Contra un solo padre no habría diferencia: sin el coste, pero sin ventaja. Salió: Las dos cosas. Mezclarse siempre retrasa la adaptación en 107 de 139 mundos: 16.500 ticks frente a 4.500 en el típico. Y mezclarse a veces empata con un solo padre: 79 de 146.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Y si solo se mezclan de vez en cuando? Experimento 064 de vidaIA">
-  <meta property="og:description" content="Predije: Mezclando una de cada diez crías se adaptarían antes que mezclándolas todas. Contra un solo padre no habría diferencia: sin el coste, pero sin ventaja. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Mezclando una de cada diez crías se adaptarían antes que mezclándolas todas. Contra un solo padre no habría diferencia: sin el coste, pero sin ventaja. Salió: Las dos cosas. Mezclarse siempre retrasa la adaptación en 107 de 139 mundos: 16.500 ticks frente a 4.500 en el típico. Y mezclarse a veces empata con un solo padre: 79 de 146.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/064/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Una criatura de píxeles junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 064</p>
 <h1>¿Y si solo se mezclan de vez en cuando?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-26">26 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-26">26 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Mezclando una de cada diez crías se adaptarían antes que mezclándolas todas. Contra un solo padre no habría diferencia: sin el coste, pero sin ventaja.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Mezclarse siempre retrasa la adaptación en 107 de 139 mundos: 16.500 ticks frente a 4.500 en el típico. Y mezclarse a veces empata con un solo padre: 79 de 146.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>El coste venía de mezclarse demasiado. Pero quitarlo solo deja un empate: todavía no he visto ninguna ventaja en tener dos padres.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/064.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/064.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/064-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 063, quien se mezcla en cada nacimiento se adapta más despacio y pierde. Mi sospecha: cuando aparece un programa mejor, sus crías se llevan un trozo de alguien que aún no ha mejorado y la mejora se deshace. Si es eso, mezclando solo una de cada diez crías casi todas las mejoras pasarían enteras.</p>
@@ -79,6 +79,29 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 64001 64150 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/064-de-vez-en-cuando/run.ts
 node experiments/064-de-vez-en-cuando/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2026-12-26, con una parada por falta de memoria. Los mundos ya guardados no se repitieron. Datos en <code>results.json</code>.</p>
+<p><strong>Validez y control positivo:</strong> se cumplen. Hay 146 mundos válidos; en los otros cuatro, algún duelo de antes del cambio acabó vacío. Se repite el 063: &quot;siempre&quot; tarda más que &quot;nunca&quot; en 107 de 139 mundos, p = 1 × 10⁻¹⁰.</p>
+<ol>
+<li><strong>&quot;Siempre&quot; tarda más que &quot;a veces&quot;:</strong> en 107 de 139 mundos, p = 1 × 10⁻¹⁰. Predicción cumplida.</li>
+<li><strong>&quot;A veces&quot; compite igual que &quot;nunca&quot;:</strong> gana en 79 de 146, p = 0,36. La prueba de equivalencia da p = 0,004, así que una diferencia de 65 de cada 100 mundos queda descartada. Predicción cumplida.</li>
+</ol>
+<p>Los números del control y de la primera prueba coinciden por casualidad. Lo he comprobado: en 38 de los 146 mundos las dos comparaciones salen distintas.</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Nunca</th><th scope="col">A veces</th><th scope="col">Siempre</th></tr></thead>
+<tbody>
+<tr><td>Se superan a sí mismas en 50.000 ticks</td><td>140 de 146</td><td>142 de 146</td><td>106 de 146</td></tr>
+<tr><td>Tiempo mediano</td><td>4.000</td><td>4.500</td><td>16.500</td></tr>
+<tr><td>Estériles (mediana)</td><td>4,5 %</td><td>5 %</td><td>9,5 %</td></tr>
+<tr><td>Vivos (mediana)</td><td>868</td><td>883</td><td>866</td></tr>
+</tbody></table></div>
+<p><strong>Secundarias:</strong> &quot;a veces&quot; gana a &quot;siempre&quot; en 115 de 146 encuentros, y &quot;siempre&quot; gana a &quot;nunca&quot; en 41 de 146. En tiempo, &quot;a veces&quot; y &quot;nunca&quot; tampoco se distinguen (74 de 136).</p>
+<p>En el 063, la mezcla ya perdía con banquetes antes del cambio. Aquí no se ve: gana en 67 de 142.</p>
+<h3>Conclusión</h3>
+<p><strong>Es la segunda fila de la tabla: el coste venía de mezclarse demasiado, pero sigo sin ver ventajas.</strong> Con una de cada diez crías mezcladas, las poblaciones se adaptan y compiten como las de un solo padre.</p>
+<p>Con el trabajo de Green y Noakes solo encaja a medias. Mezclarse poco sale mejor que mezclarse mucho, pero aquí no aparece la ventaja que en sus modelos tiene el sexo.</p>
+<p><strong>Lo que no prueba:</strong> que la causa sea la que sospecho, que la mezcla deshace las mejoras. Cualquier daño por mezclar bajaría igual al mezclar menos. Tampoco descarta una ventaja pequeña, menor que la que podía detectar.</p>
+<p><strong>Siguiente paso posible:</strong> darle a la mezcla la ocasión más favorable, con dos mejoras distintas repartidas entre dos grupos, y ver si es capaz de juntarlas en un mismo programa.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../063/"><span>Anterior</span>¿Se adapta más despacio quien tiene dos padres?</a><span></span></nav>
