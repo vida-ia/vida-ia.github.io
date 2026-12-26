@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Se adapta más despacio quien tiene dos padres? Experimento 063 de vidaIA</title>
-  <meta name="description" content="Predije: Un tiempo después de cambiar la comida, un solo padre ganaría a la mezcla. Y la mezcla tardaría más en superar a su propia población de antes del cambio. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Un tiempo después de cambiar la comida, un solo padre ganaría a la mezcla. Y la mezcla tardaría más en superar a su propia población de antes del cambio. Salió: Las dos cosas. La mezcla solo gana en 34 de 149 mundos, y tarda más en adaptarse en 95 de 146: 10.000 ticks frente a 4.000 en el mundo típico.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Se adapta más despacio quien tiene dos padres? Experimento 063 de vidaIA">
-  <meta property="og:description" content="Predije: Un tiempo después de cambiar la comida, un solo padre ganaría a la mezcla. Y la mezcla tardaría más en superar a su propia población de antes del cambio. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Un tiempo después de cambiar la comida, un solo padre ganaría a la mezcla. Y la mezcla tardaría más en superar a su propia población de antes del cambio. Salió: Las dos cosas. La mezcla solo gana en 34 de 149 mundos, y tarda más en adaptarse en 95 de 146: 10.000 ticks frente a 4.000 en el mundo típico.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/063/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Una criatura de píxeles junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 063</p>
 <h1>¿Se adapta más despacio quien tiene dos padres?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-25">25 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-26">26 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Un tiempo después de cambiar la comida, un solo padre ganaría a la mezcla. Y la mezcla tardaría más en superar a su propia población de antes del cambio.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. La mezcla solo gana en 34 de 149 mundos, y tarda más en adaptarse en 95 de 146: 10.000 ticks frente a 4.000 en el mundo típico.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Aquí tener dos padres frena la adaptación, al revés de lo que se suele proponer. Sospecho que la mezcla deshace las mejoras antes de que se extiendan.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/063.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/063.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/063-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 062 la mezcla perdía con la comida del momento, y con la otra no se veía diferencia. Lo vi después de tener los datos. Si es real, una explicación es que quien se mezcla se adapta más despacio. Aquí repito lo primero en mundos nuevos y mido lo segundo.</p>
@@ -84,6 +84,27 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 63001 63150 | xargs -P 7 -L 1 node --max-old-space-size=256 experiments/063-quien-se-adapta-antes/run.ts
 node experiments/063-quien-se-adapta-antes/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2026-12-25 y el 26, con dos paradas: una por falta de memoria y otra porque el equipo se quedó sin batería. Los mundos ya guardados no se repitieron. Datos en <code>results.json</code>.</p>
+<p><strong>Validez y control positivo:</strong> se cumplen. Los 150 mundos son válidos, nadie se extinguió y, con un solo padre, 142 de 150 poblaciones se superan a sí mismas dentro del plazo.</p>
+<ol>
+<li><strong>Encuentro:</strong> la mezcla gana en 34 de 149 mundos, p = 2 × 10⁻¹¹. Predicción cumplida.</li>
+<li><strong>Tiempo en adaptarse:</strong> la mezcla tarda más en 95 de 146 mundos, p = 0,0003. La mediana es de 10.000 ticks, frente a 4.000 con un solo padre. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Un solo padre</th><th scope="col">Mezclándose</th></tr></thead>
+<tbody>
+<tr><td>Se superan a sí mismas en 50.000 ticks</td><td>142 de 150</td><td>116 de 150</td></tr>
+<tr><td>Tiempo mediano</td><td>4.000</td><td>10.000</td></tr>
+<tr><td>Estériles, 25.000 ticks después (mediana)</td><td>4,5 %</td><td>10 %</td></tr>
+<tr><td>Vivos (mediana)</td><td>870</td><td>867</td></tr>
+</tbody></table></div>
+<p>Justo antes del cambio, la mezcla ya perdía con banquetes: gana en 56 de 150, p = 0,002 sin umbral fijado. En el 062 esa diferencia no se veía.</p>
+<h3>Conclusión</h3>
+<p><strong>Es la primera fila de la tabla: se repite la pista del 062, y la lentitud puede explicarla.</strong> Cuando la comida cambia, las poblaciones que se mezclan tardan más en mejorar. Empezar peor debería ponérselo más fácil, porque se miden contra sí mismas, y aun así tardan más.</p>
+<p><strong>La lentitud no lo explica todo.</strong> Visto después: entre los mundos en los que la mezcla fue más lenta gana en 18 de 95, y entre los que fue más rápida, en 15 de 51. Pierde en los dos casos. Parte de la desventaja ya estaba antes del cambio.</p>
+<p><strong>Lo que no prueba:</strong> por qué es más lenta. Mi sospecha es que, cuando aparece un programa mejor, sus crías se llevan un trozo de alguien que todavía no ha mejorado, y la mejora se deshace antes de extenderse. Aquí todas las crías se mezclan, siempre.</p>
+<p><strong>Siguiente paso posible:</strong> mezclarse solo de vez en cuando. Si la mejora se deshace por mezclar en cada nacimiento, con una de cada diez crías mezcladas casi todas las mejoras pasarían enteras.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../062/"><span>Anterior</span>Si el mundo cambia, ¿compensa tener dos padres?</a><span></span></nav>
