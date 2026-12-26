@@ -1129,6 +1129,21 @@
    "data": [
     "datos/064-results.json"
    ]
+  },
+  {
+   "number": "065",
+   "series": "Tener dos padres",
+   "question": "¿Puede la mezcla juntar dos mejoras?",
+   "prediction": "Si dos poblaciones hermanas mejoran por separado y luego se juntan, ganaría quien se mezcla a veces. Y le iría mejor que cuando solo hay una hermana.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-26",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/065/",
+   "report": "informes/065.md",
+   "data": []
   }
  ]
 }

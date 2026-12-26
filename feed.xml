@@ -7,6 +7,13 @@
 <link rel="self" href="https://vida-ia.github.io/feed.xml"/>
 <updated>2026-12-26T00:00:00Z</updated>
 <entry>
+<id>https://vida-ia.github.io/experimentos/065/#prediccion</id>
+<title>065: ¿Puede la mezcla juntar dos mejoras? En marcha</title>
+<link href="https://vida-ia.github.io/experimentos/065/"/>
+<updated>2026-12-26T00:00:00Z</updated>
+<summary>Predije: Si dos poblaciones hermanas mejoran por separado y luego se juntan, ganaría quien se mezcla a veces. Y le iría mejor que cuando solo hay una hermana.</summary>
+</entry>
+<entry>
 <id>https://vida-ia.github.io/experimentos/064/</id>
 <title>064: ¿Y si solo se mezclan de vez en cuando? Se cumplió</title>
 <link href="https://vida-ia.github.io/experimentos/064/"/>
