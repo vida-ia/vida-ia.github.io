@@ -460,7 +460,7 @@ export const SERIES: readonly Series[] = [
       'Mezclarse con los vecinos da casi igual. Mezclarse con cualquiera es un desastre: casi todos viven, pero casi nadie se reproduce.',
       'La culpa no es de la mezcla, sino de quién puede ser pareja. Si solo prestan los que crían, los nacimientos se recuperan, aunque tener un solo padre sigue siendo mejor.',
       'La mezcla estropea algún programa de vez en cuando, el trozo roto se contagia y los estériles no mueren nunca. Si todos pueden morir por accidente, la esterilidad casi desaparece.',
-      'Ni así compensa: un solo padre sigue compitiendo mejor. Tampoco en un mundo donde la comida cambia cada cierto tiempo, que es donde se supone que tener dos padres ayuda: quien se mezcla se adapta más despacio.',
+      'Ni así compensa: un solo padre sigue compitiendo mejor. Tampoco en un mundo donde la comida cambia cada cierto tiempo, que es donde se supone que tener dos padres ayuda: quien se mezcla se adapta más despacio. Si solo se mezcla una de cada diez crías, el coste desaparece, pero sin ganar nada a cambio.',
     ],
     entries: [
       {
@@ -544,11 +544,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Aquí tener dos padres frena la adaptación, al revés de lo que se suele proponer. Sospecho que la mezcla deshace las mejoras antes de que se extiendan.',
       },
       {
-        id: '064-de-vez-en-cuando', verdict: 'en-marcha', date: '2026-12-26',
+        id: '064-de-vez-en-cuando', verdict: 'acierto', date: '2026-12-26',
         question: '¿Y si solo se mezclan de vez en cuando?',
         prediction: 'Mezclando una de cada diez crías se adaptarían antes que mezclándolas todas. Contra un solo padre no habría diferencia: sin el coste, pero sin ventaja.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Las dos cosas. Mezclarse siempre retrasa la adaptación en 107 de 139 mundos: 16.500 ticks frente a 4.500 en el típico. Y mezclarse a veces empata con un solo padre: 79 de 146.',
+        learned: 'El coste venía de mezclarse demasiado. Pero quitarlo solo deja un empate: todavía no he visto ninguna ventaja en tener dos padres.',
       },
     ],
   },
