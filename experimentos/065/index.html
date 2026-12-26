@@ -33,7 +33,7 @@
 <div class="versus"><section><h2>Predije</h2><p>Si dos poblaciones hermanas mejoran por separado y luego se juntan, ganaría quien se mezcla a veces. Y le iría mejor que cuando solo hay una hermana.</p></section>
 <section><h2>Salió</h2><p>Ninguna de las dos. Con dos hermanas la mezcla gana en 82 de 150 mundos, un empate, y no le va mejor que con una sola. Una diferencia grande queda descartada.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Ni poniéndoselo fácil junta las mejoras. Quizá porque copia el trozo de la misma posición, y las hermanas ya no tienen las instrucciones en el mismo orden.</p>
+<p>Ni poniéndoselo fácil junta las mejoras. Las hermanas conservan el esqueleto del programa, pero ya no los detalles, y cuatro de cada diez crías mezcladas salen estériles.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
 <p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/065.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/065-results.json">results.json</a>.</p>
@@ -111,7 +111,19 @@ node experiments/065-juntar-dos-mejoras/analyze.ts</code></pre>
 <li>una barre a la otra antes de que dé tiempo a mezclarlas;</li>
 <li>el trozo cae en mal sitio, porque se copia de la misma posición y las hermanas ya no tienen las instrucciones en el mismo orden.</li>
 </ul>
-<p><strong>Siguiente paso posible:</strong> mirar la tercera. En los seres vivos, los cromosomas se emparejan por su parecido antes de cruzarse. Aquí nadie los alinea.</p>
+<h3>Exploración posterior: ¿cuánto comparten las dos hermanas?</h3>
+<p>Hecha después de publicar el resultado, sin prerregistro, con 24 semillas de fuera (65980 a 66003) y <code>sisters.ts</code>. Comparo pares de programas fértiles, alineándolos lo mejor posible. Medianas:</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Dentro de una hermana</th><th scope="col">Entre las dos hermanas</th></tr></thead>
+<tbody>
+<tr><td>Instrucciones idénticas</td><td>56 %</td><td>15 %</td></tr>
+<tr><td>Instrucciones del mismo tipo</td><td>89 %</td><td>72 %</td></tr>
+<tr><td>Del mismo tipo, con una de las dos barajada</td><td>43 %</td><td>41 %</td></tr>
+<tr><td>Crías fértiles al mezclarlos</td><td>94 %</td><td>60 %</td></tr>
+</tbody></table></div>
+<p><strong>Las hermanas conservan el esqueleto del programa, pero no los detalles.</strong> Hacen las mismas clases de cosas en un orden parecido, con otros registros y otros números. Un trozo de una puede usar un registro que en la otra guarda algo distinto. Encaja con que cuatro de cada diez crías mezcladas salgan estériles.</p>
+<p>Así que la tercera salida, tal como la escribí, se queda corta: alinear los programas no bastaría. La cifra de instrucciones idénticas es un mínimo, porque cuenta como distintos también los números que el programa no usa.</p>
+<p><strong>Siguiente paso posible:</strong> separar a las hermanas menos tiempo, para que haya dos mejoras y todavía se entiendan.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../064/"><span>Anterior</span>¿Y si solo se mezclan de vez en cuando?</a><span></span></nav>
