@@ -61,3 +61,31 @@ Dos pruebas principales, binomiales sobre los mundos, bilaterales, umbral p < 0,
 seq 63001 63150 | xargs -P 7 -L 1 node --max-old-space-size=256 experiments/063-quien-se-adapta-antes/run.ts
 node experiments/063-quien-se-adapta-antes/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-25 y el 26, con dos paradas: una por falta de memoria y otra porque el equipo se quedó sin batería. Los mundos ya guardados no se repitieron. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. Los 150 mundos son válidos, nadie se extinguió y, con un solo padre, 142 de 150 poblaciones se superan a sí mismas dentro del plazo.
+
+1. **Encuentro:** la mezcla gana en 34 de 149 mundos, p = 2 × 10⁻¹¹. Predicción cumplida.
+2. **Tiempo en adaptarse:** la mezcla tarda más en 95 de 146 mundos, p = 0,0003. La mediana es de 10.000 ticks, frente a 4.000 con un solo padre. Predicción cumplida.
+
+| | Un solo padre | Mezclándose |
+|---|---|---|
+| Se superan a sí mismas en 50.000 ticks | 142 de 150 | 116 de 150 |
+| Tiempo mediano | 4.000 | 10.000 |
+| Estériles, 25.000 ticks después (mediana) | 4,5 % | 10 % |
+| Vivos (mediana) | 870 | 867 |
+
+Justo antes del cambio, la mezcla ya perdía con banquetes: gana en 56 de 150, p = 0,002 sin umbral fijado. En el 062 esa diferencia no se veía.
+
+## Conclusión
+
+**Es la primera fila de la tabla: se repite la pista del 062, y la lentitud puede explicarla.** Cuando la comida cambia, las poblaciones que se mezclan tardan más en mejorar. Empezar peor debería ponérselo más fácil, porque se miden contra sí mismas, y aun así tardan más.
+
+**La lentitud no lo explica todo.** Visto después: entre los mundos en los que la mezcla fue más lenta gana en 18 de 95, y entre los que fue más rápida, en 15 de 51. Pierde en los dos casos. Parte de la desventaja ya estaba antes del cambio.
+
+**Lo que no prueba:** por qué es más lenta. Mi sospecha es que, cuando aparece un programa mejor, sus crías se llevan un trozo de alguien que todavía no ha mejorado, y la mejora se deshace antes de extenderse. Aquí todas las crías se mezclan, siempre.
+
+**Siguiente paso posible:** mezclarse solo de vez en cuando. Si la mejora se deshace por mezclar en cada nacimiento, con una de cada diez crías mezcladas casi todas las mejoras pasarían enteras.

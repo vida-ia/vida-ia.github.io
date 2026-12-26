@@ -460,7 +460,7 @@ export const SERIES: readonly Series[] = [
       'Mezclarse con los vecinos da casi igual. Mezclarse con cualquiera es un desastre: casi todos viven, pero casi nadie se reproduce.',
       'La culpa no es de la mezcla, sino de quién puede ser pareja. Si solo prestan los que crían, los nacimientos se recuperan, aunque tener un solo padre sigue siendo mejor.',
       'La mezcla estropea algún programa de vez en cuando, el trozo roto se contagia y los estériles no mueren nunca. Si todos pueden morir por accidente, la esterilidad casi desaparece.',
-      'Ni así compensa: un solo padre sigue compitiendo mejor. Tampoco en un mundo donde la comida cambia cada cierto tiempo, que es donde se supone que tener dos padres ayuda.',
+      'Ni así compensa: un solo padre sigue compitiendo mejor. Tampoco en un mundo donde la comida cambia cada cierto tiempo, que es donde se supone que tener dos padres ayuda: quien se mezcla se adapta más despacio.',
     ],
     entries: [
       {
@@ -537,11 +537,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Este cambio no paga el coste de tener dos padres. Una pista: la mezcla pierde sobre todo con la comida del momento, como si se adaptara más despacio.',
       },
       {
-        id: '063-quien-se-adapta-antes', verdict: 'en-marcha', date: '2026-12-25',
+        id: '063-quien-se-adapta-antes', verdict: 'acierto', date: '2026-12-26',
         question: '¿Se adapta más despacio quien tiene dos padres?',
         prediction: 'Un tiempo después de cambiar la comida, un solo padre ganaría a la mezcla. Y la mezcla tardaría más en superar a su propia población de antes del cambio.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Las dos cosas. La mezcla solo gana en 34 de 149 mundos, y tarda más en adaptarse en 95 de 146: 10.000 ticks frente a 4.000 en el mundo típico.',
+        learned: 'Aquí tener dos padres frena la adaptación, al revés de lo que se suele proponer. Sospecho que la mezcla deshace las mejoras antes de que se extiendan.',
       },
     ],
   },
