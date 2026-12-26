@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Puede la mezcla juntar dos mejoras? Experimento 065 de vidaIA</title>
-  <meta name="description" content="Predije: Si dos poblaciones hermanas mejoran por separado y luego se juntan, ganaría quien se mezcla a veces. Y le iría mejor que cuando solo hay una hermana. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Si dos poblaciones hermanas mejoran por separado y luego se juntan, ganaría quien se mezcla a veces. Y le iría mejor que cuando solo hay una hermana. Salió: Ninguna de las dos. Con dos hermanas la mezcla gana en 82 de 150 mundos, un empate, y no le va mejor que con una sola. Una diferencia grande queda descartada.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Puede la mezcla juntar dos mejoras? Experimento 065 de vidaIA">
-  <meta property="og:description" content="Predije: Si dos poblaciones hermanas mejoran por separado y luego se juntan, ganaría quien se mezcla a veces. Y le iría mejor que cuando solo hay una hermana. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Si dos poblaciones hermanas mejoran por separado y luego se juntan, ganaría quien se mezcla a veces. Y le iría mejor que cuando solo hay una hermana. Salió: Ninguna de las dos. Con dos hermanas la mezcla gana en 82 de 150 mundos, un empate, y no le va mejor que con una sola. Una diferencia grande queda descartada.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/065/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Una criatura de píxeles junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 065</p>
 <h1>¿Puede la mezcla juntar dos mejoras?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-26">26 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict fallo"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 0h1v1h-1zM6 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM0 6h1v1h-1zM6 6h1v1h-1z"/></svg>No se cumplió</span> <span class="day"><time datetime="2026-12-26">26 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Si dos poblaciones hermanas mejoran por separado y luego se juntan, ganaría quien se mezcla a veces. Y le iría mejor que cuando solo hay una hermana.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Ninguna de las dos. Con dos hermanas la mezcla gana en 82 de 150 mundos, un empate, y no le va mejor que con una sola. Una diferencia grande queda descartada.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Ni poniéndoselo fácil junta las mejoras. Quizá porque copia el trozo de la misma posición, y las hermanas ya no tienen las instrucciones en el mismo orden.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/065.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/065.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/065-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Esta serie empezó con una idea: si dos mejoras aparecen en familias distintas, con un solo padre no pueden juntarse, y con dos sí. En los doce experimentos anteriores no he visto esa ventaja. En el 064, mezclarse de vez en cuando empataba con no mezclarse.</p>
@@ -87,6 +87,31 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 65001 65150 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/065-juntar-dos-mejoras/run.ts
 node experiments/065-juntar-dos-mejoras/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2026-12-26, con una parada por falta de memoria. Los mundos ya guardados no se repitieron. Datos en <code>results.json</code>.</p>
+<p><strong>Validez y control positivo:</strong> se cumplen. Los 150 mundos son válidos y en 144 las dos hermanas ganan a su pasado común: había dos mejoras.</p>
+<ol>
+<li><strong>Con dos hermanas, la mezcla no gana:</strong> 82 de 150 mundos, p = 0,29. La prueba de equivalencia da p = 0,006, así que una diferencia de 65 de cada 100 mundos queda descartada. Predicción fallada.</li>
+<li><strong>Tampoco le va mejor que con una sola hermana:</strong> en 80 de 146, p = 0,28; equivalencia, p = 0,007. Predicción fallada.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Mundos en los que gana la mezcla</th><th scope="col"></th></tr></thead>
+<tbody>
+<tr><td>Con dos hermanas</td><td>82 de 150</td></tr>
+<tr><td>Con dos hermanas, solo donde mejoraron las dos</td><td>79 de 144</td></tr>
+<tr><td>Con una sola hermana</td><td>64 de 150</td></tr>
+</tbody></table></div>
+<p>Los estériles (de 3,5 % a 4,2 %) y los vivos (de 940 a 950) son casi los mismos en todos los casos.</p>
+<h3>Conclusión</h3>
+<p><strong>Es la cuarta fila de la tabla: ni poniéndoselo fácil, esta manera de mezclar junta mejoras.</strong> Con dos poblaciones que han mejorado por separado, mezclar una de cada diez crías acaba igual que no mezclar ninguna.</p>
+<p>Con esto respondo, para este mundo, a la idea con la que empezó la serie. Mezclarse mucho cuesta. Mezclarse poco no cuesta, pero tampoco da nada que yo pueda detectar.</p>
+<p><strong>Lo que no prueba:</strong> que juntar mejoras sea imposible aquí. Quedan tres salidas, y no sé cuál es:</p>
+<ul>
+<li>las dos hermanas encontraron mejoras que no se suman;</li>
+<li>una barre a la otra antes de que dé tiempo a mezclarlas;</li>
+<li>el trozo cae en mal sitio, porque se copia de la misma posición y las hermanas ya no tienen las instrucciones en el mismo orden.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> mirar la tercera. En los seres vivos, los cromosomas se emparejan por su parecido antes de cruzarse. Aquí nadie los alinea.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../064/"><span>Anterior</span>¿Y si solo se mezclan de vez en cuando?</a><span></span></nav>
