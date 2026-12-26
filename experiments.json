@@ -1112,6 +1112,21 @@
    "data": [
     "datos/063-results.json"
    ]
+  },
+  {
+   "number": "064",
+   "series": "Tener dos padres",
+   "question": "¿Y si solo se mezclan de vez en cuando?",
+   "prediction": "Mezclando una de cada diez crías se adaptarían antes que mezclándolas todas. Contra un solo padre no habría diferencia: sin el coste, pero sin ventaja.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-26",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/064/",
+   "report": "informes/064.md",
+   "data": []
   }
  ]
 }
