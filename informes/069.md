@@ -101,7 +101,7 @@ Ejecutado el 2026-12-27, sin paradas. Datos en `results.json`.
 
 ## Conclusión
 
-**Si toda cría toma genes de cualquiera, las dos especialistas casi siempre se deshacen, aunque los cuerpos apenas crucen.** Mezclarse igual de a menudo, pero solo con los de la propia mitad, no lo hace. El daño viene de llevar genes de un lado a otro, no solo de que mezclarse estropee programas.
+**Si toda cría toma genes de cualquiera, las dos especialistas suelen deshacerse, aunque los cuerpos apenas crucen.** Solo siguen siendo dos en 42 de 150 mundos, frente a 103 sin mezcla. Mezclarse igual de a menudo, pero solo con los de la propia mitad, no lo hace. El daño viene de llevar genes de un lado a otro, no solo de que mezclarse estropee programas.
 
 La exploración sugiere que ocurre de dos maneras: una familia ocupa todo más a menudo y, cuando eso pasa, le cuesta más volver a dividirse en dos especialistas. Habría que comprobarlo en mundos nuevos.
 
