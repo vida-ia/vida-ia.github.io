@@ -564,6 +564,13 @@ export const SERIES: readonly Series[] = [
         result: 'Lo primero, sí: son menos fértiles en 136 de 149 mundos. Lo segundo queda sin decidir: no se aceleran, pero quizá se frenan (62 de 150 mundos), y no puedo afirmar que el ritmo sea constante.',
         learned: 'Se separan poco a poco, sin un momento en el que se rompa todo. La teoría clásica habla de una bola de nieve, y con mi medida no se ve.',
       },
+      {
+        id: '067-un-hilo-de-contacto', verdict: 'en-marcha', date: '2026-12-27',
+        question: '¿Bastan unos pocos viajeros para que dos hermanas se sigan entendiendo?',
+        prediction: 'Con un viajero cada 1.000 ticks en cada dirección, las crías entre hermanas serían más fértiles que sin contacto. Y también más que con un viajero cada 10.000.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
