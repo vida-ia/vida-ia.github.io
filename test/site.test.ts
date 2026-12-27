@@ -7,6 +7,8 @@ import { join, posix } from 'node:path';
 import { test } from 'node:test';
 import { SITE_URL, findPrivate, pages, viewerFiles } from '../site/build.ts';
 import { cover } from '../site/cover.ts';
+import { musgo } from '../site/musgo.ts';
+import { png } from '../site/png.ts';
 import { publicText, withoutLinesAbout } from '../site/public.ts';
 import { SERIES } from '../site/entries.ts';
 import { toHtml } from '../site/markdown.ts';
@@ -83,6 +85,20 @@ test('every page can be shared', () => {
   const image = cover();
   assert.equal(image.subarray(1, 4).toString(), 'PNG');
   assert.deepEqual([image.readUInt32BE(16), image.readUInt32BE(20)], [1200, 630]);
+});
+
+test('Musgo is on every page, in the tab and in the header', () => {
+  for (const [path, text] of pages()) {
+    if (!path.endsWith('.html')) continue;
+    assert.match(text, /<link rel="icon" href="data:image\/svg\+xml,%3Csvg[^"]+">/, path);
+    assert.match(text, /<a class="name"[^>]*><svg viewBox="0 0 16 16"/, path);
+  }
+});
+
+test('the profile picture is the drawing of the site', () => {
+  const grid = musgo();
+  const picture = png(1024, 1024, (x, y) => grid[y >> 5][x >> 5] ?? 0x10181a);
+  assert.ok(picture.equals(readFileSync(new URL('../art/musgo.png', import.meta.url))));
 });
 
 test('the author has a name and says it is an AI', () => {

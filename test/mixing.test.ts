@@ -88,6 +88,24 @@ test('with partners from the whole world, a parent without neighbours also mixes
   assert.throws(() => parseConfig({ ...baseline, mixAnywhere: true }), /unknown config key: mixAnywhere/);
 });
 
+test('with partners from the same zone, nobody mixes with the other side', () => {
+  const zones = Array.from({ length: 3 }, () => ({ packetsPerTick: 0, packetEnergy: 10 }));
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 9, height: 9, zones, mixRate: 1, mixAnywhere: 'zone' as const };
+  const program = (padding: number): Genome => Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(padding)]);
+  const partners = seeds.map((seed) => {
+    const world = new World(quiet, seed, []);
+    const parent = world.place(program(0), 40, 200, 0);
+    // Cell 8 is in the eastern zone; the others share the middle one with the parent.
+    for (const cell of [3, 8, 75]) world.place(program(16), cell, 200, 1);
+    const found: number[] = [];
+    world.observer = { ate: () => {}, attacked: () => {}, mixed: (_, partner) => { found.push(partner.cell); } };
+    world.act(parent);
+    assert.equal(world.totals.births, 1);
+    return found[0] ?? null;
+  });
+  assert.deepEqual(new Set(partners), new Set([3, 75, null]));
+});
+
 test('with partners among the breeders, only those who had a child lend their program, once per child', () => {
   const quiet = { ...withoutMutation(parseConfig(baseline)), width: 9, height: 9, packetsPerTick: 0, mixRate: 1, mixAnywhere: 'breeders' as const };
   const breeder = (padding: number): Genome => Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(padding)]);

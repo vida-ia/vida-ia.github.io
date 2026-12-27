@@ -578,6 +578,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Con la misma comida hay más descendientes de viajeros en 103 de 113 mundos, y las crías entre hermanas son más fértiles en 107 de 147.',
         learned: 'El viajero llega mal preparado a una comida que no es la suya, y las hermanas se separan más a pesar del contacto. No es una barrera completa: a veces reemplaza a los locales igualmente.',
       },
+      {
+        id: '069-dos-en-un-mundo', verdict: 'en-marcha', date: '2026-12-27',
+        question: '¿Siguen siendo dos si comparten mundo y genes?',
+        prediction: 'En un mundo con las dos comidas, mezclarse siempre con cualquiera desharía a las dos especialistas, comparado con no mezclarse. Y también comparado con mezclarse solo con los de su mitad.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

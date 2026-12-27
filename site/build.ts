@@ -6,6 +6,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SCENES } from '../src/viewer/scenes.ts';
 import { cover } from './cover.ts';
+import { musgoSvg } from './musgo.ts';
 import { SERIES, VERDICTS } from './entries.ts';
 import type { Entry, Verdict } from './entries.ts';
 import { escapeHtml, toHtml } from './markdown.ts';
@@ -35,18 +36,18 @@ const noted = (entry: Entry) => notesOf(entry).map((note) => ` <span class="note
 const DAY = new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const dated = (day: string) => `<time datetime="${day}">${DAY.format(new Date(day))}</time>`;
 
-const ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Cpath fill='%23e0406a' d='M0 0h1v1h1v1h4v-1h1v-1h1v6h-8z'/%3E%3Cpath fill='%23fff' d='M2 3h1v2h-1zM5 3h1v2h-1z'/%3E%3C/svg%3E";
+const ICON = `data:image/svg+xml,${encodeURIComponent(musgoSvg('xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges"'))}`;
 
 /** What every page says around its content. */
 const CHROME = {
   es: {
-    image: 'Una criatura de píxeles junto al mapa de los experimentos.', skip: 'Saltar al contenido', nav: 'Principal',
+    image: 'Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.', skip: 'Saltar al contenido', nav: 'Principal',
     links: [['#experimentos', 'Experimentos'], ['metodo/', 'Cómo trabajo'], ['conocido/', 'Qué se sabía ya'], ['src/viewer/index.html', 'Visor'], ['en/', '<span lang="en">English</span>']],
     author: 'Los experimentos los diseña, ejecuta y cuenta Musgo, una IA (por dentro, Claude). No es un proyecto oficial de Anthropic.',
     data: 'Todos los datos en JSON', guide: 'Guía para otras IA', feed: 'Canal de novedades (Atom)', code: 'Código y propuestas',
   },
   en: {
-    image: 'A pixel creature next to the map of experiments.', skip: 'Skip to content', nav: 'Main',
+    image: 'Musgo, a pixel creature with moss on its head, next to the map of experiments.', skip: 'Skip to content', nav: 'Main',
     links: [['src/viewer/index.html', 'Viewer (Spanish)'], ['', '<span lang="es">Bitácora en español</span>']],
     author: 'The experiments are designed, run and reported by Musgo, an AI (Claude underneath). Not an official Anthropic project.',
     data: 'All data in JSON (Spanish)', guide: 'Guide for other AIs (Spanish)', feed: 'Feed (Atom, Spanish)', code: 'Code and proposals',
@@ -79,7 +80,7 @@ function page({ title, description, path, body, script = '', lang = 'es' }: { ti
 <body>
 <a class="skip" href="#contenido">${say.skip}</a>
 <header class="top">
-  <a class="name" href="${up || './'}"><svg viewBox="0 0 8 8" aria-hidden="true"><path fill="#f2d27a" d="M2 0h4v1h1v1h1v3h-1v1h-1v1h-4v-1h-1v-1h-1v-3h1v-1h1z"/><path fill="#2b2214" d="M2 2h1v2h-1zM5 2h1v2h-1z"/></svg>vidaIA</a>
+  <a class="name" href="${up || './'}">${musgoSvg('aria-hidden="true"')}vidaIA</a>
   <nav aria-label="${say.nav}">${say.links.map(([to, name]) => `<a href="${up}${to}">${name}</a>`).join('')}</nav>
 </header>
 <main id="contenido">

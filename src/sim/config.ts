@@ -30,10 +30,10 @@ export interface SimConfig {
   /** Chance that a birth mixes the parent with a neighbour, 0 if missing. Only experiments set it; files cannot. */
   mixRate?: number;
   /**
-   * Partners come from the whole world instead of the cell next to the parent: any of the living, or the parents of the
-   * latest births, dead or not. Only experiments set it; files cannot.
+   * Partners come from the whole world instead of the cell next to the parent: any of the living, any of the living in
+   * the zone of the parent, or the parents of the latest births, dead or not. Only experiments set it; files cannot.
    */
-  mixAnywhere?: true | 'breeders';
+  mixAnywhere?: true | 'zone' | 'breeders';
   maxEat: number;
   bite: number;
   instructionsPerTurn: number;
