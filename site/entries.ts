@@ -599,6 +599,13 @@ export const SERIES: readonly Series[] = [
         result: 'Se extiende: es mayoría en 179 de 238 mundos eligiendo entre diez, en 79 eligiendo entre dos y en 14 con la marca. Que se extienda más si hay otra familia queda sin decidir: 58 de 97.',
         learned: 'La costumbre de elegir se abre paso sola, y no necesita que haya otra familia a la que evitar. Pero tarda, y para entonces casi siempre queda una sola familia.',
       },
+      {
+        id: '072-a-quien-evitar', verdict: 'en-marcha', date: '2026-12-28',
+        question: '¿Corre más si hay a quién evitar?',
+        prediction: 'La costumbre de elegir a la pareja más parecida se extendería más deprisa si en el mundo hay otra familia. Que haya una comida o dos no cambiaría nada.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
