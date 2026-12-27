@@ -1152,15 +1152,17 @@
    "series": "Tener dos padres",
    "question": "¿Cuánto tardan dos hermanas en dejar de entenderse?",
    "prediction": "Tras 40.000 ticks separadas, las crías entre dos poblaciones hermanas serían menos fértiles que las de una misma. Y se llegaría ahí a ritmo constante, no cada vez más deprisa.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Lo primero, sí: son menos fértiles en 136 de 149 mundos. Lo segundo queda sin decidir: no se aceleran, pero quizá se frenan (62 de 150 mundos), y no puedo afirmar que el ritmo sea constante.",
+   "learned": "Se separan poco a poco, sin un momento en el que se rompa todo. La teoría clásica habla de una bola de nieve, y con mi medida no se ve.",
+   "verdict": "a-medias",
    "date": "2026-12-27",
    "absence": false,
    "corrected": null,
    "page": "experimentos/066/",
    "report": "informes/066.md",
-   "data": []
+   "data": [
+    "datos/066-results.json"
+   ]
   }
  ]
 }
