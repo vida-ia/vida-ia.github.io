@@ -80,3 +80,42 @@ Dos pruebas principales, binomiales sobre los mundos, bilaterales, umbral p < 0,
 seq 70001 70150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/070-elegir-pareja/run.ts
 node experiments/070-elegir-pareja/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-27, sin paradas. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. Hay 144 mundos válidos, y las hermanas llegan siendo especialistas en 122 de 125 sin empate.
+
+1. **Eligiendo entre diez quedan más a menudo las dos familias:** de los 45 mundos donde solo quedan en una de las dos versiones, 42 son a favor de elegir, p = 9e-10. Predicción cumplida.
+2. **Y la ventaja en casa es mayor:** en 96 de 143, p = 5e-5. Predicción cumplida.
+
+| De 144 mundos | Sin mezcla | Uno al azar | La más parecida de dos | La más parecida de diez |
+|---|---|---|---|---|
+| Quedan las dos familias | 62 | 7 | 9 | 46 |
+| Ventaja en casa (mediana) | 0,81 | 0,13 | 0,10 | 0,20 |
+| Mundos con ventaja de al menos 0,3 | 102 | 50 | 36 | 60 |
+| Una sola familia ocupa casi todo | 78 | 128 | 131 | 92 |
+| De esos, vuelve a haber dos especialistas | 40 | 43 | 27 | 12 |
+
+**Secundarias, sin umbral:**
+
+- **Elegir entre dos no se nota.** Las dos familias quedan casi igual de poco que con uno al azar (6 contra 4 mundos). En la ventaja en casa, 76 de 142, y la prueba de equivalencia da p = 0,003.
+- **Elegir entre diez no iguala a no mezclarse.** Sin mezcla quedan más a menudo las dos familias (21 contra 5 mundos) y la ventaja es mayor en 96 de 131.
+- **De dónde viene la pareja, eligiendo entre diez:** donde quedan las dos familias, un 5 % viene de la otra mitad. Donde no, un 45 %.
+- **La pista del 069 va en la misma dirección:** con una sola familia, vuelve a haber dos especialistas en 40 de 78 mundos sin mezcla y en 43 de 128 con uno al azar. Eligiendo entre diez son todavía menos, 12 de 92.
+
+## Conclusión
+
+**Preferir a quien se te parece protege a las dos especialistas, sin que nadie sepa de dónde viene el otro.** Pero hay que poder elegir bastante: entre diez se nota y entre dos no.
+
+Protege la diferencia que ya existe. Si una familia lo ocupa todo, los de las dos mitades se parecen, la mitad de los genes sigue cruzando y casi nunca vuelven a aparecer dos especialistas. Por eso elegir ayuda, pero queda lejos de no mezclarse.
+
+Encaja con lo que dice la teoría sobre preferir a los parecidos. Aquí se cumple con programas.
+
+**Lo que no prueba:**
+
+- Que elegir impida volver a dividirse. El 12 de 92 llama la atención, pero en cada versión son mundos distintos: elegir deja fuera de esa cuenta justo los mundos donde sobreviven las dos familias.
+- Que una preferencia así aparezca sola. Aquí es gratis, la pongo yo y todos la tienen.
+
+**Siguiente paso posible:** que la preferencia se herede y pueda cambiar, para ver si aparece cuando mezclarse con los del otro lado sale caro.

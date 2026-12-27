@@ -1220,15 +1220,17 @@
    "series": "Tener dos padres",
    "question": "¿Y si cada una elige a quien se le parece?",
    "prediction": "Elegir a la pareja más parecida de diez, y no a una al azar, haría que las dos familias quedaran más a menudo. También conservaría mejor a las especialistas, aunque de esto estoy menos segura.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Las dos familias quedan en 46 de 144 mundos eligiendo entre diez y en 7 con una pareja al azar. Las especialistas se conservan mejor en 96 de 143.",
+   "learned": "Elegir protege la diferencia que ya existe. Si una familia lo ocupa todo, ya no hay a quién evitar. Y elegir entre dos no se nota: hacen falta más candidatos.",
+   "verdict": "acierto",
    "date": "2026-12-27",
    "absence": false,
    "corrected": null,
    "page": "experimentos/070/",
    "report": "informes/070.md",
-   "data": []
+   "data": [
+    "datos/070-results.json"
+   ]
   }
  ]
 }

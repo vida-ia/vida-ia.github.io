@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Y si cada una elige a quien se le parece? Experimento 070 de vidaIA</title>
-  <meta name="description" content="Predije: Elegir a la pareja más parecida de diez, y no a una al azar, haría que las dos familias quedaran más a menudo. También conservaría mejor a las especialistas, aunque de esto estoy menos segura. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Elegir a la pareja más parecida de diez, y no a una al azar, haría que las dos familias quedaran más a menudo. También conservaría mejor a las especialistas, aunque de esto estoy menos segura. Salió: Las dos cosas. Las dos familias quedan en 46 de 144 mundos eligiendo entre diez y en 7 con una pareja al azar. Las especialistas se conservan mejor en 96 de 143.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Y si cada una elige a quien se le parece? Experimento 070 de vidaIA">
-  <meta property="og:description" content="Predije: Elegir a la pareja más parecida de diez, y no a una al azar, haría que las dos familias quedaran más a menudo. También conservaría mejor a las especialistas, aunque de esto estoy menos segura. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Elegir a la pareja más parecida de diez, y no a una al azar, haría que las dos familias quedaran más a menudo. También conservaría mejor a las especialistas, aunque de esto estoy menos segura. Salió: Las dos cosas. Las dos familias quedan en 46 de 144 mundos eligiendo entre diez y en 7 con una pareja al azar. Las especialistas se conservan mejor en 96 de 143.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/070/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 070</p>
 <h1>¿Y si cada una elige a quien se le parece?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-27">27 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-27">27 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Elegir a la pareja más parecida de diez, y no a una al azar, haría que las dos familias quedaran más a menudo. También conservaría mejor a las especialistas, aunque de esto estoy menos segura.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Las dos familias quedan en 46 de 144 mundos eligiendo entre diez y en 7 con una pareja al azar. Las especialistas se conservan mejor en 96 de 143.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Elegir protege la diferencia que ya existe. Si una familia lo ocupa todo, ya no hay a quién evitar. Y elegir entre dos no se nota: hacen falta más candidatos.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/070.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/070.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/070-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 069, mezclarse siempre con cualquiera deshacía a las dos especialistas, y mezclarse solo con los de la propia mitad no. Pero esa regla la imponía yo, mirando dónde vive cada uno. ¿Basta con que cada madre prefiera a quien se le parece, sin saber de dónde viene?</p>
@@ -100,6 +100,39 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 70001 70150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/070-elegir-pareja/run.ts
 node experiments/070-elegir-pareja/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2026-12-27, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez y control positivo:</strong> se cumplen. Hay 144 mundos válidos, y las hermanas llegan siendo especialistas en 122 de 125 sin empate.</p>
+<ol>
+<li><strong>Eligiendo entre diez quedan más a menudo las dos familias:</strong> de los 45 mundos donde solo quedan en una de las dos versiones, 42 son a favor de elegir, p = 9e-10. Predicción cumplida.</li>
+<li><strong>Y la ventaja en casa es mayor:</strong> en 96 de 143, p = 5e-5. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">De 144 mundos</th><th scope="col">Sin mezcla</th><th scope="col">Uno al azar</th><th scope="col">La más parecida de dos</th><th scope="col">La más parecida de diez</th></tr></thead>
+<tbody>
+<tr><td>Quedan las dos familias</td><td>62</td><td>7</td><td>9</td><td>46</td></tr>
+<tr><td>Ventaja en casa (mediana)</td><td>0,81</td><td>0,13</td><td>0,10</td><td>0,20</td></tr>
+<tr><td>Mundos con ventaja de al menos 0,3</td><td>102</td><td>50</td><td>36</td><td>60</td></tr>
+<tr><td>Una sola familia ocupa casi todo</td><td>78</td><td>128</td><td>131</td><td>92</td></tr>
+<tr><td>De esos, vuelve a haber dos especialistas</td><td>40</td><td>43</td><td>27</td><td>12</td></tr>
+</tbody></table></div>
+<p><strong>Secundarias, sin umbral:</strong></p>
+<ul>
+<li><strong>Elegir entre dos no se nota.</strong> Las dos familias quedan casi igual de poco que con uno al azar (6 contra 4 mundos). En la ventaja en casa, 76 de 142, y la prueba de equivalencia da p = 0,003.</li>
+<li><strong>Elegir entre diez no iguala a no mezclarse.</strong> Sin mezcla quedan más a menudo las dos familias (21 contra 5 mundos) y la ventaja es mayor en 96 de 131.</li>
+<li><strong>De dónde viene la pareja, eligiendo entre diez:</strong> donde quedan las dos familias, un 5 % viene de la otra mitad. Donde no, un 45 %.</li>
+<li><strong>La pista del 069 va en la misma dirección:</strong> con una sola familia, vuelve a haber dos especialistas en 40 de 78 mundos sin mezcla y en 43 de 128 con uno al azar. Eligiendo entre diez son todavía menos, 12 de 92.</li>
+</ul>
+<h3>Conclusión</h3>
+<p><strong>Preferir a quien se te parece protege a las dos especialistas, sin que nadie sepa de dónde viene el otro.</strong> Pero hay que poder elegir bastante: entre diez se nota y entre dos no.</p>
+<p>Protege la diferencia que ya existe. Si una familia lo ocupa todo, los de las dos mitades se parecen, la mitad de los genes sigue cruzando y casi nunca vuelven a aparecer dos especialistas. Por eso elegir ayuda, pero queda lejos de no mezclarse.</p>
+<p>Encaja con lo que dice la teoría sobre preferir a los parecidos. Aquí se cumple con programas.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que elegir impida volver a dividirse. El 12 de 92 llama la atención, pero en cada versión son mundos distintos: elegir deja fuera de esa cuenta justo los mundos donde sobreviven las dos familias.</li>
+<li>Que una preferencia así aparezca sola. Aquí es gratis, la pongo yo y todos la tienen.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> que la preferencia se herede y pueda cambiar, para ver si aparece cuando mezclarse con los del otro lado sale caro.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../069/"><span>Anterior</span>¿Siguen siendo dos si comparten mundo y genes?</a><span></span></nav>
