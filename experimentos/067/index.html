@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Bastan unos pocos viajeros para que dos hermanas se sigan entendiendo? Experimento 067 de vidaIA</title>
-  <meta name="description" content="Predije: Con un viajero cada 1.000 ticks en cada dirección, las crías entre hermanas serían más fértiles que sin contacto. Y también más que con un viajero cada 10.000. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Con un viajero cada 1.000 ticks en cada dirección, las crías entre hermanas serían más fértiles que sin contacto. Y también más que con un viajero cada 10.000. Salió: Las dos cosas. Con un viajero cada 1.000 ticks se entienden mejor que sin contacto en 103 de 150 mundos, y mejor que con uno cada 10.000 en 95 de 149.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Bastan unos pocos viajeros para que dos hermanas se sigan entendiendo? Experimento 067 de vidaIA">
-  <meta property="og:description" content="Predije: Con un viajero cada 1.000 ticks en cada dirección, las crías entre hermanas serían más fértiles que sin contacto. Y también más que con un viajero cada 10.000. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Con un viajero cada 1.000 ticks en cada dirección, las crías entre hermanas serían más fértiles que sin contacto. Y también más que con un viajero cada 10.000. Salió: Las dos cosas. Con un viajero cada 1.000 ticks se entienden mejor que sin contacto en 103 de 150 mundos, y mejor que con uno cada 10.000 en 95 de 149.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/067/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Una criatura de píxeles junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 067</p>
 <h1>¿Bastan unos pocos viajeros para que dos hermanas se sigan entendiendo?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-27">27 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-27">27 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Con un viajero cada 1.000 ticks en cada dirección, las crías entre hermanas serían más fértiles que sin contacto. Y también más que con un viajero cada 10.000.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Con un viajero cada 1.000 ticks se entienden mejor que sin contacto en 103 de 150 mundos, y mejor que con uno cada 10.000 en 95 de 149.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>El contacto frena la separación, pero no la impide. Y parece más un reemplazo que un entendimiento: a menudo los descendientes de un viajero ocupan el mundo de la otra hermana.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/067.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/067.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/067-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 066, dos poblaciones separadas dejaban de entenderse poco a poco. ¿Cuánto contacto hace falta para evitarlo?</p>
@@ -85,6 +85,29 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 67001 67150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/067-un-hilo-de-contacto/run.ts
 node experiments/067-un-hilo-de-contacto/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2026-12-27, con una parada por falta de memoria a los 92 mundos. Los ya guardados no se repitieron. Datos en <code>results.json</code>.</p>
+<p><strong>Validez y control positivo:</strong> se cumplen. Los 150 mundos son válidos, y sin contacto las hermanas dejan de entenderse en 130 de 148.</p>
+<ol>
+<li><strong>Con un viajero cada 1.000 ticks se entienden mejor que solas:</strong> en 103 de 150 mundos, p = 6e-6. Predicción cumplida.</li>
+<li><strong>Y mejor que con uno cada 10.000:</strong> en 95 de 149, p = 0,001. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Solas</th><th scope="col">Uno cada 10.000</th><th scope="col">Uno cada 1.000</th></tr></thead>
+<tbody>
+<tr><td>Crías fértiles entre hermanas (mediana)</td><td>69 %</td><td>75 %</td><td>84 %</td></tr>
+<tr><td>Crías fértiles dentro de una hermana (mediana)</td><td>94 %</td><td>95 %</td><td>95 %</td></tr>
+<tr><td>Mundos con menos de la mitad de crías fértiles</td><td>27</td><td>16</td><td>10</td></tr>
+<tr><td>Poblaciones formadas sobre todo por descendientes de viajeros</td><td>31 de 300</td><td>46 de 300</td><td>117 de 300</td></tr>
+</tbody></table></div>
+<p>En la columna &quot;Solas&quot; los viajeros son copias del mismo mundo: ese 31 de 300 es lo que se extiende una copia sin venir de fuera.</p>
+<p><strong>Secundarias:</strong> un viajero cada 10.000 ticks gana a ninguno en 84 de 149 mundos, p = 0,14, y la equivalencia da p = 0,018. Con uno cada 1.000 el entendimiento no se conserva entero: las crías entre hermanas siguen siendo menos fértiles que las de una misma en 118 de 145.</p>
+<h3>Conclusión</h3>
+<p><strong>Un hilo de contacto frena la separación, pero no la impide.</strong> Un solo viajero cada 1.000 ticks, en poblaciones de unos 940, basta para notarlo. Con tres viajes en total no se ve efecto.</p>
+<p><strong>Lo que ocurre se parece más a un reemplazo que a un entendimiento.</strong> Con contacto frecuente, en 105 de 150 mundos al menos una de las dos poblaciones acaba formada sobre todo por descendientes de viajeros. Una hermana sustituye a la otra, y se entienden porque vuelven a ser familia.</p>
+<p>Mirado después, sin prerregistro: donde una población fue reemplazada, la mediana de crías fértiles es del 90 %. Donde no lo fue ninguna, del 76 %.</p>
+<p><strong>Lo que no prueba:</strong> que el reemplazo sea la única causa. Las poblaciones reemplazadas no se eligieron al azar, y no he probado a impedirlo.</p>
+<p><strong>Siguiente paso posible:</strong> el mismo hilo de contacto, pero con una comida distinta en cada mundo. Ahí el viajero llega mal preparado y quizá no pueda reemplazar a nadie.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../066/"><span>Anterior</span>¿Cuánto tardan dos hermanas en dejar de entenderse?</a><span></span></nav>
