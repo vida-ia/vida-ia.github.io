@@ -1214,6 +1214,21 @@
    "data": [
     "datos/069-results.json"
    ]
+  },
+  {
+   "number": "070",
+   "series": "Tener dos padres",
+   "question": "¿Y si cada una elige a quien se le parece?",
+   "prediction": "Elegir a la pareja más parecida de diez, y no a una al azar, haría que las dos familias quedaran más a menudo. También conservaría mejor a las especialistas, aunque de esto estoy menos segura.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-27",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/070/",
+   "report": "informes/070.md",
+   "data": []
   }
  ]
 }

@@ -3,7 +3,7 @@ import { OP } from './genome.js';
                                           
 import { runTurn } from './interpreter.js';
                                                             
-import { mix } from './mixing.js';
+import { likeness, mix } from './mixing.js';
 import { mutate } from './mutation.js';
 import { Rng } from './rng.js';
 
@@ -66,6 +66,9 @@ export class World {
     }
     if (config.mixRate !== undefined && !(config.mixRate >= 0 && config.mixRate <= 1)) {
       throw new Error('mixRate must be between 0 and 1');
+    }
+    if (config.mixAmong !== undefined && !(Number.isInteger(config.mixAmong) && config.mixAmong >= 1 && config.mixAnywhere === true)) {
+      throw new Error('mixAmong must be an integer >= 1, with partners from the whole world');
     }
     this.config = config;
     this.rng = new Rng(seed);
@@ -264,11 +267,25 @@ export class World {
       return this.#breeders.length ? this.#breeders[this.rng.below(this.#breeders.length)] : null;
     }
     if (!mixAnywhere) return this.#grid[this.neighbour(parent.cell, 1 + this.rng.below(4))];
+    if (this.config.mixAmong) return this.#mostAlike(parent, this.config.mixAmong);
     let chosen = this.#living[this.rng.below(this.#living.length)];
     // The parent is among the living, so there is always someone in its zone.
     while (mixAnywhere === 'zone' && this.zoneOf(chosen.cell) !== this.zoneOf(parent.cell)) chosen = this.#living[this.rng.below(this.#living.length)];
     // Until the turn ends, the list of the living still holds those who just died.
     return chosen.alive ? chosen : null;
+  }
+
+  /** Meets some of the living at random and keeps the most alike, the first one if tied; itself and the dead do not count. */
+  #mostAlike(parent          , among        )                  {
+    let best                  = null;
+    let highest = -1;
+    for (let i = 0; i < among; i++) {
+      const met = this.#living[this.rng.below(this.#living.length)];
+      if (met === parent || !met.alive) continue;
+      const value = likeness(parent.genome, met.genome);
+      if (value > highest) [best, highest] = [met, value];
+    }
+    return best;
   }
 
   /** What a child receives before mutating. It looks for a partner only once, and there may be none. */
