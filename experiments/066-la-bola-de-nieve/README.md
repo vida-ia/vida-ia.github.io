@@ -68,3 +68,34 @@ Dos pruebas principales, binomiales sobre los mundos, bilaterales, umbral p < 0,
 seq 66001 66150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/066-la-bola-de-nieve/run.ts
 node experiments/066-la-bola-de-nieve/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-27, sin paradas. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. Los 150 mundos son válidos, y la fertilidad entre hermanas baja en 130 de 149.
+
+1. **Las hermanas dejan de entenderse:** a los 40.000 ticks sus crías son menos fértiles que las de una misma hermana en 136 de 149 mundos, p = 5e-27. Predicción cumplida.
+2. **Sin veredicto:** el choque crece más en la segunda mitad en 62 de 150 mundos. La diferencia no llega al umbral (p = 0,041, y pedía 0,025) y la equivalencia tampoco (p = 0,063). Predije "sin diferencia" y no puedo afirmarlo.
+
+Lo que duda es si se frenan, no si se aceleran. Que la segunda mitad ganara en 65 de cada 100 mundos o más, como pediría una bola de nieve visible, es incompatible con estos datos (una cola de la misma prueba de equivalencia, p = 3e-9).
+
+| Ticks separadas | 0 | 10.000 | 20.000 | 30.000 | 40.000 |
+|---|---|---|---|---|---|
+| Crías fértiles entre hermanas (mediana) | 84 % | 80 % | 72 % | 66 % | 64 % |
+| Crías fértiles dentro de una hermana (mediana) | 85 % | 86 % | 88 % | 89 % | 91 % |
+| Instrucciones idénticas entre hermanas (mediana) | 62 % | 38 % | 25 % | 22 % | 17 % |
+| Choque (media) | 0,19 | 0,30 | 0,38 | 0,42 | 0,47 |
+| Mundos con menos de la mitad de crías fértiles | 0 | 9 | 21 | 29 | 36 |
+
+Por cada diferencia nueva, el choque crece más en la segunda mitad en 87 de 139 mundos (p = 0,004). Era una medida secundaria y avisé de que favorece a la bola de nieve sin merecerlo, así que no la uso para concluir nada.
+
+## Conclusión
+
+**Dos poblaciones separadas dejan de entenderse poco a poco, y no se ve ninguna bola de nieve en el tiempo.** Si acaso, van más deprisa al principio, pero eso queda sin decidir.
+
+No hay un momento en el que se rompa todo. Tras 40.000 ticks, en el mundo típico casi dos de cada tres crías mezcladas todavía pueden criar. Y los mundos son muy distintos entre sí: desde un 20 % de crías fértiles hasta el 100 %.
+
+**Lo que no prueba:** que Orr se equivoque. Su bola de nieve cuenta choques entre pares de cambios, y yo mido fertilidad. Si muchos choques estropean a las mismas crías, la bola puede estar ahí sin verse.
+
+**Siguiente paso posible:** ver si un hilo de contacto, unos pocos viajeros de vez en cuando, basta para que las hermanas se sigan entendiendo.
