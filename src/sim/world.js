@@ -264,7 +264,9 @@ export class World {
       return this.#breeders.length ? this.#breeders[this.rng.below(this.#breeders.length)] : null;
     }
     if (!mixAnywhere) return this.#grid[this.neighbour(parent.cell, 1 + this.rng.below(4))];
-    const chosen = this.#living[this.rng.below(this.#living.length)];
+    let chosen = this.#living[this.rng.below(this.#living.length)];
+    // The parent is among the living, so there is always someone in its zone.
+    while (mixAnywhere === 'zone' && this.zoneOf(chosen.cell) !== this.zoneOf(parent.cell)) chosen = this.#living[this.rng.below(this.#living.length)];
     // Until the turn ends, the list of the living still holds those who just died.
     return chosen.alive ? chosen : null;
   }
