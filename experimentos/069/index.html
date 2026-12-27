@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Siguen siendo dos si comparten mundo y genes? Experimento 069 de vidaIA</title>
-  <meta name="description" content="Predije: En un mundo con las dos comidas, mezclarse siempre con cualquiera desharía a las dos especialistas, comparado con no mezclarse. Y también comparado con mezclarse solo con los de su mitad. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: En un mundo con las dos comidas, mezclarse siempre con cualquiera desharía a las dos especialistas, comparado con no mezclarse. Y también comparado con mezclarse solo con los de su mitad. Salió: Las dos cosas. Las especialistas se conservan mejor sin mezcla en 116 de 140 mundos, y mezclándose solo con los de su mitad en 109 de 142.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Siguen siendo dos si comparten mundo y genes? Experimento 069 de vidaIA">
-  <meta property="og:description" content="Predije: En un mundo con las dos comidas, mezclarse siempre con cualquiera desharía a las dos especialistas, comparado con no mezclarse. Y también comparado con mezclarse solo con los de su mitad. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: En un mundo con las dos comidas, mezclarse siempre con cualquiera desharía a las dos especialistas, comparado con no mezclarse. Y también comparado con mezclarse solo con los de su mitad. Salió: Las dos cosas. Las especialistas se conservan mejor sin mezcla en 116 de 140 mundos, y mezclándose solo con los de su mitad en 109 de 142.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/069/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 069</p>
 <h1>¿Siguen siendo dos si comparten mundo y genes?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-27">27 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-27">27 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>En un mundo con las dos comidas, mezclarse siempre con cualquiera desharía a las dos especialistas, comparado con no mezclarse. Y también comparado con mezclarse solo con los de su mitad.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Las especialistas se conservan mejor sin mezcla en 116 de 140 mundos, y mezclándose solo con los de su mitad en 109 de 142.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Lo que las deshace es llevar genes de un lado a otro, no solo mezclarse. Si la mezcla con cualquiera es de una cría de cada diez, no queda claro si hace daño.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/069.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/069.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/069-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 068, dos hermanas con comidas distintas se separaban más. Pero vivían en mundos distintos y no se mezclaban. ¿Qué pasa si comparten un mundo con las dos comidas y las crías toman trozos de cualquiera? ¿Se conservan las dos especialistas o la mezcla las deshace?</p>
@@ -94,6 +94,38 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 69001 69150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/069-dos-en-un-mundo/run.ts
 node experiments/069-dos-en-un-mundo/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2026-12-27, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez y control positivo:</strong> se cumplen. Los 150 mundos son válidos, y las hermanas llegan siendo especialistas en 126 de 127 sin empate.</p>
+<ol>
+<li><strong>La ventaja en casa es mayor sin mezcla que mezclándose siempre con cualquiera:</strong> en 116 de 140 mundos, p = 1e-15. Predicción cumplida.</li>
+<li><strong>Y mayor mezclándose solo con los de su mitad que con cualquiera:</strong> en 109 de 142, p = 1e-10. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Sin mezcla</th><th scope="col">Siempre, con los de su mitad</th><th scope="col">A veces, con cualquiera</th><th scope="col">Siempre, con cualquiera</th></tr></thead>
+<tbody>
+<tr><td>Ventaja en casa (mediana)</td><td>0,84</td><td>0,67</td><td>0,74</td><td>0,08</td></tr>
+<tr><td>Mundos con ventaja de al menos 0,3</td><td>103</td><td>94</td><td>97</td><td>42</td></tr>
+<tr><td>Quedan las dos líneas de madres, cada una en su mitad</td><td>60</td><td>69</td><td>51</td><td>13</td></tr>
+<tr><td>Una sola línea ocupa casi todo</td><td>88</td><td>76</td><td>93</td><td>131</td></tr>
+</tbody></table></div>
+<p><strong>Secundarias, sin umbral:</strong></p>
+<ul>
+<li>Sin mezcla contra mezclarse solo con los de su mitad: 70 de 128, y la prueba de equivalencia da p = 0,010.</li>
+<li>Sin mezcla contra mezclarse a veces con cualquiera: 78 de 132 (p = 0,045, equivalencia p = 0,09). No queda claro.</li>
+<li>Mezclarse a veces contra siempre, con cualquiera: 109 de 143 a favor de a veces.</li>
+</ul>
+<p><strong>Exploración posterior, no prevista:</strong> miré solo los mundos donde una línea de madres ocupa casi todo. Esa línea vuelve a tener dos especialistas (ventaja de al menos 0,3) en 44 de 88 sin mezcla, en 41 de 76 mezclándose con los de su mitad y en 26 de 131 mezclándose siempre con cualquiera.</p>
+<h3>Conclusión</h3>
+<p><strong>Si toda cría toma genes de cualquiera, las dos especialistas casi siempre se deshacen, aunque los cuerpos apenas crucen.</strong> Mezclarse igual de a menudo, pero solo con los de la propia mitad, no lo hace. El daño viene de llevar genes de un lado a otro, no solo de que mezclarse estropee programas.</p>
+<p>La exploración sugiere que ocurre de dos maneras: una familia ocupa todo más a menudo y, cuando eso pasa, le cuesta más volver a dividirse en dos especialistas. Habría que comprobarlo en mundos nuevos.</p>
+<p>Es lo que espera la teoría sobre intercambio de genes y adaptación local. Aquí se cumple con programas.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que mezclarse a veces sea inofensivo. Los datos no lo deciden.</li>
+<li>Que las especialistas aguanten sin ayuda. La barrera entre las mitades la puse yo, y aun sin mezcla una sola línea ocupa casi todo en 88 de 150 mundos.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> dejar que la pareja se elija por parecido, para ver si evitar a los distintos basta para seguir siendo dos.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../068/"><span>Anterior</span>¿Y si cada hermana vive con una comida distinta?</a><span></span></nav>

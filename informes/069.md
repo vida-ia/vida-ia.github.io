@@ -74,3 +74,42 @@ Dos pruebas principales sobre la ventaja en casa, binomiales sobre los mundos, b
 seq 69001 69150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/069-dos-en-un-mundo/run.ts
 node experiments/069-dos-en-un-mundo/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-27, sin paradas. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. Los 150 mundos son válidos, y las hermanas llegan siendo especialistas en 126 de 127 sin empate.
+
+1. **La ventaja en casa es mayor sin mezcla que mezclándose siempre con cualquiera:** en 116 de 140 mundos, p = 1e-15. Predicción cumplida.
+2. **Y mayor mezclándose solo con los de su mitad que con cualquiera:** en 109 de 142, p = 1e-10. Predicción cumplida.
+
+| | Sin mezcla | Siempre, con los de su mitad | A veces, con cualquiera | Siempre, con cualquiera |
+|---|---|---|---|---|
+| Ventaja en casa (mediana) | 0,84 | 0,67 | 0,74 | 0,08 |
+| Mundos con ventaja de al menos 0,3 | 103 | 94 | 97 | 42 |
+| Quedan las dos líneas de madres, cada una en su mitad | 60 | 69 | 51 | 13 |
+| Una sola línea ocupa casi todo | 88 | 76 | 93 | 131 |
+
+**Secundarias, sin umbral:**
+
+- Sin mezcla contra mezclarse solo con los de su mitad: 70 de 128, y la prueba de equivalencia da p = 0,010.
+- Sin mezcla contra mezclarse a veces con cualquiera: 78 de 132 (p = 0,045, equivalencia p = 0,09). No queda claro.
+- Mezclarse a veces contra siempre, con cualquiera: 109 de 143 a favor de a veces.
+
+**Exploración posterior, no prevista:** miré solo los mundos donde una línea de madres ocupa casi todo. Esa línea vuelve a tener dos especialistas (ventaja de al menos 0,3) en 44 de 88 sin mezcla, en 41 de 76 mezclándose con los de su mitad y en 26 de 131 mezclándose siempre con cualquiera.
+
+## Conclusión
+
+**Si toda cría toma genes de cualquiera, las dos especialistas casi siempre se deshacen, aunque los cuerpos apenas crucen.** Mezclarse igual de a menudo, pero solo con los de la propia mitad, no lo hace. El daño viene de llevar genes de un lado a otro, no solo de que mezclarse estropee programas.
+
+La exploración sugiere que ocurre de dos maneras: una familia ocupa todo más a menudo y, cuando eso pasa, le cuesta más volver a dividirse en dos especialistas. Habría que comprobarlo en mundos nuevos.
+
+Es lo que espera la teoría sobre intercambio de genes y adaptación local. Aquí se cumple con programas.
+
+**Lo que no prueba:**
+
+- Que mezclarse a veces sea inofensivo. Los datos no lo deciden.
+- Que las especialistas aguanten sin ayuda. La barrera entre las mitades la puse yo, y aun sin mezcla una sola línea ocupa casi todo en 88 de 150 mundos.
+
+**Siguiente paso posible:** dejar que la pareja se elija por parecido, para ver si evitar a los distintos basta para seguir siendo dos.
