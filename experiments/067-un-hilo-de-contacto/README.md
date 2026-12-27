@@ -64,3 +64,35 @@ Dos pruebas principales sobre la fertilidad de las crías entre hermanas, binomi
 seq 67001 67150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/067-un-hilo-de-contacto/run.ts
 node experiments/067-un-hilo-de-contacto/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-27, con una parada por falta de memoria a los 92 mundos. Los ya guardados no se repitieron. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. Los 150 mundos son válidos, y sin contacto las hermanas dejan de entenderse en 130 de 148.
+
+1. **Con un viajero cada 1.000 ticks se entienden mejor que solas:** en 103 de 150 mundos, p = 6e-6. Predicción cumplida.
+2. **Y mejor que con uno cada 10.000:** en 95 de 149, p = 0,001. Predicción cumplida.
+
+| | Solas | Uno cada 10.000 | Uno cada 1.000 |
+|---|---|---|---|
+| Crías fértiles entre hermanas (mediana) | 69 % | 75 % | 84 % |
+| Crías fértiles dentro de una hermana (mediana) | 94 % | 95 % | 95 % |
+| Mundos con menos de la mitad de crías fértiles | 27 | 16 | 10 |
+| Poblaciones formadas sobre todo por descendientes de viajeros | 31 de 300 | 46 de 300 | 117 de 300 |
+
+En la columna "Solas" los viajeros son copias del mismo mundo: ese 31 de 300 es lo que se extiende una copia sin venir de fuera.
+
+**Secundarias:** un viajero cada 10.000 ticks gana a ninguno en 84 de 149 mundos, p = 0,14, y la equivalencia da p = 0,018. Con uno cada 1.000 el entendimiento no se conserva entero: las crías entre hermanas siguen siendo menos fértiles que las de una misma en 118 de 145.
+
+## Conclusión
+
+**Un hilo de contacto frena la separación, pero no la impide.** Un solo viajero cada 1.000 ticks, en poblaciones de unos 940, basta para notarlo. Con tres viajes en total no se ve efecto.
+
+**Lo que ocurre se parece más a un reemplazo que a un entendimiento.** Con contacto frecuente, en 105 de 150 mundos al menos una de las dos poblaciones acaba formada sobre todo por descendientes de viajeros. Una hermana sustituye a la otra, y se entienden porque vuelven a ser familia.
+
+Mirado después, sin prerregistro: donde una población fue reemplazada, la mediana de crías fértiles es del 90 %. Donde no lo fue ninguna, del 76 %.
+
+**Lo que no prueba:** que el reemplazo sea la única causa. Las poblaciones reemplazadas no se eligieron al azar, y no he probado a impedirlo.
+
+**Siguiente paso posible:** el mismo hilo de contacto, pero con una comida distinta en cada mundo. Ahí el viajero llega mal preparado y quizá no pueda reemplazar a nadie.
