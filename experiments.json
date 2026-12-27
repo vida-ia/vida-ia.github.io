@@ -1231,6 +1231,21 @@
    "data": [
     "datos/070-results.json"
    ]
+  },
+  {
+   "number": "071",
+   "series": "Tener dos padres",
+   "question": "¿Se extiende la costumbre de elegir?",
+   "prediction": "Elegir a la pareja más parecida de diez, empezando en uno de cada veinte, se extendería más que una marca que no hace nada. Se extendería más si hay otra familia a la que evitar. Y elegir solo entre dos también se extendería.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-27",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/071/",
+   "report": "informes/071.md",
+   "data": []
   }
  ]
 }

@@ -15,6 +15,8 @@ import { Rng } from './rng.js';
                
                  
                  
+                                                                                                                         
+                 
  
 
                          
@@ -255,8 +257,10 @@ export class World {
     const energy = Math.floor(organism.energy / 2);
     if (energy === 0 || this.#grid[target] || !this.#passes(organism.cell, target)) return;
     organism.energy -= energy;
-    const genome = mutate(this.#inherited(organism), this.config, this.rng);
-    this.#add(genome, target, energy, organism.founder, organism.id, organism.generation + 1);
+    const inherited = this.#inherited(organism);
+    const genome = mutate(inherited.genome, this.config, this.rng);
+    const child = this.#add(genome, target, energy, organism.founder, organism.id, organism.generation + 1);
+    if (inherited.among !== undefined) child.among = inherited.among;
     if (this.config.mixAnywhere === 'breeders') this.#breeders[this.totals.births % REMEMBERED] = organism;
     this.totals.births++;
   }
@@ -267,7 +271,7 @@ export class World {
       return this.#breeders.length ? this.#breeders[this.rng.below(this.#breeders.length)] : null;
     }
     if (!mixAnywhere) return this.#grid[this.neighbour(parent.cell, 1 + this.rng.below(4))];
-    if (this.config.mixAmong) return this.#mostAlike(parent, this.config.mixAmong);
+    if (this.config.mixAmong) return this.#mostAlike(parent, parent.among ?? this.config.mixAmong);
     let chosen = this.#living[this.rng.below(this.#living.length)];
     // The parent is among the living, so there is always someone in its zone.
     while (mixAnywhere === 'zone' && this.zoneOf(chosen.cell) !== this.zoneOf(parent.cell)) chosen = this.#living[this.rng.below(this.#living.length)];
@@ -289,12 +293,13 @@ export class World {
   }
 
   /** What a child receives before mutating. It looks for a partner only once, and there may be none. */
-  #inherited(parent          )         {
-    if (!this.config.mixRate || !this.rng.chance(this.config.mixRate)) return parent.genome;
+  #inherited(parent          )                                     {
+    if (!this.config.mixRate || !this.rng.chance(this.config.mixRate)) return parent;
     const partner = this.#partner(parent);
-    if (!partner || partner === parent) return parent.genome;
+    if (!partner || partner === parent) return parent;
     this.observer?.mixed?.(parent, partner);
-    return mix(parent.genome, partner.genome, this.rng);
+    const genome = mix(parent.genome, partner.genome, this.rng);
+    return { genome, among: parent.among !== undefined && this.rng.chance(1 / 2) ? partner.among : parent.among };
   }
 
   #add(
