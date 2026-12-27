@@ -1146,6 +1146,21 @@
    "data": [
     "datos/065-results.json"
    ]
+  },
+  {
+   "number": "066",
+   "series": "Tener dos padres",
+   "question": "¿Cuánto tardan dos hermanas en dejar de entenderse?",
+   "prediction": "Tras 40.000 ticks separadas, las crías entre dos poblaciones hermanas serían menos fértiles que las de una misma. Y se llegaría ahí a ritmo constante, no cada vez más deprisa.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-27",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/066/",
+   "report": "informes/066.md",
+   "data": []
   }
  ]
 }
