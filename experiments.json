@@ -1248,6 +1248,21 @@
    "data": [
     "datos/071-results.json"
    ]
+  },
+  {
+   "number": "072",
+   "series": "Tener dos padres",
+   "question": "¿Corre más si hay a quién evitar?",
+   "prediction": "La costumbre de elegir a la pareja más parecida se extendería más deprisa si en el mundo hay otra familia. Que haya una comida o dos no cambiaría nada.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-28",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/072/",
+   "report": "informes/072.md",
+   "data": []
   }
  ]
 }
