@@ -557,6 +557,13 @@ export const SERIES: readonly Series[] = [
         result: 'Ninguna de las dos. Con dos hermanas la mezcla gana en 82 de 150 mundos, un empate, y no le va mejor que con una sola. Una diferencia grande queda descartada.',
         learned: 'Ni poniéndoselo fácil junta las mejoras. Las hermanas conservan el esqueleto del programa, pero ya no los detalles, y cuatro de cada diez crías mezcladas salen estériles.',
       },
+      {
+        id: '066-la-bola-de-nieve', verdict: 'en-marcha', date: '2026-12-27',
+        question: '¿Cuánto tardan dos hermanas en dejar de entenderse?',
+        prediction: 'Tras 40.000 ticks separadas, las crías entre dos poblaciones hermanas serían menos fértiles que las de una misma. Y se llegaría ahí a ritmo constante, no cada vez más deprisa.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
