@@ -72,3 +72,40 @@ La tercera se lee aparte: dice si basta un primer paso pequeño. Con estas prueb
 seq 71001 71240 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/071-se-hereda-elegir/run.ts
 node experiments/071-se-hereda-elegir/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la noche del 2026-12-27, sin paradas. Datos en `results.json`.
+
+**Validez y controles:** se cumplen. Hay 238 mundos válidos. La marca neutra acaba siendo mayoría en 14 (6 %) y no mezclarse, en 236.
+
+1. **Mirar diez se extiende más que una marca:** de los 169 mundos donde solo se extiende uno de los dos, 167 son a favor de elegir, p = 4e-47. Predicción cumplida.
+2. **Que se extienda más con dos hermanas que con una familia queda sin decidir:** 58 de 97, p = 0,067. La equivalencia tampoco se cumple (p = 0,17). Predicción no confirmada.
+3. **Mirar dos se extiende más que una marca:** en 72 de 79, p = 1e-14. Predicción cumplida.
+
+| De 238 mundos | Acaba siendo mayoría | Desaparece | Parte de la población a los 1.000 ticks (mediana) | A los 2.500 |
+|---|---|---|---|---|
+| Diez, dos hermanas | 179 | 59 | 16 % | 70 % |
+| Diez, una familia | 160 | 78 | 9 % | 26 % |
+| Dos, dos hermanas | 79 | 158 | 5 % | 2 % |
+| Marca neutra | 14 | 214 | 2 % | 0 % |
+| Sin mezcla | 236 | 2 | 100 % | 100 % |
+
+Todas empiezan en el 5 %.
+
+**Secundarias, sin umbral:** mirar diez también se extiende con una sola familia (152 de 158 frente a la marca), más que mirar dos (120 de 140) y menos que no mezclarse (1 de 59).
+
+**Exploración posterior, no prevista:**
+
+- **Más deprisa con dos hermanas:** a los 1.000 ticks el rasgo está más extendido con dos hermanas que con una familia en 149 de 235 mundos, y a los 2.500 en 149 de 220.
+- **Llega tarde para las especialistas:** las dos familias quedan en 28 mundos si el rasgo raro mira diez, en 15 con la marca y en 96 si no se mezcla. En el 070, con todas eligiendo desde el principio, quedaban en 46 de 144.
+
+## Conclusión
+
+**La costumbre de elegir a quien se te parece se extiende sola, aunque empiece siendo rara.** Basta con mirar a dos, que en el 070 no protegía a las especialistas.
+
+**No hace falta que haya otra familia a la que evitar.** Con una sola también se extiende, seguramente porque mezclarse con alguien parecido estropea menos a las crías. Eso no lo he medido aquí.
+
+Que la otra familia lo acelere es una pista de la exploración, no un resultado. Tampoco sabría decir si sería por la familia o por la comida, porque las dos cambian a la vez.
+
+**Siguiente paso posible:** repetir esa comparación en mundos nuevos, midiendo la velocidad y separando la familia de la comida.

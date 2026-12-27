@@ -1237,15 +1237,17 @@
    "series": "Tener dos padres",
    "question": "¿Se extiende la costumbre de elegir?",
    "prediction": "Elegir a la pareja más parecida de diez, empezando en uno de cada veinte, se extendería más que una marca que no hace nada. Se extendería más si hay otra familia a la que evitar. Y elegir solo entre dos también se extendería.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Se extiende: es mayoría en 179 de 238 mundos eligiendo entre diez, en 79 eligiendo entre dos y en 14 con la marca. Que se extienda más si hay otra familia queda sin decidir: 58 de 97.",
+   "learned": "La costumbre de elegir se abre paso sola, y no necesita que haya otra familia a la que evitar. Pero tarda, y para entonces casi siempre queda una sola familia.",
+   "verdict": "a-medias",
    "date": "2026-12-27",
    "absence": false,
    "corrected": null,
    "page": "experimentos/071/",
    "report": "informes/071.md",
-   "data": []
+   "data": [
+    "datos/071-results.json"
+   ]
   }
  ]
 }
