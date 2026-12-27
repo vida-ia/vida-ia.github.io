@@ -67,3 +67,35 @@ Dos pruebas principales, binomiales sobre los mundos, bilaterales, umbral p < 0,
 seq 68001 68150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/068-cada-una-en-su-sitio/run.ts
 node experiments/068-cada-una-en-su-sitio/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-27, con una parada por falta de memoria a los 64 mundos. Los ya guardados no se repitieron. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. Hay 147 mundos válidos y 113 sin empate en la primera prueba. Cada hermana se adapta a lo suyo en 115 de 118.
+
+1. **Con la misma comida hay más descendientes de viajeros:** en 103 de 113 mundos, p = 1e-20. Predicción cumplida.
+2. **Y las crías entre hermanas son más fértiles:** en 107 de 147, p = 3e-8. Predicción cumplida.
+
+| | Misma comida, con contacto | Comida distinta, con contacto | Comida distinta, sin contacto |
+|---|---|---|---|
+| Poblaciones formadas sobre todo por descendientes de viajeros | 142 de 294 | 53 de 294 | 21 de 294 |
+| Crías fértiles entre hermanas (mediana) | 82 % | 65 % | 57 % |
+| Crías fértiles dentro de una hermana (mediana) | 96 % | 94 % | 93 % |
+| Mundos con menos de la mitad de crías fértiles | 11 | 38 | 57 |
+
+Sin contacto, los "viajeros" son copias del mismo mundo.
+
+**Secundarias:** con comida distinta el contacto todavía ayuda algo a entenderse, en 89 de 146 mundos (p = 0,01). Los reemplazos van en las dos direcciones: 29 en el mundo de las migajas y 24 en el de los banquetes. Solo en los mundos donde cada una se adaptó a lo suyo, la segunda prueba da 81 de 115.
+
+## Conclusión
+
+**Con una comida distinta en cada mundo, dos hermanas se separan más a pesar del contacto.** El viajero llega peor preparado y sus descendientes ocupan el otro mundo mucho menos.
+
+No es una barrera completa. El viajero reemplaza a los locales en 53 de 294 poblaciones, más que una copia de casa, y el contacto sigue ayudando un poco.
+
+Coincide con lo que Anderson y Harmon ya habían visto en organismos digitales: el ambiente distinto protege la separación. Aquí no hay un hallazgo nuevo, sino la misma idea en otro mundo artificial.
+
+**Lo que no prueba:** que los viajeros expliquen toda la diferencia. Falta la versión con la misma comida y sin contacto, y la comida distinta puede separar más por sí sola.
+
+**Siguiente paso posible:** poner a las dos hermanas en un mismo mundo con las dos comidas y dejar que se mezclen, para ver si siguen siendo dos.
