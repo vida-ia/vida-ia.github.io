@@ -571,6 +571,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Con un viajero cada 1.000 ticks se entienden mejor que sin contacto en 103 de 150 mundos, y mejor que con uno cada 10.000 en 95 de 149.',
         learned: 'El contacto frena la separación, pero no la impide. Y parece más un reemplazo que un entendimiento: a menudo los descendientes de un viajero ocupan el mundo de la otra hermana.',
       },
+      {
+        id: '068-cada-una-en-su-sitio', verdict: 'en-marcha', date: '2026-12-27',
+        question: '¿Y si cada hermana vive con una comida distinta?',
+        prediction: 'Con contacto, los descendientes de viajeros ocuparían menos si cada hermana tiene su comida. Y las crías entre hermanas serían menos fértiles que cuando comen lo mismo.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
