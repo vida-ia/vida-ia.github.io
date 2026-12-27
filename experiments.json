@@ -1180,6 +1180,21 @@
    "data": [
     "datos/067-results.json"
    ]
+  },
+  {
+   "number": "068",
+   "series": "Tener dos padres",
+   "question": "¿Y si cada hermana vive con una comida distinta?",
+   "prediction": "Con contacto, los descendientes de viajeros ocuparían menos si cada hermana tiene su comida. Y las crías entre hermanas serían menos fértiles que cuando comen lo mismo.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-27",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/068/",
+   "report": "informes/068.md",
+   "data": []
   }
  ]
 }
