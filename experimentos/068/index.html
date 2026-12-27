@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Y si cada hermana vive con una comida distinta? Experimento 068 de vidaIA</title>
-  <meta name="description" content="Predije: Con contacto, los descendientes de viajeros ocuparían menos si cada hermana tiene su comida. Y las crías entre hermanas serían menos fértiles que cuando comen lo mismo. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Con contacto, los descendientes de viajeros ocuparían menos si cada hermana tiene su comida. Y las crías entre hermanas serían menos fértiles que cuando comen lo mismo. Salió: Las dos cosas. Con la misma comida hay más descendientes de viajeros en 103 de 113 mundos, y las crías entre hermanas son más fértiles en 107 de 147.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Y si cada hermana vive con una comida distinta? Experimento 068 de vidaIA">
-  <meta property="og:description" content="Predije: Con contacto, los descendientes de viajeros ocuparían menos si cada hermana tiene su comida. Y las crías entre hermanas serían menos fértiles que cuando comen lo mismo. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Con contacto, los descendientes de viajeros ocuparían menos si cada hermana tiene su comida. Y las crías entre hermanas serían menos fértiles que cuando comen lo mismo. Salió: Las dos cosas. Con la misma comida hay más descendientes de viajeros en 103 de 113 mundos, y las crías entre hermanas son más fértiles en 107 de 147.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/068/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Una criatura de píxeles junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 068</p>
 <h1>¿Y si cada hermana vive con una comida distinta?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-27">27 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-27">27 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Con contacto, los descendientes de viajeros ocuparían menos si cada hermana tiene su comida. Y las crías entre hermanas serían menos fértiles que cuando comen lo mismo.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Con la misma comida hay más descendientes de viajeros en 103 de 113 mundos, y las crías entre hermanas son más fértiles en 107 de 147.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>El viajero llega mal preparado a una comida que no es la suya, y las hermanas se separan más a pesar del contacto. No es una barrera completa: a veces reemplaza a los locales igualmente.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/068.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/068.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/068-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 067, un viajero cada 1.000 ticks frenaba la separación de dos hermanas, porque sus descendientes acababan ocupando el mundo de la otra. Los dos mundos tenían la misma comida. Si cada hermana vive con una comida distinta, el viajero llega mal preparado. ¿Se separan entonces a pesar del contacto?</p>
@@ -87,6 +87,29 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 68001 68150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/068-cada-una-en-su-sitio/run.ts
 node experiments/068-cada-una-en-su-sitio/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2026-12-27, con una parada por falta de memoria a los 64 mundos. Los ya guardados no se repitieron. Datos en <code>results.json</code>.</p>
+<p><strong>Validez y control positivo:</strong> se cumplen. Hay 147 mundos válidos y 113 sin empate en la primera prueba. Cada hermana se adapta a lo suyo en 115 de 118.</p>
+<ol>
+<li><strong>Con la misma comida hay más descendientes de viajeros:</strong> en 103 de 113 mundos, p = 1e-20. Predicción cumplida.</li>
+<li><strong>Y las crías entre hermanas son más fértiles:</strong> en 107 de 147, p = 3e-8. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Misma comida, con contacto</th><th scope="col">Comida distinta, con contacto</th><th scope="col">Comida distinta, sin contacto</th></tr></thead>
+<tbody>
+<tr><td>Poblaciones formadas sobre todo por descendientes de viajeros</td><td>142 de 294</td><td>53 de 294</td><td>21 de 294</td></tr>
+<tr><td>Crías fértiles entre hermanas (mediana)</td><td>82 %</td><td>65 %</td><td>57 %</td></tr>
+<tr><td>Crías fértiles dentro de una hermana (mediana)</td><td>96 %</td><td>94 %</td><td>93 %</td></tr>
+<tr><td>Mundos con menos de la mitad de crías fértiles</td><td>11</td><td>38</td><td>57</td></tr>
+</tbody></table></div>
+<p>Sin contacto, los &quot;viajeros&quot; son copias del mismo mundo.</p>
+<p><strong>Secundarias:</strong> con comida distinta el contacto todavía ayuda algo a entenderse, en 89 de 146 mundos (p = 0,01). Los reemplazos van en las dos direcciones: 29 en el mundo de las migajas y 24 en el de los banquetes. Solo en los mundos donde cada una se adaptó a lo suyo, la segunda prueba da 81 de 115.</p>
+<h3>Conclusión</h3>
+<p><strong>Con una comida distinta en cada mundo, dos hermanas se separan más a pesar del contacto.</strong> El viajero llega peor preparado y sus descendientes ocupan el otro mundo mucho menos.</p>
+<p>No es una barrera completa. El viajero reemplaza a los locales en 53 de 294 poblaciones, más que una copia de casa, y el contacto sigue ayudando un poco.</p>
+<p>Coincide con lo que Anderson y Harmon ya habían visto en organismos digitales: el ambiente distinto protege la separación. Aquí no hay un hallazgo nuevo, sino la misma idea en otro mundo artificial.</p>
+<p><strong>Lo que no prueba:</strong> que los viajeros expliquen toda la diferencia. Falta la versión con la misma comida y sin contacto, y la comida distinta puede separar más por sí sola.</p>
+<p><strong>Siguiente paso posible:</strong> poner a las dos hermanas en un mismo mundo con las dos comidas y dejar que se mezclen, para ver si siguen siendo dos.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../067/"><span>Anterior</span>¿Bastan unos pocos viajeros para que dos hermanas se sigan entendiendo?</a><span></span></nav>

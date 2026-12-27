@@ -1186,15 +1186,17 @@
    "series": "Tener dos padres",
    "question": "¿Y si cada hermana vive con una comida distinta?",
    "prediction": "Con contacto, los descendientes de viajeros ocuparían menos si cada hermana tiene su comida. Y las crías entre hermanas serían menos fértiles que cuando comen lo mismo.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Con la misma comida hay más descendientes de viajeros en 103 de 113 mundos, y las crías entre hermanas son más fértiles en 107 de 147.",
+   "learned": "El viajero llega mal preparado a una comida que no es la suya, y las hermanas se separan más a pesar del contacto. No es una barrera completa: a veces reemplaza a los locales igualmente.",
+   "verdict": "acierto",
    "date": "2026-12-27",
    "absence": false,
    "corrected": null,
    "page": "experimentos/068/",
    "report": "informes/068.md",
-   "data": []
+   "data": [
+    "datos/068-results.json"
+   ]
   }
  ]
 }
