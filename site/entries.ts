@@ -592,6 +592,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Las dos familias quedan en 46 de 144 mundos eligiendo entre diez y en 7 con una pareja al azar. Las especialistas se conservan mejor en 96 de 143.',
         learned: 'Elegir protege la diferencia que ya existe. Si una familia lo ocupa todo, ya no hay a quién evitar. Y elegir entre dos no se nota: hacen falta más candidatos.',
       },
+      {
+        id: '071-se-hereda-elegir', verdict: 'en-marcha', date: '2026-12-27',
+        question: '¿Se extiende la costumbre de elegir?',
+        prediction: 'Elegir a la pareja más parecida de diez, empezando en uno de cada veinte, se extendería más que una marca que no hace nada. Se extendería más si hay otra familia a la que evitar. Y elegir solo entre dos también se extendería.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

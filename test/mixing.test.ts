@@ -163,6 +163,30 @@ test('a choosy parent takes the most alike of the candidates it meets, and never
   assert.throws(() => parseConfig({ ...baseline, mixAmong: 2 }), /unknown config key: mixAmong/);
 });
 
+test('an organism can have its own number of candidates, and the child takes it from either parent', () => {
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 9, height: 9, packetsPerTick: 0, mixRate: 1, mixAnywhere: true as const, mixAmong: 1 };
+  const program = (padding: number): Genome => Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(padding)]);
+  const births = (own?: number, others?: number) => seeds.map((seed) => {
+    const world = new World(quiet, seed, []);
+    const parent = world.place(program(0), 40, 200, 0);
+    const [alike, different] = [world.place(program(0), 8, 200, 1), world.place(program(16), 72, 200, 1)];
+    if (own !== undefined) parent.among = own;
+    if (others !== undefined) alike.among = different.among = others;
+    let partner: number | null = null;
+    world.observer = { ate: () => {}, attacked: () => {}, mixed: (_, met) => { partner = met.cell; } };
+    world.act(parent);
+    return { partner, among: world.organisms().find((o) => o.parentId === parent.id)!.among };
+  });
+  const share = (list: ReturnType<typeof births>, ok: (birth: ReturnType<typeof births>[number]) => boolean) => list.filter(ok).length / list.length;
+  const choosy = births(12, 1);
+  assert.ok(share(choosy, (b) => b.partner === 8) > 0.98);
+  assert.ok(Math.abs(share(choosy, (b) => b.among === 12) - 1 / 2) < 0.1);
+  assert.deepEqual(new Set(choosy.map((b) => b.among)), new Set([1, 12]));
+  // Without candidates there is no partner, and the child is like its mother.
+  assert.deepEqual(new Set(births(0, 1).map((b) => `${b.partner} ${b.among}`)), new Set(['null 0']));
+  assert.deepEqual(new Set(births().map((b) => b.among)), new Set([undefined]));
+});
+
 test('without the option nothing changes, and files cannot set it', () => {
   const run = (extra: object) => {
     const world = new World({ ...parseConfig(baseline), ...extra }, 7, Array(20).fill(ANCESTOR));
