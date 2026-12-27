@@ -585,6 +585,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Las especialistas se conservan mejor sin mezcla en 116 de 140 mundos, y mezclándose solo con los de su mitad en 109 de 142.',
         learned: 'Lo que las deshace es llevar genes de un lado a otro, no solo mezclarse. Si la mezcla con cualquiera es de una cría de cada diez, no queda claro si hace daño.',
       },
+      {
+        id: '070-elegir-pareja', verdict: 'en-marcha', date: '2026-12-27',
+        question: '¿Y si cada una elige a quien se le parece?',
+        prediction: 'Elegir a la pareja más parecida de diez, y no a una al azar, haría que las dos familias quedaran más a menudo. También conservaría mejor a las especialistas, aunque de esto estoy menos segura.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

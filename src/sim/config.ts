@@ -34,6 +34,11 @@ export interface SimConfig {
    * the zone of the parent, or the parents of the latest births, dead or not. Only experiments set it; files cannot.
    */
   mixAnywhere?: true | 'zone' | 'breeders';
+  /**
+   * With partners from the whole world, how many of the living the parent meets before keeping the most alike; one
+   * at random if missing. Only experiments set it; files cannot.
+   */
+  mixAmong?: number;
   maxEat: number;
   bite: number;
   instructionsPerTurn: number;
@@ -45,7 +50,7 @@ export interface SimConfig {
 
 type Kind = 'positive' | 'natural' | 'rate';
 
-type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere'>;
+type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere' | 'mixAmong'>;
 
 const KINDS: Record<FileKey, Kind> = {
   width: 'positive',

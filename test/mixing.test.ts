@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import { ANCESTOR } from '../src/sim/ancestor.ts';
 import { parseConfig, withoutMutation } from '../src/sim/config.ts';
 import type { Genome } from '../src/sim/genome.ts';
-import { mix } from '../src/sim/mixing.ts';
+import { likeness, mix } from '../src/sim/mixing.ts';
 import { Rng } from '../src/sim/rng.ts';
 import { World } from '../src/sim/world.ts';
 
@@ -124,6 +124,43 @@ test('with partners among the breeders, only those who had a child lend their pr
   });
   // Someone who died after having a child still counts.
   assert.deepEqual(new Set(partners), new Set(['40 true', '40 false']));
+});
+
+test('likeness is the share of equal whole instructions in the same place, over the longer program', () => {
+  assert.equal(likeness(filled(10, 1), filled(10, 1)), 1);
+  assert.equal(likeness(filled(10, 1), filled(10, 2)), 0);
+  assert.equal(likeness(filled(5, 1), filled(10, 1)), 0.5);
+  assert.equal(likeness(filled(10, 1), filled(5, 1)), 0.5);
+  const almost = filled(4, 1);
+  almost[4] = 9;
+  assert.equal(likeness(filled(4, 1), almost), 0.75);
+});
+
+test('a choosy parent takes the most alike of the candidates it meets, and never itself', () => {
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 9, height: 9, packetsPerTick: 0, mixRate: 1, mixAnywhere: true as const };
+  const program = (padding: number): Genome => Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(padding)]);
+  const alike = (mixAmong?: number) => {
+    const found = seeds.map((seed) => {
+      const world = new World({ ...quiet, ...(mixAmong === undefined ? {} : { mixAmong }) }, seed, []);
+      const parent = world.place(program(0), 40, 200, 0);
+      world.place(program(0), 8, 200, 1);
+      world.place(program(16), 72, 200, 1);
+      const partners: number[] = [];
+      world.observer = { ate: () => {}, attacked: () => {}, mixed: (_, partner) => { partners.push(partner.cell); } };
+      world.act(parent);
+      assert.equal(world.totals.births, 1);
+      return partners[0] ?? null;
+    });
+    assert.ok(!found.includes(40));
+    return found.filter((cell) => cell === 8).length / found.filter((cell) => cell !== null).length;
+  };
+  assert.ok(Math.abs(alike() - 1 / 2) < 0.1);
+  // One candidate in three is the parent itself, which does not count.
+  assert.ok(Math.abs(alike(2) - 5 / 8) < 0.08);
+  assert.ok(alike(12) > 0.98);
+  assert.throws(() => alike(0), /mixAmong/);
+  assert.throws(() => new World({ ...quiet, mixAnywhere: 'zone', mixAmong: 2 }, 1, []), /mixAmong/);
+  assert.throws(() => parseConfig({ ...baseline, mixAmong: 2 }), /unknown config key: mixAmong/);
 });
 
 test('without the option nothing changes, and files cannot set it', () => {
