@@ -70,3 +70,46 @@ Dos pruebas principales, binomiales sobre los mundos, bilaterales, umbral p < 0,
 seq 78001 78240 | xargs -P 6 -L 1 node --max-old-space-size=256 experiments/078-solo-genes/run.ts
 node experiments/078-solo-genes/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado entre el 2026-12-28 y el 29. El portátil se quedó sin corriente con 154 mundos hechos, y el resto se calculó después con la misma orden. Cada mundo depende solo de su semilla. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. De 240 parejas, 154 llegan siendo dos especialistas y 152 son válidas, por poco: pedía 150. La ventaja en casa es mayor aparte que a ciegas en 108 de 126 mundos.
+
+1. **Tarde es mayor que a ciegas:** en 71 de 110 mundos, p = 0,003. **Predicción fallida:** había dicho que no habría diferencia que importara.
+2. **Preparadas es mayor que tarde:** en 83 de 107, p = 9e-9. Predicción cumplida.
+
+| De 152 mundos | Aparte | A ciegas | Tarde | Preparadas | Diez |
+|---|---|---|---|---|---|
+| Ventaja en casa (mediana) | 1,00 | 0,00 | 0,07 | 1,00 | 1,00 |
+| Siguen siendo dos especialistas (al menos 0,3) | 111 | 49 | 58 | 110 | 121 |
+| Una mitad vacía | 9 | 39 | 30 | 12 | 11 |
+| Menos de 1 pareja de cada 100 viene del otro lado | 143 | 0 | 41 | 111 | 118 |
+
+| Parejas del otro lado (mediana) | 0 a 1.000 ticks | A 2.500 | A 5.000 | A 10.000 | A 15.000 | A 25.000 |
+|---|---|---|---|---|---|---|
+| A ciegas | 45 % | 50 % | 50 % | 50 % | 50 % | 50 % |
+| Tarde | 41 % | 36 % | 27 % | 13 % | 4 % | 1,7 % |
+| Preparadas | 2,7 % | 1,2 % | 0,7 % | 0,5 % | 0,3 % | 0,2 % |
+
+Cada columna mide desde la anterior.
+
+**Secundarias, sin umbral:**
+
+- **Preparadas contra aparte:** no veo diferencia (aparte es mayor en 41 de 73), pero tampoco puedo descartarla: la prueba de equivalencia da p = 0,07.
+- **Los genes de fuera también vacían mundos.** A ciegas, una mitad se queda sin nadie en 39 de 152; aparte, en 9.
+- **La puerta, si se cierra, no se vuelve a abrir** (visto después). En los 100 mundos con preparadas donde ya casi no cruzaban genes entre los 5.000 y los 10.000 ticks, tampoco cruzaban al final. Con diez, en 118 de 125.
+
+## Conclusión
+
+**Elegir a quien se te parece basta para cortar el paso de genes entre dos familias, sin que nadie lo prohíba.** Si cada una trae la costumbre de casa, siguen siendo dos especialistas en 110 de 152 mundos, casi los mismos que si no cruzara ningún gen (111).
+
+Si la costumbre aparece después, también ayuda, aunque menos. Yo había predicho que no. La puerta acaba cerrándose en muchos mundos, pero tarda, y para entonces la especialización suele estar deshecha: 58 mundos con dos especialistas contra 49 a ciegas.
+
+**Lo que no prueba:**
+
+- Que sean dos especies. No se eligen, pero no he mirado si todavía podrían mezclarse.
+- Que preparadas sea igual que aparte. Se parecen mucho, pero la prueba no llega.
+
+**Siguiente paso posible:** quitarles la costumbre cuando la puerta ya está cerrada. Si vuelven a mezclarse y se deshacen, lo único que las separaba era elegir.
