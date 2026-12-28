@@ -606,6 +606,13 @@ export const SERIES: readonly Series[] = [
         result: 'Con otra familia, la costumbre se extendió más deprisa en 233 de 356 mundos. Con dos comidas en vez de una, en 186 de 359: sin diferencia que importe.',
         learned: 'Tener a quién evitar la acelera, aunque no hace falta para que se extienda. No sé si es por los cruces que salen mal o porque la otra familia llega mejor preparada a su mitad.',
       },
+      {
+        id: '073-por-que-elegir', verdict: 'en-marcha', date: '2026-12-28',
+        question: '¿Por qué se extiende elegir?',
+        prediction: 'Entre parejas fértiles, la más parecida daría más crías capaces de criar. Y la costumbre de elegir se extendería más en los mundos donde ese beneficio es mayor.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
