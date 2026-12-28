@@ -641,6 +641,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. De 216 mundos, las dos familias quedan en 22 eligiendo a ciegas, en 43 si la costumbre aparece después de juntarse y en 88 si la traen de casa.',
         learned: 'Es una carrera. Casi todo se pierde al principio, cuando quien empieza de cero todavía mira a dos o tres. Y lo que protege a las preparadas se extendió en casa por otros motivos, sin nadie a quien evitar.',
       },
+      {
+        id: '078-solo-genes', verdict: 'en-marcha', date: '2026-12-28',
+        question: '¿Y si solo cruzan los genes?',
+        prediction: 'Si nadie puede pasar a la otra mitad y solo cruzan los genes, la costumbre de elegir a la más parecida no salvaría a las especialistas si aparece después de juntarse: igual que a ciegas. Si cada familia la trae de casa, sí.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
