@@ -73,3 +73,42 @@ Dos pruebas principales, bilaterales, umbral p < 0,025 cada una:
 seq 73001 73300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/073-por-que-elegir/run.ts
 node experiments/073-por-que-elegir/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-28, sin paradas. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. Los 300 mundos son válidos, y en todos la pareja fértil da más crías que pueden criar que la estéril.
+
+1. **Entre parejas fértiles, la más parecida da más crías que pueden criar:** en 282 de 286 mundos sin empate, p = 4e-78. Predicción cumplida. La diferencia es pequeña, un punto en el mundo típico.
+2. **La costumbre se extiende más donde elegir trae más beneficio:** correlación de 0,45 (intervalo del 95 %: 0,35 a 0,53), p = 5e-5, el mínimo posible con 20.000 permutaciones. Predicción cumplida.
+
+| Pareja | Crías que pueden criar (mediana) | Parecido con la madre | Parejas estériles |
+|---|---|---|---|
+| Una cualquiera | 94,7 % | 44 % | 10 % |
+| La más parecida de diez | 98,0 % | 61 % | 4 % |
+| Una fértil cualquiera | 98,0 % | 45 % | 0 % |
+| La fértil más parecida | 99,1 % | 60 % | 0 % |
+| Una estéril | 67,4 % | 37 % | 100 % |
+
+**Secundarias, sin umbral:**
+
+- **El beneficio completo** es de 3,2 puntos en el mundo típico, y es positivo en 299 de 300.
+- **Elegir por parecido esquiva a las estériles:** toca una menos veces en 297 de 300 mundos, aunque nadie sabe quién lo es.
+- **Las repeticiones coinciden a medias:** dos mitades del mismo mundo van juntas con una correlación de 0,28. El azar pesa mucho, así que ninguna medida podría predecir la extensión del todo.
+- **Que las parejas sean más parecidas** predice menos que el beneficio (0,20).
+
+**Exploración posterior, no prevista:**
+
+- Con los mundos ordenados por beneficio, en la cuarta parte más baja la costumbre llega al 19 % de la población (mediana) y en la más alta al 49 %.
+- La parte de estériles que hay en la población predice la extensión igual de bien que el beneficio (0,47).
+
+## Conclusión
+
+**Mi explicación del 071 se sostiene:** mezclarse con alguien parecido estropea menos a las crías, y la costumbre de elegir se extiende más donde eso ayuda más.
+
+**Pero hay dos beneficios, y el que supuse es el pequeño.** Entre fértiles, parecerse suma un punto. Con cualquier pareja suma unos tres. La diferencia parece venir de esquivar a las estériles: se parecen menos a las demás, y al elegir a la parecida se las evita sin saberlo.
+
+**Lo que no prueba:** que la costumbre se extienda gracias a eso. Es una relación entre mundos, y los que tienen más estériles pueden ser distintos en otras cosas.
+
+**Siguiente paso posible:** quitar a las estériles de entre los candidatos y ver si la costumbre se sigue extendiendo.

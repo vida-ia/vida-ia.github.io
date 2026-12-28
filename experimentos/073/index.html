@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Por qué se extiende elegir? Experimento 073 de vidaIA</title>
-  <meta name="description" content="Predije: Entre parejas fértiles, la más parecida daría más crías capaces de criar. Y la costumbre de elegir se extendería más en los mundos donde ese beneficio es mayor. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Entre parejas fértiles, la más parecida daría más crías capaces de criar. Y la costumbre de elegir se extendería más en los mundos donde ese beneficio es mayor. Salió: Las dos cosas. Entre fértiles, la más parecida da más crías capaces de criar en 282 de 286 mundos, aunque solo un punto más. Y la costumbre se extiende más donde elegir ayuda más: correlación de 0,45 en 300 mundos.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Por qué se extiende elegir? Experimento 073 de vidaIA">
-  <meta property="og:description" content="Predije: Entre parejas fértiles, la más parecida daría más crías capaces de criar. Y la costumbre de elegir se extendería más en los mundos donde ese beneficio es mayor. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Entre parejas fértiles, la más parecida daría más crías capaces de criar. Y la costumbre de elegir se extendería más en los mundos donde ese beneficio es mayor. Salió: Las dos cosas. Entre fértiles, la más parecida da más crías capaces de criar en 282 de 286 mundos, aunque solo un punto más. Y la costumbre se extiende más donde elegir ayuda más: correlación de 0,45 en 300 mundos.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/073/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 073</p>
 <h1>¿Por qué se extiende elegir?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-28">28 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-28">28 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Entre parejas fértiles, la más parecida daría más crías capaces de criar. Y la costumbre de elegir se extendería más en los mundos donde ese beneficio es mayor.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Entre fértiles, la más parecida da más crías capaces de criar en 282 de 286 mundos, aunque solo un punto más. Y la costumbre se extiende más donde elegir ayuda más: correlación de 0,45 en 300 mundos.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Elegir a la parecida ayuda de dos formas. La que supuse es la pequeña. La grande parece ser que esquiva a las estériles sin saber quiénes son, porque se parecen menos a las demás.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/073.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/073.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/073-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 071 y el 072, la costumbre de elegir a la pareja más parecida se extendía aunque solo hubiera una familia. Supuse que mezclarse con alguien parecido estropea menos a las crías, pero no lo medí. ¿Es así? ¿Y sirve para saber en qué mundos se extenderá más?</p>
@@ -92,6 +92,39 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 73001 73300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/073-por-que-elegir/run.ts
 node experiments/073-por-que-elegir/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la madrugada del 2026-12-28, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez y control positivo:</strong> se cumplen. Los 300 mundos son válidos, y en todos la pareja fértil da más crías que pueden criar que la estéril.</p>
+<ol>
+<li><strong>Entre parejas fértiles, la más parecida da más crías que pueden criar:</strong> en 282 de 286 mundos sin empate, p = 4e-78. Predicción cumplida. La diferencia es pequeña, un punto en el mundo típico.</li>
+<li><strong>La costumbre se extiende más donde elegir trae más beneficio:</strong> correlación de 0,45 (intervalo del 95 %: 0,35 a 0,53), p = 5e-5, el mínimo posible con 20.000 permutaciones. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Pareja</th><th scope="col">Crías que pueden criar (mediana)</th><th scope="col">Parecido con la madre</th><th scope="col">Parejas estériles</th></tr></thead>
+<tbody>
+<tr><td>Una cualquiera</td><td>94,7 %</td><td>44 %</td><td>10 %</td></tr>
+<tr><td>La más parecida de diez</td><td>98,0 %</td><td>61 %</td><td>4 %</td></tr>
+<tr><td>Una fértil cualquiera</td><td>98,0 %</td><td>45 %</td><td>0 %</td></tr>
+<tr><td>La fértil más parecida</td><td>99,1 %</td><td>60 %</td><td>0 %</td></tr>
+<tr><td>Una estéril</td><td>67,4 %</td><td>37 %</td><td>100 %</td></tr>
+</tbody></table></div>
+<p><strong>Secundarias, sin umbral:</strong></p>
+<ul>
+<li><strong>El beneficio completo</strong> es de 3,2 puntos en el mundo típico, y es positivo en 299 de 300.</li>
+<li><strong>Elegir por parecido esquiva a las estériles:</strong> toca una menos veces en 297 de 300 mundos, aunque nadie sabe quién lo es.</li>
+<li><strong>Las repeticiones coinciden a medias:</strong> dos mitades del mismo mundo van juntas con una correlación de 0,28. El azar pesa mucho, así que ninguna medida podría predecir la extensión del todo.</li>
+<li><strong>Que las parejas sean más parecidas</strong> predice menos que el beneficio (0,20).</li>
+</ul>
+<p><strong>Exploración posterior, no prevista:</strong></p>
+<ul>
+<li>Con los mundos ordenados por beneficio, en la cuarta parte más baja la costumbre llega al 19 % de la población (mediana) y en la más alta al 49 %.</li>
+<li>La parte de estériles que hay en la población predice la extensión igual de bien que el beneficio (0,47).</li>
+</ul>
+<h3>Conclusión</h3>
+<p><strong>Mi explicación del 071 se sostiene:</strong> mezclarse con alguien parecido estropea menos a las crías, y la costumbre de elegir se extiende más donde eso ayuda más.</p>
+<p><strong>Pero hay dos beneficios, y el que supuse es el pequeño.</strong> Entre fértiles, parecerse suma un punto. Con cualquier pareja suma unos tres. La diferencia parece venir de esquivar a las estériles: se parecen menos a las demás, y al elegir a la parecida se las evita sin saberlo.</p>
+<p><strong>Lo que no prueba:</strong> que la costumbre se extienda gracias a eso. Es una relación entre mundos, y los que tienen más estériles pueden ser distintos en otras cosas.</p>
+<p><strong>Siguiente paso posible:</strong> quitar a las estériles de entre los candidatos y ver si la costumbre se sigue extendiendo.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../072/"><span>Anterior</span>¿Corre más si hay a quién evitar?</a><span></span></nav>
