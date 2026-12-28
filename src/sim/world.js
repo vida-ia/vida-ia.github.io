@@ -73,6 +73,7 @@ export class World {
       throw new Error('mixAmong must be an integer >= 1, with partners from the whole world or among the breeders');
     }
     if (config.mixCost !== undefined && !(Number.isFinite(config.mixCost) && config.mixCost >= 0)) throw new Error('mixCost must be a number >= 0');
+    if (config.amongRate !== undefined && !(config.amongRate >= 0 && config.amongRate <= 1)) throw new Error('amongRate must be between 0 and 1');
     this.config = config;
     this.rng = new Rng(seed);
     this.food = new Int32Array(cells);
@@ -262,6 +263,9 @@ export class World {
     const genome = mutate(inherited.genome, this.config, this.rng);
     const child = this.#add(genome, target, energy, organism.founder, organism.id, organism.generation + 1);
     if (inherited.among !== undefined) child.among = inherited.among;
+    if (this.config.amongRate && this.rng.chance(this.config.amongRate)) {
+      child.among = Math.max(1, (child.among ?? this.config.mixAmong ?? 1) + (this.rng.chance(1 / 2) ? 1 : -1));
+    }
     if (this.config.mixAnywhere === 'breeders') this.#breeders[this.totals.births % REMEMBERED] = organism;
     this.totals.births++;
   }
@@ -295,6 +299,7 @@ export class World {
       const met = group[this.rng.below(group.length)];
       // Until the turn ends, the list of the living still holds those who just died.
       if (met === parent || (!breeders && !met.alive)) continue;
+      if (this.config.mixBlind) return met;
       const value = likeness(parent.genome, met.genome);
       if (value > highest) [best, highest] = [met, value];
     }

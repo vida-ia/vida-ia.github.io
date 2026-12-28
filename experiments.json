@@ -1316,6 +1316,21 @@
    "data": [
     "datos/075-results.json"
    ]
+  },
+  {
+   "number": "076",
+   "series": "Tener dos padres",
+   "question": "¿Aparece sola?",
+   "prediction": "Si nadie elige al principio y el número de candidatos puede cambiar poco a poco, acabaría más alto que si se elige a ciegas. También cuando mirar cuesta energía.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-28",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/076/",
+   "report": "informes/076.md",
+   "data": []
   }
  ]
 }
