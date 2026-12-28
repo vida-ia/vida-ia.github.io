@@ -1299,6 +1299,21 @@
    "data": [
     "datos/074-results.json"
    ]
+  },
+  {
+   "number": "075",
+   "series": "Tener dos padres",
+   "question": "¿Y si elegir cuesta?",
+   "prediction": "Si la madre paga energía por mirar candidatos, la costumbre de elegir se extendería menos. Con un precio pequeño aún ganaría a una marca que no hace nada, y con uno grande perdería.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-28",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/075/",
+   "report": "informes/075.md",
+   "data": []
   }
  ]
 }

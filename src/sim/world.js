@@ -72,6 +72,7 @@ export class World {
     if (config.mixAmong !== undefined && !(Number.isInteger(config.mixAmong) && config.mixAmong >= 1 && (config.mixAnywhere === true || config.mixAnywhere === 'breeders'))) {
       throw new Error('mixAmong must be an integer >= 1, with partners from the whole world or among the breeders');
     }
+    if (config.mixCost !== undefined && !(Number.isFinite(config.mixCost) && config.mixCost >= 0)) throw new Error('mixCost must be a number >= 0');
     this.config = config;
     this.rng = new Rng(seed);
     this.food = new Int32Array(cells);
@@ -266,8 +267,12 @@ export class World {
   }
 
   #partner(parent          )                  {
-    const { mixAnywhere, mixAmong } = this.config;
-    if (mixAmong) return this.#mostAlike(parent, parent.among ?? mixAmong);
+    const { mixAnywhere, mixAmong, mixCost } = this.config;
+    if (mixAmong) {
+      const among = parent.among ?? mixAmong;
+      if (mixCost) this.#spend(parent, Math.min(parent.energy, Math.round(mixCost * Math.max(0, Math.ceil(among) - 1))));
+      return this.#mostAlike(parent, among);
+    }
     if (mixAnywhere === 'breeders') {
       return this.#breeders.length ? this.#breeders[this.rng.below(this.#breeders.length)] : null;
     }
