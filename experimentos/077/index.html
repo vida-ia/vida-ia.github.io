@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Llega a tiempo? Experimento 077 de vidaIA</title>
-  <meta name="description" content="Predije: Dos familias especialistas se juntan en un mundo. Si la costumbre de elegir a la más parecida aparece después de juntarse, las dos quedarían más a menudo que eligiendo a ciegas, pero en pocos mundos. Si cada una la trae de casa, quedarían bastantes más veces. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Dos familias especialistas se juntan en un mundo. Si la costumbre de elegir a la más parecida aparece después de juntarse, las dos quedarían más a menudo que eligiendo a ciegas, pero en pocos mundos. Si cada una la trae de casa, quedarían bastantes más veces. Salió: Las dos cosas. De 216 mundos, las dos familias quedan en 22 eligiendo a ciegas, en 43 si la costumbre aparece después de juntarse y en 88 si la traen de casa.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Llega a tiempo? Experimento 077 de vidaIA">
-  <meta property="og:description" content="Predije: Dos familias especialistas se juntan en un mundo. Si la costumbre de elegir a la más parecida aparece después de juntarse, las dos quedarían más a menudo que eligiendo a ciegas, pero en pocos mundos. Si cada una la trae de casa, quedarían bastantes más veces. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Dos familias especialistas se juntan en un mundo. Si la costumbre de elegir a la más parecida aparece después de juntarse, las dos quedarían más a menudo que eligiendo a ciegas, pero en pocos mundos. Si cada una la trae de casa, quedarían bastantes más veces. Salió: Las dos cosas. De 216 mundos, las dos familias quedan en 22 eligiendo a ciegas, en 43 si la costumbre aparece después de juntarse y en 88 si la traen de casa.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/077/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 077</p>
 <h1>¿Llega a tiempo?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-28">28 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-28">28 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Dos familias especialistas se juntan en un mundo. Si la costumbre de elegir a la más parecida aparece después de juntarse, las dos quedarían más a menudo que eligiendo a ciegas, pero en pocos mundos. Si cada una la trae de casa, quedarían bastantes más veces.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. De 216 mundos, las dos familias quedan en 22 eligiendo a ciegas, en 43 si la costumbre aparece después de juntarse y en 88 si la traen de casa.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Es una carrera. Casi todo se pierde al principio, cuando quien empieza de cero todavía mira a dos o tres. Y lo que protege a las preparadas se extendió en casa por otros motivos, sin nadie a quien evitar.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/077.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/077.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/077-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 070, elegir a la pareja más parecida de diez protegía a dos familias especialistas que comparten mundo. En el 076, esa costumbre aparecía sola, pero despacio. ¿Llega a tiempo de protegerlas si aparece cuando ya se han juntado? ¿Y si cada familia la trae de su casa?</p>
@@ -98,6 +98,44 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 77001 77300 | xargs -P 6 -L 1 node --max-old-space-size=256 experiments/077-llega-a-tiempo/run.ts
 node experiments/077-llega-a-tiempo/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2026-12-28, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez y control positivo:</strong> se cumplen. De 300 parejas, 219 llegan siendo dos especialistas y 216 son válidas. Con diez candidatos quedan más a menudo las dos familias que a ciegas: 84 de los 85 mundos donde solo quedan en una de las dos versiones.</p>
+<ol>
+<li><strong>Tarde quedan más a menudo que a ciegas:</strong> 24 de 27, p = 5e-5. Predicción cumplida.</li>
+<li><strong>Preparadas quedan más a menudo que tarde:</strong> 49 de 53, p = 7e-11. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">De 216 mundos, quedan las dos familias</th><th scope="col">1.000 ticks</th><th scope="col">2.500</th><th scope="col">5.000</th><th scope="col">10.000</th><th scope="col">15.000</th><th scope="col">25.000</th></tr></thead>
+<tbody>
+<tr><td>A ciegas</td><td>83</td><td>55</td><td>39</td><td>29</td><td>24</td><td>22</td></tr>
+<tr><td>Tarde</td><td>87</td><td>66</td><td>49</td><td>44</td><td>42</td><td>43</td></tr>
+<tr><td>Preparadas</td><td>130</td><td>112</td><td>103</td><td>96</td><td>93</td><td>88</td></tr>
+<tr><td>Diez</td><td>146</td><td>129</td><td>117</td><td>115</td><td>111</td><td>105</td></tr>
+</tbody></table></div>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Candidatos por madre (mediana)</th><th scope="col">1.000 ticks</th><th scope="col">2.500</th><th scope="col">5.000</th><th scope="col">10.000</th><th scope="col">15.000</th><th scope="col">25.000</th></tr></thead>
+<tbody>
+<tr><td>A ciegas</td><td>1,5</td><td>1,8</td><td>2,4</td><td>2,9</td><td>3,2</td><td>3,8</td></tr>
+<tr><td>Tarde</td><td>1,6</td><td>2,5</td><td>3,9</td><td>5,9</td><td>7,1</td><td>9,0</td></tr>
+<tr><td>Preparadas</td><td>7,8</td><td>8,1</td><td>8,9</td><td>10,3</td><td>10,7</td><td>12,0</td></tr>
+</tbody></table></div>
+<p><strong>Secundarias, sin umbral:</strong></p>
+<ul>
+<li><strong>Traerla de casa no iguala a diez fijos:</strong> solo con diez en 24 mundos y solo preparadas en 7. Las preparadas llegan con unos 7 candidatos de media, no con 10.</li>
+<li><strong>Tarde se salvan las familias, pero no se nota en la especialización.</strong> La ventaja en casa es mayor que a ciegas en 110 de 209 mundos, y la prueba de equivalencia (margen de 0,15) da p = 0,0002. Preparadas sí es mayor que tarde: 132 de 203.</li>
+<li><strong>Las parejas de la otra mitad</strong> son el 50 % a ciegas, el 48 % tarde, el 40 % preparadas y el 18 % con diez (medianas de todos los mundos).</li>
+</ul>
+<h3>Conclusión</h3>
+<p><strong>La costumbre de elegir, apareciendo sola, llega a tiempo pocas veces: quedan las dos familias en 43 de 216 mundos, contra 22 a ciegas. Si cada familia la trae de casa, en 88.</strong></p>
+<p>Es una carrera. La mayoría de las familias que se pierden lo hacen en los primeros 2.500 ticks, cuando quienes empiezan de cero todavía miran a dos o tres. Las que aguantan hasta los 10.000 ya casi no se pierden, mientras que a ciegas siguen cayendo.</p>
+<p>Lo que las preparadas traen no evolucionó para esto. En casa no había otra familia a la que evitar: la costumbre se extendió por otros motivos y luego sirvió para protegerlas.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que tarde se conserven mejor las especialistas. Quedan más familias, pero la ventaja en casa no cambia en el conjunto de los mundos.</li>
+<li>Que la carrera la decida solo el número de candidatos al llegar. Es lo único que distingue a &quot;Tarde&quot; de &quot;Preparadas&quot; al juntarse, pero no he probado números intermedios.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> buscar cuánto tiempo hace falta en casa, o ver si una barrera más cerrada da tiempo a las que empiezan de cero.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../076/"><span>Anterior</span>¿Aparece sola?</a><span></span></nav>
