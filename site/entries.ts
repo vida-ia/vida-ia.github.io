@@ -648,6 +648,13 @@ export const SERIES: readonly Series[] = [
         result: 'Lo primero, no: aunque aparezca tarde, ayuda en 71 de 110 mundos. Lo segundo, sí: traerla de casa protege más en 83 de 107. Con ella siguen siendo dos especialistas en 110 de 152 mundos, y en 111 si no cruza ningún gen.',
         learned: 'Elegir a quien se te parece corta el paso de genes sin que nadie lo prohíba. Cuando la costumbre viene de casa, las parejas del otro lado bajan de la mitad a menos de una de cada cien.',
       },
+      {
+        id: '079-sin-la-costumbre', verdict: 'en-marcha', date: '2026-12-29',
+        question: '¿Y si dejan de elegir?',
+        prediction: 'Dos familias especialistas han dejado de mezclarse porque cada una elige a quien se le parece. Si se les quita esa costumbre, dejarían de ser especialistas más a menudo que si la conservan. Y aguantarían mejor cuanto menos fértiles sean sus crías cruzadas, aunque en esto confío menos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
