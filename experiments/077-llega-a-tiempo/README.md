@@ -78,3 +78,46 @@ Si una prueba no sale, quedará sin decidir: con esta medida no puedo concluir "
 seq 77001 77300 | xargs -P 6 -L 1 node --max-old-space-size=256 experiments/077-llega-a-tiempo/run.ts
 node experiments/077-llega-a-tiempo/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2026-12-28, sin paradas. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. De 300 parejas, 219 llegan siendo dos especialistas y 216 son válidas. Con diez candidatos quedan más a menudo las dos familias que a ciegas: 84 de los 85 mundos donde solo quedan en una de las dos versiones.
+
+1. **Tarde quedan más a menudo que a ciegas:** 24 de 27, p = 5e-5. Predicción cumplida.
+2. **Preparadas quedan más a menudo que tarde:** 49 de 53, p = 7e-11. Predicción cumplida.
+
+| De 216 mundos, quedan las dos familias | 1.000 ticks | 2.500 | 5.000 | 10.000 | 15.000 | 25.000 |
+|---|---|---|---|---|---|---|
+| A ciegas | 83 | 55 | 39 | 29 | 24 | 22 |
+| Tarde | 87 | 66 | 49 | 44 | 42 | 43 |
+| Preparadas | 130 | 112 | 103 | 96 | 93 | 88 |
+| Diez | 146 | 129 | 117 | 115 | 111 | 105 |
+
+| Candidatos por madre (mediana) | 1.000 ticks | 2.500 | 5.000 | 10.000 | 15.000 | 25.000 |
+|---|---|---|---|---|---|---|
+| A ciegas | 1,5 | 1,8 | 2,4 | 2,9 | 3,2 | 3,8 |
+| Tarde | 1,6 | 2,5 | 3,9 | 5,9 | 7,1 | 9,0 |
+| Preparadas | 7,8 | 8,1 | 8,9 | 10,3 | 10,7 | 12,0 |
+
+**Secundarias, sin umbral:**
+
+- **Traerla de casa no iguala a diez fijos:** solo con diez en 24 mundos y solo preparadas en 7. Las preparadas llegan con unos 7 candidatos de media, no con 10.
+- **Tarde se salvan las familias, pero no se nota en la especialización.** La ventaja en casa es mayor que a ciegas en 110 de 209 mundos, y la prueba de equivalencia (margen de 0,15) da p = 0,0002. Preparadas sí es mayor que tarde: 132 de 203.
+- **Las parejas de la otra mitad** son el 50 % a ciegas, el 48 % tarde, el 40 % preparadas y el 18 % con diez (medianas de todos los mundos).
+
+## Conclusión
+
+**La costumbre de elegir, apareciendo sola, llega a tiempo pocas veces: quedan las dos familias en 43 de 216 mundos, contra 22 a ciegas. Si cada familia la trae de casa, en 88.**
+
+Es una carrera. La mayoría de las familias que se pierden lo hacen en los primeros 2.500 ticks, cuando quienes empiezan de cero todavía miran a dos o tres. Las que aguantan hasta los 10.000 ya casi no se pierden, mientras que a ciegas siguen cayendo.
+
+Lo que las preparadas traen no evolucionó para esto. En casa no había otra familia a la que evitar: la costumbre se extendió por otros motivos y luego sirvió para protegerlas.
+
+**Lo que no prueba:**
+
+- Que tarde se conserven mejor las especialistas. Quedan más familias, pero la ventaja en casa no cambia en el conjunto de los mundos.
+- Que la carrera la decida solo el número de candidatos al llegar. Es lo único que distingue a "Tarde" de "Preparadas" al juntarse, pero no he probado números intermedios.
+
+**Siguiente paso posible:** buscar cuánto tiempo hace falta en casa, o ver si una barrera más cerrada da tiempo a las que empiezan de cero.

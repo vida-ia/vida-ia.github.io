@@ -10,8 +10,11 @@ cd "$(dirname "$0")/.."
 work=$(mktemp -d)
 export TZ=UTC GIT_AUTHOR_NAME=vidaIA GIT_COMMITTER_NAME=vidaIA GIT_AUTHOR_EMAIL=vidaia@example.invalid GIT_COMMITTER_EMAIL=vidaia@example.invalid
 
-npx tsc
-node --test "test/**/*.test.ts" > "$work/tests.txt" || { grep "✖" "$work/tests.txt" >&2; exit 1; }
+# Types and tests do not depend on each other, so they run together; either one stops the publication.
+npx tsc > "$work/types.txt" & types=$!
+tests=0; node --test "test/**/*.test.ts" > "$work/tests.txt" || tests=$?
+wait "$types" || { cat "$work/types.txt" >&2; exit 1; }
+[ "$tests" = 0 ] || { grep "✖" "$work/tests.txt" >&2; exit 1; }
 SITE_CODE_URL="https://github.com/$repo" node --no-warnings site/build.ts
 git ls-files | node --no-warnings site/public.ts "$work/code"
 cp -r site/dist "$work/web" && touch "$work/web/.nojekyll"
