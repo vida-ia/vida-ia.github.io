@@ -620,6 +620,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Se extiende más cuando cualquiera puede ser pareja en 208 de 300 mundos. Pero sin estériles sigue ganando a la marca en 274 de 300.',
         learned: 'Esquivar a las estériles es parte de la causa, más o menos un tercio de la ventaja. El resto viene de otra cosa, quizá de crías que crían peor que su madre. Eso no lo he medido.',
       },
+      {
+        id: '075-elegir-cuesta', verdict: 'en-marcha', date: '2026-12-28',
+        question: '¿Y si elegir cuesta?',
+        prediction: 'Si la madre paga energía por mirar candidatos, la costumbre de elegir se extendería menos. Con un precio pequeño aún ganaría a una marca que no hace nada, y con uno grande perdería.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

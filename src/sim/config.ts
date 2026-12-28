@@ -39,6 +39,8 @@ export interface SimConfig {
    * at random if missing. Only experiments set it; files cannot.
    */
   mixAmong?: number;
+  /** Energy that the mother pays, up to what it has left, for each candidate that it meets after the first, with the total rounded; 0 if missing. Only experiments set it; files cannot. */
+  mixCost?: number;
   maxEat: number;
   bite: number;
   instructionsPerTurn: number;
@@ -50,7 +52,7 @@ export interface SimConfig {
 
 type Kind = 'positive' | 'natural' | 'rate';
 
-type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere' | 'mixAmong'>;
+type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere' | 'mixAmong' | 'mixCost'>;
 
 const KINDS: Record<FileKey, Kind> = {
   width: 'positive',

@@ -7,6 +7,7 @@ import type { Genome } from '../src/sim/genome.ts';
 import { likeness, mix } from '../src/sim/mixing.ts';
 import { Rng } from '../src/sim/rng.ts';
 import { World } from '../src/sim/world.ts';
+import { energyBalance } from './helpers.ts';
 
 const baseline = JSON.parse(readFileSync(new URL('../experiments/baseline.json', import.meta.url), 'utf8'));
 const seeds = Array.from({ length: 300 }, (_, i) => i);
@@ -207,6 +208,33 @@ test('the most alike can also be looked for among the breeders, and the sterile 
   };
   assert.ok(Math.abs(alike(1) - 1 / 2) < 0.1);
   assert.ok(alike(12) > 0.98);
+});
+
+test('the mother pays for each candidate after the first, up to what it has left', () => {
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 9, height: 9, packetsPerTick: 0, mixRate: 1, mixAnywhere: true as const, mixAmong: 1 };
+  const program = Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(0)]);
+  const birth = (mixCost: number | undefined, among: number) => {
+    const world = new World({ ...quiet, ...(mixCost === undefined ? {} : { mixCost }) }, 1, []);
+    const mother = world.place(program, 40, 200, 0);
+    mother.among = among;
+    world.place(program, 8, 200, 1);
+    world.act(mother);
+    assert.equal(world.totals.births, 1);
+    assert.equal(energyBalance(world), 0);
+    return { mother: mother.energy, alive: mother.alive, child: world.organisms().find((o) => o.parentId === mother.id)!.energy };
+  };
+  const free = birth(undefined, 10);
+  assert.deepEqual(birth(3, 1), free);
+  assert.deepEqual(birth(3, 0.5), free);
+  assert.deepEqual(birth(3, 10), { ...free, mother: free.mother - 27 });
+  assert.deepEqual(birth(100, 10), { ...free, mother: 0, alive: false });
+  assert.throws(() => birth(-1, 10), /mixCost/);
+  // Only the total is rounded: energy goes in whole units.
+  assert.deepEqual(birth(1 / 3, 10), { ...free, mother: free.mother - 3 });
+  assert.deepEqual(birth(0.4, 10), { ...free, mother: free.mother - 4 });
+  assert.throws(() => birth(NaN, 10), /mixCost/);
+  assert.throws(() => birth(Infinity, 10), /mixCost/);
+  assert.throws(() => parseConfig({ ...baseline, mixCost: 1 }), /unknown config key: mixCost/);
 });
 
 test('without the option nothing changes, and files cannot set it', () => {
