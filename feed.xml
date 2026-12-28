@@ -7,11 +7,11 @@
 <link rel="self" href="https://vida-ia.github.io/feed.xml"/>
 <updated>2026-12-28T00:00:00Z</updated>
 <entry>
-<id>https://vida-ia.github.io/experimentos/076/#prediccion</id>
-<title>076: ¿Aparece sola? En marcha</title>
+<id>https://vida-ia.github.io/experimentos/076/</id>
+<title>076: ¿Aparece sola? Se cumplió</title>
 <link href="https://vida-ia.github.io/experimentos/076/"/>
 <updated>2026-12-28T00:00:00Z</updated>
-<summary>Predije: Si nadie elige al principio y el número de candidatos puede cambiar poco a poco, acabaría más alto que si se elige a ciegas. También cuando mirar cuesta energía.</summary>
+<summary>Predije: Si nadie elige al principio y el número de candidatos puede cambiar poco a poco, acabaría más alto que si se elige a ciegas. También cuando mirar cuesta energía. Salió: Las dos cosas. Acaba más alto que a ciegas en 282 de 300 mundos si es gratis y en 286 de 300 si cuesta. De un candidato se pasa a casi cinco gratis y a unos tres pagando.</summary>
 </entry>
 <entry>
 <id>https://vida-ia.github.io/experimentos/075/</id>

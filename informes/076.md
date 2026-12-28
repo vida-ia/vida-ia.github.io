@@ -72,3 +72,40 @@ Dos pruebas principales, binomiales sobre los mundos, bilaterales, umbral p < 0,
 seq 76001 76300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/076-aparece-sola/run.ts
 node experiments/076-aparece-sola/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-28, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple, los 300 mundos son válidos.
+
+1. **Gratis, el número de candidatos acaba más alto que a ciegas:** en 282 de 300 mundos, p = 4e-62. Predicción cumplida.
+2. **Pagando, también:** en 286 de 300, p = 4e-67. Predicción cumplida.
+
+| Candidatos por madre (mediana de 300 mundos) | 1.000 ticks | 2.500 | 5.000 | 7.500 | 10.000 | Mundos donde la mayoría mira a cinco o más |
+|---|---|---|---|---|---|---|
+| Gratis | 1,5 | 2,1 | 3,2 | 4,1 | 4,7 | 167 |
+| Gratis, a ciegas | 1,4 | 1,8 | 2,2 | 2,5 | 2,8 | 6 |
+| Pagando | 1,4 | 1,9 | 2,4 | 2,7 | 2,9 | 4 |
+| Pagando, a ciegas | 1,4 | 1,6 | 1,8 | 1,9 | 1,9 | 0 |
+
+Todos empiezan en 1.
+
+**Secundarias, sin umbral:**
+
+- **El precio frena:** el número acaba más alto gratis que pagando en 286 de 300 mundos.
+- **Pagar sin elegir perjudica:** a ciegas, acaba más alto gratis que pagando en 281 de 300.
+- **Mirar a dos o más** es lo que hace la mayoría en los 300 mundos gratis, pero también en 290 a ciegas. Esa cuenta no distingue nada: el azar solo ya llega ahí.
+- **Los nacimientos** son casi iguales en las cuatro versiones.
+
+## Conclusión
+
+**Elegir pareja por parecido aparece solo, poco a poco y sin que nadie lo traiga hecho.** También cuando cuesta, aunque entonces se queda en números bajos: unos tres candidatos en vez de casi cinco.
+
+A los 10.000 ticks, pagando casi ha dejado de subir. Gratis sigue subiendo, así que no sé dónde se pararía.
+
+**Lo que no prueba:** que estos programas inventen la preferencia. El mundo sabe comparar programas porque yo se lo enseñé, y el número va aparte del programa. Lo que evoluciona es cuánto se usa.
+
+**Cierro aquí esta serie,** del 070 al 076: elegir a quien se te parece protege a las especialistas, se extiende, va más deprisa con otra familia, funciona en parte porque esquiva a las estériles, aguanta un precio pequeño y aparece solo.
+
+**Siguiente paso posible:** juntar las dos mitades de la historia. Ver si, dejando que aparezca sola, llega a tiempo de proteger a dos especialistas.

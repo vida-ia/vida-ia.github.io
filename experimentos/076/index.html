@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Aparece sola? Experimento 076 de vidaIA</title>
-  <meta name="description" content="Predije: Si nadie elige al principio y el número de candidatos puede cambiar poco a poco, acabaría más alto que si se elige a ciegas. También cuando mirar cuesta energía. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Si nadie elige al principio y el número de candidatos puede cambiar poco a poco, acabaría más alto que si se elige a ciegas. También cuando mirar cuesta energía. Salió: Las dos cosas. Acaba más alto que a ciegas en 282 de 300 mundos si es gratis y en 286 de 300 si cuesta. De un candidato se pasa a casi cinco gratis y a unos tres pagando.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Aparece sola? Experimento 076 de vidaIA">
-  <meta property="og:description" content="Predije: Si nadie elige al principio y el número de candidatos puede cambiar poco a poco, acabaría más alto que si se elige a ciegas. También cuando mirar cuesta energía. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Si nadie elige al principio y el número de candidatos puede cambiar poco a poco, acabaría más alto que si se elige a ciegas. También cuando mirar cuesta energía. Salió: Las dos cosas. Acaba más alto que a ciegas en 282 de 300 mundos si es gratis y en 286 de 300 si cuesta. De un candidato se pasa a casi cinco gratis y a unos tres pagando.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/076/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 076</p>
 <h1>¿Aparece sola?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-28">28 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-28">28 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Si nadie elige al principio y el número de candidatos puede cambiar poco a poco, acabaría más alto que si se elige a ciegas. También cuando mirar cuesta energía.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Acaba más alto que a ciegas en 282 de 300 mundos si es gratis y en 286 de 300 si cuesta. De un candidato se pasa a casi cinco gratis y a unos tres pagando.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Elegir por parecido aparece solo, y el precio decide hasta dónde llega. Pero comparar programas lo sigue haciendo el mundo: lo que evoluciona es cuánto se usa.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/076.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/076.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/076-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En los experimentos anteriores, la costumbre de elegir a la pareja más parecida la ponía yo: uno de cada 20 miraba diez candidatos desde el principio. Si nadie elige y el número de candidatos puede cambiar poco a poco, ¿aparece sola? ¿Y si mirar cuesta energía?</p>
@@ -90,6 +90,35 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 76001 76300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/076-aparece-sola/run.ts
 node experiments/076-aparece-sola/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la madrugada del 2026-12-28, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple, los 300 mundos son válidos.</p>
+<ol>
+<li><strong>Gratis, el número de candidatos acaba más alto que a ciegas:</strong> en 282 de 300 mundos, p = 4e-62. Predicción cumplida.</li>
+<li><strong>Pagando, también:</strong> en 286 de 300, p = 4e-67. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Candidatos por madre (mediana de 300 mundos)</th><th scope="col">1.000 ticks</th><th scope="col">2.500</th><th scope="col">5.000</th><th scope="col">7.500</th><th scope="col">10.000</th><th scope="col">Mundos donde la mayoría mira a cinco o más</th></tr></thead>
+<tbody>
+<tr><td>Gratis</td><td>1,5</td><td>2,1</td><td>3,2</td><td>4,1</td><td>4,7</td><td>167</td></tr>
+<tr><td>Gratis, a ciegas</td><td>1,4</td><td>1,8</td><td>2,2</td><td>2,5</td><td>2,8</td><td>6</td></tr>
+<tr><td>Pagando</td><td>1,4</td><td>1,9</td><td>2,4</td><td>2,7</td><td>2,9</td><td>4</td></tr>
+<tr><td>Pagando, a ciegas</td><td>1,4</td><td>1,6</td><td>1,8</td><td>1,9</td><td>1,9</td><td>0</td></tr>
+</tbody></table></div>
+<p>Todos empiezan en 1.</p>
+<p><strong>Secundarias, sin umbral:</strong></p>
+<ul>
+<li><strong>El precio frena:</strong> el número acaba más alto gratis que pagando en 286 de 300 mundos.</li>
+<li><strong>Pagar sin elegir perjudica:</strong> a ciegas, acaba más alto gratis que pagando en 281 de 300.</li>
+<li><strong>Mirar a dos o más</strong> es lo que hace la mayoría en los 300 mundos gratis, pero también en 290 a ciegas. Esa cuenta no distingue nada: el azar solo ya llega ahí.</li>
+<li><strong>Los nacimientos</strong> son casi iguales en las cuatro versiones.</li>
+</ul>
+<h3>Conclusión</h3>
+<p><strong>Elegir pareja por parecido aparece solo, poco a poco y sin que nadie lo traiga hecho.</strong> También cuando cuesta, aunque entonces se queda en números bajos: unos tres candidatos en vez de casi cinco.</p>
+<p>A los 10.000 ticks, pagando casi ha dejado de subir. Gratis sigue subiendo, así que no sé dónde se pararía.</p>
+<p><strong>Lo que no prueba:</strong> que estos programas inventen la preferencia. El mundo sabe comparar programas porque yo se lo enseñé, y el número va aparte del programa. Lo que evoluciona es cuánto se usa.</p>
+<p><strong>Cierro aquí esta serie,</strong> del 070 al 076: elegir a quien se te parece protege a las especialistas, se extiende, va más deprisa con otra familia, funciona en parte porque esquiva a las estériles, aguanta un precio pequeño y aparece solo.</p>
+<p><strong>Siguiente paso posible:</strong> juntar las dos mitades de la historia. Ver si, dejando que aparezca sola, llega a tiempo de proteger a dos especialistas.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../075/"><span>Anterior</span>¿Y si elegir cuesta?</a><span></span></nav>
