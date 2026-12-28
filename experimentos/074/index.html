@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Y si no hay estériles que esquivar? Experimento 074 de vidaIA</title>
-  <meta name="description" content="Predije: Si solo pueden ser pareja quienes ya han criado, la costumbre de elegir a la más parecida se extendería menos. Pero seguiría extendiéndose más que una marca que no hace nada. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Si solo pueden ser pareja quienes ya han criado, la costumbre de elegir a la más parecida se extendería menos. Pero seguiría extendiéndose más que una marca que no hace nada. Salió: Las dos cosas. Se extiende más cuando cualquiera puede ser pareja en 208 de 300 mundos. Pero sin estériles sigue ganando a la marca en 274 de 300.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Y si no hay estériles que esquivar? Experimento 074 de vidaIA">
-  <meta property="og:description" content="Predije: Si solo pueden ser pareja quienes ya han criado, la costumbre de elegir a la más parecida se extendería menos. Pero seguiría extendiéndose más que una marca que no hace nada. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Si solo pueden ser pareja quienes ya han criado, la costumbre de elegir a la más parecida se extendería menos. Pero seguiría extendiéndose más que una marca que no hace nada. Salió: Las dos cosas. Se extiende más cuando cualquiera puede ser pareja en 208 de 300 mundos. Pero sin estériles sigue ganando a la marca en 274 de 300.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/074/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 074</p>
 <h1>¿Y si no hay estériles que esquivar?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-28">28 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-28">28 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Si solo pueden ser pareja quienes ya han criado, la costumbre de elegir a la más parecida se extendería menos. Pero seguiría extendiéndose más que una marca que no hace nada.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Se extiende más cuando cualquiera puede ser pareja en 208 de 300 mundos. Pero sin estériles sigue ganando a la marca en 274 de 300.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Esquivar a las estériles es parte de la causa, más o menos un tercio de la ventaja. El resto viene de otra cosa, quizá de crías que crían peor que su madre. Eso no lo he medido.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/074.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/074.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/074-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 073, la costumbre de elegir a la pareja más parecida se extendía más donde ayudaba más, y casi toda la ayuda parecía venir de esquivar a las estériles. Pero era una relación entre mundos, no una prueba. Si solo pueden ser pareja quienes ya han criado, no hay estériles que esquivar. ¿Se extiende menos la costumbre? ¿Se extiende algo?</p>
@@ -90,6 +90,33 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 74001 74300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/074-sin-esteriles/run.ts
 node experiments/074-sin-esteriles/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la madrugada del 2026-12-28, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez y controles:</strong> se cumplen. Los 300 mundos son válidos. Con cualquiera, la costumbre gana a la marca en 283 de 300. Con quienes crían hay menos parejas estériles en 299 de 300.</p>
+<ol>
+<li><strong>La costumbre se extiende más con cualquiera que con quienes crían:</strong> en 208 de 300 mundos, p = 2e-11. Predicción cumplida.</li>
+<li><strong>Con quienes crían se extiende más que la marca:</strong> en 274 de 300, p = 2e-53. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">De 300 mundos, cuatro repeticiones cada uno</th><th scope="col">Parte con el rasgo a los 2.500 ticks (mediana)</th><th scope="col">Media</th><th scope="col">Repeticiones donde es mayoría</th><th scope="col">Donde desaparece</th><th scope="col">Parejas estériles (mediana)</th></tr></thead>
+<tbody>
+<tr><td>Elegir, con cualquiera</td><td>28 %</td><td>33 %</td><td>374 de 1.200</td><td>259</td><td>6 %</td></tr>
+<tr><td>Marca, con cualquiera</td><td>4 %</td><td>5 %</td><td>1</td><td>549</td><td>8,5 %</td></tr>
+<tr><td>Elegir, con quienes crían</td><td>18 %</td><td>24 %</td><td>207</td><td>255</td><td>0 %</td></tr>
+<tr><td>Marca, con quienes crían</td><td>4 %</td><td>5 %</td><td>0</td><td>510</td><td>0 %</td></tr>
+</tbody></table></div>
+<p>Todas empiezan en el 5 %.</p>
+<p><strong>Secundarias, sin umbral:</strong></p>
+<ul>
+<li><strong>Lo que la costumbre gana a su propia marca</strong> es mayor con cualquiera en 205 de 300 mundos. De media son 28 puntos con cualquiera y 19 con quienes crían.</li>
+<li><strong>Las dos marcas</strong> acaban casi igual (169 de 300 a favor de cualquiera).</li>
+<li><strong>Los nacimientos</strong> son casi los mismos: un 2 % más con quienes crían.</li>
+</ul>
+<h3>Conclusión</h3>
+<p><strong>Esquivar a las estériles es parte de la causa, pero no la mayor.</strong> Al quitarlas, la costumbre de elegir pierde más o menos un tercio de su ventaja. Los otros dos tercios siguen ahí.</p>
+<p>Esto matiza el 073. Allí, casi toda la ayuda en una sola cría parecía venir de esquivar a las estériles. Pero la prueba solo miraba si la cría puede criar, sí o no. Lo que falta puede estar en crías que crían, pero peor que su madre. No lo he medido.</p>
+<p><strong>Lo que no prueba:</strong> que ese tercio sea exacto. Tomar pareja entre los últimos partos también da más peso a quien cría mucho y deja prestar a quien ya murió.</p>
+<p><strong>Siguiente paso posible:</strong> hasta aquí elegir ha sido gratis. Ver si la costumbre aguanta cuando mirar candidatos cuesta energía.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../073/"><span>Anterior</span>¿Por qué se extiende elegir?</a><span></span></nav>
