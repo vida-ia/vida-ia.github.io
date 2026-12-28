@@ -65,3 +65,31 @@ Dos pruebas principales, binomiales sobre los mundos, bilaterales, umbral p < 0,
 seq 72001 72400 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/072-a-quien-evitar/run.ts
 node experiments/072-a-quien-evitar/analyze.ts
 ```
+
+## Resultados
+
+396 mundos válidos de 400. El control positivo pasa: con una familia y una comida, elegir crece más que la marca en 282 de 336 mundos sin empate (p = 2 × 10⁻³⁸).
+
+| Prueba principal | Mundos | p | Equivalencia | Resultado |
+|---|---|---|---|---|
+| 1. Dos familias contra una, con dos comidas | 233 de 356 | 6 × 10⁻⁹ | | Sí |
+| 2. Dos comidas contra una, con una familia | 186 de 359 | 0,53 | p = 0,001 | Sin diferencia |
+
+A los 2.500 ticks, sobre los 396 mundos:
+
+| Versión | Parte con la costumbre (mediana) | Media | Ya es mayoría | Se ha perdido |
+|---|---|---|---|---|
+| Dos familias y dos comidas | 74 % | 56 % | 231 | 89 |
+| Una familia y dos comidas | 27 % | 40 % | 157 | 123 |
+| Una familia y una comida | 30 % | 39 % | 154 | 89 |
+| Marca neutra | 0 % | 4 % | 0 | 235 |
+
+**Secundarias, sin umbral:** la comparación original del 071 se repite, 228 de 354. Contra la marca, elegir crece más con dos familias en 298 de 337 mundos, y con una familia y dos comidas en 256 de 321.
+
+## Conclusión
+
+Se cumplen las dos predicciones. La costumbre de elegir a la pareja más parecida se extiende más deprisa cuando hay otra familia en el mundo, y la comida por sí sola no cambia nada que me importe. La pista del 071 era buena, y no se debía a la comida.
+
+Sin otra familia también se extiende, más despacio. Tener a quién evitar la acelera, pero no hace falta.
+
+Lo que no puedo separar es qué tiene la otra familia. Con ella llegan a la vez los cruces que salen mal y un rival adaptado a la otra mitad. Tampoco probé dos familias con una sola comida, así que no sé si el efecto de la familia depende de que cada una tenga la suya.

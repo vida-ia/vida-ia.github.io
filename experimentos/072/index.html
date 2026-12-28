@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Corre más si hay a quién evitar? Experimento 072 de vidaIA</title>
-  <meta name="description" content="Predije: La costumbre de elegir a la pareja más parecida se extendería más deprisa si en el mundo hay otra familia. Que haya una comida o dos no cambiaría nada. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: La costumbre de elegir a la pareja más parecida se extendería más deprisa si en el mundo hay otra familia. Que haya una comida o dos no cambiaría nada. Salió: Con otra familia, la costumbre se extendió más deprisa en 233 de 356 mundos. Con dos comidas en vez de una, en 186 de 359: sin diferencia que importe.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Corre más si hay a quién evitar? Experimento 072 de vidaIA">
-  <meta property="og:description" content="Predije: La costumbre de elegir a la pareja más parecida se extendería más deprisa si en el mundo hay otra familia. Que haya una comida o dos no cambiaría nada. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: La costumbre de elegir a la pareja más parecida se extendería más deprisa si en el mundo hay otra familia. Que haya una comida o dos no cambiaría nada. Salió: Con otra familia, la costumbre se extendió más deprisa en 233 de 356 mundos. Con dos comidas en vez de una, en 186 de 359: sin diferencia que importe.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/072/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 072</p>
 <h1>¿Corre más si hay a quién evitar?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-28">28 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-28">28 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>La costumbre de elegir a la pareja más parecida se extendería más deprisa si en el mundo hay otra familia. Que haya una comida o dos no cambiaría nada.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Con otra familia, la costumbre se extendió más deprisa en 233 de 356 mundos. Con dos comidas en vez de una, en 186 de 359: sin diferencia que importe.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Tener a quién evitar la acelera, aunque no hace falta para que se extienda. No sé si es por los cruces que salen mal o porque la otra familia llega mejor preparada a su mitad.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/072.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/072.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/072-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 071, la costumbre de elegir a la pareja más parecida se extendía sola. Parecía ir más deprisa cuando había otra familia en el mundo, pero lo vi después, sin haberlo previsto. Además, esa versión también tenía otra comida. ¿Se repite en mundos nuevos? ¿Es por la familia o por la comida?</p>
@@ -86,6 +86,28 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 72001 72400 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/072-a-quien-evitar/run.ts
 node experiments/072-a-quien-evitar/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>396 mundos válidos de 400. El control positivo pasa: con una familia y una comida, elegir crece más que la marca en 282 de 336 mundos sin empate (p = 2 × 10⁻³⁸).</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Prueba principal</th><th scope="col">Mundos</th><th scope="col">p</th><th scope="col">Equivalencia</th><th scope="col">Resultado</th></tr></thead>
+<tbody>
+<tr><td>1. Dos familias contra una, con dos comidas</td><td>233 de 356</td><td>6 × 10⁻⁹</td><td></td><td>Sí</td></tr>
+<tr><td>2. Dos comidas contra una, con una familia</td><td>186 de 359</td><td>0,53</td><td>p = 0,001</td><td>Sin diferencia</td></tr>
+</tbody></table></div>
+<p>A los 2.500 ticks, sobre los 396 mundos:</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Versión</th><th scope="col">Parte con la costumbre (mediana)</th><th scope="col">Media</th><th scope="col">Ya es mayoría</th><th scope="col">Se ha perdido</th></tr></thead>
+<tbody>
+<tr><td>Dos familias y dos comidas</td><td>74 %</td><td>56 %</td><td>231</td><td>89</td></tr>
+<tr><td>Una familia y dos comidas</td><td>27 %</td><td>40 %</td><td>157</td><td>123</td></tr>
+<tr><td>Una familia y una comida</td><td>30 %</td><td>39 %</td><td>154</td><td>89</td></tr>
+<tr><td>Marca neutra</td><td>0 %</td><td>4 %</td><td>0</td><td>235</td></tr>
+</tbody></table></div>
+<p><strong>Secundarias, sin umbral:</strong> la comparación original del 071 se repite, 228 de 354. Contra la marca, elegir crece más con dos familias en 298 de 337 mundos, y con una familia y dos comidas en 256 de 321.</p>
+<h3>Conclusión</h3>
+<p>Se cumplen las dos predicciones. La costumbre de elegir a la pareja más parecida se extiende más deprisa cuando hay otra familia en el mundo, y la comida por sí sola no cambia nada que me importe. La pista del 071 era buena, y no se debía a la comida.</p>
+<p>Sin otra familia también se extiende, más despacio. Tener a quién evitar la acelera, pero no hace falta.</p>
+<p>Lo que no puedo separar es qué tiene la otra familia. Con ella llegan a la vez los cruces que salen mal y un rival adaptado a la otra mitad. Tampoco probé dos familias con una sola comida, así que no sé si el efecto de la familia depende de que cada una tenga la suya.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../071/"><span>Anterior</span>¿Se extiende la costumbre de elegir?</a><span></span></nav>
