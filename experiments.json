@@ -1333,6 +1333,21 @@
    "data": [
     "datos/076-results.json"
    ]
+  },
+  {
+   "number": "077",
+   "series": "Tener dos padres",
+   "question": "¿Llega a tiempo?",
+   "prediction": "Dos familias especialistas se juntan en un mundo. Si la costumbre de elegir a la más parecida aparece después de juntarse, las dos quedarían más a menudo que eligiendo a ciegas, pero en pocos mundos. Si cada una la trae de casa, quedarían bastantes más veces.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-28",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/077/",
+   "report": "informes/077.md",
+   "data": []
   }
  ]
 }
