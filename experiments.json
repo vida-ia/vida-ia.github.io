@@ -1350,6 +1350,21 @@
    "data": [
     "datos/077-results.json"
    ]
+  },
+  {
+   "number": "078",
+   "series": "Tener dos padres",
+   "question": "¿Y si solo cruzan los genes?",
+   "prediction": "Si nadie puede pasar a la otra mitad y solo cruzan los genes, la costumbre de elegir a la más parecida no salvaría a las especialistas si aparece después de juntarse: igual que a ciegas. Si cada familia la trae de casa, sí.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-28",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/078/",
+   "report": "informes/078.md",
+   "data": []
   }
  ]
 }
