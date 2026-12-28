@@ -613,6 +613,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Entre fértiles, la más parecida da más crías capaces de criar en 282 de 286 mundos, aunque solo un punto más. Y la costumbre se extiende más donde elegir ayuda más: correlación de 0,45 en 300 mundos.',
         learned: 'Elegir a la parecida ayuda de dos formas. La que supuse es la pequeña. La grande parece ser que esquiva a las estériles sin saber quiénes son, porque se parecen menos a las demás.',
       },
+      {
+        id: '074-sin-esteriles', verdict: 'en-marcha', date: '2026-12-28',
+        question: '¿Y si no hay estériles que esquivar?',
+        prediction: 'Si solo pueden ser pareja quienes ya han criado, la costumbre de elegir a la más parecida se extendería menos. Pero seguiría extendiéndose más que una marca que no hace nada.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

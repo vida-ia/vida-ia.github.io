@@ -187,6 +187,28 @@ test('an organism can have its own number of candidates, and the child takes it 
   assert.deepEqual(new Set(births().map((b) => b.among)), new Set([undefined]));
 });
 
+test('the most alike can also be looked for among the breeders, and the sterile are never met', () => {
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 9, height: 9, packetsPerTick: 0, mixRate: 1, mixAnywhere: 'breeders' as const };
+  const program = (padding: number): Genome => Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(padding)]);
+  const alike = (mixAmong: number) => {
+    const found = seeds.map((seed) => {
+      const world = new World({ ...quiet, mixAmong }, seed, []);
+      // As alike as the program allows, but it never has a child.
+      world.place(Uint8Array.from([0, 0, 0, 15, 0, 0, ...Array(24).fill(0)]), 60, 200, 2);
+      for (const [padding, cell] of [[0, 8], [16, 72]]) world.act(world.place(program(padding), cell, 200, 1));
+      const partners: number[] = [];
+      world.observer = { ate: () => {}, attacked: () => {}, mixed: (_, partner) => { partners.push(partner.cell); } };
+      world.act(world.place(program(0), 40, 200, 0));
+      assert.equal(partners.length, 1);
+      return partners[0];
+    });
+    assert.deepEqual(found.filter((cell) => cell !== 8 && cell !== 72), []);
+    return found.filter((cell) => cell === 8).length / found.length;
+  };
+  assert.ok(Math.abs(alike(1) - 1 / 2) < 0.1);
+  assert.ok(alike(12) > 0.98);
+});
+
 test('without the option nothing changes, and files cannot set it', () => {
   const run = (extra: object) => {
     const world = new World({ ...parseConfig(baseline), ...extra }, 7, Array(20).fill(ANCESTOR));

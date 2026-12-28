@@ -35,7 +35,7 @@ export interface SimConfig {
    */
   mixAnywhere?: true | 'zone' | 'breeders';
   /**
-   * With partners from the whole world, how many of the living the parent meets before keeping the most alike; one
+   * With partners from the whole world or among the breeders, how many of them the parent meets before keeping the most alike; one
    * at random if missing. Only experiments set it; files cannot.
    */
   mixAmong?: number;
