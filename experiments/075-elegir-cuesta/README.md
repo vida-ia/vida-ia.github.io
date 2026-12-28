@@ -75,3 +75,35 @@ Tres pruebas principales, binomiales sobre los mundos, bilaterales, umbral p < 0
 seq 75001 75350 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/075-elegir-cuesta/run.ts
 node experiments/075-elegir-cuesta/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-28, sin paradas. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. Los 350 mundos son válidos y, gratis, la costumbre gana a la marca en 337 de 350.
+
+1. **Se extiende más gratis que barato:** en 312 de 350 mundos, p = 1e-54. Predicción cumplida.
+2. **Barato, se extiende más que la marca:** en 242 de 348, p = 2e-13. Predicción cumplida.
+3. **La marca se extiende más que caro:** en 291 de 338, p = 4e-44. Predicción cumplida.
+
+| De 350 mundos, cuatro repeticiones cada uno | Energía por parto | Parte con el rasgo a los 2.500 ticks (mediana) | Media | Repeticiones donde es mayoría | Donde desaparece |
+|---|---|---|---|---|---|
+| Gratis | 0 | 29 % | 36 % | 474 de 1.400 | 310 |
+| Barato | 3 | 8 % | 15 % | 149 | 595 |
+| Intermedio | 5 | 3 % | 8 % | 81 | 751 |
+| Caro | 9 | 0 % | 2 % | 18 | 1.095 |
+| Marca | 0 | 4 % | 5 % | 0 | 671 |
+
+Todas empiezan en el 5 %. Tras parir, a una madre le quedan de media 38 unidades.
+
+**Secundaria, sin umbral:** con el precio intermedio, la costumbre y la marca quedan en tablas: 160 de 342 mundos. Las medias y las medianas no dicen lo mismo, porque la costumbre desaparece más a menudo que la marca pero a veces arrasa.
+
+## Conclusión
+
+**La costumbre de elegir aguanta un precio pequeño, y no uno grande.** El límite está alrededor de 5 unidades por parto, más o menos la octava parte de lo que le queda a una madre después de parir.
+
+Encaja con lo que dice la teoría: el coste frena, y solo impide si es bastante grande. Aquí no hace falta mucho para que lo sea. Con 3 unidades la costumbre ya pierde más de la mitad de su terreno.
+
+**Lo que no prueba:** que elegir sea viable en un mundo donde buscar cueste lo que tenga que costar. El precio lo puse yo.
+
+**Siguiente paso posible:** que el número de candidatos pueda cambiar solo, empezando por nadie que elija, para ver si la costumbre aparece y dónde se queda.
