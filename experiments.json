@@ -1265,6 +1265,21 @@
    "data": [
     "datos/072-results.json"
    ]
+  },
+  {
+   "number": "073",
+   "series": "Tener dos padres",
+   "question": "¿Por qué se extiende elegir?",
+   "prediction": "Entre parejas fértiles, la más parecida daría más crías capaces de criar. Y la costumbre de elegir se extendería más en los mundos donde ese beneficio es mayor.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-28",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/073/",
+   "report": "informes/073.md",
+   "data": []
   }
  ]
 }
