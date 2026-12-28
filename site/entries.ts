@@ -634,6 +634,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Acaba más alto que a ciegas en 282 de 300 mundos si es gratis y en 286 de 300 si cuesta. De un candidato se pasa a casi cinco gratis y a unos tres pagando.',
         learned: 'Elegir por parecido aparece solo, y el precio decide hasta dónde llega. Pero comparar programas lo sigue haciendo el mundo: lo que evoluciona es cuánto se usa.',
       },
+      {
+        id: '077-llega-a-tiempo', verdict: 'en-marcha', date: '2026-12-28',
+        question: '¿Llega a tiempo?',
+        prediction: 'Dos familias especialistas se juntan en un mundo. Si la costumbre de elegir a la más parecida aparece después de juntarse, las dos quedarían más a menudo que eligiendo a ciegas, pero en pocos mundos. Si cada una la trae de casa, quedarían bastantes más veces.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
