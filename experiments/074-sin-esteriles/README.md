@@ -72,3 +72,37 @@ Dos pruebas principales, binomiales sobre los mundos, bilaterales, umbral p < 0,
 seq 74001 74300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/074-sin-esteriles/run.ts
 node experiments/074-sin-esteriles/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-28, sin paradas. Datos en `results.json`.
+
+**Validez y controles:** se cumplen. Los 300 mundos son válidos. Con cualquiera, la costumbre gana a la marca en 283 de 300. Con quienes crían hay menos parejas estériles en 299 de 300.
+
+1. **La costumbre se extiende más con cualquiera que con quienes crían:** en 208 de 300 mundos, p = 2e-11. Predicción cumplida.
+2. **Con quienes crían se extiende más que la marca:** en 274 de 300, p = 2e-53. Predicción cumplida.
+
+| De 300 mundos, cuatro repeticiones cada uno | Parte con el rasgo a los 2.500 ticks (mediana) | Media | Repeticiones donde es mayoría | Donde desaparece | Parejas estériles (mediana) |
+|---|---|---|---|---|---|
+| Elegir, con cualquiera | 28 % | 33 % | 374 de 1.200 | 259 | 6 % |
+| Marca, con cualquiera | 4 % | 5 % | 1 | 549 | 8,5 % |
+| Elegir, con quienes crían | 18 % | 24 % | 207 | 255 | 0 % |
+| Marca, con quienes crían | 4 % | 5 % | 0 | 510 | 0 % |
+
+Todas empiezan en el 5 %.
+
+**Secundarias, sin umbral:**
+
+- **Lo que la costumbre gana a su propia marca** es mayor con cualquiera en 205 de 300 mundos. De media son 28 puntos con cualquiera y 19 con quienes crían.
+- **Las dos marcas** acaban casi igual (169 de 300 a favor de cualquiera).
+- **Los nacimientos** son casi los mismos: un 2 % más con quienes crían.
+
+## Conclusión
+
+**Esquivar a las estériles es parte de la causa, pero no la mayor.** Al quitarlas, la costumbre de elegir pierde más o menos un tercio de su ventaja. Los otros dos tercios siguen ahí.
+
+Esto matiza el 073. Allí, casi toda la ayuda en una sola cría parecía venir de esquivar a las estériles. Pero la prueba solo miraba si la cría puede criar, sí o no. Lo que falta puede estar en crías que crían, pero peor que su madre. No lo he medido.
+
+**Lo que no prueba:** que ese tercio sea exacto. Tomar pareja entre los últimos partos también da más peso a quien cría mucho y deja prestar a quien ya murió.
+
+**Siguiente paso posible:** hasta aquí elegir ha sido gratis. Ver si la costumbre aguanta cuando mirar candidatos cuesta energía.
