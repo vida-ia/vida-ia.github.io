@@ -237,6 +237,50 @@ test('the mother pays for each candidate after the first, up to what it has left
   assert.throws(() => parseConfig({ ...baseline, mixCost: 1 }), /unknown config key: mixCost/);
 });
 
+test('the number of candidates can change by one at a birth, and never goes below one', () => {
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 9, height: 9, packetsPerTick: 0, mixRate: 1, mixAnywhere: true as const, mixAmong: 1 };
+  const program = Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(0)]);
+  const children = (own: number, amongRate?: number) => seeds.map((seed) => {
+    const world = new World({ ...quiet, ...(amongRate === undefined ? {} : { amongRate }) }, seed, []);
+    const mother = world.place(program, 40, 200, 0);
+    mother.among = own;
+    world.place(program, 8, 200, 1).among = own;
+    world.act(mother);
+    assert.equal(mother.among, own);
+    return world.organisms().find((o) => o.parentId === mother.id)!.among!;
+  });
+  const share = (list: number[], value: number) => list.filter((v) => v === value).length / list.length;
+  assert.deepEqual(new Set(children(5)), new Set([5]));
+  const always = children(5, 1);
+  assert.deepEqual(new Set(always), new Set([4, 6]));
+  assert.ok(Math.abs(share(always, 6) - 1 / 2) < 0.1);
+  assert.ok(Math.abs(share(children(5, 0.2), 5) - 0.8) < 0.08);
+  assert.deepEqual(new Set(children(1, 1)), new Set([1, 2]));
+  assert.throws(() => children(5, 1.5), /amongRate/);
+  assert.throws(() => parseConfig({ ...baseline, amongRate: 0.1 }), /unknown config key: amongRate/);
+});
+
+test('blind choice meets as many and pays the same, but keeps one at random', () => {
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 9, height: 9, packetsPerTick: 0, mixRate: 1, mixAnywhere: true as const, mixAmong: 12, mixCost: 1 };
+  const program = (padding: number): Genome => Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(padding)]);
+  const births = (mixBlind?: true) => seeds.map((seed) => {
+    const world = new World({ ...quiet, ...(mixBlind ? { mixBlind } : {}) }, seed, []);
+    const mother = world.place(program(0), 40, 200, 0);
+    world.place(program(0), 8, 200, 1);
+    world.place(program(16), 72, 200, 1);
+    let partner = -1;
+    world.observer = { ate: () => {}, attacked: () => {}, mixed: (_, met) => { partner = met.cell; } };
+    world.act(mother);
+    return { partner, energy: mother.energy };
+  });
+  const [seeing, blind] = [births(), births(true)];
+  const alike = (list: typeof seeing) => list.filter((b) => b.partner === 8).length / list.length;
+  assert.ok(alike(seeing) > 0.98);
+  assert.ok(Math.abs(alike(blind) - 1 / 2) < 0.1);
+  assert.deepEqual(new Set(blind.map((b) => b.energy)), new Set(seeing.map((b) => b.energy)));
+  assert.throws(() => parseConfig({ ...baseline, mixBlind: true }), /unknown config key: mixBlind/);
+});
+
 test('without the option nothing changes, and files cannot set it', () => {
   const run = (extra: object) => {
     const world = new World({ ...parseConfig(baseline), ...extra }, 7, Array(20).fill(ANCESTOR));

@@ -627,6 +627,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las tres cosas. Gratis se extiende más que pagando 3 de energía por parto en 312 de 350 mundos. Pagando 3 aún gana a la marca en 242 de 348. Pagando 9, la marca le gana en 291 de 338.',
         learned: 'Elegir sale a cuenta hasta un precio de unas 5 unidades por parto, la octava parte de lo que le queda a una madre después de parir. Es un margen estrecho.',
       },
+      {
+        id: '076-aparece-sola', verdict: 'en-marcha', date: '2026-12-28',
+        question: '¿Aparece sola?',
+        prediction: 'Si nadie elige al principio y el número de candidatos puede cambiar poco a poco, acabaría más alto que si se elige a ciegas. También cuando mirar cuesta energía.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
