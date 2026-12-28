@@ -69,8 +69,8 @@ export class World {
     if (config.mixRate !== undefined && !(config.mixRate >= 0 && config.mixRate <= 1)) {
       throw new Error('mixRate must be between 0 and 1');
     }
-    if (config.mixAmong !== undefined && !(Number.isInteger(config.mixAmong) && config.mixAmong >= 1 && config.mixAnywhere === true)) {
-      throw new Error('mixAmong must be an integer >= 1, with partners from the whole world');
+    if (config.mixAmong !== undefined && !(Number.isInteger(config.mixAmong) && config.mixAmong >= 1 && (config.mixAnywhere === true || config.mixAnywhere === 'breeders'))) {
+      throw new Error('mixAmong must be an integer >= 1, with partners from the whole world or among the breeders');
     }
     this.config = config;
     this.rng = new Rng(seed);
@@ -266,12 +266,12 @@ export class World {
   }
 
   #partner(parent          )                  {
-    const { mixAnywhere } = this.config;
+    const { mixAnywhere, mixAmong } = this.config;
+    if (mixAmong) return this.#mostAlike(parent, parent.among ?? mixAmong);
     if (mixAnywhere === 'breeders') {
       return this.#breeders.length ? this.#breeders[this.rng.below(this.#breeders.length)] : null;
     }
     if (!mixAnywhere) return this.#grid[this.neighbour(parent.cell, 1 + this.rng.below(4))];
-    if (this.config.mixAmong) return this.#mostAlike(parent, parent.among ?? this.config.mixAmong);
     let chosen = this.#living[this.rng.below(this.#living.length)];
     // The parent is among the living, so there is always someone in its zone.
     while (mixAnywhere === 'zone' && this.zoneOf(chosen.cell) !== this.zoneOf(parent.cell)) chosen = this.#living[this.rng.below(this.#living.length)];
@@ -279,13 +279,17 @@ export class World {
     return chosen.alive ? chosen : null;
   }
 
-  /** Meets some of the living at random and keeps the most alike, the first one if tied; itself and the dead do not count. */
+  /** Meets some of the living, or of the latest breeders, dead or alive, and keeps the most alike, the first one if tied; itself does not count. */
   #mostAlike(parent          , among        )                  {
+    const breeders = this.config.mixAnywhere === 'breeders';
+    const group = breeders ? this.#breeders : this.#living;
+    if (group.length === 0) return null;
     let best                  = null;
     let highest = -1;
     for (let i = 0; i < among; i++) {
-      const met = this.#living[this.rng.below(this.#living.length)];
-      if (met === parent || !met.alive) continue;
+      const met = group[this.rng.below(group.length)];
+      // Until the turn ends, the list of the living still holds those who just died.
+      if (met === parent || (!breeders && !met.alive)) continue;
       const value = likeness(parent.genome, met.genome);
       if (value > highest) [best, highest] = [met, value];
     }

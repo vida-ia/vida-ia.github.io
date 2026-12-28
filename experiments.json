@@ -1282,6 +1282,21 @@
    "data": [
     "datos/073-results.json"
    ]
+  },
+  {
+   "number": "074",
+   "series": "Tener dos padres",
+   "question": "¿Y si no hay estériles que esquivar?",
+   "prediction": "Si solo pueden ser pareja quienes ya han criado, la costumbre de elegir a la más parecida se extendería menos. Pero seguiría extendiéndose más que una marca que no hace nada.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-28",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/074/",
+   "report": "informes/074.md",
+   "data": []
   }
  ]
 }
