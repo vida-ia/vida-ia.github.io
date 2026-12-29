@@ -1537,6 +1537,21 @@
    "data": [
     "datos/088-results.json"
    ]
+  },
+  {
+   "number": "089",
+   "series": "Tener dos padres",
+   "question": "¿Elegir pareja castiga lo nuevo?",
+   "prediction": "Si pongo en uno de cada veinte una marca que no hace nada, elegir a la pareja más parecida la iría borrando, hasta dejar la mitad o menos que mezclándose a ciegas. Si la marca la lleva la mitad de la población, elegir no la cambiaría mucho.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-29",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/089/",
+   "report": "informes/089.md",
+   "data": []
   }
  ]
 }
