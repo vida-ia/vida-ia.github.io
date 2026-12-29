@@ -662,6 +662,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Aguantan mejor en 35 de 70 mundos, la mitad exacta, y sus crías cruzadas son menos fértiles en 42 de 88. En los dos casos queda descartada una diferencia grande.',
         learned: 'Elegir pareja separa mientras dura: no da tiempo a que se vuelvan incompatibles. Y es raro, porque antes 40.000 ticks separadas sí bastaron para que se cruzaran peor. Algo lo ha parado.',
       },
+      {
+        id: '081-mezclarse-en-casa', verdict: 'en-marcha', date: '2026-12-29',
+        question: '¿Mezclarse en casa ayuda a entenderse fuera?',
+        prediction: 'Dos familias hermanas viven separadas. Si cada una se mezcla dentro de casa, sus crías cruzadas serían más fértiles que si cada cría tiene un solo padre. Y también serían más fértiles las crías con una estirpe extraña, aunque por menos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
