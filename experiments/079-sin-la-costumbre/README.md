@@ -72,3 +72,37 @@ Si una prueba no sale, quedará sin decidir, salvo que la primera pase la de equ
 node experiments/079-sin-la-costumbre/seeds.ts | xargs -P 6 -L 1 node --max-old-space-size=256 experiments/079-sin-la-costumbre/run.ts
 node experiments/079-sin-la-costumbre/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-29, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Los 104 mundos repetidos son idénticos a los del 078 y todos son válidos.
+
+1. **La ventaja en casa es mayor con la costumbre que sin ella:** en 75 de 77 mundos sin empate, p = 4e-20. Predicción cumplida.
+2. **No se ve que aguanten mejor las que peor se cruzan:** correlación de 0,04 (intervalo del 95 %: de −0,16 a 0,23), p = 0,72. **Predicción no cumplida.** Queda sin decidir, aunque el intervalo deja fuera el efecto que me importaba (−0,35).
+
+| De 104 mundos, 10.000 ticks después | Con la costumbre | Sin ella | Aparte |
+|---|---|---|---|
+| Ventaja en casa (mediana) | 1,00 | 0,20 | 1,00 |
+| Siguen siendo dos especialistas (al menos 0,3) | 102 | 45 | 94 |
+| Una mitad vacía | 0 | 16 | 0 |
+| Parejas del otro lado (mediana) | 0,1 % | 49 % | 0 % |
+
+**Secundarias, sin umbral:**
+
+- **Las crías cruzadas son menos fértiles que las propias** en 102 de 104 mundos: crían el 60 % contra el 99 % (medianas).
+- **Con la costumbre se conservan algo mejor que aparte:** aparte solo es mayor en 11 de 37 mundos sin empate. No lo esperaba y no lo he puesto a prueba.
+
+## Conclusión
+
+**A la mayoría de estas familias las separa la costumbre de elegir, no una incompatibilidad.** Sus crías cruzadas ya salen peor, pero más de la mitad todavía puede criar. En cuanto dejan de elegir, los genes vuelven a cruzar y solo 45 de 104 siguen siendo dos especialistas. En 16, una de las mitades se queda vacía.
+
+Mezclarse peor no parece protegerlas. Una cría cruzada que no puede criar no lleva genes al otro lado, pero también es un parto perdido. Puede que las dos cosas se compensen; no lo he medido.
+
+**Lo que no prueba:**
+
+- Que siempre vaya a hacer falta elegir. Con más tiempo separadas, quizá dejen de poder cruzarse.
+- Nada sobre las familias que no llegaron a cerrar la puerta: estos mundos están escogidos.
+
+**Siguiente paso posible:** darles mucho más tiempo con la costumbre y quitársela después. Si aguantan, elegir habrá sido el andamio y no la pared.
