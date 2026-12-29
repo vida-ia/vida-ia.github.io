@@ -1554,6 +1554,21 @@
    "data": [
     "datos/089-results.json"
    ]
+  },
+  {
+   "number": "090",
+   "series": "Tener dos padres",
+   "question": "¿Y si la mejora es reciente?",
+   "prediction": "La mezcla deshace mejoras que llevan mucho tiempo acumulando cambios. Con una recién aparecida le iría mejor, y en algunos mundos hasta conseguiría programas mejores que los de un solo padre.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-29",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/090/",
+   "report": "informes/090.md",
+   "data": []
   }
  ]
 }
