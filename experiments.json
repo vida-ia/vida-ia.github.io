@@ -1469,6 +1469,21 @@
    "data": [
     "datos/084-results.json"
    ]
+  },
+  {
+   "number": "085",
+   "series": "Tener dos padres",
+   "question": "¿Y si la mezcla alineara antes de copiar?",
+   "prediction": "Una mezcla que primero enfrenta las piezas iguales dejaría menos crías estériles que la de siempre, que copia por número de sitio. Pero no bastaría: los programas de un solo padre seguirían compitiendo mejor, y las dos mezclas quedarían sin diferencia grande entre ellas.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-29",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/085/",
+   "report": "informes/085.md",
+   "data": []
   }
  ]
 }
