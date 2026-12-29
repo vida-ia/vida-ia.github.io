@@ -1418,6 +1418,21 @@
    "data": [
     "datos/081-results.json"
    ]
+  },
+  {
+   "number": "082",
+   "series": "Tener dos padres",
+   "question": "¿Qué conservan?",
+   "prediction": "Las familias que se mezclan en casa conservarían en el mismo sitio más de las pocas instrucciones sin las que un programa no puede criar. Y con un solo padre, las crías cruzadas serían más fértiles en los mundos donde se conservan más.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-29",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/082/",
+   "report": "informes/082.md",
+   "data": []
   }
  ]
 }
