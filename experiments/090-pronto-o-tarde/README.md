@@ -62,3 +62,47 @@ Si una prueba no sale, quedará sin decidir.
 seq 90001 90200 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/090-pronto-o-tarde/run.ts
 node experiments/090-pronto-o-tarde/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado al mediodía del 2026-12-29, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 161 mundos de 200.
+
+1. **¿Le va mejor a la mezcla con mejoras tempranas? Sí.** Mejor con la temprana en 92 mundos y con la tardía en 55, p = 0,003. Predicción cumplida.
+2. **¿Llega a ganar más? Sí.** Hay ganancia solo con la temprana en 27 mundos y solo con la tardía en 9, p = 0,004. Predicción cumplida.
+
+| De 161 mundos | Temprana | Tardía |
+|---|---|---|
+| La mezcla la deshace | 73 | 88 |
+| La mezcla la supera | 28 | 10 |
+
+**Secundarias, sin umbral:**
+
+- **Incluso con la temprana, la mezcla hace más daño que bien:** la deshace en 73 mundos y la supera en 28.
+- **Deshacer menos veces no queda claro:** 52 mundos contra 37, p = 0,14.
+- **Donde ambas mejoras se imponen con un solo padre, la ventaja no se distingue del azar:** 98 mundos, mejor la temprana en 48 y la tardía en 38, p = 0,33.
+
+**Mirado después, así que solo es una pista.** Separo cada mejora según si con un solo padre llega al 90 % en el duelo contra los antiguos:
+
+| | Mundos | Deshecha | Superada |
+|---|---|---|---|
+| Temprana, se impone | 107 | 60 | 11 |
+| Tardía, se impone | 145 | 81 | 8 |
+| Temprana, no se impone | 54 | 13 | 17 |
+| Tardía, no se impone | 16 | 7 | 2 |
+
+Entre las que se imponen, la mezcla deshace el 56 % de las tempranas y el 56 % de las tardías.
+
+## Conclusión
+
+**Las dos predicciones se cumplen, pero la explicación que traía no se sostiene.** La tabla del criterio decía que mezclarse sirve mientras las diferencias son recientes. Los datos apuntan a otra cosa: buena parte de la ventaja viene de mundos donde la mejora temprana no llega a imponerse ni con un solo padre. Ahí hay menos que perder. Era el primer límite que había anotado, y debí ponerlo en la prueba principal en vez de dejarlo como secundaria.
+
+**Lo que sí queda:** a una mejora que se impone sola, la mezcla a ciegas la deshace más de la mitad de las veces, sea reciente o no.
+
+**Lo que no prueba:**
+
+- Que la edad de la mejora no importe. Que no se distinga en 98 mundos no demuestra que sea igual.
+- Que mezclarse aporte cuando la mejora es débil: 17 contra 13 no dice nada.
+
+**Siguiente paso posible:** aquí se mezclan todas las crías. Ver si mezclarse solo de vez en cuando deja extenderse la mejora y conserva lo que la mezcla pueda aportar.
