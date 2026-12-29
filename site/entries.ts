@@ -768,9 +768,16 @@ export const SERIES: readonly Series[] = [
         learned: 'Mezclarse frena, y a veces además estropea: en 37 mundos la población acaba claramente peor de lo que era, y con un solo padre en ninguno. No es por los estériles: quitándolos sale casi igual. Por qué empeoran esos 37 no lo sé.',
       },
       {
-        id: '096-otro-oficio', verdict: 'en-marcha', date: '2026-12-29',
+        id: '096-otro-oficio', verdict: 'acierto', date: '2026-12-29',
         question: '¿Se estropearon o cambiaron de oficio?',
         prediction: 'Las poblaciones que se mezclaron competirían mejor contra lo que eran cuando en el duelo también hay mezcla: algo se adaptaron a ella. Pero de las que empeoraron claramente, menos de la mitad ganaría así: casi todas estarían estropeadas de verdad.',
+        result: 'Las dos cosas. Contra lo que eran, dejan más descendientes en el duelo con mezcla que a solas en 126 de 170 mundos. Pero de las 71 que empeoraron claramente, solo 19 ganan así.',
+        learned: 'Quien se mezcla se adapta en parte a mezclarse, y mis duelos sin mezcla exageraban algo su desventaja. Aun así, la mayoría de las que empeoran están estropeadas de verdad. Falta saber cómo se estropean.',
+      },
+      {
+        id: '097-sin-mutacion', verdict: 'en-marcha', date: '2026-12-29',
+        question: '¿Se estropean también sin mutación?',
+        prediction: 'No. Casi todas las poblaciones que acaban claramente peor al mezclarse serían las que además mutan. Sin mutación, la que se mezcla ganaría a lo que era en la mayoría de los mundos.',
         result: 'Todavía calculando.',
         learned: 'Pendiente.',
       },
