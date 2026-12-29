@@ -69,3 +69,35 @@ Si una prueba no sale, quedará sin decidir.
 seq 86001 86120 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/086-se-deshace/run.ts
 node experiments/086-se-deshace/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la mañana del 2026-12-29, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple, con 102 mundos; pedía 100. En 4 de los 120 no apareció ningún programa mejorado. En otros 14 la mejora no se impuso ni con un solo padre desde alguno de los dos comienzos.
+
+1. **La mezcla deshace la mejora rara:** en 49 mundos, contra 4 con ganancia, p = 7e-11. Son 48 de cada 100 mundos válidos; pedía 25. Predicción cumplida.
+2. **Es por ser rara:** en 45 mundos se deshace solo si empieza rara, y en 1 solo si empieza común, p = 1e-12. Predicción cumplida.
+
+| De 102 mundos | Rara (1 de cada 20) | Común (la mitad) |
+|---|---|---|
+| Deshecha | 49 | 5 |
+| Empate exacto | 29 | 70 |
+| Ganancia | 4 | 10 |
+
+El resto queda entre medias.
+
+**Secundarias, sin umbral:** donde se deshizo, lo que queda suele ser algo mejor que la población antigua (mediana del 80 % en el duelo), y claramente mejor en 18 de 49 mundos. Es decir, a veces sobreviven trozos de la mejora, no la mejora entera.
+
+## Conclusión
+
+**La sospecha del 063 se sostiene.** Un programa mejor que empieza siendo raro cría casi siempre con quien no ha mejorado, y sus crías pierden parte de lo que lo hacía mejor. En la mitad de los mundos no se recupera. El mismo programa, si ya es la mitad de la población, se salva casi siempre.
+
+Es una explicación de por qué mezclarse en cada nacimiento sale caro: toda mejora empieza siendo rara. También encaja con el 064, donde mezclar una de cada diez crías no costaba nada.
+
+**Lo que no prueba:**
+
+- Que explique toda la desventaja. No he medido cuánto de lo perdido en el 063 viene de aquí.
+- Que pase igual con una mejora de un solo cambio. Las de aquí se acumularon durante 40.000 ticks.
+
+**Siguiente paso posible:** si el problema es criar con quien no ha mejorado, elegir a la pareja más parecida debería salvar las mejoras raras. Sería otra razón para que esa costumbre se extienda, además de las del 073.
