@@ -1435,6 +1435,21 @@
    "data": [
     "datos/082-results.json"
    ]
+  },
+  {
+   "number": "083",
+   "series": "Tener dos padres",
+   "question": "¿Y si muevo las piezas a propósito?",
+   "prediction": "Dos familias que se entienden dejarían de hacerlo si cambio de sitio las pocas instrucciones imprescindibles para criar, mucho más que si desordeno todas las demás. Y dos que se entienden peor se entenderían mejor si giro sus programas para que esas piezas coincidan.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-29",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/083/",
+   "report": "informes/083.md",
+   "data": []
   }
  ]
 }
