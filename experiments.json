@@ -1503,6 +1503,21 @@
    "data": [
     "datos/086-results.json"
    ]
+  },
+  {
+   "number": "087",
+   "series": "Tener dos padres",
+   "question": "¿Elegir pareja salva las mejoras?",
+   "prediction": "Mezclarse a ciegas deshace una mejora rara en la mitad de los mundos. Si cada madre se queda con la más parecida de treinta, se desharía menos veces. Y mirar a treinta salvaría más mejoras que mirar a diez.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-29",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/087/",
+   "report": "informes/087.md",
+   "data": []
   }
  ]
 }
