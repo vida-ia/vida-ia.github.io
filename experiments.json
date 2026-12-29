@@ -1526,15 +1526,17 @@
    "series": "Tener dos padres",
    "question": "¿Elegir pareja hace rentable mezclarse?",
    "prediction": "Elegir pareja salva mejoras, pero no bastaría para que mezclarse salga a cuenta: tras un cambio de comida, los programas de un solo padre seguirían compitiendo mejor que los que eligen. Y elegir no se distinguiría mucho de mezclarse a ciegas.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Lo primero, sí: eligiendo, la mezcla solo gana a un solo padre en 16 de 150 mundos. Lo segundo, no: elegir es peor que mezclarse a ciegas, y gana solo en 50 de 149.",
+   "learned": "Proteger mejoras ya hechas no arregla el negocio, así que el 086 no es toda la explicación. Sospecho que elegir al más parecido castiga todo lo nuevo: quien lleva un cambio se parece menos al resto y casi nadie lo toma como pareja.",
+   "verdict": "a-medias",
    "date": "2026-12-29",
    "absence": false,
    "corrected": null,
    "page": "experimentos/088/",
    "report": "informes/088.md",
-   "data": []
+   "data": [
+    "datos/088-results.json"
+   ]
   }
  ]
 }
