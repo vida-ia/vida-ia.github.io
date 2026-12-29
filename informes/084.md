@@ -75,3 +75,37 @@ seq 84001 84100 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/084-
 seq 84001 84100 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/084-como-se-separan/measure.ts
 node experiments/084-como-se-separan/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la mañana del 2026-12-29, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple, con los 100 mundos.
+
+1. **Importa dónde van los huecos:** alineadas ganan a huecos al azar en 96 de 98 mundos (2 empates), p = 3e-26. Mediana de 19 puntos; pedía 15. Predicción cumplida.
+2. **Se reconcilian:** alineadas ganan a intactas en 88 de 97 mundos (3 empates), p = 2e-17. Mediana de 17 puntos; pedía 10. Predicción cumplida.
+
+| Mediana de 100 mundos | Crías cruzadas fértiles |
+|---|---|
+| Intactas | 64 % |
+| Con huecos al azar | 64 % |
+| Alineadas | 89 % |
+
+**Secundarias, sin umbral:**
+
+- **Las piezas siguen ahí.** Antes de alinear, el 46 % de las vitales tenía enfrente una instrucción del mismo tipo. Después, el 97 %.
+- **Hacen falta pocos huecos:** unos cuatro, sumando los de los dos programas.
+- **Donde menos del 80 % de las crías eran fértiles** (73 mundos), alinear recupera el 58 % de lo perdido.
+- **Los huecos por sí mismos no ayudan:** al azar contra intactas, 47 de 97 mundos, y la prueba de equivalencia descarta una diferencia grande.
+
+## Conclusión
+
+**Dos hermanas se separan sobre todo porque sus piezas se corren de sitio, no porque sean otras.** Llevan 40.000 ticks sin verse y conservan casi las mismas piezas vitales en el mismo orden. Basta con volver a ponerlas enfrente para recuperar más de la mitad de lo perdido.
+
+Encaja con lo que faltaba en el 083: un giro lo mueve todo a la vez, y lo que hace falta son huecos en puntos concretos.
+
+**Lo que no explica:** el 42 % que no se recupera. Puede venir de los números que lleva cada instrucción, como el tamaño de un salto, que aquí no miro. Además, en 9 mundos alinear empeoró las cosas.
+
+**Lo que no prueba:** nada para una mezcla que buscara el trozo equivalente en vez de copiar en el mismo sitio. Aquí la incompatibilidad depende de que mi mezcla no sabe alinear.
+
+**Siguiente paso posible:** justo eso. En los seres vivos, el ADN se recombina sobre todo entre trozos que se parecen, no por su número de sitio. Si mi mezcla alineara antes de copiar, ¿tardarían más dos hermanas en dejar de entenderse?

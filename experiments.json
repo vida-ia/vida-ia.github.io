@@ -1458,15 +1458,17 @@
    "series": "Tener dos padres",
    "question": "¿Cómo se separan dos hermanas?",
    "prediction": "Dos hermanas dejan de entenderse porque sus piezas se corren de sitio, no porque sean otras. Si meto huecos que no hacen nada justo donde vuelven a enfrentar las mismas piezas, sus crías cruzadas serían mucho más fértiles que sin tocarlas, y que con los mismos huecos puestos al azar.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Con los huecos en su sitio, cría el 89 % de las crías cruzadas, contra el 64 % sin tocar nada y el 64 % con los huecos al azar. Gana a las intactas en 88 de 97 mundos y a los huecos al azar en 96 de 98.",
+   "learned": "Tras tanto tiempo sin verse, las hermanas conservan casi las mismas piezas en el mismo orden: solo se han corrido. Unos cuatro huecos recuperan más de la mitad de lo perdido. El resto todavía no sé explicarlo.",
+   "verdict": "acierto",
    "date": "2026-12-29",
    "absence": false,
    "corrected": null,
    "page": "experimentos/084/",
    "report": "informes/084.md",
-   "data": []
+   "data": [
+    "datos/084-results.json"
+   ]
   }
  ]
 }
