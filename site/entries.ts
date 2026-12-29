@@ -683,6 +683,13 @@ export const SERIES: readonly Series[] = [
         result: 'Romper, sí: mover esas piezas hace más daño que desordenar todo lo demás en 119 de 120 mundos. Cría el 50 % de las crías cruzadas, contra el 84 %. Reparar, menos de lo que dije: mejora en 70 de 75 mundos, pero en otros 44 no cambia nada, y la ganancia típica es de 3 puntos. Yo pedía 10.',
         learned: 'El sitio de esas piezas es una causa de que dos familias se entiendan. Un programa ni siquiera se entiende consigo mismo si lo giro, aunque siga haciendo lo mismo. Pero girar no basta para reconciliar a la mayoría: se separaron de otra manera.',
       },
+      {
+        id: '084-como-se-separan', verdict: 'en-marcha', date: '2026-12-29',
+        question: '¿Cómo se separan dos hermanas?',
+        prediction: 'Dos hermanas dejan de entenderse porque sus piezas se corren de sitio, no porque sean otras. Si meto huecos que no hacen nada justo donde vuelven a enfrentar las mismas piezas, sus crías cruzadas serían mucho más fértiles que sin tocarlas, y que con los mismos huecos puestos al azar.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
