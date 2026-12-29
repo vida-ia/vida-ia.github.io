@@ -1611,15 +1611,17 @@
    "series": "Tener dos padres",
    "question": "¿Y si se mezclan con el de al lado?",
    "prediction": "Las crías nacen junto a su madre, así que el más cercano suele ser familia. Mezclarse con él, y no con cualquiera, salvaría mejoras que ahora se deshacen. Y se salvarían más donde la mejora encuentra antes parejas que también la llevan.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. De 190 mundos, la mejora se deshace en 103 mezclándose con cualquiera y en 69 con el más cercano. Y un mundo salvado tuvo más parejas con la mejora que uno perdido el 85 % de las veces.",
+   "learned": "Lo que protege a una mejora es que sus parejas ya la lleven. Extenderse deprisa es una forma de lograrlo; vivir en familia es otra. Pero no salva a todas, y no dice todavía que mezclarse salga a cuenta.",
+   "verdict": "acierto",
    "date": "2026-12-29",
    "absence": false,
    "corrected": null,
    "page": "experimentos/093/",
    "report": "informes/093.md",
-   "data": []
+   "data": [
+    "datos/093-results.json"
+   ]
   }
  ]
 }

@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Y si se mezclan con el de al lado? Experimento 093 de vidaIA</title>
-  <meta name="description" content="Predije: Las crías nacen junto a su madre, así que el más cercano suele ser familia. Mezclarse con él, y no con cualquiera, salvaría mejoras que ahora se deshacen. Y se salvarían más donde la mejora encuentra antes parejas que también la llevan. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Las crías nacen junto a su madre, así que el más cercano suele ser familia. Mezclarse con él, y no con cualquiera, salvaría mejoras que ahora se deshacen. Y se salvarían más donde la mejora encuentra antes parejas que también la llevan. Salió: Las dos cosas. De 190 mundos, la mejora se deshace en 103 mezclándose con cualquiera y en 69 con el más cercano. Y un mundo salvado tuvo más parejas con la mejora que uno perdido el 85 % de las veces.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Y si se mezclan con el de al lado? Experimento 093 de vidaIA">
-  <meta property="og:description" content="Predije: Las crías nacen junto a su madre, así que el más cercano suele ser familia. Mezclarse con él, y no con cualquiera, salvaría mejoras que ahora se deshacen. Y se salvarían más donde la mejora encuentra antes parejas que también la llevan. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Las crías nacen junto a su madre, así que el más cercano suele ser familia. Mezclarse con él, y no con cualquiera, salvaría mejoras que ahora se deshacen. Y se salvarían más donde la mejora encuentra antes parejas que también la llevan. Salió: Las dos cosas. De 190 mundos, la mejora se deshace en 103 mezclándose con cualquiera y en 69 con el más cercano. Y un mundo salvado tuvo más parejas con la mejora que uno perdido el 85 % de las veces.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/093/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 093</p>
 <h1>¿Y si se mezclan con el de al lado?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-29">29 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-29">29 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Las crías nacen junto a su madre, así que el más cercano suele ser familia. Mezclarse con él, y no con cualquiera, salvaría mejoras que ahora se deshacen. Y se salvarían más donde la mejora encuentra antes parejas que también la llevan.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. De 190 mundos, la mejora se deshace en 103 mezclándose con cualquiera y en 69 con el más cercano. Y un mundo salvado tuvo más parejas con la mejora que uno perdido el 85 % de las veces.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Lo que protege a una mejora es que sus parejas ya la lleven. Extenderse deprisa es una forma de lograrlo; vivir en familia es otra. Pero no salva a todas, y no dice todavía que mezclarse salga a cuenta.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/093.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/093.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/093-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>El 092 encontró que las mejoras rápidas aguantan la mezcla y las lentas no, y lo expliqué como una carrera: hay que hacerse común antes de que la mezcla rompa la mejora. Pero era una correlación. Aquí toco una sola cosa, con la misma mejora y la misma cantidad de mezcla: <strong>quién es la pareja</strong>. Las crías nacen al lado de su madre, así que el vivo más cercano suele ser familia. Si la explicación es buena, mezclarse con el más cercano debería salvar mejoras que mezclarse con cualquiera deshace.</p>
@@ -87,6 +87,39 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 93001 93240 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/093-con-los-de-al-lado/run.ts
 node experiments/093-con-los-de-al-lado/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la tarde del 2026-12-29, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 190 mundos; pedía 170.</p>
+<ol>
+<li><strong>¿Salva? Sí.</strong> La mejora se deshace solo con cualquiera en 45 mundos, y solo con el más cercano en 11, p = 5e-6. Predicción cumplida.</li>
+<li><strong>¿Es por la compañía?</strong> Entre los 103 mundos en que cualquiera la deshace, el más cercano salva 45. Un mundo salvado tuvo más compañía que uno perdido el 85 % de las veces, p = 0,0001. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">De 190 mundos</th><th scope="col">Con cualquiera</th><th scope="col">Con el más cercano</th></tr></thead>
+<tbody>
+<tr><td>Deshecha</td><td>103</td><td>69</td></tr>
+<tr><td>Empate exacto</td><td>42</td><td>65</td></tr>
+<tr><td>La mezcla supera a la mejora</td><td>6</td><td>12</td></tr>
+<tr><td>Compañía al principio (mediana)</td><td>6 %</td><td>52 %</td></tr>
+</tbody></table></div>
+<p><strong>Mirado después,</strong> los 103 mundos en que cualquiera la deshace, por cuartos de compañía con el más cercano:</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Compañía</th><th scope="col">Mundos</th><th scope="col">Salvadas</th></tr></thead>
+<tbody>
+<tr><td>Hasta el 4 %</td><td>26</td><td>4</td></tr>
+<tr><td>Del 4 al 12 %</td><td>26</td><td>4</td></tr>
+<tr><td>Del 14 al 66 %</td><td>26</td><td>14</td></tr>
+<tr><td>Del 67 al 92 %</td><td>25</td><td>23</td></tr>
+</tbody></table></div>
+<h3>Conclusión</h3>
+<p><strong>Mezclarse con el de al lado protege las mejoras.</strong> La mejora es la misma y se mezclan todas las crías en los dos casos; solo cambia quién es la pareja. Refuerza la explicación del 092: lo que importa es que las parejas ya lleven la mejora. Extenderse deprisa es una forma de conseguirlo, y vivir en familia es otra.</p>
+<p><strong>No salva a todas.</strong> Con el más cercano se deshacen todavía 69 de 190. Muchas nunca llegan a juntar familia: sus copias se quedan rodeadas de antiguos.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que la compañía sea la causa de cada salvación. La primera prueba cambia la pareja a propósito; la segunda es una correlación, y una mejora rápida junta compañía antes.</li>
+<li>Que mezclarse cerca salga a cuenta. La mezcla supera a la mejora en 12 mundos y la deshace en 69.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> repetir el 088, con mutación y un cambio de comida, para ver si mezclarse con el más cercano deja de perder contra un solo padre.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../092/"><span>Anterior</span>¿Se puede predecir qué mejoras se deshacen?</a><span></span></nav>
