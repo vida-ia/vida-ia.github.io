@@ -753,6 +753,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. De 190 mundos, la mejora se deshace en 103 mezclándose con cualquiera y en 69 con el más cercano. Y un mundo salvado tuvo más parejas con la mejora que uno perdido el 85 % de las veces.',
         learned: 'Lo que protege a una mejora es que sus parejas ya la lleven. Extenderse deprisa es una forma de lograrlo; vivir en familia es otra. Pero no salva a todas, y no dice todavía que mezclarse salga a cuenta.',
       },
+      {
+        id: '094-familia-y-cambio', verdict: 'en-marcha', date: '2026-12-29',
+        question: '¿Sale a cuenta mezclarse en familia?',
+        prediction: 'Mezclarse con el más cercano protege mejoras ya hechas, pero no bastaría cuando hay que encontrarlas: tras un cambio de comida, los de un solo padre seguirían compitiendo mejor. Y mezclarse con el más cercano no se distinguiría mucho de mezclarse con cualquiera.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
