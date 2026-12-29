@@ -697,6 +697,13 @@ export const SERIES: readonly Series[] = [
         result: 'Deja menos estériles en 125 de 144 mundos, y aun así un solo padre gana en 120 de 150. Las dos cosas las esperaba. Lo que no esperaba es que la mezcla alineada perdiera también contra la de siempre: gana solo en 53 de 150.',
         learned: 'La mezcla no pierde por juntar piezas que no se corresponden. Y alinear tiene un precio que no vi venir: los programas se alargan, de 18 instrucciones a 24, y ser largo cuesta. Puede que copiar por sitio los mantuviera cortos sin que yo lo supiera.',
       },
+      {
+        id: '086-se-deshace', verdict: 'en-marcha', date: '2026-12-29',
+        question: '¿La mezcla deshace las mejoras?',
+        prediction: 'Si suelto unas pocas copias de un programa mejor entre otros que no han mejorado, la mezcla lo desharía para siempre en al menos uno de cada cuatro mundos, y casi nunca lo mejoraría. Si las copias empiezan siendo la mitad, la mejora se salvaría.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
