@@ -711,6 +711,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. De 173 mundos, la mejora se deshace en 92 a ciegas, en 71 eligiendo entre diez y en 41 eligiendo entre treinta.',
         learned: 'Nadie sabe quién ha mejorado, pero los que llevan la mejora se parecen entre sí, y eso basta para protegerla. El precio es que al elegir también se combina menos: a ciegas, la mezcla supera a la mejora en 12 mundos; entre treinta, en 5.',
       },
+      {
+        id: '088-elegir-compensa', verdict: 'en-marcha', date: '2026-12-29',
+        question: '¿Elegir pareja hace rentable mezclarse?',
+        prediction: 'Elegir pareja salva mejoras, pero no bastaría para que mezclarse salga a cuenta: tras un cambio de comida, los programas de un solo padre seguirían compitiendo mejor que los que eligen. Y elegir no se distinguiría mucho de mezclarse a ciegas.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
