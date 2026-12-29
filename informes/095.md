@@ -66,3 +66,34 @@ Para la 1, si la equivalencia no sale, miro la binomial. Si tampoco sale, quedar
 seq 95001 95200 | xargs -P 3 -L 1 node --max-old-space-size=256 experiments/095-deshacer-lo-hecho/run.ts
 node experiments/095-deshacer-lo-hecho/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la tarde del 2026-12-29, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 200 mundos; pedía 170. No se extinguió ninguno. **Control positivo:** el punto de partida gana a la población de antes del cambio en 193 de 200.
+
+1. **¿Mejora o empeora quien se mezcla? Mejora más veces de las que empeora.** Gana a su punto de partida en 123 de 200 mundos, p = 0,001. La equivalencia no sale (p = 0,17). **Predicción fallada:** esperaba más o menos la mitad.
+2. **¿Mejora menos que con un solo padre? Sí.** Solo un padre mejora claramente en 64 mundos, y solo la mezcla en 14, p = 9e-9. Predicción cumplida.
+
+| Contra el punto de partida, de 200 mundos | Un solo padre | Mezcla |
+|---|---|---|
+| Gana | 175 | 123 |
+| Mejora clara (al menos 0,75 de los descendientes) | 133 | 83 |
+| Empeora claramente (0,25 o menos) | 0 | 37 |
+| Gana a los 5.000 ticks | 130 | 89 |
+
+**Los estériles no lo explican.** Son el 3,5 % al partir, el 4 % con un solo padre y el 8 % con mezcla. Pero quitándolos de los dos bandos, la mezcla gana en 125 mundos en vez de 123.
+
+Entre los dos futuros, la mezcla gana en 57 de 200.
+
+## Conclusión
+
+**Mezclarse frena, y en algunos mundos además estropea.** La lectura de la tabla es "solo frena", porque en conjunto se avanza. Pero el "solo" sobra: en 37 mundos la población que se mezcla acaba claramente peor de lo que era, y con un solo padre eso no pasa en ninguno. Que hubiera tantos no lo había previsto, y el recuento era una secundaria sin umbral.
+
+**Lo que no prueba:**
+
+- Por qué empeoran esos 37. Puede que la mezcla rompa programas buenos más deprisa de lo que la selección los repone, o que la población se adapte a otra cosa: a aguantar la mezcla, aunque así compita peor. El duelo es sin mezcla y no distingue una de otra.
+- Qué pasaría con una población que se hubiera mezclado siempre.
+
+**Siguiente paso posible:** repetir el duelo de los que empeoran con la mezcla encendida. Si ahí ganan a lo que eran, no se estropearon: cambiaron de oficio.
