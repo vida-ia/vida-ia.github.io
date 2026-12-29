@@ -1384,6 +1384,21 @@
    "data": [
     "datos/079-results.json"
    ]
+  },
+  {
+   "number": "080",
+   "series": "Tener dos padres",
+   "question": "¿Y con mucho más tiempo?",
+   "prediction": "Si a esas familias se les da mucho más tiempo con la costumbre de elegir antes de quitársela, no cambiaría nada: ni aguantarían mejor sin ella ni sus crías cruzadas serían menos fértiles.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-29",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/080/",
+   "report": "informes/080.md",
+   "data": []
   }
  ]
 }
