@@ -1622,6 +1622,21 @@
    "data": [
     "datos/093-results.json"
    ]
+  },
+  {
+   "number": "094",
+   "series": "Tener dos padres",
+   "question": "¿Sale a cuenta mezclarse en familia?",
+   "prediction": "Mezclarse con el más cercano protege mejoras ya hechas, pero no bastaría cuando hay que encontrarlas: tras un cambio de comida, los de un solo padre seguirían compitiendo mejor. Y mezclarse con el más cercano no se distinguiría mucho de mezclarse con cualquiera.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-29",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/094/",
+   "report": "informes/094.md",
+   "data": []
   }
  ]
 }
