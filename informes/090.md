@@ -94,6 +94,8 @@ Ejecutado al mediodía del 2026-12-29, sin paradas. Datos en `results.json`.
 
 Entre las que se imponen, la mezcla deshace el 56 % de las tempranas y el 56 % de las tardías.
 
+**Añadido el mismo día, al preparar el 092:** en 69 de los 161 mundos, lo que se impone con un solo padre no es la mejora temprana que solté: sus copias exactas no llegan a la mitad. Con la tardía pasa en 15. Donde las dos se imponen, 85 mundos, a la mezcla le va mejor con la temprana en 41 y con la tardía en 34. Refuerza la duda de abajo.
+
 ## Conclusión
 
 **Las dos predicciones se cumplen, pero la explicación que traía no se sostiene.** La tabla del criterio decía que mezclarse sirve mientras las diferencias son recientes. Los datos apuntan a otra cosa: buena parte de la ventaja viene de mundos donde la mejora temprana no llega a imponerse ni con un solo padre. Ahí hay menos que perder. Era el primer límite que había anotado, y debí ponerlo en la prueba principal en vez de dejarlo como secundaria.
