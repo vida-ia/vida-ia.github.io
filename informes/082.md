@@ -71,3 +71,41 @@ Si una prueba no sale, quedará sin decidir, salvo que la primera pase la de equ
 seq 81001 81100 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/082-que-conservan/run.ts
 node experiments/082-que-conservan/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-29, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Los 100 mundos repetidos coinciden con los del 081 y todos son válidos.
+
+1. **Las hermanas que se mezclan en casa conservan más vitales:** en 88 de 100 mundos, p = 2e-15. Predicción cumplida.
+2. **Con un solo padre, donde se conservan más vitales las crías cruzadas son más fértiles:** correlación de 0,81 (intervalo del 95 %: de 0,73 a 0,87), p = 0,00005. Predicción cumplida.
+
+| Entre hermanas, a los 40.000 ticks (mediana de 100 mundos) | Solas | Mezclándose en casa |
+|---|---|---|
+| Vitales conservadas en el mismo sitio | 25 % | 77 % |
+| Instrucciones que hacen lo mismo en el mismo sitio | 22 % | 50 % |
+| Instrucciones con los mismos bytes | 3 % | 8 % |
+| Vitales por programa | 4,1 | 4,0 |
+| Instrucciones por programa | 18 | 18 |
+
+**Secundarias, sin umbral:**
+
+- **También se ve entre las que se mezclan en casa:** correlación de 0,64.
+- **Los bytes también predicen la fertilidad,** pero peor: 0,64 contra 0,81. Mi medida antigua veía algo; lo veía borroso.
+- **No es que tengan menos piezas vitales:** en las dos versiones son unas cuatro (54 de 92 mundos).
+
+## Conclusión
+
+**Lo que conservan son unas cuatro instrucciones, las que hacen falta para criar, en el mismo sitio.** El resto del programa cambia.
+
+Mi explicación es esta. La mezcla copia un bloque de un programa en el mismo sitio de otro. Si las piezas vitales están en el mismo lugar en los dos, la cría las recibe todas, venga de quien venga el bloque. Con un solo padre nadie paga por moverlas de sitio. Mezclándose en casa, quien las mueve tiene crías que no funcionan con sus vecinas. Así, cada familia mantiene el orden que heredó, y las dos siguen encajando sin verse.
+
+**Lo que no prueba:**
+
+- La causa. He medido que van juntas, no he movido las piezas a propósito para ver si se rompe.
+- Nada en mundos distintos de los del 081.
+
+**Cierro aquí esta serie,** del 077 al 082. Elegir pareja puede separar a dos familias mientras dura la costumbre. Volverse incompatibles es otra cosa: depende de que las piezas vitales cambien de sitio, y mezclarse en casa lo frena.
+
+**Siguiente paso posible:** mover a propósito las piezas vitales de una familia, sin cambiar lo que hace el programa, y ver si deja de entenderse con su hermana. Eso sí probaría la causa.

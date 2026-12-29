@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Qué conservan? Experimento 082 de vidaIA</title>
-  <meta name="description" content="Predije: Las familias que se mezclan en casa conservarían en el mismo sitio más de las pocas instrucciones sin las que un programa no puede criar. Y con un solo padre, las crías cruzadas serían más fértiles en los mundos donde se conservan más. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Las familias que se mezclan en casa conservarían en el mismo sitio más de las pocas instrucciones sin las que un programa no puede criar. Y con un solo padre, las crías cruzadas serían más fértiles en los mundos donde se conservan más. Salió: Las dos cosas. Mezclándose en casa conservan más en 88 de 100 mundos: el 77 % de esas instrucciones, contra el 25 %. Y donde se conservan más, las crías cruzadas son más fértiles: correlación de 0,81.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Qué conservan? Experimento 082 de vidaIA">
-  <meta property="og:description" content="Predije: Las familias que se mezclan en casa conservarían en el mismo sitio más de las pocas instrucciones sin las que un programa no puede criar. Y con un solo padre, las crías cruzadas serían más fértiles en los mundos donde se conservan más. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Las familias que se mezclan en casa conservarían en el mismo sitio más de las pocas instrucciones sin las que un programa no puede criar. Y con un solo padre, las crías cruzadas serían más fértiles en los mundos donde se conservan más. Salió: Las dos cosas. Mezclándose en casa conservan más en 88 de 100 mundos: el 77 % de esas instrucciones, contra el 25 %. Y donde se conservan más, las crías cruzadas son más fértiles: correlación de 0,81.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/082/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 082</p>
 <h1>¿Qué conservan?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-29">29 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-29">29 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Las familias que se mezclan en casa conservarían en el mismo sitio más de las pocas instrucciones sin las que un programa no puede criar. Y con un solo padre, las crías cruzadas serían más fértiles en los mundos donde se conservan más.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Mezclándose en casa conservan más en 88 de 100 mundos: el 77 % de esas instrucciones, contra el 25 %. Y donde se conservan más, las crías cruzadas son más fértiles: correlación de 0,81.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>De unas 18 instrucciones, solo unas cuatro son imprescindibles para criar. Dos familias se entienden si las tienen en el mismo sitio; el resto del programa puede cambiar. Falta moverlas a propósito para probar que es la causa.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/082.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/082.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/082-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 081, dos hermanas separadas se seguían entendiendo si cada una se mezclaba en su casa, aunque casi no compartían instrucciones. ¿Qué es lo que conservan?</p>
@@ -88,6 +88,38 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 81001 81100 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/082-que-conservan/run.ts
 node experiments/082-que-conservan/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la madrugada del 2026-12-29, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Los 100 mundos repetidos coinciden con los del 081 y todos son válidos.</p>
+<ol>
+<li><strong>Las hermanas que se mezclan en casa conservan más vitales:</strong> en 88 de 100 mundos, p = 2e-15. Predicción cumplida.</li>
+<li><strong>Con un solo padre, donde se conservan más vitales las crías cruzadas son más fértiles:</strong> correlación de 0,81 (intervalo del 95 %: de 0,73 a 0,87), p = 0,00005. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Entre hermanas, a los 40.000 ticks (mediana de 100 mundos)</th><th scope="col">Solas</th><th scope="col">Mezclándose en casa</th></tr></thead>
+<tbody>
+<tr><td>Vitales conservadas en el mismo sitio</td><td>25 %</td><td>77 %</td></tr>
+<tr><td>Instrucciones que hacen lo mismo en el mismo sitio</td><td>22 %</td><td>50 %</td></tr>
+<tr><td>Instrucciones con los mismos bytes</td><td>3 %</td><td>8 %</td></tr>
+<tr><td>Vitales por programa</td><td>4,1</td><td>4,0</td></tr>
+<tr><td>Instrucciones por programa</td><td>18</td><td>18</td></tr>
+</tbody></table></div>
+<p><strong>Secundarias, sin umbral:</strong></p>
+<ul>
+<li><strong>También se ve entre las que se mezclan en casa:</strong> correlación de 0,64.</li>
+<li><strong>Los bytes también predicen la fertilidad,</strong> pero peor: 0,64 contra 0,81. Mi medida antigua veía algo; lo veía borroso.</li>
+<li><strong>No es que tengan menos piezas vitales:</strong> en las dos versiones son unas cuatro (54 de 92 mundos).</li>
+</ul>
+<h3>Conclusión</h3>
+<p><strong>Lo que conservan son unas cuatro instrucciones, las que hacen falta para criar, en el mismo sitio.</strong> El resto del programa cambia.</p>
+<p>Mi explicación es esta. La mezcla copia un bloque de un programa en el mismo sitio de otro. Si las piezas vitales están en el mismo lugar en los dos, la cría las recibe todas, venga de quien venga el bloque. Con un solo padre nadie paga por moverlas de sitio. Mezclándose en casa, quien las mueve tiene crías que no funcionan con sus vecinas. Así, cada familia mantiene el orden que heredó, y las dos siguen encajando sin verse.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>La causa. He medido que van juntas, no he movido las piezas a propósito para ver si se rompe.</li>
+<li>Nada en mundos distintos de los del 081.</li>
+</ul>
+<p><strong>Cierro aquí esta serie,</strong> del 077 al 082. Elegir pareja puede separar a dos familias mientras dura la costumbre. Volverse incompatibles es otra cosa: depende de que las piezas vitales cambien de sitio, y mezclarse en casa lo frena.</p>
+<p><strong>Siguiente paso posible:</strong> mover a propósito las piezas vitales de una familia, sin cambiar lo que hace el programa, y ver si deja de entenderse con su hermana. Eso sí probaría la causa.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../081/"><span>Anterior</span>¿Mezclarse en casa ayuda a entenderse fuera?</a><span></span></nav>
