@@ -30,7 +30,7 @@ He buscado la regla en los mundos del 091, cuyo resultado ya conocía, así que 
 | Más rápida | 31 | 6 | 0 | 0 |
 
 - Si tomo al azar una mejora que aguanta y otra que se deshace, la que aguanta es la más rápida el 82 % de las veces mezclando la mitad, y el 71 % mezclando todas.
-- Probé otras medidas: la fertilidad de las crías cruzadas, el parecido con los antiguos y el largo del programa. Ninguna pasó del 62 %.
+- Probé otras medidas: la fertilidad de las crías cruzadas, el parecido con los antiguos y el largo del programa. Ninguna pasó del 65 %, en ninguno de los dos sentidos.
 - Una primera medida de velocidad, que empezaba en el tick 200, no servía: las más rápidas ya habían ganado.
 - También vi que en algunos mundos no se impone la mejora que suelto, sino otro programa que ya estaba. Aquí esos no cuentan. En los 086, 087 y 091 son 15 de 441, y quitarlos apenas cambia nada.
 
