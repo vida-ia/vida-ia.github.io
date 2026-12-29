@@ -65,3 +65,41 @@ Si una prueba no sale, quedará sin decidir.
 seq 93001 93240 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/093-con-los-de-al-lado/run.ts
 node experiments/093-con-los-de-al-lado/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la tarde del 2026-12-29, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 190 mundos; pedía 170.
+
+1. **¿Salva? Sí.** La mejora se deshace solo con cualquiera en 45 mundos, y solo con el más cercano en 11, p = 5e-6. Predicción cumplida.
+2. **¿Es por la compañía?** Entre los 103 mundos en que cualquiera la deshace, el más cercano salva 45. Un mundo salvado tuvo más compañía que uno perdido el 85 % de las veces, p = 0,0001. Predicción cumplida.
+
+| De 190 mundos | Con cualquiera | Con el más cercano |
+|---|---|---|
+| Deshecha | 103 | 69 |
+| Empate exacto | 42 | 65 |
+| La mezcla supera a la mejora | 6 | 12 |
+| Compañía al principio (mediana) | 6 % | 52 % |
+
+**Mirado después,** los 103 mundos en que cualquiera la deshace, por cuartos de compañía con el más cercano:
+
+| Compañía | Mundos | Salvadas |
+|---|---|---|
+| Hasta el 4 % | 26 | 4 |
+| Del 4 al 12 % | 26 | 4 |
+| Del 14 al 66 % | 26 | 14 |
+| Del 67 al 92 % | 25 | 23 |
+
+## Conclusión
+
+**Mezclarse con el de al lado protege las mejoras.** La mejora es la misma y se mezclan todas las crías en los dos casos; solo cambia quién es la pareja. Refuerza la explicación del 092: lo que importa es que las parejas ya lleven la mejora. Extenderse deprisa es una forma de conseguirlo, y vivir en familia es otra.
+
+**No salva a todas.** Con el más cercano se deshacen todavía 69 de 190. Muchas nunca llegan a juntar familia: sus copias se quedan rodeadas de antiguos.
+
+**Lo que no prueba:**
+
+- Que la compañía sea la causa de cada salvación. La primera prueba cambia la pareja a propósito; la segunda es una correlación, y una mejora rápida junta compañía antes.
+- Que mezclarse cerca salga a cuenta. La mezcla supera a la mejora en 12 mundos y la deshace en 69.
+
+**Siguiente paso posible:** repetir el 088, con mutación y un cambio de comida, para ver si mezclarse con el más cercano deja de perder contra un solo padre.
