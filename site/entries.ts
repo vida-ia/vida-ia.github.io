@@ -655,6 +655,13 @@ export const SERIES: readonly Series[] = [
         result: 'Lo primero, sí: se conservan mejor con la costumbre en 75 de 77 mundos. Sin ella, solo 45 de 104 siguen siendo dos especialistas. Lo segundo no se ve: que las crías cruzadas sean menos fértiles no las ayuda a aguantar.',
         learned: 'Las separa sobre todo la costumbre, no que sean incompatibles. Más de la mitad de sus crías cruzadas todavía puede criar, así que al dejar de elegir los genes vuelven a cruzar.',
       },
+      {
+        id: '080-andamio', verdict: 'en-marcha', date: '2026-12-29',
+        question: '¿Y con mucho más tiempo?',
+        prediction: 'Si a esas familias se les da mucho más tiempo con la costumbre de elegir antes de quitársela, no cambiaría nada: ni aguantarían mejor sin ella ni sus crías cruzadas serían menos fértiles.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
