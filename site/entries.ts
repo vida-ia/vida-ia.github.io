@@ -725,6 +725,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Eligiendo, la marca rara baja del 5 % al 0,03 %; a ciegas o con un solo padre se queda cerca del 5 %. Queda menos eligiendo que a ciegas en 116 de 120 mundos. Si empieza en la mitad, no cambia.',
         learned: 'La marca no hace nada, así que no se pierde por mala: se pierde por rara. Elegir a quien se te parece conserva lo que ya está hecho y ahoga lo que empieza. Puede explicar por qué, en el 088, elegir era peor que mezclarse a ciegas.',
       },
+      {
+        id: '090-pronto-o-tarde', verdict: 'en-marcha', date: '2026-12-29',
+        question: '¿Y si la mejora es reciente?',
+        prediction: 'La mezcla deshace mejoras que llevan mucho tiempo acumulando cambios. Con una recién aparecida le iría mejor, y en algunos mundos hasta conseguiría programas mejores que los de un solo padre.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
