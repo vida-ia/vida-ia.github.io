@@ -45,6 +45,8 @@ export interface SimConfig {
   amongRate?: number;
   /** The mother meets and pays as usual, but keeps the first one instead of the most alike. Only experiments set it; files cannot. */
   mixBlind?: true;
+  /** Lines both programs up before copying the block, instead of copying it to the same place. Only experiments set it; files cannot. */
+  mixAligned?: true;
   maxEat: number;
   bite: number;
   instructionsPerTurn: number;
@@ -56,7 +58,7 @@ export interface SimConfig {
 
 type Kind = 'positive' | 'natural' | 'rate';
 
-type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere' | 'mixAmong' | 'mixCost' | 'amongRate' | 'mixBlind'>;
+type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere' | 'mixAmong' | 'mixCost' | 'amongRate' | 'mixBlind' | 'mixAligned'>;
 
 const KINDS: Record<FileKey, Kind> = {
   width: 'positive',

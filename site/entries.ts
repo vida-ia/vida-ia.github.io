@@ -690,6 +690,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Con los huecos en su sitio, cría el 89 % de las crías cruzadas, contra el 64 % sin tocar nada y el 64 % con los huecos al azar. Gana a las intactas en 88 de 97 mundos y a los huecos al azar en 96 de 98.',
         learned: 'Tras tanto tiempo sin verse, las hermanas conservan casi las mismas piezas en el mismo orden: solo se han corrido. Unos cuatro huecos recuperan más de la mitad de lo perdido. El resto todavía no sé explicarlo.',
       },
+      {
+        id: '085-alinear-antes', verdict: 'en-marcha', date: '2026-12-29',
+        question: '¿Y si la mezcla alineara antes de copiar?',
+        prediction: 'Una mezcla que primero enfrenta las piezas iguales dejaría menos crías estériles que la de siempre, que copia por número de sitio. Pero no bastaría: los programas de un solo padre seguirían compitiendo mejor, y las dos mezclas quedarían sin diferencia grande entre ellas.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

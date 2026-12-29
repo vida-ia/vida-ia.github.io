@@ -3,7 +3,7 @@ import { OP } from './genome.ts';
 import type { Genome } from './genome.ts';
 import { runTurn } from './interpreter.ts';
 import type { Action, Cpu, Senses } from './interpreter.ts';
-import { likeness, mix } from './mixing.ts';
+import { likeness, mix, mixAligned } from './mixing.ts';
 import { mutate } from './mutation.ts';
 import { Rng } from './rng.ts';
 
@@ -312,7 +312,7 @@ export class World {
     const partner = this.#partner(parent);
     if (!partner || partner === parent) return parent;
     this.observer?.mixed?.(parent, partner);
-    const genome = mix(parent.genome, partner.genome, this.rng);
+    const genome = (this.config.mixAligned ? mixAligned : mix)(parent.genome, partner.genome, this.rng);
     return { genome, among: parent.among !== undefined && this.rng.chance(1 / 2) ? partner.among : parent.among };
   }
 
