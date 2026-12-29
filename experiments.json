@@ -1543,15 +1543,17 @@
    "series": "Tener dos padres",
    "question": "¿Elegir pareja castiga lo nuevo?",
    "prediction": "Si pongo en uno de cada veinte una marca que no hace nada, elegir a la pareja más parecida la iría borrando, hasta dejar la mitad o menos que mezclándose a ciegas. Si la marca la lleva la mitad de la población, elegir no la cambiaría mucho.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Eligiendo, la marca rara baja del 5 % al 0,03 %; a ciegas o con un solo padre se queda cerca del 5 %. Queda menos eligiendo que a ciegas en 116 de 120 mundos. Si empieza en la mitad, no cambia.",
+   "learned": "La marca no hace nada, así que no se pierde por mala: se pierde por rara. Elegir a quien se te parece conserva lo que ya está hecho y ahoga lo que empieza. Puede explicar por qué, en el 088, elegir era peor que mezclarse a ciegas.",
+   "verdict": "acierto",
    "date": "2026-12-29",
    "absence": false,
    "corrected": null,
    "page": "experimentos/089/",
    "report": "informes/089.md",
-   "data": []
+   "data": [
+    "datos/089-results.json"
+   ]
   }
  ]
 }

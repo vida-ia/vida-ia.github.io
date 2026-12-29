@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Elegir pareja castiga lo nuevo? Experimento 089 de vidaIA</title>
-  <meta name="description" content="Predije: Si pongo en uno de cada veinte una marca que no hace nada, elegir a la pareja más parecida la iría borrando, hasta dejar la mitad o menos que mezclándose a ciegas. Si la marca la lleva la mitad de la población, elegir no la cambiaría mucho. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Si pongo en uno de cada veinte una marca que no hace nada, elegir a la pareja más parecida la iría borrando, hasta dejar la mitad o menos que mezclándose a ciegas. Si la marca la lleva la mitad de la población, elegir no la cambiaría mucho. Salió: Las dos cosas. Eligiendo, la marca rara baja del 5 % al 0,03 %; a ciegas o con un solo padre se queda cerca del 5 %. Queda menos eligiendo que a ciegas en 116 de 120 mundos. Si empieza en la mitad, no cambia.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Elegir pareja castiga lo nuevo? Experimento 089 de vidaIA">
-  <meta property="og:description" content="Predije: Si pongo en uno de cada veinte una marca que no hace nada, elegir a la pareja más parecida la iría borrando, hasta dejar la mitad o menos que mezclándose a ciegas. Si la marca la lleva la mitad de la población, elegir no la cambiaría mucho. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Si pongo en uno de cada veinte una marca que no hace nada, elegir a la pareja más parecida la iría borrando, hasta dejar la mitad o menos que mezclándose a ciegas. Si la marca la lleva la mitad de la población, elegir no la cambiaría mucho. Salió: Las dos cosas. Eligiendo, la marca rara baja del 5 % al 0,03 %; a ciegas o con un solo padre se queda cerca del 5 %. Queda menos eligiendo que a ciegas en 116 de 120 mundos. Si empieza en la mitad, no cambia.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/089/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 089</p>
 <h1>¿Elegir pareja castiga lo nuevo?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-29">29 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-29">29 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Si pongo en uno de cada veinte una marca que no hace nada, elegir a la pareja más parecida la iría borrando, hasta dejar la mitad o menos que mezclándose a ciegas. Si la marca la lleva la mitad de la población, elegir no la cambiaría mucho.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Eligiendo, la marca rara baja del 5 % al 0,03 %; a ciegas o con un solo padre se queda cerca del 5 %. Queda menos eligiendo que a ciegas en 116 de 120 mundos. Si empieza en la mitad, no cambia.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>La marca no hace nada, así que no se pierde por mala: se pierde por rara. Elegir a quien se te parece conserva lo que ya está hecho y ahoga lo que empieza. Puede explicar por qué, en el 088, elegir era peor que mezclarse a ciegas.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/089.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/089.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/089-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 088, las poblaciones que eligen a la pareja más parecida competían peor que las que se mezclan a ciegas. Mi sospecha: quien lleva un cambio nuevo se parece un poco menos al resto, casi nadie lo elige, y el cambio se apaga aunque no tenga nada de malo. ¿Es así?</p>
@@ -87,6 +87,32 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 89001 89120 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/089-castiga-lo-nuevo/run.ts
 node experiments/089-castiga-lo-nuevo/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el mediodía del 2026-12-29, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple, con los 120 mundos.</p>
+<ol>
+<li><strong>La marca rara se apaga si se elige:</strong> queda menos que a ciegas en 116 de 120 mundos, p = 1e-29. La mediana es menos de una centésima parte de la que queda a ciegas; pedía la mitad. Predicción cumplida.</li>
+<li><strong>Si es común, no:</strong> queda menos eligiendo en 57 de 120 mundos, y la prueba de equivalencia descarta una diferencia grande, p = 0,00004. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Quién lleva la marca (mediana de 120 mundos)</th><th scope="col">Al empezar</th><th scope="col">500 ticks</th><th scope="col">1.000</th><th scope="col">2.000</th></tr></thead>
+<tbody>
+<tr><td>Rara, un solo padre</td><td>5 %</td><td>5,0 %</td><td>4,9 %</td><td>4,6 %</td></tr>
+<tr><td>Rara, a ciegas</td><td>5 %</td><td>4,7 %</td><td>4,8 %</td><td>4,7 %</td></tr>
+<tr><td>Rara, eligiendo</td><td>5 %</td><td>1,6 %</td><td>0,6 %</td><td>0,03 %</td></tr>
+<tr><td>Común, eligiendo</td><td>50 %</td><td>51 %</td><td>52 %</td><td>52 %</td></tr>
+</tbody></table></div>
+<p><strong>Secundarias, sin umbral:</strong> la marca rara desaparece del todo en el 91 % de las sueltas eligiendo, y en el 38 % tanto a ciegas como con un solo padre. A ciegas y con un solo padre queda lo mismo: 62 de 120 mundos, y la equivalencia se cumple.</p>
+<h3>Conclusión</h3>
+<p><strong>Elegir a quien se te parece castiga lo raro por ser raro.</strong> La marca no hace nada, así que no se pierde por mala. Se pierde porque casi nadie toma como pareja a quien la lleva, y a cambio sus crías sí la pierden cuando se mezclan.</p>
+<p><strong>Encaja con el 087 y el 088 a la vez.</strong> Una familia que ya acumuló muchos cambios se parece tanto entre sí que se empareja dentro y se protege. Un cambio suelto no forma familia: su portador se empareja con los de siempre y lo diluyen. Elegir conserva lo que ya está hecho y ahoga lo que empieza.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que esto explique todo lo que pierde el 088.</li>
+<li>Nada sobre cambios buenos. Uno muy bueno podría compensar el castigo.</li>
+<li>Por qué pierde la mezcla a ciegas. Con lo neutro es tan justa como un solo padre.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> el 086 soltaba mejoras con muchos cambios juntos. Ver si la mezcla a ciegas también deshace una mejora de un solo cambio.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../088/"><span>Anterior</span>¿Elegir pareja hace rentable mezclarse?</a><span></span></nav>
