@@ -732,6 +732,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. A la mezcla le va mejor con la mejora reciente en 92 mundos y con la tardía en 55. La supera solo con la reciente en 27, y solo con la tardía en 9. Aun así, a la reciente la deshace en 73 de 161 mundos y la supera en 28.',
         learned: 'Acerté el resultado, pero mi explicación no se sostiene. Donde las dos mejoras se imponen solas, la diferencia ya no se distingue del azar. Muchas mejoras recientes son débiles, y con ellas la mezcla tiene menos que perder. Debí separar eso en la prueba principal.',
       },
+      {
+        id: '091-un-poco', verdict: 'en-marcha', date: '2026-12-29',
+        question: '¿Mezclarse poco deja de deshacer mejoras?',
+        prediction: 'Ya vi que mezclar una cría de cada diez no sale caro, y que mezclarlas todas deshace mejoras raras. Creo que es lo mismo: mezclando una de cada diez, la mejora se desharía como mucho en la cuarta parte de mundos que mezclándolas todas, y también menos que mezclando la mitad.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
