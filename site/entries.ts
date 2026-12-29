@@ -704,6 +704,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Si la mejora empieza en uno de cada veinte, la mezcla la deshace en 49 de 102 mundos y la supera en 4. Si empieza en la mitad de la población, la deshace en solo 5.',
         learned: 'Toda mejora empieza siendo rara, y quien la lleva cría casi siempre con alguien que no la tiene. Sus crías pierden parte de lo que la hacía buena. Es la mejor explicación que tengo de por qué mezclarse en cada nacimiento sale caro.',
       },
+      {
+        id: '087-elegir-salva', verdict: 'en-marcha', date: '2026-12-29',
+        question: '¿Elegir pareja salva las mejoras?',
+        prediction: 'Mezclarse a ciegas deshace una mejora rara en la mitad de los mundos. Si cada madre se queda con la más parecida de treinta, se desharía menos veces. Y mirar a treinta salvaría más mejoras que mirar a diez.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
