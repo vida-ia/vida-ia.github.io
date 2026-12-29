@@ -62,3 +62,33 @@ Dos pruebas principales, binomiales y bilaterales sobre los mundos, sin los empa
 seq 88001 88150 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/088-elegir-compensa/run.ts
 node experiments/088-elegir-compensa/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el mediodía del 2026-12-29, sin paradas. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. Los 150 mundos son válidos y un solo padre gana a su propio pasado en 148.
+
+1. **Elegir no hace rentable la mezcla:** gana a un solo padre en 16 de 150 mundos, p = 2e-24. Predicción cumplida.
+2. **Y compite peor que a ciegas:** gana en 50 de 149, p = 0,00007. Yo esperaba que no hubiera diferencia grande. **Predicción fallada.**
+
+| Mediana de 150 mundos | Un solo padre | A ciegas | Eligiendo |
+|---|---|---|---|
+| Estériles | 4,5 % | 9,3 % | 5,0 % |
+| Crías nacidas, frente a un solo padre | 1 | 0,92 | 0,99 |
+| Vivos | 879 | 869 | 894 |
+| Instrucciones por programa | 18,5 | 18,2 | 18,1 |
+
+**Secundaria:** a ciegas gana a un solo padre en 30 de 149. Se repiten el 063 y el 085.
+
+## Conclusión
+
+**Es la última fila de la tabla: no lo había previsto.** Las poblaciones que eligen parecen sanas: pocas crías estériles y casi tantos nacimientos como con un solo padre. Y aun así sus programas son los peores rivales de los tres.
+
+**Esto rebaja el 086.** Es verdad que la mezcla deshace mejoras raras, y que elegir las protege. Pero esas mejoras ya venían hechas, con muchos cambios juntos. Cuando hay que encontrarlas desde cero, protegerlas así no sirve, y elegir incluso estorba.
+
+**Mi sospecha,** pensada después de ver el resultado: elegir al más parecido castiga cualquier novedad. Quien lleva un cambio nuevo se parece un poco menos al resto, así que casi nadie lo toma como pareja y su cambio solo pasa por sus propias crías, que además pierden trozos al mezclarse. Lo nuevo se apagaría antes de demostrar si es bueno.
+
+**Lo que no prueba:** esa sospecha. Aquí solo mido el saldo final.
+
+**Siguiente paso posible:** soltar una marca que no hace nada, ni buena ni mala, y ver si elegir la borra.
