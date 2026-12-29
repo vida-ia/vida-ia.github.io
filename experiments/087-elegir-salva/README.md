@@ -61,3 +61,34 @@ Dos pruebas principales, binomiales y bilaterales, sobre los mundos en que la me
 seq 87001 87200 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/087-elegir-salva/run.ts
 node experiments/087-elegir-salva/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el mediodía del 2026-12-29, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple, con 173 mundos.
+
+1. **Elegir salva mejoras:** entre treinta se salva en 59 mundos en que a ciegas se deshace, y al revés solo en 8, p = 1e-10. Predicción cumplida.
+2. **Importa a cuántos se mira:** entre treinta salva 37 que entre diez se pierden, y al revés 7, p = 5e-6. Predicción cumplida.
+
+| De 173 mundos | A ciegas | Entre diez | Entre treinta |
+|---|---|---|---|
+| Deshecha | 92 | 71 | 41 |
+| Empate exacto | 36 | 84 | 114 |
+| Ganancia | 12 | 2 | 5 |
+
+El resto queda entre medias.
+
+**Secundaria, sin umbral:** entre diez también salva más que a ciegas, 37 contra 16.
+
+## Conclusión
+
+**Elegir a quien se te parece protege las mejoras raras, y más cuanto más se mira.** Nadie sabe quién ha mejorado: basta con que los que llevan la mejora se parezcan entre sí más que a los demás.
+
+**Tiene un precio.** A ciegas, la mezcla supera a la mejora en 12 mundos; eligiendo, en 2 y en 5. Elegir conserva lo bueno que ya hay y a cambio combina menos.
+
+Para la serie de elegir pareja, del 070 al 078, puede ser otra razón de que la costumbre se extienda. Aquí no la dejo evolucionar, así que no lo pruebo.
+
+**Lo que no prueba:** que elegir haga rentable la mezcla cuando además hay mutación.
+
+**Siguiente paso posible:** justo eso. Dejar evolucionar con mutación a poblaciones que eligen, que se mezclan a ciegas y que tienen un solo padre, y ver si la que elige deja de perder.
