@@ -676,6 +676,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Mezclándose en casa conservan más en 88 de 100 mundos: el 77 % de esas instrucciones, contra el 25 %. Y donde se conservan más, las crías cruzadas son más fértiles: correlación de 0,81.',
         learned: 'De unas 18 instrucciones, solo unas cuatro son imprescindibles para criar. Dos familias se entienden si las tienen en el mismo sitio; el resto del programa puede cambiar. Falta moverlas a propósito para probar que es la causa.',
       },
+      {
+        id: '083-mover-las-piezas', verdict: 'en-marcha', date: '2026-12-29',
+        question: '¿Y si muevo las piezas a propósito?',
+        prediction: 'Dos familias que se entienden dejarían de hacerlo si cambio de sitio las pocas instrucciones imprescindibles para criar, mucho más que si desordeno todas las demás. Y dos que se entienden peor se entenderían mejor si giro sus programas para que esas piezas coincidan.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
