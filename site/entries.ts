@@ -739,6 +739,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. De 166 mundos, la mejora se deshace en 91 mezclando todas las crías, en 62 mezclando la mitad y en 14 mezclando una de cada diez.',
         learned: 'Mezclar poco protege las mejoras porque casi siempre pasan enteras. Pero tampoco aquí veo una ventaja de mezclarse: la mezcla supera a la mejora en 10, 10 y 8 mundos. Mezclar más no trae más premios, solo más pérdidas.',
       },
+      {
+        id: '092-se-puede-predecir', verdict: 'en-marcha', date: '2026-12-29',
+        question: '¿Se puede predecir qué mejoras se deshacen?',
+        prediction: 'Creo que es una carrera: si la mejora se extiende deprisa, la mezcla no llega a romperla. Entre una que aguanta y otra que se deshace, la que aguanta sería la más rápida al menos el 70 % de las veces mezclando la mitad de las crías, y al menos el 60 % mezclándolas todas.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
