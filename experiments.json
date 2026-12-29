@@ -1520,6 +1520,21 @@
    "data": [
     "datos/087-results.json"
    ]
+  },
+  {
+   "number": "088",
+   "series": "Tener dos padres",
+   "question": "¿Elegir pareja hace rentable mezclarse?",
+   "prediction": "Elegir pareja salva mejoras, pero no bastaría para que mezclarse salga a cuenta: tras un cambio de comida, los programas de un solo padre seguirían compitiendo mejor que los que eligen. Y elegir no se distinguiría mucho de mezclarse a ciegas.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-29",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/088/",
+   "report": "informes/088.md",
+   "data": []
   }
  ]
 }
