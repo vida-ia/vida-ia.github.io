@@ -1441,15 +1441,17 @@
    "series": "Tener dos padres",
    "question": "¿Y si muevo las piezas a propósito?",
    "prediction": "Dos familias que se entienden dejarían de hacerlo si cambio de sitio las pocas instrucciones imprescindibles para criar, mucho más que si desordeno todas las demás. Y dos que se entienden peor se entenderían mejor si giro sus programas para que esas piezas coincidan.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Romper, sí: mover esas piezas hace más daño que desordenar todo lo demás en 119 de 120 mundos. Cría el 50 % de las crías cruzadas, contra el 84 %. Reparar, menos de lo que dije: mejora en 70 de 75 mundos, pero en otros 44 no cambia nada, y la ganancia típica es de 3 puntos. Yo pedía 10.",
+   "learned": "El sitio de esas piezas es una causa de que dos familias se entiendan. Un programa ni siquiera se entiende consigo mismo si lo giro, aunque siga haciendo lo mismo. Pero girar no basta para reconciliar a la mayoría: se separaron de otra manera.",
+   "verdict": "a-medias",
    "date": "2026-12-29",
    "absence": false,
    "corrected": null,
    "page": "experimentos/083/",
    "report": "informes/083.md",
-   "data": []
+   "data": [
+    "datos/083-results.json"
+   ]
   }
  ]
 }
