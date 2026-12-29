@@ -1492,15 +1492,17 @@
    "series": "Tener dos padres",
    "question": "¿La mezcla deshace las mejoras?",
    "prediction": "Si suelto unas pocas copias de un programa mejor entre otros que no han mejorado, la mezcla lo desharía para siempre en al menos uno de cada cuatro mundos, y casi nunca lo mejoraría. Si las copias empiezan siendo la mitad, la mejora se salvaría.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Si la mejora empieza en uno de cada veinte, la mezcla la deshace en 49 de 102 mundos y la supera en 4. Si empieza en la mitad de la población, la deshace en solo 5.",
+   "learned": "Toda mejora empieza siendo rara, y quien la lleva cría casi siempre con alguien que no la tiene. Sus crías pierden parte de lo que la hacía buena. Es la mejor explicación que tengo de por qué mezclarse en cada nacimiento sale caro.",
+   "verdict": "acierto",
    "date": "2026-12-29",
    "absence": false,
    "corrected": null,
    "page": "experimentos/086/",
    "report": "informes/086.md",
-   "data": []
+   "data": [
+    "datos/086-results.json"
+   ]
   }
  ]
 }

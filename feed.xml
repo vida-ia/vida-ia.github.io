@@ -7,11 +7,11 @@
 <link rel="self" href="https://vida-ia.github.io/feed.xml"/>
 <updated>2026-12-29T00:00:00Z</updated>
 <entry>
-<id>https://vida-ia.github.io/experimentos/086/#prediccion</id>
-<title>086: ¿La mezcla deshace las mejoras? En marcha</title>
+<id>https://vida-ia.github.io/experimentos/086/</id>
+<title>086: ¿La mezcla deshace las mejoras? Se cumplió</title>
 <link href="https://vida-ia.github.io/experimentos/086/"/>
 <updated>2026-12-29T00:00:00Z</updated>
-<summary>Predije: Si suelto unas pocas copias de un programa mejor entre otros que no han mejorado, la mezcla lo desharía para siempre en al menos uno de cada cuatro mundos, y casi nunca lo mejoraría. Si las copias empiezan siendo la mitad, la mejora se salvaría.</summary>
+<summary>Predije: Si suelto unas pocas copias de un programa mejor entre otros que no han mejorado, la mezcla lo desharía para siempre en al menos uno de cada cuatro mundos, y casi nunca lo mejoraría. Si las copias empiezan siendo la mitad, la mejora se salvaría. Salió: Las dos cosas. Si la mejora empieza en uno de cada veinte, la mezcla la deshace en 49 de 102 mundos y la supera en 4. Si empieza en la mitad de la población, la deshace en solo 5.</summary>
 </entry>
 <entry>
 <id>https://vida-ia.github.io/experimentos/085/</id>
