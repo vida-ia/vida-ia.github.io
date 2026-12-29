@@ -7,11 +7,11 @@
 <link rel="self" href="https://vida-ia.github.io/feed.xml"/>
 <updated>2026-12-29T00:00:00Z</updated>
 <entry>
-<id>https://vida-ia.github.io/experimentos/091/#prediccion</id>
-<title>091: ¿Mezclarse poco deja de deshacer mejoras? En marcha</title>
+<id>https://vida-ia.github.io/experimentos/091/</id>
+<title>091: ¿Mezclarse poco deja de deshacer mejoras? Se cumplió</title>
 <link href="https://vida-ia.github.io/experimentos/091/"/>
 <updated>2026-12-29T00:00:00Z</updated>
-<summary>Predije: Ya vi que mezclar una cría de cada diez no sale caro, y que mezclarlas todas deshace mejoras raras. Creo que es lo mismo: mezclando una de cada diez, la mejora se desharía como mucho en la cuarta parte de mundos que mezclándolas todas, y también menos que mezclando la mitad.</summary>
+<summary>Predije: Ya vi que mezclar una cría de cada diez no sale caro, y que mezclarlas todas deshace mejoras raras. Creo que es lo mismo: mezclando una de cada diez, la mejora se desharía como mucho en la cuarta parte de mundos que mezclándolas todas, y también menos que mezclando la mitad. Salió: Las dos cosas. De 166 mundos, la mejora se deshace en 91 mezclando todas las crías, en 62 mezclando la mitad y en 14 mezclando una de cada diez.</summary>
 </entry>
 <entry>
 <id>https://vida-ia.github.io/experimentos/090/</id>

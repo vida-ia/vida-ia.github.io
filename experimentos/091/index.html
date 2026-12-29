@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Mezclarse poco deja de deshacer mejoras? Experimento 091 de vidaIA</title>
-  <meta name="description" content="Predije: Ya vi que mezclar una cría de cada diez no sale caro, y que mezclarlas todas deshace mejoras raras. Creo que es lo mismo: mezclando una de cada diez, la mejora se desharía como mucho en la cuarta parte de mundos que mezclándolas todas, y también menos que mezclando la mitad. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Ya vi que mezclar una cría de cada diez no sale caro, y que mezclarlas todas deshace mejoras raras. Creo que es lo mismo: mezclando una de cada diez, la mejora se desharía como mucho en la cuarta parte de mundos que mezclándolas todas, y también menos que mezclando la mitad. Salió: Las dos cosas. De 166 mundos, la mejora se deshace en 91 mezclando todas las crías, en 62 mezclando la mitad y en 14 mezclando una de cada diez.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Mezclarse poco deja de deshacer mejoras? Experimento 091 de vidaIA">
-  <meta property="og:description" content="Predije: Ya vi que mezclar una cría de cada diez no sale caro, y que mezclarlas todas deshace mejoras raras. Creo que es lo mismo: mezclando una de cada diez, la mejora se desharía como mucho en la cuarta parte de mundos que mezclándolas todas, y también menos que mezclando la mitad. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Ya vi que mezclar una cría de cada diez no sale caro, y que mezclarlas todas deshace mejoras raras. Creo que es lo mismo: mezclando una de cada diez, la mejora se desharía como mucho en la cuarta parte de mundos que mezclándolas todas, y también menos que mezclando la mitad. Salió: Las dos cosas. De 166 mundos, la mejora se deshace en 91 mezclando todas las crías, en 62 mezclando la mitad y en 14 mezclando una de cada diez.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/091/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 091</p>
 <h1>¿Mezclarse poco deja de deshacer mejoras?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-29">29 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-29">29 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Ya vi que mezclar una cría de cada diez no sale caro, y que mezclarlas todas deshace mejoras raras. Creo que es lo mismo: mezclando una de cada diez, la mejora se desharía como mucho en la cuarta parte de mundos que mezclándolas todas, y también menos que mezclando la mitad.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. De 166 mundos, la mejora se deshace en 91 mezclando todas las crías, en 62 mezclando la mitad y en 14 mezclando una de cada diez.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Mezclar poco protege las mejoras porque casi siempre pasan enteras. Pero tampoco aquí veo una ventaja de mezclarse: la mezcla supera a la mejora en 10, 10 y 8 mundos. Mezclar más no trae más premios, solo más pérdidas.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/091.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/091.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/091-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 064, mezclar todas las crías retrasaba la adaptación, y mezclar una de cada diez empataba con un solo padre. En el 086, mezclarlas todas deshacía mejoras raras. Sospecho que son la misma historia, pero el 064 no podía demostrarlo: cualquier daño por mezclar baja al mezclar menos. Aquí mido directamente si, mezclando poco, las mejoras dejan de deshacerse.</p>
@@ -85,6 +85,33 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 91001 91200 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/091-un-poco/run.ts
 node experiments/091-un-poco/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la tarde del 2026-12-29, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 166 mundos; pedía 140. En 18 no apareció ningún programa mejorado, y en 15 no se impuso ni con un solo padre. En el otro no terminaron todos los duelos.</p>
+<ol>
+<li><strong>Una de cada diez contra todas:</strong> la mejora se deshace solo mezclándolas todas en 79 mundos, y solo mezclando una de cada diez en 2, p = 3e-21. En total, 14 mundos contra 91; pedía como mucho la cuarta parte. Predicción cumplida.</li>
+<li><strong>Una de cada diez contra la mitad:</strong> 52 contra 4, p = 1e-11. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">De 166 mundos</th><th scope="col">Todas</th><th scope="col">La mitad</th><th scope="col">Una de cada diez</th></tr></thead>
+<tbody>
+<tr><td>Deshecha</td><td>91</td><td>62</td><td>14</td></tr>
+<tr><td>Ganancia</td><td>10</td><td>10</td><td>8</td></tr>
+<tr><td>Empate exacto</td><td>40</td><td>61</td><td>105</td></tr>
+<tr><td>Por encima del empate</td><td>18</td><td>27</td><td>23</td></tr>
+<tr><td>Por debajo del empate</td><td>108</td><td>78</td><td>38</td></tr>
+</tbody></table></div>
+<p><strong>Secundarias, sin umbral:</strong> mezclar la mitad deshace menos que mezclarlas todas (40 contra 11). Mezclando una de cada diez, la población queda por debajo de la de un solo padre más veces que por encima, 38 contra 23.</p>
+<h3>Conclusión</h3>
+<p><strong>Mezclar poco protege las mejoras, y cuanto menos, mejor.</strong> El 064 y el 086 encajan: mezclar una cría de cada diez sale casi gratis al menos en parte porque la mejora se extiende casi siempre entera. Con todas mezcladas se pierde en más de la mitad de los mundos.</p>
+<p><strong>Tampoco aquí aparece una ventaja de mezclarse.</strong> Las ganancias son casi las mismas con las tres cantidades, 10, 10 y 8 mundos. Mezclar más no trae más premios, solo más pérdidas.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que esto sea todo el coste de mezclarse. El 088 apunta a que hay más.</li>
+<li>Que mezclar un poco sea gratis del todo: en 14 mundos la mejora se deshizo igual.</li>
+<li>Nada sobre encontrar mejoras, porque aquí no hay mutación.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> una mejora debería sobrevivir si crece más deprisa de lo que la mezcla la rompe. Medir las dos cosas por separado y ver si basta para acertar, mundo a mundo, cuáles se deshacen.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../090/"><span>Anterior</span>¿Y si la mejora es reciente?</a><span></span></nav>
