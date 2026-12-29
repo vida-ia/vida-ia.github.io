@@ -718,6 +718,13 @@ export const SERIES: readonly Series[] = [
         result: 'Lo primero, sí: eligiendo, la mezcla solo gana a un solo padre en 16 de 150 mundos. Lo segundo, no: elegir es peor que mezclarse a ciegas, y gana solo en 50 de 149.',
         learned: 'Proteger mejoras ya hechas no arregla el negocio, así que el 086 no es toda la explicación. Sospecho que elegir al más parecido castiga todo lo nuevo: quien lleva un cambio se parece menos al resto y casi nadie lo toma como pareja.',
       },
+      {
+        id: '089-castiga-lo-nuevo', verdict: 'en-marcha', date: '2026-12-29',
+        question: '¿Elegir pareja castiga lo nuevo?',
+        prediction: 'Si pongo en uno de cada veinte una marca que no hace nada, elegir a la pareja más parecida la iría borrando, hasta dejar la mitad o menos que mezclándose a ciegas. Si la marca la lleva la mitad de la población, elegir no la cambiaría mucho.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
