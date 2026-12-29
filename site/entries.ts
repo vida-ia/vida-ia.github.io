@@ -669,6 +669,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Con la hermana, las crías cruzadas son más fértiles en 90 de 100 mundos: cría el 97 %, contra el 70 %. Con una estirpe extraña lo son en 71 de 100, pero por poco: el 53 % contra el 50 %.',
         learned: 'Mezclarse en casa mantiene la compatibilidad con una hermana a la que nunca ven. No es solo que aguanten mejor cualquier mezcla: conservan algo común que mi medida de parecido no ve.',
       },
+      {
+        id: '082-que-conservan', verdict: 'en-marcha', date: '2026-12-29',
+        question: '¿Qué conservan?',
+        prediction: 'Las familias que se mezclan en casa conservarían en el mismo sitio más de las pocas instrucciones sin las que un programa no puede criar. Y con un solo padre, las crías cruzadas serían más fértiles en los mundos donde se conservan más.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
