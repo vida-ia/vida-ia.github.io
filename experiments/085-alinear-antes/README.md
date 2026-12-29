@@ -69,3 +69,37 @@ Tres pruebas principales, binomiales y bilaterales sobre los mundos, sin los emp
 seq 85001 85150 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/085-alinear-antes/run.ts
 node experiments/085-alinear-antes/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la mañana del 2026-12-29, sin paradas. Datos en `results.json`.
+
+**Validez y control positivo:** se cumplen. Los 150 mundos son válidos y un solo padre gana a su propio pasado en 145.
+
+1. **Sigue ganando un solo padre:** la mezcla alineada gana en 30 de 150 mundos, p = 6e-14. Predicción cumplida.
+2. **Contra la mezcla de siempre, la alineada pierde:** gana en 53 de 150, p = 0,0004. Yo esperaba que no hubiera diferencia grande. **Predicción fallada.**
+3. **Deja menos estériles:** en 125 de 144 mundos, con 6 empates, p = 3e-20. Predicción cumplida.
+
+| Mediana de 150 mundos | Un solo padre | Mezcla por sitio | Mezcla alineada |
+|---|---|---|---|
+| Estériles | 4,0 % | 9,3 % | 5,8 % |
+| Crías nacidas, frente a un solo padre | 1 | 0,90 | 0,91 |
+| Vivos | 872 | 870 | 845 |
+| Instrucciones por programa | 18 | 18 | 24 |
+
+**Secundaria:** la mezcla por sitio gana a un solo padre en 27 de 149. Se repite el 063.
+
+**Mirado después, sin prerregistrar:** los programas de la mezcla alineada son más largos en 127 de 150 mundos, y aquí cada instrucción de más encarece criar. Donde no son al menos dos instrucciones más largos, las dos mezclas quedan parejas (27 de 51). Donde sí lo son, la alineada pierde (gana en 26 de 99). Contra un solo padre, en cambio, pierde igual sea cual sea la longitud.
+
+## Conclusión
+
+**Es la última fila de la tabla: no lo había previsto.** Alinear cumple lo que promete, porque salva a buena parte de las crías que salían estériles. Pero no arregla el negocio y además lo empeora un poco.
+
+**Dos cosas quedan más claras:**
+
+- **La mezcla no pierde contra un solo padre por el corrimiento.** Con menos de la mitad de los estériles de más, pierde casi igual.
+- **Copiar por sitio puede tener una virtud que no había visto.** Mi sospecha es que castiga las inserciones, porque descolocan a las crías, y así mantiene los programas cortos. Alinear quita ese freno. No lo he probado: solo he visto que las dos cosas van juntas.
+
+**Lo que no prueba:** por qué pierde la mezcla. Queda en pie la sospecha del 063: cuando aparece un programa mejor, sus crías se llevan un trozo de alguien que todavía no ha mejorado, y la mejora se deshace.
+
+**Siguiente paso posible:** ponerla a prueba de frente. Soltar unas pocas copias de un programa mejor en una población antigua, sin mutación, y ver si la mezcla lo deshace.
