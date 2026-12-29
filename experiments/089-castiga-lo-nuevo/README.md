@@ -66,3 +66,35 @@ Dos pruebas principales, sobre los mundos, sin los empates, umbral p < 0,025 cad
 seq 89001 89120 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/089-castiga-lo-nuevo/run.ts
 node experiments/089-castiga-lo-nuevo/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el mediodía del 2026-12-29, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple, con los 120 mundos.
+
+1. **La marca rara se apaga si se elige:** queda menos que a ciegas en 116 de 120 mundos, p = 1e-29. La mediana es menos de una centésima parte de la que queda a ciegas; pedía la mitad. Predicción cumplida.
+2. **Si es común, no:** queda menos eligiendo en 57 de 120 mundos, y la prueba de equivalencia descarta una diferencia grande, p = 0,00004. Predicción cumplida.
+
+| Quién lleva la marca (mediana de 120 mundos) | Al empezar | 500 ticks | 1.000 | 2.000 |
+|---|---|---|---|---|
+| Rara, un solo padre | 5 % | 5,0 % | 4,9 % | 4,6 % |
+| Rara, a ciegas | 5 % | 4,7 % | 4,8 % | 4,7 % |
+| Rara, eligiendo | 5 % | 1,6 % | 0,6 % | 0,03 % |
+| Común, eligiendo | 50 % | 51 % | 52 % | 52 % |
+
+**Secundarias, sin umbral:** la marca rara desaparece del todo en el 91 % de las sueltas eligiendo, y en el 38 % tanto a ciegas como con un solo padre. A ciegas y con un solo padre queda lo mismo: 62 de 120 mundos, y la equivalencia se cumple.
+
+## Conclusión
+
+**Elegir a quien se te parece castiga lo raro por ser raro.** La marca no hace nada, así que no se pierde por mala. Se pierde porque casi nadie toma como pareja a quien la lleva, y a cambio sus crías sí la pierden cuando se mezclan.
+
+**Encaja con el 087 y el 088 a la vez.** Una familia que ya acumuló muchos cambios se parece tanto entre sí que se empareja dentro y se protege. Un cambio suelto no forma familia: su portador se empareja con los de siempre y lo diluyen. Elegir conserva lo que ya está hecho y ahoga lo que empieza.
+
+**Lo que no prueba:**
+
+- Que esto explique todo lo que pierde el 088.
+- Nada sobre cambios buenos. Uno muy bueno podría compensar el castigo.
+- Por qué pierde la mezcla a ciegas. Con lo neutro es tan justa como un solo padre.
+
+**Siguiente paso posible:** el 086 soltaba mejoras con muchos cambios juntos. Ver si la mezcla a ciegas también deshace una mejora de un solo cambio.
