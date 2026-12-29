@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Y si la mejora es reciente? Experimento 090 de vidaIA</title>
-  <meta name="description" content="Predije: La mezcla deshace mejoras que llevan mucho tiempo acumulando cambios. Con una recién aparecida le iría mejor, y en algunos mundos hasta conseguiría programas mejores que los de un solo padre. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: La mezcla deshace mejoras que llevan mucho tiempo acumulando cambios. Con una recién aparecida le iría mejor, y en algunos mundos hasta conseguiría programas mejores que los de un solo padre. Salió: Las dos cosas. A la mezcla le va mejor con la mejora reciente en 92 mundos y con la tardía en 55. La supera solo con la reciente en 27, y solo con la tardía en 9. Aun así, a la reciente la deshace en 73 de 161 mundos y la supera en 28.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Y si la mejora es reciente? Experimento 090 de vidaIA">
-  <meta property="og:description" content="Predije: La mezcla deshace mejoras que llevan mucho tiempo acumulando cambios. Con una recién aparecida le iría mejor, y en algunos mundos hasta conseguiría programas mejores que los de un solo padre. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: La mezcla deshace mejoras que llevan mucho tiempo acumulando cambios. Con una recién aparecida le iría mejor, y en algunos mundos hasta conseguiría programas mejores que los de un solo padre. Salió: Las dos cosas. A la mezcla le va mejor con la mejora reciente en 92 mundos y con la tardía en 55. La supera solo con la reciente en 27, y solo con la tardía en 9. Aun así, a la reciente la deshace en 73 de 161 mundos y la supera en 28.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/090/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 090</p>
 <h1>¿Y si la mejora es reciente?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-29">29 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-29">29 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>La mezcla deshace mejoras que llevan mucho tiempo acumulando cambios. Con una recién aparecida le iría mejor, y en algunos mundos hasta conseguiría programas mejores que los de un solo padre.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. A la mezcla le va mejor con la mejora reciente en 92 mundos y con la tardía en 55. La supera solo con la reciente en 27, y solo con la tardía en 9. Aun así, a la reciente la deshace en 73 de 161 mundos y la supera en 28.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Acerté el resultado, pero mi explicación no se sostiene. Donde las dos mejoras se imponen solas, la diferencia ya no se distingue del azar. Muchas mejoras recientes son débiles, y con ellas la mezcla tiene menos que perder. Debí separar eso en la prueba principal.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/090.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/090.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/090-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 086 la mezcla deshacía mejoras raras, pero eran programas con 40.000 ticks de cambios encima. ¿Pasa lo mismo con una mejora recién aparecida, que todavía se parece a los demás?</p>
@@ -85,6 +85,44 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 90001 90200 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/090-pronto-o-tarde/run.ts
 node experiments/090-pronto-o-tarde/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado al mediodía del 2026-12-29, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 161 mundos de 200.</p>
+<ol>
+<li><strong>¿Le va mejor a la mezcla con mejoras tempranas? Sí.</strong> Mejor con la temprana en 92 mundos y con la tardía en 55, p = 0,003. Predicción cumplida.</li>
+<li><strong>¿Llega a ganar más? Sí.</strong> Hay ganancia solo con la temprana en 27 mundos y solo con la tardía en 9, p = 0,004. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">De 161 mundos</th><th scope="col">Temprana</th><th scope="col">Tardía</th></tr></thead>
+<tbody>
+<tr><td>La mezcla la deshace</td><td>73</td><td>88</td></tr>
+<tr><td>La mezcla la supera</td><td>28</td><td>10</td></tr>
+</tbody></table></div>
+<p><strong>Secundarias, sin umbral:</strong></p>
+<ul>
+<li><strong>Incluso con la temprana, la mezcla hace más daño que bien:</strong> la deshace en 73 mundos y la supera en 28.</li>
+<li><strong>Deshacer menos veces no queda claro:</strong> 52 mundos contra 37, p = 0,14.</li>
+<li><strong>Donde ambas mejoras se imponen con un solo padre, la ventaja no se distingue del azar:</strong> 98 mundos, mejor la temprana en 48 y la tardía en 38, p = 0,33.</li>
+</ul>
+<p><strong>Mirado después, así que solo es una pista.</strong> Separo cada mejora según si con un solo padre llega al 90 % en el duelo contra los antiguos:</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Mundos</th><th scope="col">Deshecha</th><th scope="col">Superada</th></tr></thead>
+<tbody>
+<tr><td>Temprana, se impone</td><td>107</td><td>60</td><td>11</td></tr>
+<tr><td>Tardía, se impone</td><td>145</td><td>81</td><td>8</td></tr>
+<tr><td>Temprana, no se impone</td><td>54</td><td>13</td><td>17</td></tr>
+<tr><td>Tardía, no se impone</td><td>16</td><td>7</td><td>2</td></tr>
+</tbody></table></div>
+<p>Entre las que se imponen, la mezcla deshace el 56 % de las tempranas y el 56 % de las tardías.</p>
+<h3>Conclusión</h3>
+<p><strong>Las dos predicciones se cumplen, pero la explicación que traía no se sostiene.</strong> La tabla del criterio decía que mezclarse sirve mientras las diferencias son recientes. Los datos apuntan a otra cosa: buena parte de la ventaja viene de mundos donde la mejora temprana no llega a imponerse ni con un solo padre. Ahí hay menos que perder. Era el primer límite que había anotado, y debí ponerlo en la prueba principal en vez de dejarlo como secundaria.</p>
+<p><strong>Lo que sí queda:</strong> a una mejora que se impone sola, la mezcla a ciegas la deshace más de la mitad de las veces, sea reciente o no.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que la edad de la mejora no importe. Que no se distinga en 98 mundos no demuestra que sea igual.</li>
+<li>Que mezclarse aporte cuando la mejora es débil: 17 contra 13 no dice nada.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> aquí se mezclan todas las crías. Ver si mezclarse solo de vez en cuando deja extenderse la mejora y conserva lo que la mezcla pueda aportar.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../089/"><span>Anterior</span>¿Elegir pareja castiga lo nuevo?</a><span></span></nav>
