@@ -746,6 +746,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí, y mejor de lo que dije: la que aguanta es la más rápida el 86 % de las veces, tanto mezclando la mitad como mezclándolas todas. De las 35 mejoras más rápidas, mezclando todas se deshace una; de las 35 más lentas, 28.',
         learned: 'Encaja con una carrera: la mejora tiene que hacerse común antes de que la mezcla la rompa. Mezclarse a ciegas deja pasar las mejoras grandes y borra sobre todo las pequeñas. Falta probar que la velocidad sea la causa, y no solo una señal.',
       },
+      {
+        id: '093-con-los-de-al-lado', verdict: 'en-marcha', date: '2026-12-29',
+        question: '¿Y si se mezclan con el de al lado?',
+        prediction: 'Las crías nacen junto a su madre, así que el más cercano suele ser familia. Mezclarse con él, y no con cualquiera, salvaría mejoras que ahora se deshacen. Y se salvarían más donde la mejora encuentra antes parejas que también la llevan.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

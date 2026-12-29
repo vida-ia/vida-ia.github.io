@@ -291,3 +291,22 @@ test('without the option nothing changes, and files cannot set it', () => {
   assert.throws(() => run({ mixRate: 1.5 }), /mixRate/);
   assert.throws(() => parseConfig({ ...baseline, mixRate: 0 }), /unknown config key: mixRate/);
 });
+
+test('the nearest partner is the closest of the living in steps, across the edges, at random if tied, and there is always one', () => {
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 9, height: 9, packetsPerTick: 0, mixRate: 1, mixAnywhere: 'nearest' as const };
+  const met = (others: number[], dead: number[] = []) => new Set(seeds.map((seed) => {
+    const world = new World(quiet, seed, []);
+    let found: number | null = null;
+    world.observer = { ate: () => {}, attacked: () => {}, mixed: (_, partner) => { found = partner.cell; } };
+    for (const cell of [...others, ...dead]) world.place(new Uint8Array(30), cell, 200, 1);
+    world.clear((cell) => dead.includes(cell));
+    world.act(world.place(Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(0)]), 0, 200, 0));
+    return found;
+  }));
+  // From the corner, 80 is two steps away across both edges, 20 is four, and 40 is eight.
+  assert.deepEqual(met([40, 20, 80]), new Set([80]));
+  assert.deepEqual(met([40, 20], [80]), new Set([20]));
+  assert.deepEqual(met([40]), new Set([40]));
+  assert.deepEqual(met([2, 18, 40]), new Set([2, 18]));
+  assert.deepEqual(met([]), new Set([null]));
+});

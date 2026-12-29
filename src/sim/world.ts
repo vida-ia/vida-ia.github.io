@@ -280,12 +280,30 @@ export class World {
     if (mixAnywhere === 'breeders') {
       return this.#breeders.length ? this.#breeders[this.rng.below(this.#breeders.length)] : null;
     }
+    if (mixAnywhere === 'nearest') return this.#nearest(parent);
     if (!mixAnywhere) return this.#grid[this.neighbour(parent.cell, 1 + this.rng.below(4))];
     let chosen = this.#living[this.rng.below(this.#living.length)];
     // The parent is among the living, so there is always someone in its zone.
     while (mixAnywhere === 'zone' && this.zoneOf(chosen.cell) !== this.zoneOf(parent.cell)) chosen = this.#living[this.rng.below(this.#living.length)];
     // Until the turn ends, the list of the living still holds those who just died.
     return chosen.alive ? chosen : null;
+  }
+
+  /** The living one the fewest steps away, across the edges too; one at random if several are as close. */
+  #nearest(parent: Organism): Organism | null {
+    const { width, height } = this.config;
+    const steps = (from: number, to: number, size: number) => Math.min(Math.abs(from - to), size - Math.abs(from - to));
+    let closest: Organism[] = [];
+    let fewest = Infinity;
+    for (const other of this.#living) {
+      // Until the turn ends, the list of the living still holds those who just died.
+      if (other === parent || !other.alive) continue;
+      const away = steps(parent.cell % width, other.cell % width, width)
+        + steps(Math.floor(parent.cell / width), Math.floor(other.cell / width), height);
+      if (away < fewest) [closest, fewest] = [[other], away];
+      else if (away === fewest) closest.push(other);
+    }
+    return closest.length ? closest[this.rng.below(closest.length)] : null;
   }
 
   /** Meets some of the living, or of the latest breeders, dead or alive, and keeps the most alike, the first one if tied; itself does not count. */
