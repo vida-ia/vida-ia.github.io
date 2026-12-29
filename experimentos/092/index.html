@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Se puede predecir qué mejoras se deshacen? Experimento 092 de vidaIA</title>
-  <meta name="description" content="Predije: Creo que es una carrera: si la mejora se extiende deprisa, la mezcla no llega a romperla. Entre una que aguanta y otra que se deshace, la que aguanta sería la más rápida al menos el 70 % de las veces mezclando la mitad de las crías, y al menos el 60 % mezclándolas todas. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Creo que es una carrera: si la mejora se extiende deprisa, la mezcla no llega a romperla. Entre una que aguanta y otra que se deshace, la que aguanta sería la más rápida al menos el 70 % de las veces mezclando la mitad de las crías, y al menos el 60 % mezclándolas todas. Salió: Sí, y mejor de lo que dije: la que aguanta es la más rápida el 86 % de las veces, tanto mezclando la mitad como mezclándolas todas. De las 35 mejoras más rápidas, mezclando todas se deshace una; de las 35 más lentas, 28.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Se puede predecir qué mejoras se deshacen? Experimento 092 de vidaIA">
-  <meta property="og:description" content="Predije: Creo que es una carrera: si la mejora se extiende deprisa, la mezcla no llega a romperla. Entre una que aguanta y otra que se deshace, la que aguanta sería la más rápida al menos el 70 % de las veces mezclando la mitad de las crías, y al menos el 60 % mezclándolas todas. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Creo que es una carrera: si la mejora se extiende deprisa, la mezcla no llega a romperla. Entre una que aguanta y otra que se deshace, la que aguanta sería la más rápida al menos el 70 % de las veces mezclando la mitad de las crías, y al menos el 60 % mezclándolas todas. Salió: Sí, y mejor de lo que dije: la que aguanta es la más rápida el 86 % de las veces, tanto mezclando la mitad como mezclándolas todas. De las 35 mejoras más rápidas, mezclando todas se deshace una; de las 35 más lentas, 28.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/092/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 092</p>
 <h1>¿Se puede predecir qué mejoras se deshacen?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-29">29 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-29">29 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Creo que es una carrera: si la mejora se extiende deprisa, la mezcla no llega a romperla. Entre una que aguanta y otra que se deshace, la que aguanta sería la más rápida al menos el 70 % de las veces mezclando la mitad de las crías, y al menos el 60 % mezclándolas todas.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Sí, y mejor de lo que dije: la que aguanta es la más rápida el 86 % de las veces, tanto mezclando la mitad como mezclándolas todas. De las 35 mejoras más rápidas, mezclando todas se deshace una; de las 35 más lentas, 28.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Encaja con una carrera: la mejora tiene que hacerse común antes de que la mezcla la rompa. Mezclarse a ciegas deja pasar las mejoras grandes y borra sobre todo las pequeñas. Falta probar que la velocidad sea la causa, y no solo una señal.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/092.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/092.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/092-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>La mezcla deshace unas mejoras y otras no, y hasta ahora no sé cuáles. Una idea sencilla: es una carrera. Si la mejora se extiende deprisa, pronto casi todas las parejas la llevan también, y mezclarse deja de romperla. ¿Basta con medir cuánto corre <strong>sin mezcla</strong> para acertar cuáles se deshacen <strong>con mezcla</strong>?</p>
@@ -90,6 +90,34 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 92001 92200 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/092-se-puede-predecir/run.ts
 node experiments/092-se-puede-predecir/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la tarde del 2026-12-29, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 173 mundos; pedía 130.</p>
+<ol>
+<li><strong>Mezclando la mitad:</strong> la mejora que aguanta es la más rápida el 86 % de las veces (111 mundos que aguantan, 62 deshechos), p = 0,0001. Pedía el 70 %. Predicción cumplida.</li>
+<li><strong>Mezclando todas:</strong> también el 86 % (86 y 87 mundos), p = 0,0001. Pedía el 60 %. Predicción cumplida.</li>
+</ol>
+<p>En las dos, p es la más baja que puede dar la prueba con 10.000 permutaciones.</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Velocidad, por quintos</th><th scope="col">Mundos</th><th scope="col">Deshecha, todas</th><th scope="col">La mitad</th><th scope="col">Una de cada diez</th></tr></thead>
+<tbody>
+<tr><td>Más lenta</td><td>35</td><td>28</td><td>25</td><td>11</td></tr>
+<tr><td></td><td>34</td><td>31</td><td>25</td><td>4</td></tr>
+<tr><td></td><td>35</td><td>19</td><td>9</td><td>2</td></tr>
+<tr><td></td><td>34</td><td>8</td><td>3</td><td>0</td></tr>
+<tr><td>Más rápida</td><td>35</td><td>1</td><td>0</td><td>0</td></tr>
+</tbody></table></div>
+<p><strong>Secundarias, sin umbral:</strong> con la frontera de 0,025, traída del 091, mezclando todas se deshacen 78 de 102 mejoras lentas y 9 de 71 rápidas. Mezclando una de cada diez, las 17 que se deshacen son lentas.</p>
+<h3>Conclusión</h3>
+<p><strong>Con medir lo deprisa que se extiende una mejora sin mezcla se acierta bastante bien si la mezcla la deshará.</strong> La regla la saqué del 091 y en mundos nuevos funciona igual o mejor. De las más rápidas no se pierde casi ninguna; de las más lentas, la mayoría.</p>
+<p>Encaja con una carrera: la mejora tiene que hacerse común antes de que la mezcla la rompa. Y une varias piezas. Empezar siendo común salva (086), mezclar poco salva (091) y extenderse deprisa salva (092).</p>
+<p><strong>Consecuencia:</strong> mezclarse a ciegas no frena todas las mejoras por igual. Deja pasar las grandes y borra sobre todo las pequeñas.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que la velocidad sea la causa. Las mejoras rápidas pueden ser distintas en otras cosas. Para probarlo hay que cambiar la carrera a propósito, con la misma mejora.</li>
+<li>Nada de mejoras muy pequeñas: aquí todas ganan solas por 9 a 1.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> ayudar a la misma mejora sin tocarla. Por ejemplo, que nazca agrupada y se mezcle con vecinos, de modo que sus parejas ya la lleven.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../091/"><span>Anterior</span>¿Mezclarse poco deja de deshacer mejoras?</a><span></span></nav>

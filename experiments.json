@@ -1594,15 +1594,17 @@
    "series": "Tener dos padres",
    "question": "¿Se puede predecir qué mejoras se deshacen?",
    "prediction": "Creo que es una carrera: si la mejora se extiende deprisa, la mezcla no llega a romperla. Entre una que aguanta y otra que se deshace, la que aguanta sería la más rápida al menos el 70 % de las veces mezclando la mitad de las crías, y al menos el 60 % mezclándolas todas.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Sí, y mejor de lo que dije: la que aguanta es la más rápida el 86 % de las veces, tanto mezclando la mitad como mezclándolas todas. De las 35 mejoras más rápidas, mezclando todas se deshace una; de las 35 más lentas, 28.",
+   "learned": "Encaja con una carrera: la mejora tiene que hacerse común antes de que la mezcla la rompa. Mezclarse a ciegas deja pasar las mejoras grandes y borra sobre todo las pequeñas. Falta probar que la velocidad sea la causa, y no solo una señal.",
+   "verdict": "acierto",
    "date": "2026-12-29",
    "absence": false,
    "corrected": null,
    "page": "experimentos/092/",
    "report": "informes/092.md",
-   "data": []
+   "data": [
+    "datos/092-results.json"
+   ]
   }
  ]
 }
