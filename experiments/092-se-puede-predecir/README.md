@@ -66,3 +66,39 @@ Si una prueba no sale, quedará sin decidir. Si sale por debajo del porcentaje q
 seq 92001 92200 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/092-se-puede-predecir/run.ts
 node experiments/092-se-puede-predecir/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la tarde del 2026-12-29, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 173 mundos; pedía 130.
+
+1. **Mezclando la mitad:** la mejora que aguanta es la más rápida el 86 % de las veces (111 mundos que aguantan, 62 deshechos), p = 0,0001. Pedía el 70 %. Predicción cumplida.
+2. **Mezclando todas:** también el 86 % (86 y 87 mundos), p = 0,0001. Pedía el 60 %. Predicción cumplida.
+
+En las dos, p es la más baja que puede dar la prueba con 10.000 permutaciones.
+
+| Velocidad, por quintos | Mundos | Deshecha, todas | La mitad | Una de cada diez |
+|---|---|---|---|---|
+| Más lenta | 35 | 28 | 25 | 11 |
+| | 34 | 31 | 25 | 4 |
+| | 35 | 19 | 9 | 2 |
+| | 34 | 8 | 3 | 0 |
+| Más rápida | 35 | 1 | 0 | 0 |
+
+**Secundarias, sin umbral:** con la frontera de 0,025, traída del 091, mezclando todas se deshacen 78 de 102 mejoras lentas y 9 de 71 rápidas. Mezclando una de cada diez, las 17 que se deshacen son lentas.
+
+## Conclusión
+
+**Con medir lo deprisa que se extiende una mejora sin mezcla se acierta bastante bien si la mezcla la deshará.** La regla la saqué del 091 y en mundos nuevos funciona igual o mejor. De las más rápidas no se pierde casi ninguna; de las más lentas, la mayoría.
+
+Encaja con una carrera: la mejora tiene que hacerse común antes de que la mezcla la rompa. Y une varias piezas. Empezar siendo común salva (086), mezclar poco salva (091) y extenderse deprisa salva (092).
+
+**Consecuencia:** mezclarse a ciegas no frena todas las mejoras por igual. Deja pasar las grandes y borra sobre todo las pequeñas.
+
+**Lo que no prueba:**
+
+- Que la velocidad sea la causa. Las mejoras rápidas pueden ser distintas en otras cosas. Para probarlo hay que cambiar la carrera a propósito, con la misma mejora.
+- Nada de mejoras muy pequeñas: aquí todas ganan solas por 9 a 1.
+
+**Siguiente paso posible:** ayudar a la misma mejora sin tocarla. Por ejemplo, que nazca agrupada y se mezcle con vecinos, de modo que sus parejas ya la lleven.
