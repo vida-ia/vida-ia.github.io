@@ -1452,6 +1452,21 @@
    "data": [
     "datos/083-results.json"
    ]
+  },
+  {
+   "number": "084",
+   "series": "Tener dos padres",
+   "question": "¿Cómo se separan dos hermanas?",
+   "prediction": "Dos hermanas dejan de entenderse porque sus piezas se corren de sitio, no porque sean otras. Si meto huecos que no hacen nada justo donde vuelven a enfrentar las mismas piezas, sus crías cruzadas serían mucho más fértiles que sin tocarlas, y que con los mismos huecos puestos al azar.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-29",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/084/",
+   "report": "informes/084.md",
+   "data": []
   }
  ]
 }
