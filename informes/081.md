@@ -66,3 +66,40 @@ Dos pruebas principales, binomiales sobre los mundos, bilaterales, umbral p < 0,
 seq 81001 81100 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/081-mezclarse-en-casa/run.ts
 node experiments/081-mezclarse-en-casa/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-29, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple, los 100 mundos son válidos.
+
+1. **Con la hermana, la fertilidad es mayor mezclándose en casa:** en 90 de 100 mundos, p = 3e-17. Predicción cumplida.
+2. **Con extrañas, también:** en 71 de 100, p = 3e-5. Predicción cumplida.
+
+| Crías que pueden criar (mediana de 100 mundos) | Solas | Mezclándose en casa |
+|---|---|---|
+| Con la hermana, a los 10.000 ticks | 79 % | 98 % |
+| A los 20.000 | 75 % | 97 % |
+| A los 40.000 | 70 % | 97 % |
+| Con extrañas, a los 40.000 | 50 % | 53 % |
+| Dentro de su familia, a los 40.000 | 89 % | 98 % |
+| Instrucciones iguales en el mismo sitio entre hermanas, a los 40.000 | 3 % | 8 % |
+
+Al separarse, la fertilidad entre hermanas era del 88 %.
+
+**Secundarias, sin umbral:**
+
+- **Mezclarse en casa no solo la conserva: la sube.** A los 40.000 ticks es mayor que al separarse en 78 de 100 mundos. Con un solo padre, en 15 de 98.
+- **No hace falta parecerse para entenderse.** En 26 mundos con mezcla en casa, las hermanas comparten como mucho el 5 % de las instrucciones, y aun así el 92 % de sus crías cruzadas puede criar. Con un solo padre son 62 mundos, y cría el 55 %.
+
+## Conclusión
+
+**Mezclarse dentro de la propia familia mantiene la compatibilidad con la hermana, aunque nunca se vean.** Con un solo padre se va perdiendo; mezclándose en casa se queda por encima de donde empezó.
+
+Mi primera idea era que aprenden a aguantar cualquier mezcla. Es verdad, pero explica poco: con extrañas ganan unos 3 puntos, y con la hermana 27. Lo principal es algo que las dos conservan de su pasado común. Mi medida de parecido no lo ve.
+
+Encaja con el 080, donde la incompatibilidad se paraba cuando las familias se mezclaban en casa. No lo reproduce exactamente, porque allí ya habían pasado 40.000 ticks con un solo padre.
+
+**Lo que no prueba:** qué es lo que conservan.
+
+**Siguiente paso posible:** buscar en los programas qué instrucciones no se pueden tocar, y ver si las que se mezclan en casa las mantienen en el mismo sitio.

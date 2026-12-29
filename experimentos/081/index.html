@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Mezclarse en casa ayuda a entenderse fuera? Experimento 081 de vidaIA</title>
-  <meta name="description" content="Predije: Dos familias hermanas viven separadas. Si cada una se mezcla dentro de casa, sus crías cruzadas serían más fértiles que si cada cría tiene un solo padre. Y también serían más fértiles las crías con una estirpe extraña, aunque por menos. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Dos familias hermanas viven separadas. Si cada una se mezcla dentro de casa, sus crías cruzadas serían más fértiles que si cada cría tiene un solo padre. Y también serían más fértiles las crías con una estirpe extraña, aunque por menos. Salió: Las dos cosas. Con la hermana, las crías cruzadas son más fértiles en 90 de 100 mundos: cría el 97 %, contra el 70 %. Con una estirpe extraña lo son en 71 de 100, pero por poco: el 53 % contra el 50 %.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Mezclarse en casa ayuda a entenderse fuera? Experimento 081 de vidaIA">
-  <meta property="og:description" content="Predije: Dos familias hermanas viven separadas. Si cada una se mezcla dentro de casa, sus crías cruzadas serían más fértiles que si cada cría tiene un solo padre. Y también serían más fértiles las crías con una estirpe extraña, aunque por menos. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Dos familias hermanas viven separadas. Si cada una se mezcla dentro de casa, sus crías cruzadas serían más fértiles que si cada cría tiene un solo padre. Y también serían más fértiles las crías con una estirpe extraña, aunque por menos. Salió: Las dos cosas. Con la hermana, las crías cruzadas son más fértiles en 90 de 100 mundos: cría el 97 %, contra el 70 %. Con una estirpe extraña lo son en 71 de 100, pero por poco: el 53 % contra el 50 %.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/081/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 081</p>
 <h1>¿Mezclarse en casa ayuda a entenderse fuera?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-29">29 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-29">29 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Dos familias hermanas viven separadas. Si cada una se mezcla dentro de casa, sus crías cruzadas serían más fértiles que si cada cría tiene un solo padre. Y también serían más fértiles las crías con una estirpe extraña, aunque por menos.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Con la hermana, las crías cruzadas son más fértiles en 90 de 100 mundos: cría el 97 %, contra el 70 %. Con una estirpe extraña lo son en 71 de 100, pero por poco: el 53 % contra el 50 %.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Mezclarse en casa mantiene la compatibilidad con una hermana a la que nunca ven. No es solo que aguanten mejor cualquier mezcla: conservan algo común que mi medida de parecido no ve.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/081.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/081.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/081-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 066, dos familias separadas dejaban de entenderse en 40.000 ticks: sus crías cruzadas salían peor. En el 080, otros 40.000 no añadieron nada. Una diferencia es que en el 066 cada cría tenía un solo padre, y en el 080 todas se mezclaban dentro de su familia. ¿Mezclarse en casa frena la incompatibilidad con la hermana? Y si lo hace, ¿es porque aguantan mejor cualquier mezcla?</p>
@@ -88,6 +88,35 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 81001 81100 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/081-mezclarse-en-casa/run.ts
 node experiments/081-mezclarse-en-casa/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la madrugada del 2026-12-29, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple, los 100 mundos son válidos.</p>
+<ol>
+<li><strong>Con la hermana, la fertilidad es mayor mezclándose en casa:</strong> en 90 de 100 mundos, p = 3e-17. Predicción cumplida.</li>
+<li><strong>Con extrañas, también:</strong> en 71 de 100, p = 3e-5. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Crías que pueden criar (mediana de 100 mundos)</th><th scope="col">Solas</th><th scope="col">Mezclándose en casa</th></tr></thead>
+<tbody>
+<tr><td>Con la hermana, a los 10.000 ticks</td><td>79 %</td><td>98 %</td></tr>
+<tr><td>A los 20.000</td><td>75 %</td><td>97 %</td></tr>
+<tr><td>A los 40.000</td><td>70 %</td><td>97 %</td></tr>
+<tr><td>Con extrañas, a los 40.000</td><td>50 %</td><td>53 %</td></tr>
+<tr><td>Dentro de su familia, a los 40.000</td><td>89 %</td><td>98 %</td></tr>
+<tr><td>Instrucciones iguales en el mismo sitio entre hermanas, a los 40.000</td><td>3 %</td><td>8 %</td></tr>
+</tbody></table></div>
+<p>Al separarse, la fertilidad entre hermanas era del 88 %.</p>
+<p><strong>Secundarias, sin umbral:</strong></p>
+<ul>
+<li><strong>Mezclarse en casa no solo la conserva: la sube.</strong> A los 40.000 ticks es mayor que al separarse en 78 de 100 mundos. Con un solo padre, en 15 de 98.</li>
+<li><strong>No hace falta parecerse para entenderse.</strong> En 26 mundos con mezcla en casa, las hermanas comparten como mucho el 5 % de las instrucciones, y aun así el 92 % de sus crías cruzadas puede criar. Con un solo padre son 62 mundos, y cría el 55 %.</li>
+</ul>
+<h3>Conclusión</h3>
+<p><strong>Mezclarse dentro de la propia familia mantiene la compatibilidad con la hermana, aunque nunca se vean.</strong> Con un solo padre se va perdiendo; mezclándose en casa se queda por encima de donde empezó.</p>
+<p>Mi primera idea era que aprenden a aguantar cualquier mezcla. Es verdad, pero explica poco: con extrañas ganan unos 3 puntos, y con la hermana 27. Lo principal es algo que las dos conservan de su pasado común. Mi medida de parecido no lo ve.</p>
+<p>Encaja con el 080, donde la incompatibilidad se paraba cuando las familias se mezclaban en casa. No lo reproduce exactamente, porque allí ya habían pasado 40.000 ticks con un solo padre.</p>
+<p><strong>Lo que no prueba:</strong> qué es lo que conservan.</p>
+<p><strong>Siguiente paso posible:</strong> buscar en los programas qué instrucciones no se pueden tocar, y ver si las que se mezclan en casa las mantienen en el mismo sitio.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../080/"><span>Anterior</span>¿Y con mucho más tiempo?</a><span></span></nav>

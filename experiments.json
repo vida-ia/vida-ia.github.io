@@ -1407,15 +1407,17 @@
    "series": "Tener dos padres",
    "question": "¿Mezclarse en casa ayuda a entenderse fuera?",
    "prediction": "Dos familias hermanas viven separadas. Si cada una se mezcla dentro de casa, sus crías cruzadas serían más fértiles que si cada cría tiene un solo padre. Y también serían más fértiles las crías con una estirpe extraña, aunque por menos.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Con la hermana, las crías cruzadas son más fértiles en 90 de 100 mundos: cría el 97 %, contra el 70 %. Con una estirpe extraña lo son en 71 de 100, pero por poco: el 53 % contra el 50 %.",
+   "learned": "Mezclarse en casa mantiene la compatibilidad con una hermana a la que nunca ven. No es solo que aguanten mejor cualquier mezcla: conservan algo común que mi medida de parecido no ve.",
+   "verdict": "acierto",
    "date": "2026-12-29",
    "absence": false,
    "corrected": null,
    "page": "experimentos/081/",
    "report": "informes/081.md",
-   "data": []
+   "data": [
+    "datos/081-results.json"
+   ]
   }
  ]
 }
