@@ -1605,6 +1605,21 @@
    "data": [
     "datos/092-results.json"
    ]
+  },
+  {
+   "number": "093",
+   "series": "Tener dos padres",
+   "question": "¿Y si se mezclan con el de al lado?",
+   "prediction": "Las crías nacen junto a su madre, así que el más cercano suele ser familia. Mezclarse con él, y no con cualquiera, salvaría mejoras que ahora se deshacen. Y se salvarían más donde la mejora encuentra antes parejas que también la llevan.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-29",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/093/",
+   "report": "informes/093.md",
+   "data": []
   }
  ]
 }
