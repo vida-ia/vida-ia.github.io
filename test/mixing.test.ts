@@ -310,3 +310,18 @@ test('the nearest partner is the closest of the living in steps, across the edge
   assert.deepEqual(met([2, 18, 40]), new Set([2, 18]));
   assert.deepEqual(met([]), new Set([null]));
 });
+
+test('partners from the own side are any of the living whose founder number is even or odd like that of the parent', () => {
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 9, height: 9, packetsPerTick: 0, mixRate: 1, mixAnywhere: 'side' as const };
+  const met = (others: [cell: number, founder: number][]) => new Set(seeds.map((seed) => {
+    const world = new World(quiet, seed, []);
+    let found: number | null = null;
+    world.observer = { ate: () => {}, attacked: () => {}, mixed: (_, partner) => { found = partner.cell; } };
+    for (const [cell, founder] of others) world.place(new Uint8Array(30), cell, 200, founder);
+    world.act(world.place(Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(0)]), 0, 200, 3));
+    return found;
+  }));
+  // Null is the parent drawing itself, as with partners from the whole world.
+  assert.deepEqual(met([[40, 1], [20, 5], [80, 2], [60, 0]]), new Set([40, 20, null]));
+  assert.deepEqual(met([[80, 2], [60, 0]]), new Set([null]));
+});

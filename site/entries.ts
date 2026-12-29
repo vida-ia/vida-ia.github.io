@@ -767,6 +767,13 @@ export const SERIES: readonly Series[] = [
         result: 'Lo primero, no: quien se mezcla gana a lo que era en 123 de 200 mundos, más de la mitad. Lo segundo, sí: solo un padre mejora claramente en 64 mundos, y solo la mezcla en 14.',
         learned: 'Mezclarse frena, y a veces además estropea: en 37 mundos la población acaba claramente peor de lo que era, y con un solo padre en ninguno. No es por los estériles: quitándolos sale casi igual. Por qué empeoran esos 37 no lo sé.',
       },
+      {
+        id: '096-otro-oficio', verdict: 'en-marcha', date: '2026-12-29',
+        question: '¿Se estropearon o cambiaron de oficio?',
+        prediction: 'Las poblaciones que se mezclaron competirían mejor contra lo que eran cuando en el duelo también hay mezcla: algo se adaptaron a ella. Pero de las que empeoraron claramente, menos de la mitad ganaría así: casi todas estarían estropeadas de verdad.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

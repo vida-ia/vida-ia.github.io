@@ -31,9 +31,9 @@ export interface SimConfig {
   mixRate?: number;
   /**
    * Partners come from the whole world instead of the cell next to the parent: any of the living, any of the living in
-   * the zone of the parent, the living one the fewest steps away, or the parents of the latest births, dead or not. Only experiments set it; files cannot.
+   * the zone of the parent, any of the living whose founder number is even or odd like that of the parent, the living one the fewest steps away, or the parents of the latest births, dead or not. Only experiments set it; files cannot.
    */
-  mixAnywhere?: true | 'zone' | 'nearest' | 'breeders';
+  mixAnywhere?: true | 'zone' | 'side' | 'nearest' | 'breeders';
   /**
    * With partners from the whole world or among the breeders, how many of them the parent meets before keeping the most alike; one
    * at random if missing. Only experiments set it; files cannot.
