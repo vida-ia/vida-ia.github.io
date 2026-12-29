@@ -285,6 +285,7 @@ export class World {
     let chosen = this.#living[this.rng.below(this.#living.length)];
     // The parent is among the living, so there is always someone in its zone.
     while (mixAnywhere === 'zone' && this.zoneOf(chosen.cell) !== this.zoneOf(parent.cell)) chosen = this.#living[this.rng.below(this.#living.length)];
+    while (mixAnywhere === 'side' && chosen.founder % 2 !== parent.founder % 2) chosen = this.#living[this.rng.below(this.#living.length)];
     // Until the turn ends, the list of the living still holds those who just died.
     return chosen.alive ? chosen : null;
   }
