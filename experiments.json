@@ -1662,14 +1662,31 @@
    "series": "Tener dos padres",
    "question": "¿Se estropearon o cambiaron de oficio?",
    "prediction": "Las poblaciones que se mezclaron competirían mejor contra lo que eran cuando en el duelo también hay mezcla: algo se adaptaron a ella. Pero de las que empeoraron claramente, menos de la mitad ganaría así: casi todas estarían estropeadas de verdad.",
+   "result": "Las dos cosas. Contra lo que eran, dejan más descendientes en el duelo con mezcla que a solas en 126 de 170 mundos. Pero de las 71 que empeoraron claramente, solo 19 ganan así.",
+   "learned": "Quien se mezcla se adapta en parte a mezclarse, y mis duelos sin mezcla exageraban algo su desventaja. Aun así, la mayoría de las que empeoran están estropeadas de verdad. Falta saber cómo se estropean.",
+   "verdict": "acierto",
+   "date": "2026-12-29",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/096/",
+   "report": "informes/096.md",
+   "data": [
+    "datos/096-results.json"
+   ]
+  },
+  {
+   "number": "097",
+   "series": "Tener dos padres",
+   "question": "¿Se estropean también sin mutación?",
+   "prediction": "No. Casi todas las poblaciones que acaban claramente peor al mezclarse serían las que además mutan. Sin mutación, la que se mezcla ganaría a lo que era en la mayoría de los mundos.",
    "result": "Todavía calculando.",
    "learned": "Pendiente.",
    "verdict": "en-marcha",
    "date": "2026-12-29",
    "absence": false,
    "corrected": null,
-   "page": "experimentos/096/",
-   "report": "informes/096.md",
+   "page": "experimentos/097/",
+   "report": "informes/097.md",
    "data": []
   }
  ]

@@ -67,3 +67,34 @@ Si una prueba no llega al umbral, queda sin decidir: no se concluye que no haya 
 seq 96001 96300 | xargs -P 3 -L 1 node --max-old-space-size=256 experiments/096-otro-oficio/run.ts
 node experiments/096-otro-oficio/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la noche del 2026-12-29, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 300 mundos; pedía 255. **Control positivo:** el punto de partida gana a la población de antes del cambio en 292 de 299 mundos a solas y en 286 de 299 con mezcla.
+
+1. **¿Se adaptaron a mezclarse? Sí.** Contra su punto de partida dejan más descendientes con mezcla que a solas en 126 de 170 mundos, p = 2e-10. Predicción cumplida.
+2. **¿Basta para explicar los que empeoran? No.** Empeoran claramente 71 mundos, y con mezcla solo ganan 19, p = 0,0001. Predicción cumplida.
+
+| Contra el punto de partida, de 300 mundos | A solas | Con mezcla |
+|---|---|---|
+| Gana | 176 | 206 |
+| Empeora claramente | 71 | 51 |
+
+**Mirado después:** de los 71 que empeoran a solas, 44 siguen claramente peor con mezcla. Otros 8 quedan entre medias, y 19 ganan.
+
+En una población que nunca se mezcló, esa misma comparación da 38 de 91: no se ve que el duelo con mezcla la favorezca.
+
+## Conclusión
+
+**Pasan las dos cosas.** Las poblaciones que se mezclan se adaptan en parte a ello, y un duelo a solas las trata algo peor de lo que merecen. Pero casi tres de cada cuatro de las que empeoran pierden también en su propio terreno: están estropeadas de verdad.
+
+**Afecta a lo anterior.** Todos mis duelos hasta ahora eran a solas, así que exageraban algo la desventaja de mezclarse. Cuánto, en la comparación con un solo padre, no está medido.
+
+**Lo que no prueba:**
+
+- Qué significa estar adaptado a la mezcla. Puede ser aguantarla o ser una población más uniforme.
+- Cómo se estropean. La mezcla puede deshacer lo que había, o dejar que se acumulen mutaciones malas.
+
+**Siguiente paso posible:** repetir la vida mezclada sin mutación. Si también empeoran, basta la mezcla para deshacerlos.
