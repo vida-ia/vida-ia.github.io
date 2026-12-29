@@ -760,6 +760,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Mezclándose con el más cercano se gana a un solo padre en 56 de 200 mundos. Contra mezclarse con cualquiera gana en 113 de 200, y la prueba descarta una diferencia grande.',
         learned: 'Proteger las mejoras ya hechas no basta para que mezclarse salga a cuenta, ni eligiendo pareja ni viviendo en familia. El coste principal está en otra parte, y aún no sé dónde.',
       },
+      {
+        id: '095-deshacer-lo-hecho', verdict: 'en-marcha', date: '2026-12-29',
+        question: '¿Mezclarse estropea lo ya logrado, o solo lo frena?',
+        prediction: 'Una población ya adaptada que empieza a mezclarse ganaría a lo que era en más o menos la mitad de los mundos: ni avance claro ni destrozo. Con un solo padre, en cambio, habría mejoras claras en muchos más mundos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
