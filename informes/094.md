@@ -65,3 +65,32 @@ Para la 2, si la equivalencia no sale, miro la binomial. Si tampoco sale, quedar
 seq 94001 94200 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/094-familia-y-cambio/run.ts
 node experiments/094-familia-y-cambio/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la tarde del 2026-12-29, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 200 mundos; pedía 170. **Control positivo:** un solo padre gana a su propio pasado en 196 de 200.
+
+1. **¿Sale a cuenta? No.** Con el más cercano se gana a un solo padre en 56 de 200 mundos, p = 4e-10. Predicción cumplida.
+2. **¿Compite mejor que con cualquiera? No hay diferencia grande.** El más cercano gana en 113 de 200. La equivalencia, con el margen de 0,15 fijado antes, sale con p = 0,008. Predicción cumplida.
+
+| Mediana de los 200 mundos | Un solo padre | Con cualquiera | Con el más cercano |
+|---|---|---|---|
+| Estériles | 4 % | 9,5 % | 8,5 % |
+| Nacimientos, respecto a un solo padre | 1 | 0,91 | 0,95 |
+| Vivos al final | 869 | 859 | 861,5 |
+| Longitud del programa | 18,2 | 19,1 | 19,0 |
+
+Con cualquiera se gana a un solo padre en 46 de 199, más un empate.
+
+## Conclusión
+
+**Mezclarse en familia tampoco sale a cuenta.** Protege mejoras ya hechas (093), pero cuando hay que encontrarlas sigue ganando un solo padre. Es la primera fila de la tabla: el coste principal de mezclarse es otro.
+
+**Lo que no prueba:**
+
+- Que la familia no ayude nada. 113 de 200 apunta a una ventaja pequeña, y la prueba solo descarta que sea grande.
+- Que deshacer mejoras no cueste. El 093 usó una sola mejora grande; aquí pueden contar muchas pequeñas, que se extienden despacio y a las que la familia protege menos (092). No lo he medido.
+
+**Siguiente paso posible:** buscar en qué momento se pierde: si mezclarse encuentra las mejoras más tarde, o si llega a un sitio peor y se queda ahí.

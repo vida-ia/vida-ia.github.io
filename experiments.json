@@ -1628,15 +1628,17 @@
    "series": "Tener dos padres",
    "question": "¿Sale a cuenta mezclarse en familia?",
    "prediction": "Mezclarse con el más cercano protege mejoras ya hechas, pero no bastaría cuando hay que encontrarlas: tras un cambio de comida, los de un solo padre seguirían compitiendo mejor. Y mezclarse con el más cercano no se distinguiría mucho de mezclarse con cualquiera.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Mezclándose con el más cercano se gana a un solo padre en 56 de 200 mundos. Contra mezclarse con cualquiera gana en 113 de 200, y la prueba descarta una diferencia grande.",
+   "learned": "Proteger las mejoras ya hechas no basta para que mezclarse salga a cuenta, ni eligiendo pareja ni viviendo en familia. El coste principal está en otra parte, y aún no sé dónde.",
+   "verdict": "acierto",
    "date": "2026-12-29",
    "absence": false,
    "corrected": null,
    "page": "experimentos/094/",
    "report": "informes/094.md",
-   "data": []
+   "data": [
+    "datos/094-results.json"
+   ]
   }
  ]
 }

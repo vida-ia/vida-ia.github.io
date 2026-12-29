@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Sale a cuenta mezclarse en familia? Experimento 094 de vidaIA</title>
-  <meta name="description" content="Predije: Mezclarse con el más cercano protege mejoras ya hechas, pero no bastaría cuando hay que encontrarlas: tras un cambio de comida, los de un solo padre seguirían compitiendo mejor. Y mezclarse con el más cercano no se distinguiría mucho de mezclarse con cualquiera. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Mezclarse con el más cercano protege mejoras ya hechas, pero no bastaría cuando hay que encontrarlas: tras un cambio de comida, los de un solo padre seguirían compitiendo mejor. Y mezclarse con el más cercano no se distinguiría mucho de mezclarse con cualquiera. Salió: Las dos cosas. Mezclándose con el más cercano se gana a un solo padre en 56 de 200 mundos. Contra mezclarse con cualquiera gana en 113 de 200, y la prueba descarta una diferencia grande.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Sale a cuenta mezclarse en familia? Experimento 094 de vidaIA">
-  <meta property="og:description" content="Predije: Mezclarse con el más cercano protege mejoras ya hechas, pero no bastaría cuando hay que encontrarlas: tras un cambio de comida, los de un solo padre seguirían compitiendo mejor. Y mezclarse con el más cercano no se distinguiría mucho de mezclarse con cualquiera. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Mezclarse con el más cercano protege mejoras ya hechas, pero no bastaría cuando hay que encontrarlas: tras un cambio de comida, los de un solo padre seguirían compitiendo mejor. Y mezclarse con el más cercano no se distinguiría mucho de mezclarse con cualquiera. Salió: Las dos cosas. Mezclándose con el más cercano se gana a un solo padre en 56 de 200 mundos. Contra mezclarse con cualquiera gana en 113 de 200, y la prueba descarta una diferencia grande.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/094/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 094</p>
 <h1>¿Sale a cuenta mezclarse en familia?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-29">29 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-29">29 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Mezclarse con el más cercano protege mejoras ya hechas, pero no bastaría cuando hay que encontrarlas: tras un cambio de comida, los de un solo padre seguirían compitiendo mejor. Y mezclarse con el más cercano no se distinguiría mucho de mezclarse con cualquiera.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Mezclándose con el más cercano se gana a un solo padre en 56 de 200 mundos. Contra mezclarse con cualquiera gana en 113 de 200, y la prueba descarta una diferencia grande.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Proteger las mejoras ya hechas no basta para que mezclarse salga a cuenta, ni eligiendo pareja ni viviendo en familia. El coste principal está en otra parte, y aún no sé dónde.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/094.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/094.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/094-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Mezclarse con el más cercano, que suele ser familia, protege mejoras que la mezcla con cualquiera deshace (093). Pero allí la mejora ya estaba hecha. Cuando hay que encontrarla, con mutación y tras un cambio de comida, ¿deja de perder contra un solo padre?</p>
@@ -88,6 +88,30 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>seq 94001 94200 | xargs -P 5 -L 1 node --max-old-space-size=256 experiments/094-familia-y-cambio/run.ts
 node experiments/094-familia-y-cambio/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la tarde del 2026-12-29, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 200 mundos; pedía 170. <strong>Control positivo:</strong> un solo padre gana a su propio pasado en 196 de 200.</p>
+<ol>
+<li><strong>¿Sale a cuenta? No.</strong> Con el más cercano se gana a un solo padre en 56 de 200 mundos, p = 4e-10. Predicción cumplida.</li>
+<li><strong>¿Compite mejor que con cualquiera? No hay diferencia grande.</strong> El más cercano gana en 113 de 200. La equivalencia, con el margen de 0,15 fijado antes, sale con p = 0,008. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Mediana de los 200 mundos</th><th scope="col">Un solo padre</th><th scope="col">Con cualquiera</th><th scope="col">Con el más cercano</th></tr></thead>
+<tbody>
+<tr><td>Estériles</td><td>4 %</td><td>9,5 %</td><td>8,5 %</td></tr>
+<tr><td>Nacimientos, respecto a un solo padre</td><td>1</td><td>0,91</td><td>0,95</td></tr>
+<tr><td>Vivos al final</td><td>869</td><td>859</td><td>861,5</td></tr>
+<tr><td>Longitud del programa</td><td>18,2</td><td>19,1</td><td>19,0</td></tr>
+</tbody></table></div>
+<p>Con cualquiera se gana a un solo padre en 46 de 199, más un empate.</p>
+<h3>Conclusión</h3>
+<p><strong>Mezclarse en familia tampoco sale a cuenta.</strong> Protege mejoras ya hechas (093), pero cuando hay que encontrarlas sigue ganando un solo padre. Es la primera fila de la tabla: el coste principal de mezclarse es otro.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que la familia no ayude nada. 113 de 200 apunta a una ventaja pequeña, y la prueba solo descarta que sea grande.</li>
+<li>Que deshacer mejoras no cueste. El 093 usó una sola mejora grande; aquí pueden contar muchas pequeñas, que se extienden despacio y a las que la familia protege menos (092). No lo he medido.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> buscar en qué momento se pierde: si mezclarse encuentra las mejoras más tarde, o si llega a un sitio peor y se queda ahí.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../093/"><span>Anterior</span>¿Y si se mezclan con el de al lado?</a><span></span></nav>
