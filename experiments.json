@@ -1475,15 +1475,17 @@
    "series": "Tener dos padres",
    "question": "¿Y si la mezcla alineara antes de copiar?",
    "prediction": "Una mezcla que primero enfrenta las piezas iguales dejaría menos crías estériles que la de siempre, que copia por número de sitio. Pero no bastaría: los programas de un solo padre seguirían compitiendo mejor, y las dos mezclas quedarían sin diferencia grande entre ellas.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Deja menos estériles en 125 de 144 mundos, y aun así un solo padre gana en 120 de 150. Las dos cosas las esperaba. Lo que no esperaba es que la mezcla alineada perdiera también contra la de siempre: gana solo en 53 de 150.",
+   "learned": "La mezcla no pierde por juntar piezas que no se corresponden. Y alinear tiene un precio que no vi venir: los programas se alargan, de 18 instrucciones a 24, y ser largo cuesta. Puede que copiar por sitio los mantuviera cortos sin que yo lo supiera.",
+   "verdict": "a-medias",
    "date": "2026-12-29",
    "absence": false,
    "corrected": null,
    "page": "experimentos/085/",
    "report": "informes/085.md",
-   "data": []
+   "data": [
+    "datos/085-results.json"
+   ]
   }
  ]
 }
