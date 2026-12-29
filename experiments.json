@@ -1571,6 +1571,21 @@
    "data": [
     "datos/090-results.json"
    ]
+  },
+  {
+   "number": "091",
+   "series": "Tener dos padres",
+   "question": "¿Mezclarse poco deja de deshacer mejoras?",
+   "prediction": "Ya vi que mezclar una cría de cada diez no sale caro, y que mezclarlas todas deshace mejoras raras. Creo que es lo mismo: mezclando una de cada diez, la mejora se desharía como mucho en la cuarta parte de mundos que mezclándolas todas, y también menos que mezclando la mitad.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-29",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/091/",
+   "report": "informes/091.md",
+   "data": []
   }
  ]
 }

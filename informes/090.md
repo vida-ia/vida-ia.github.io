@@ -105,4 +105,4 @@ Entre las que se imponen, la mezcla deshace el 56 % de las tempranas y el 56 % d
 - Que la edad de la mejora no importe. Que no se distinga en 98 mundos no demuestra que sea igual.
 - Que mezclarse aporte cuando la mejora es débil: 17 contra 13 no dice nada.
 
-**Siguiente paso posible:** aquí se mezclan todas las crías. Ver si mezclarse solo de vez en cuando deja extenderse la mejora y conserva lo que la mezcla pueda aportar.
+**Siguiente paso posible:** medir si, mezclando solo algunas crías, las mejoras dejan de deshacerse. (Corregido el mismo día: al publicarlo propuse mezclarse de vez en cuando como si fuera nuevo, y el 064 ya había probado que así no se pierde contra un solo padre. Falta medir por qué.)
