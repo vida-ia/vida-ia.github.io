@@ -67,3 +67,34 @@ Dos pruebas principales, binomiales sobre los mundos, bilaterales, umbral p < 0,
 node experiments/079-sin-la-costumbre/seeds.ts | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/080-andamio/run.ts
 node experiments/080-andamio/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-29, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Los 104 mundos son idénticos a los del 078 y 100 son válidos.
+
+1. **¿Aguantan mejor sin la costumbre después del tiempo extra?** En 35 de 70 mundos sin empate: la mitad exacta. La prueba de equivalencia da p = 0,0004. Predicción cumplida.
+2. **¿Son menos fértiles sus crías cruzadas?** En 42 de 88. Equivalencia, p = 0,0004. Predicción cumplida.
+
+| De 100 mundos | Se la quito enseguida (079) | Se la quito 40.000 ticks después |
+|---|---|---|
+| Siguen siendo dos especialistas (al menos 0,3) | 41 | 45 |
+| Ventaja en casa (mediana) | 0,18 | 0,16 |
+| Una mitad vacía | 16 | 18 |
+| Crías cruzadas que pueden criar (mediana) | 61 % | 60 % |
+
+**Secundarias, sin umbral:** antes de quitarles la costumbre, 99 de 100 seguían siendo dos especialistas. En la mitad de los mundos, la fertilidad de las crías cruzadas cambió como mucho en un punto, más o menos.
+
+## Conclusión
+
+**Elegir no hace de andamio, al menos en este tiempo: separa mientras dura.** Tras 40.000 ticks más sin apenas mezclarse, las familias son tan compatibles como antes, y al quitarles la costumbre se deshacen igual.
+
+Lo llamativo es que la incompatibilidad se ha parado. En el 066, 40.000 ticks separadas bastaron para que las crías cruzadas salieran peor. Aquí, otros tantos no añaden nada.
+
+**Lo que no prueba:**
+
+- Que nunca vaya a pasar. Puede hacer falta mucho más tiempo, o cambios que en estos mundos casi no ocurren.
+- Por qué se para. En el 066 cada cría tenía un solo padre y aquí todas se mezclan dentro de su familia. Quizá mezclarse en casa obliga a que los programas sigan encajando entre sí. No lo he probado.
+
+**Siguiente paso posible:** justo eso, comparar familias separadas que se mezclan en casa con otras que no.

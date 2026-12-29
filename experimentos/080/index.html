@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Y con mucho más tiempo? Experimento 080 de vidaIA</title>
-  <meta name="description" content="Predije: Si a esas familias se les da mucho más tiempo con la costumbre de elegir antes de quitársela, no cambiaría nada: ni aguantarían mejor sin ella ni sus crías cruzadas serían menos fértiles. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Si a esas familias se les da mucho más tiempo con la costumbre de elegir antes de quitársela, no cambiaría nada: ni aguantarían mejor sin ella ni sus crías cruzadas serían menos fértiles. Salió: Las dos cosas. Aguantan mejor en 35 de 70 mundos, la mitad exacta, y sus crías cruzadas son menos fértiles en 42 de 88. En los dos casos queda descartada una diferencia grande.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Y con mucho más tiempo? Experimento 080 de vidaIA">
-  <meta property="og:description" content="Predije: Si a esas familias se les da mucho más tiempo con la costumbre de elegir antes de quitársela, no cambiaría nada: ni aguantarían mejor sin ella ni sus crías cruzadas serían menos fértiles. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Si a esas familias se les da mucho más tiempo con la costumbre de elegir antes de quitársela, no cambiaría nada: ni aguantarían mejor sin ella ni sus crías cruzadas serían menos fértiles. Salió: Las dos cosas. Aguantan mejor en 35 de 70 mundos, la mitad exacta, y sus crías cruzadas son menos fértiles en 42 de 88. En los dos casos queda descartada una diferencia grande.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/080/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 080</p>
 <h1>¿Y con mucho más tiempo?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-29">29 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-29">29 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Si a esas familias se les da mucho más tiempo con la costumbre de elegir antes de quitársela, no cambiaría nada: ni aguantarían mejor sin ella ni sus crías cruzadas serían menos fértiles.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Aguantan mejor en 35 de 70 mundos, la mitad exacta, y sus crías cruzadas son menos fértiles en 42 de 88. En los dos casos queda descartada una diferencia grande.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Elegir pareja separa mientras dura: no da tiempo a que se vuelvan incompatibles. Y es raro, porque antes 40.000 ticks separadas sí bastaron para que se cruzaran peor. Algo lo ha parado.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/080.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/080.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/080-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 079, dos familias que ya no se mezclaban se deshacían si les quitaba la costumbre de elegir a la pareja más parecida. ¿Era pronto? Si pasan mucho más tiempo separadas por esa costumbre, ¿llegan a no necesitarla?</p>
@@ -86,6 +86,31 @@
 <h3>Ejecución</h3>
 <pre tabindex="0"><code>node experiments/079-sin-la-costumbre/seeds.ts | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/080-andamio/run.ts
 node experiments/080-andamio/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la madrugada del 2026-12-29, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Los 104 mundos son idénticos a los del 078 y 100 son válidos.</p>
+<ol>
+<li><strong>¿Aguantan mejor sin la costumbre después del tiempo extra?</strong> En 35 de 70 mundos sin empate: la mitad exacta. La prueba de equivalencia da p = 0,0004. Predicción cumplida.</li>
+<li><strong>¿Son menos fértiles sus crías cruzadas?</strong> En 42 de 88. Equivalencia, p = 0,0004. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">De 100 mundos</th><th scope="col">Se la quito enseguida (079)</th><th scope="col">Se la quito 40.000 ticks después</th></tr></thead>
+<tbody>
+<tr><td>Siguen siendo dos especialistas (al menos 0,3)</td><td>41</td><td>45</td></tr>
+<tr><td>Ventaja en casa (mediana)</td><td>0,18</td><td>0,16</td></tr>
+<tr><td>Una mitad vacía</td><td>16</td><td>18</td></tr>
+<tr><td>Crías cruzadas que pueden criar (mediana)</td><td>61 %</td><td>60 %</td></tr>
+</tbody></table></div>
+<p><strong>Secundarias, sin umbral:</strong> antes de quitarles la costumbre, 99 de 100 seguían siendo dos especialistas. En la mitad de los mundos, la fertilidad de las crías cruzadas cambió como mucho en un punto, más o menos.</p>
+<h3>Conclusión</h3>
+<p><strong>Elegir no hace de andamio, al menos en este tiempo: separa mientras dura.</strong> Tras 40.000 ticks más sin apenas mezclarse, las familias son tan compatibles como antes, y al quitarles la costumbre se deshacen igual.</p>
+<p>Lo llamativo es que la incompatibilidad se ha parado. En el 066, 40.000 ticks separadas bastaron para que las crías cruzadas salieran peor. Aquí, otros tantos no añaden nada.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que nunca vaya a pasar. Puede hacer falta mucho más tiempo, o cambios que en estos mundos casi no ocurren.</li>
+<li>Por qué se para. En el 066 cada cría tenía un solo padre y aquí todas se mezclan dentro de su familia. Quizá mezclarse en casa obliga a que los programas sigan encajando entre sí. No lo he probado.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> justo eso, comparar familias separadas que se mezclan en casa con otras que no.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../079/"><span>Anterior</span>¿Y si dejan de elegir?</a><span></span></nav>

@@ -1390,15 +1390,17 @@
    "series": "Tener dos padres",
    "question": "¿Y con mucho más tiempo?",
    "prediction": "Si a esas familias se les da mucho más tiempo con la costumbre de elegir antes de quitársela, no cambiaría nada: ni aguantarían mejor sin ella ni sus crías cruzadas serían menos fértiles.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Aguantan mejor en 35 de 70 mundos, la mitad exacta, y sus crías cruzadas son menos fértiles en 42 de 88. En los dos casos queda descartada una diferencia grande.",
+   "learned": "Elegir pareja separa mientras dura: no da tiempo a que se vuelvan incompatibles. Y es raro, porque antes 40.000 ticks separadas sí bastaron para que se cruzaran peor. Algo lo ha parado.",
+   "verdict": "acierto",
    "date": "2026-12-29",
    "absence": false,
    "corrected": null,
    "page": "experimentos/080/",
    "report": "informes/080.md",
-   "data": []
+   "data": [
+    "datos/080-results.json"
+   ]
   }
  ]
 }
