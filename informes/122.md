@@ -64,3 +64,34 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 122001 122300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/122-disfraz-con-menos/run.ts
 node experiments/122-disfraz-con-menos/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la noche del 2026-12-30 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 278 mundos; pedía 240. **Control positivo:** con 20 crías, el relleno propio gana al común en 242 de 276, p = 8e-40.
+
+1. **¿Disfraza el relleno propio con 8 crías? Sí.** Gana al común en 207 de 276 mundos, p = 3e-17. Predicción cumplida.
+2. **¿Le quita sentido a mezclarse? Sí.** A los que se mezclan les va mejor sin relleno que con el suyo en 227 de 256, p = 3e-39. En los otros 22 empatan. Predicción cumplida.
+
+| Duelo con 8 crías | Gana la primera mitad | Muertes por parásitos, mediana |
+|---|---|---|
+| Propio contra común | **207 de 276** | 859 |
+| Mezclarse, sin relleno | **191 de 278** | 3.091 |
+| Mezclarse, con relleno propio | **30 de 276** | 492 |
+| Propio contra ninguno | 139 de 278 | 3.499 |
+| Propio contra ninguno, sin parásitos | 0 de 278 | 0 |
+
+**El disfraz sale justo a cuenta de lo que cuesta.** Contra no llevar nada gana exactamente la mitad de los mundos. Pero no es un empate en cada uno: en 107 gana con claridad (tres cuartas partes o más) y en 113 pierde igual de claro. Depende del mundo.
+
+## Conclusión
+
+**El disfraz y su competencia con la mezcla no son cosa solo de parásitos muy agresivos.** Con 8 crías por víctima, las dos cosas siguen ahí.
+
+**Lo que cambia es si compensa.** Con 20 crías, llevar relleno propio ganaba a no llevarlo en 200 de 285 mundos (114); con 8, en la mitad. Aun así, sin parásitos pierde siempre, así que algo protege.
+
+**Lo que no prueba:**
+
+- Que el relleno estorbe a la mezcla por disfrazar, y no por su peso.
+- Que con 8 crías los programas acumulen ese relleno ellos solos.
+- Por qué en unos mundos compensa y en otros no.

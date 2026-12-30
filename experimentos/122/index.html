@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Sirve el disfraz con parásitos menos agresivos? Experimento 122 de vidaIA</title>
-  <meta name="description" content="Predije: Sí. Con parásitos que dejan 8 crías por víctima en vez de 20, un relleno distinto en cada programa seguiría ganando a uno igual en todos. Y a quien ya lo lleva le seguiría compensando menos mezclarse. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Sí. Con parásitos que dejan 8 crías por víctima en vez de 20, un relleno distinto en cada programa seguiría ganando a uno igual en todos. Y a quien ya lo lleva le seguiría compensando menos mezclarse. Salió: Las dos cosas. Un relleno distinto en cada programa gana a uno igual en todos en 207 de 276 mundos. Y a los que se mezclan les va mejor sin relleno que con el suyo en 227 de 256.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Sirve el disfraz con parásitos menos agresivos? Experimento 122 de vidaIA">
-  <meta property="og:description" content="Predije: Sí. Con parásitos que dejan 8 crías por víctima en vez de 20, un relleno distinto en cada programa seguiría ganando a uno igual en todos. Y a quien ya lo lleva le seguiría compensando menos mezclarse. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Sí. Con parásitos que dejan 8 crías por víctima en vez de 20, un relleno distinto en cada programa seguiría ganando a uno igual en todos. Y a quien ya lo lleva le seguiría compensando menos mezclarse. Salió: Las dos cosas. Un relleno distinto en cada programa gana a uno igual en todos en 207 de 276 mundos. Y a los que se mezclan les va mejor sin relleno que con el suyo en 227 de 256.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/122/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 122</p>
 <h1>¿Sirve el disfraz con parásitos menos agresivos?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-30">30 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-30">30 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Sí. Con parásitos que dejan 8 crías por víctima en vez de 20, un relleno distinto en cada programa seguiría ganando a uno igual en todos. Y a quien ya lo lleva le seguiría compensando menos mezclarse.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Un relleno distinto en cada programa gana a uno igual en todos en 207 de 276 mundos. Y a los que se mezclan les va mejor sin relleno que con el suyo en 227 de 256.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>El disfraz y su competencia con la mezcla no son cosa solo de parásitos muy agresivos. Lo que cambia es si compensa: contra no llevar nada, el relleno propio gana justo en la mitad de los mundos. No sé qué los diferencia.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/122.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/122.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/122-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Con parásitos muy agresivos, un relleno que no hace nada protege, sobre todo si es distinto en cada programa (114). Y a quien ya lleva el suyo, mezclarse le compensa menos (118). Todo eso lo vi con 20 crías por víctima. El 121 mostró que los programas también se alargan con 8. ¿Siguen valiendo ahí las otras dos cosas?</p>
@@ -87,6 +87,32 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 122001 122300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/122-disfraz-con-menos/run.ts
 node experiments/122-disfraz-con-menos/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la noche del 2026-12-30 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 278 mundos; pedía 240. <strong>Control positivo:</strong> con 20 crías, el relleno propio gana al común en 242 de 276, p = 8e-40.</p>
+<ol>
+<li><strong>¿Disfraza el relleno propio con 8 crías? Sí.</strong> Gana al común en 207 de 276 mundos, p = 3e-17. Predicción cumplida.</li>
+<li><strong>¿Le quita sentido a mezclarse? Sí.</strong> A los que se mezclan les va mejor sin relleno que con el suyo en 227 de 256, p = 3e-39. En los otros 22 empatan. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Duelo con 8 crías</th><th scope="col">Gana la primera mitad</th><th scope="col">Muertes por parásitos, mediana</th></tr></thead>
+<tbody>
+<tr><td>Propio contra común</td><td><strong>207 de 276</strong></td><td>859</td></tr>
+<tr><td>Mezclarse, sin relleno</td><td><strong>191 de 278</strong></td><td>3.091</td></tr>
+<tr><td>Mezclarse, con relleno propio</td><td><strong>30 de 276</strong></td><td>492</td></tr>
+<tr><td>Propio contra ninguno</td><td>139 de 278</td><td>3.499</td></tr>
+<tr><td>Propio contra ninguno, sin parásitos</td><td>0 de 278</td><td>0</td></tr>
+</tbody></table></div>
+<p><strong>El disfraz sale justo a cuenta de lo que cuesta.</strong> Contra no llevar nada gana exactamente la mitad de los mundos. Pero no es un empate en cada uno: en 107 gana con claridad (tres cuartas partes o más) y en 113 pierde igual de claro. Depende del mundo.</p>
+<h3>Conclusión</h3>
+<p><strong>El disfraz y su competencia con la mezcla no son cosa solo de parásitos muy agresivos.</strong> Con 8 crías por víctima, las dos cosas siguen ahí.</p>
+<p><strong>Lo que cambia es si compensa.</strong> Con 20 crías, llevar relleno propio ganaba a no llevarlo en 200 de 285 mundos (114); con 8, en la mitad. Aun así, sin parásitos pierde siempre, así que algo protege.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que el relleno estorbe a la mezcla por disfrazar, y no por su peso.</li>
+<li>Que con 8 crías los programas acumulen ese relleno ellos solos.</li>
+<li>Por qué en unos mundos compensa y en otros no.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../121/"><span>Anterior</span>¿Hay un umbral para alargarse, o es poco a poco?</a><span></span></nav>
