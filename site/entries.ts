@@ -463,7 +463,7 @@ export const SERIES: readonly Series[] = [
       'La culpa no es de la mezcla, sino de quién puede ser pareja. Si solo prestan los que crían, los nacimientos se recuperan, aunque tener un solo padre sigue siendo mejor.',
       'La mezcla estropea algún programa de vez en cuando, el trozo roto se contagia y los estériles no mueren nunca. Si todos pueden morir por accidente, la esterilidad casi desaparece.',
       'Ni así compensa: un solo padre sigue compitiendo mejor. Tampoco en un mundo donde la comida cambia cada cierto tiempo, que es donde se supone que tener dos padres ayuda: quien se mezcla se adapta más despacio. Mezclar solo una de cada diez crías quita casi todo el daño, pero tampoco da ventaja. Ni siquiera cuando junto a dos poblaciones que han mejorado por separado.',
-      'Solo he encontrado una situación en que conviene: una enfermedad que mata más a quien lleva un programa muy repetido. Ahí, ser distinto protege.',
+      'Solo he encontrado una situación en que conviene: que algo persiga a los que se parecen, sea una enfermedad que mata más a lo repetido o parásitos que aprenden de su última víctima. Ahí, ser distinto protege.',
     ],
     more: { path: 'mezclarse/', text: 'Lo que sé sobre tener dos padres, en una página' },
     entries: [
@@ -814,11 +814,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Mutar más también da programas distintos, pero cada cambio es al azar y el precio supera a la protección. Mezclarse da esa variedad más barata, y todavía no sé por qué. Una parte de la ventaja del 100 venía de que su rival mutaba de más.',
       },
       {
-        id: '102-parasitos', verdict: 'en-marcha', date: '2026-12-30',
+        id: '102-parasitos', verdict: 'a-medias', date: '2026-12-30',
         question: '¿Y si el parásito evoluciona?',
         prediction: 'A quien se mezcla le iría mejor con parásitos que aprenden de su última víctima que con parásitos que nunca cambian. Pero no bastaría para una ventaja clara: contra un solo padre no habría una diferencia grande.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'La primera, sí: le va mejor en 187 de 192 mundos. La segunda, no: los que se mezclan ganan en 187 de 268, una ventaja clara. Con parásitos que nunca cambian ganan en 40 de 250, y sin parásitos en 4 de 289.',
+        learned: 'Tener dos padres puede compensar sin una regla que castigue lo repetido: basta con parásitos que persigan a quien se parece a su última víctima. Vale para parásitos agresivos, que elegí entre 12 configuraciones. Los que evolucionan también matan a más del doble, y eso no lo he separado.',
       },
     ],
   },

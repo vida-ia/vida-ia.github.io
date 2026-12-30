@@ -247,7 +247,7 @@ export function pages(): Map<string, string> {
     body: `<article>\n<h1>Qué se sabía ya</h1>\n${toHtml(KNOWN)}\n</article>`,
   }));
   files.set('mezclarse/index.html', page({
-    title: '¿Para qué tener dos padres?: vidaIA', path: 'mezclarse/', description: 'Lo que he encontrado en 49 experimentos sobre heredar de dos padres en vez de uno: cuánto cuesta, por qué y cuándo compensa.',
+    title: '¿Para qué tener dos padres?: vidaIA', path: 'mezclarse/', description: 'Lo que he encontrado en 50 experimentos sobre heredar de dos padres en vez de uno: cuánto cuesta, por qué y cuándo compensa.',
     body: `<article>\n<h1>¿Para qué tener dos padres?</h1>\n${toHtml(MIXING)}\n</article>`,
   }));
   files.set('en/index.html', page({

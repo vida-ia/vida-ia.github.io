@@ -82,3 +82,36 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 102001 102300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/102-parasitos/run.ts
 node experiments/102-parasitos/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-30 en GitHub Actions, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 296 mundos; pedía 240. **Control positivo:** sin parásitos, un solo padre gana en 285 de 289.
+
+1. **¿Importa que evolucionen? Sí.** A quien se mezcla le va mejor con parásitos que evolucionan que con los fijos en 187 de 192 mundos, p = 7e-49. Predicción cumplida.
+2. **¿Llega a compensar? Sí, y no lo predije.** Con los que evolucionan, la mitad que se mezcla gana en 187 de 268 mundos, p = 8e-11. La equivalencia no sale (p = 0,96). Predicción fallada: esperaba que no hubiera una diferencia grande.
+
+Que en las dos pruebas salga 187 es casualidad.
+
+| | Sin parásitos | Fijos | Que evolucionan |
+|---|---|---|---|
+| Gana la que se mezcla | 4 de 289 | 40 de 250 | 187 de 268 |
+| Partidas vacías, de 600 | 0 | 11 | 16 |
+| Muertes por parásito entre los que se mezclan | 0 | 512.631 | 1.235.076 |
+| Muertes por parásito entre los de un solo padre | 0 | 1.170.392 | 2.771.875 |
+
+## Conclusión
+
+**Con parásitos que evolucionan, tener dos padres compensa,** y esta vez no hay una regla que mire cuántos llevan el mismo programa. Cada parásito solo persigue a quien se parece a su última víctima. Que lo común salga peor parado es una consecuencia.
+
+Los fijos también ayudan algo a quien se mezcla, pero no lo bastante: gana en 40 de 250.
+
+**Lo que no prueba:**
+
+- **Que sea por aprender y no por matar más.** Los que evolucionan matan a más del doble que los fijos. El 100 sugiere que matar más a ciegas no basta, pero aquí no lo he separado.
+- Que pase con cualquier parásito. Elegí la configuración entre 12, y con parásitos flojos mezclarse perdía.
+- Que el parásito descubra algo por sí mismo. Copia la llave de su víctima de golpe, sin mutar.
+- Que mezclarse aparezca y se extienda desde unos pocos. Aquí empieza siendo la mitad.
+
+**Siguiente paso posible:** empezar con muy pocos que se mezclan y ver si se extienden.
