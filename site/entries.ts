@@ -955,6 +955,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. De 542 partidas de cada tipo, la mezcla se impone en 350 si puede aparecer pronto, en 231 si llega con los programas ya alargados y en 370 si llega igual de tarde pero no habían podido alargarse. Por suerte, en 84.',
         learned: 'Llegar antes da ventaja: si los programas ya se han alargado, a la mezcla le cuesta más imponerse, aunque a menudo lo consigue. No sé si es solo por la longitud, porque a los que no dejé alargarse los parásitos los matan más.',
       },
+      {
+        id: '120-parasitos-mas-flojos', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Se alargan los programas con parásitos más flojos?',
+        prediction: 'Mucho menos. Con parásitos intermedios se alargarían algo respecto a no tener ninguno, pero bastante menos que con los agresivos. Con los flojos, crecerían 3 instrucciones o más en menos de uno de cada cuatro mundos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
