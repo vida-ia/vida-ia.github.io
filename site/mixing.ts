@@ -59,6 +59,8 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 
 **Una vez establecida, se queda.** Si todos empiezan mezclándose, con parásitos siguen siendo mayoría en 480 de 588 partidas, y sin ellos en 59 de 598. Además, donde casi todos se mezclan, los parásitos matan a cinco veces menos. [108](../experimentos/108/)
 
+**Y basta con hacerlo de vez en cuando.** Con esos parásitos, mezclar una de cada diez crías gana a no mezclarse nunca en 217 de 260 mundos, y queda a la par de mezclarse siempre: siempre gana en 108 de 231. [109](../experimentos/109/)
+
 ## Por qué cuesta
 
 - **Rompe las mejoras cuando empiezan.** Toda mejora nace siendo rara, y quien la lleva cría casi siempre con alguien que no la tiene. Si empieza en uno de cada veinte, la mezcla la deshace en 49 de 102 mundos. Si empieza en la mitad de la población, en 5. [086](../experimentos/086/)

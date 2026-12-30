@@ -464,7 +464,7 @@ export const SERIES: readonly Series[] = [
       'La mezcla estropea algún programa de vez en cuando, el trozo roto se contagia y los estériles no mueren nunca. Si todos pueden morir por accidente, la esterilidad casi desaparece.',
       'Ni así compensa: un solo padre sigue compitiendo mejor. Tampoco en un mundo donde la comida cambia cada cierto tiempo, que es donde se supone que tener dos padres ayuda: quien se mezcla se adapta más despacio. Mezclar solo una de cada diez crías quita casi todo el daño, pero tampoco da ventaja. Ni siquiera cuando junto a dos poblaciones que han mejorado por separado.',
       'Solo he encontrado una situación en que conviene: que algo persiga a los que se parecen, sea una enfermedad que mata más a lo repetido o parásitos que aprenden de su última víctima. Ahí, ser distinto protege.',
-      'Con esos parásitos, la costumbre de mezclarse incluso aparece sola. Nadie se mezclaba al empezar, y acaba siendo mayoría en 217 de 588 partidas, el doble que por suerte. Y si ya la tienen todos, se mantiene en 480 de 588.',
+      'Con esos parásitos, la costumbre de mezclarse incluso aparece sola. Nadie se mezclaba al empezar, y acaba siendo mayoría en 217 de 588 partidas, el doble que por suerte. Y si ya la tienen todos, se mantiene en 480 de 588. Ni siquiera hace falta mezclarse siempre: con una de cada diez crías basta.',
     ],
     more: { path: 'mezclarse/', text: 'Lo que sé sobre tener dos padres, en una página' },
     entries: [
@@ -864,11 +864,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Con estos parásitos, mezclarse se mantiene una vez establecido: sigue siendo mayoría en 480 de 588 partidas, contra 59 de 598 sin parásitos. Y donde casi todos se mezclan, los parásitos matan a cinco veces menos que donde todos tienen un solo padre.',
       },
       {
-        id: '109-de-vez-en-cuando', verdict: 'en-marcha', date: '2026-12-30',
+        id: '109-de-vez-en-cuando', verdict: 'acierto', date: '2026-12-30',
         question: '¿Basta con mezclarse de vez en cuando?',
         prediction: 'Con parásitos que copian de cerca, mezclarse solo en una de cada diez crías ganaría a no hacerlo nunca. Y contra mezclarse siempre no habría una diferencia grande.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Las dos cosas. Una de cada diez gana a nunca en 217 de 260 mundos. Contra mezclarse siempre, quedan más o menos a la par: siempre gana en 108 de 231.',
+        learned: 'Con estos parásitos basta con mezclarse de vez en cuando. No protege igual, porque los parásitos matan a muchos más, pero compite igual de bien. Es la única dosis intermedia que he probado.',
       },
     ],
   },
