@@ -74,3 +74,33 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 109001 109300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/109-de-vez-en-cuando/run.ts
 node experiments/109-de-vez-en-cuando/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la mañana del 2026-12-30 en GitHub Actions, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 296 mundos; pedía 240. **Control positivo:** se repite el 102. Siempre gana a nunca en 184 de 267 mundos, p = 6e-10.
+
+1. **¿Protege mezclarse una de cada diez veces? Sí.** Gana a no mezclarse nunca en 217 de 260 mundos, p = 4e-29. Predicción cumplida.
+2. **¿Es tan buena como mezclarse siempre? No hay diferencia grande.** Siempre gana en 108 de 231 mundos. La equivalencia sale, p = 0,0002. Predicción cumplida.
+
+| | Gana la primera | Partidas vacías, de 600 | Muertes por parásito en la primera y en la segunda |
+|---|---|---|---|
+| Una de cada diez contra nunca | 217 de 260 | 11 | 4.793.981 y 2.251.851 |
+| Siempre contra una de cada diez | 108 de 231 | 8 | 930.646 y 2.448.341 |
+| Siempre contra nunca | 184 de 267 | 10 | 1.017.493 y 2.872.999 |
+
+**Secundaria:** contra quien no se mezcla nunca, a una de cada diez le va mejor que a siempre en 90 de 137 mundos.
+
+## Conclusión
+
+**Basta con mezclarse de vez en cuando.** Con parásitos que copian de cerca, hacerlo en una de cada diez crías gana a no hacerlo nunca, y queda más o menos a la par de hacerlo siempre.
+
+**No protege igual.** Mezclarse siempre deja muchas menos muertes por parásito. Una de cada diez sufre más, y aun así compite igual de bien. Encaja con que cueste menos, como se vio sin parásitos en el 099, pero aquí no he medido ese coste.
+
+**Lo que no prueba:**
+
+- Que una de cada diez sea la mejor dosis. Es la única intermedia que he probado.
+- Que baste con parásitos menos agresivos.
+
+**Siguiente paso posible:** repetirlo con parásitos flojos, con los que mezclarse siempre perdía.

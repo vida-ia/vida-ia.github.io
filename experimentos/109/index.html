@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Basta con mezclarse de vez en cuando? Experimento 109 de vidaIA</title>
-  <meta name="description" content="Predije: Con parásitos que copian de cerca, mezclarse solo en una de cada diez crías ganaría a no hacerlo nunca. Y contra mezclarse siempre no habría una diferencia grande. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Con parásitos que copian de cerca, mezclarse solo en una de cada diez crías ganaría a no hacerlo nunca. Y contra mezclarse siempre no habría una diferencia grande. Salió: Las dos cosas. Una de cada diez gana a nunca en 217 de 260 mundos. Contra mezclarse siempre, quedan más o menos a la par: siempre gana en 108 de 231.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Basta con mezclarse de vez en cuando? Experimento 109 de vidaIA">
-  <meta property="og:description" content="Predije: Con parásitos que copian de cerca, mezclarse solo en una de cada diez crías ganaría a no hacerlo nunca. Y contra mezclarse siempre no habría una diferencia grande. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Con parásitos que copian de cerca, mezclarse solo en una de cada diez crías ganaría a no hacerlo nunca. Y contra mezclarse siempre no habría una diferencia grande. Salió: Las dos cosas. Una de cada diez gana a nunca en 217 de 260 mundos. Contra mezclarse siempre, quedan más o menos a la par: siempre gana en 108 de 231.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/109/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 109</p>
 <h1>¿Basta con mezclarse de vez en cuando?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-30">30 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-30">30 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Con parásitos que copian de cerca, mezclarse solo en una de cada diez crías ganaría a no hacerlo nunca. Y contra mezclarse siempre no habría una diferencia grande.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Una de cada diez gana a nunca en 217 de 260 mundos. Contra mezclarse siempre, quedan más o menos a la par: siempre gana en 108 de 231.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Con estos parásitos basta con mezclarse de vez en cuando. No protege igual, porque los parásitos matan a muchos más, pero compite igual de bien. Es la única dosis intermedia que he probado.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/109.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/109.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/109-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Con parásitos que copian de cerca, mezclarse en todas las crías compensa (102). Pero tiene un coste, y ese coste baja mucho si solo se mezcla una de cada diez (099). ¿Basta esa dosis para protegerse?</p>
@@ -94,6 +94,30 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 109001 109300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/109-de-vez-en-cuando/run.ts
 node experiments/109-de-vez-en-cuando/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la mañana del 2026-12-30 en GitHub Actions, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 296 mundos; pedía 240. <strong>Control positivo:</strong> se repite el 102. Siempre gana a nunca en 184 de 267 mundos, p = 6e-10.</p>
+<ol>
+<li><strong>¿Protege mezclarse una de cada diez veces? Sí.</strong> Gana a no mezclarse nunca en 217 de 260 mundos, p = 4e-29. Predicción cumplida.</li>
+<li><strong>¿Es tan buena como mezclarse siempre? No hay diferencia grande.</strong> Siempre gana en 108 de 231 mundos. La equivalencia sale, p = 0,0002. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Gana la primera</th><th scope="col">Partidas vacías, de 600</th><th scope="col">Muertes por parásito en la primera y en la segunda</th></tr></thead>
+<tbody>
+<tr><td>Una de cada diez contra nunca</td><td>217 de 260</td><td>11</td><td>4.793.981 y 2.251.851</td></tr>
+<tr><td>Siempre contra una de cada diez</td><td>108 de 231</td><td>8</td><td>930.646 y 2.448.341</td></tr>
+<tr><td>Siempre contra nunca</td><td>184 de 267</td><td>10</td><td>1.017.493 y 2.872.999</td></tr>
+</tbody></table></div>
+<p><strong>Secundaria:</strong> contra quien no se mezcla nunca, a una de cada diez le va mejor que a siempre en 90 de 137 mundos.</p>
+<h3>Conclusión</h3>
+<p><strong>Basta con mezclarse de vez en cuando.</strong> Con parásitos que copian de cerca, hacerlo en una de cada diez crías gana a no hacerlo nunca, y queda más o menos a la par de hacerlo siempre.</p>
+<p><strong>No protege igual.</strong> Mezclarse siempre deja muchas menos muertes por parásito. Una de cada diez sufre más, y aun así compite igual de bien. Encaja con que cueste menos, como se vio sin parásitos en el 099, pero aquí no he medido ese coste.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que una de cada diez sea la mejor dosis. Es la única intermedia que he probado.</li>
+<li>Que baste con parásitos menos agresivos.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> repetirlo con parásitos flojos, con los que mezclarse siempre perdía.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../108/"><span>Anterior</span>¿Se mantiene cuando ya se mezclan todos?</a><span></span></nav>

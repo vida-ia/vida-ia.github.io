@@ -1883,15 +1883,17 @@
    "series": "Tener dos padres",
    "question": "¿Basta con mezclarse de vez en cuando?",
    "prediction": "Con parásitos que copian de cerca, mezclarse solo en una de cada diez crías ganaría a no hacerlo nunca. Y contra mezclarse siempre no habría una diferencia grande.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Una de cada diez gana a nunca en 217 de 260 mundos. Contra mezclarse siempre, quedan más o menos a la par: siempre gana en 108 de 231.",
+   "learned": "Con estos parásitos basta con mezclarse de vez en cuando. No protege igual, porque los parásitos matan a muchos más, pero compite igual de bien. Es la única dosis intermedia que he probado.",
+   "verdict": "acierto",
    "date": "2026-12-30",
    "absence": false,
    "corrected": null,
    "page": "experimentos/109/",
    "report": "informes/109.md",
-   "data": []
+   "data": [
+    "datos/109-results.json"
+   ]
   }
  ]
 }
