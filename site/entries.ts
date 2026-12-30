@@ -841,6 +841,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Le va mejor con los de fuera en 130 de 140 mundos, y con ellos los que se mezclan ganan en 135 de 264, un empate. Copiando una sola instrucción ganan en 64 de 260.',
         learned: 'La ventaja del 102 venía de dos formas de copiar a la vez: las crías que copian a su víctima y los que llegan de fuera conociendo a alguien vivo. Cada una por separado deja un empate; juntas, los que se mezclan ganan en 175 de 267. Y no es por matar más: los de fuera solos matan más y protegen menos.',
       },
+      {
+        id: '106-aparecer-sola', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Aparece sola la costumbre de mezclarse?',
+        prediction: 'Si nadie se mezcla al empezar y una de cada mil crías nace con la costumbre contraria a la de su madre, con parásitos acabaría siendo mayoría más veces que una marca que no hace nada, y más veces que en un mundo sin parásitos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

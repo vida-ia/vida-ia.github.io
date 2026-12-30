@@ -359,3 +359,18 @@ test('children of parents with an odd founder number can mutate at their own rat
   assert.ok(changed(1, { oddRates }) > 0);
   assert.throws(() => parseConfig({ ...baseline, oddRates }), /unknown config key: oddRates/);
 });
+
+test('some children can change to the other side of founder numbers', () => {
+  const still = { ...withoutMutation(parseConfig(baseline)), width: 9, height: 9, packetsPerTick: 0 };
+  const sides = (founder: number, extra: object) => seeds.map((seed) => {
+    const world = new World({ ...still, ...extra }, seed, []);
+    const mother = world.place(Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(0)]), 0, 200, founder);
+    world.act(mother);
+    return world.organisms().find((o) => o !== mother)?.founder;
+  }).filter((f) => f !== undefined);
+  assert.ok(sides(6, {}).length > 0);
+  assert.ok(sides(6, {}).every((f) => f === 6));
+  assert.ok(sides(6, { switchRate: 1 }).every((f) => f === 7));
+  assert.ok(sides(7, { switchRate: 1 }).every((f) => f === 6));
+  assert.throws(() => parseConfig({ ...baseline, switchRate: 1 }), /unknown config key: switchRate/);
+});
