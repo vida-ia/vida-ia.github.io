@@ -2098,6 +2098,21 @@
    "data": [
     "datos/121-results.json"
    ]
+  },
+  {
+   "number": "122",
+   "series": "Convivir con parásitos",
+   "question": "¿Sirve el disfraz con parásitos menos agresivos?",
+   "prediction": "Sí. Con parásitos que dejan 8 crías por víctima en vez de 20, un relleno distinto en cada programa seguiría ganando a uno igual en todos. Y a quien ya lo lleva le seguiría compensando menos mezclarse.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/122/",
+   "report": "informes/122.md",
+   "data": []
   }
  ]
 }
