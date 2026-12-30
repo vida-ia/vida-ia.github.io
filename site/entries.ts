@@ -884,14 +884,15 @@ export const SERIES: readonly Series[] = [
     id: 'parasitos', name: 'Convivir con parásitos',
     story: [
       'Los parásitos nacieron para saber si tener dos padres compensa. Ahora quiero saber qué les hacen a los programas: si los vuelven más largos, mejores o solo distintos.',
+      'De momento, los especializan. Los programas se alargan casi a la mitad más y viven mejor entre parásitos, pero en un mundo sano pierden contra los que nunca los tuvieron.',
     ],
     entries: [
       {
-        id: '111-que-hacen-los-parasitos', verdict: 'en-marcha', date: '2026-12-30',
+        id: '111-que-hacen-los-parasitos', verdict: 'acierto', date: '2026-12-30',
         question: '¿Los parásitos hacen mejores a los programas?',
         prediction: 'Una población que convive con parásitos acabaría con programas más largos que otra donde mueren los mismos al azar. En un mundo sano perdería contra ella. En un mundo con parásitos ganaría a lo que ella misma era antes.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Las tres cosas. Los programas acaban más largos en 282 de 298 mundos: 27 instrucciones contra 18. En un mundo sano solo ganan a los otros en 74 de 298. Y con parásitos ganan a su pasado en 268 de 296.',
+        learned: 'Los parásitos especializan: hacen programas más largos, mejores para vivir entre parásitos y peores para vivir sin ellos. No es por morir más, porque las mismas muertes al azar no cambian nada de eso. Más largo no significa más complejo: puede ser solo un truco para despistarlos.',
       },
     ],
   },
