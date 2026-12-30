@@ -2166,6 +2166,21 @@
    "data": [
     "datos/125-results.json"
    ]
+  },
+  {
+   "number": "126",
+   "series": "Convivir con parásitos",
+   "question": "¿Qué hace que deje de compensar, ser largo o ser distinto?",
+   "prediction": "Las dos cosas. Un relleno más compensaría menos si los programas ya son largos, y menos todavía si además son distintos entre sí. Con copias de un solo programa largo, volvería a compensar.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/126/",
+   "report": "informes/126.md",
+   "data": []
   }
  ]
 }
