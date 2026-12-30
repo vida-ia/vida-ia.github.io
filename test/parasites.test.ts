@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { differences, Parasites } from '../experiments/102-parasitos/parasites.ts';
+import { approach, differences, Parasites } from '../experiments/102-parasitos/parasites.ts';
 import { Rng } from '../src/sim/rng.ts';
 
 const program = (...bytes: number[]) => Uint8Array.from(bytes);
@@ -52,4 +52,29 @@ test('parasites that mutate never take the program of the host', () => {
   blind.step(1, () => host);
   assert.equal(blind.keys.length, 4);
   assert.ok(blind.keys.every((k) => k === changed));
+});
+
+test('a key approaches a host by one instruction at most, until they are the same', () => {
+  const near = (key: Uint8Array, host: Uint8Array) => {
+    const rng = new Rng(3);
+    const before = key.slice();
+    let current = key;
+    for (let i = 0; i < 200; i++) {
+      const next = approach(current, host, rng);
+      assert.ok([0, 1].includes(differences(current, host) - differences(next, host)));
+      current = next;
+    }
+    assert.deepEqual(key, before);
+    assert.deepEqual(current, host);
+  };
+  near(program(1, 1, 1, 2, 2, 2, 3, 3, 3), program(1, 1, 1, 9, 2, 2, 8, 3, 3));
+  near(program(1, 1, 1), program(4, 4, 4, 5, 5, 5, 6, 6, 6));
+  near(program(4, 4, 4, 5, 5, 5, 6, 6, 6), program(1, 1, 1));
+});
+
+test('those that change their key can look at the host that they killed', () => {
+  const host = program(1, 1, 1);
+  const seen: Uint8Array[] = [];
+  new Parasites({ ...rules, learn: 1, mutated: (key, dead) => { seen.push(dead); return key; } }, [program(1, 1, 1)], new Rng(1)).step(1, () => host);
+  assert.deepEqual(seen, [host, host, host, host]);
 });

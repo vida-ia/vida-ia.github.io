@@ -834,6 +834,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Le va mejor con los que copian en 197 de 209 mundos. Con los que mutan al azar, los que se mezclan solo ganan en 29 de 246; con los que copian, en 170 de 261.',
         learned: 'Rebaja el 102: tener dos padres compensa si el parásito sigue de cerca a su víctima, y los míos solo lo consiguen copiándola. Para quien se mezcla, los que mutan a ciegas son como los que nunca cambian.',
       },
+      {
+        id: '105-copiar-un-trozo', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Cuánto tiene que copiar el parásito?',
+        prediction: 'A quien se mezcla le iría mejor con unos pocos parásitos que llegan de fuera conociendo a alguien vivo que con parásitos que copian una sola instrucción de cada víctima. Y con esos pocos de fuera, mezclarse y tener un solo padre quedarían más o menos igualados.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

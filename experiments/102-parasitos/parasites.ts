@@ -8,6 +8,22 @@ export function differences(a: Genome, b: Genome): number {
   return count;
 }
 
+/** Copy of the key with one place, chosen at random, made like the host: its instruction there, or none if the host has none. */
+export function approach(key: Genome, host: Genome, rng: Rng): Genome {
+  const at = rng.below(Math.max(key.length, host.length) / 3) * 3;
+  if (at >= host.length) return key.slice(0, key.length - 3);
+  if (at < key.length) {
+    const out = key.slice();
+    out.set(host.subarray(at, at + 3), at);
+    return out;
+  }
+  // The key is shorter: it grows by the next instruction of the host.
+  const out = new Uint8Array(key.length + 3);
+  out.set(key);
+  out.set(host.subarray(key.length, key.length + 3), key.length);
+  return out;
+}
+
 export interface ParasiteRules {
   /** Chance of entering a host is this to the power of the instructions in which it differs from the key. */
   fit: number;
@@ -17,8 +33,8 @@ export interface ParasiteRules {
   brood: number;
   /** Chance that one of them carries the program of that host as its key instead of the key of its parent. */
   learn: number;
-  /** If given, those that would learn carry this copy of the key of their parent instead, and nobody looks at the host. */
-  mutated?: (key: Genome) => Genome;
+  /** If given, those that would learn carry this instead: a changed copy of the key of their parent, that may depend on the host. */
+  mutated?: (key: Genome, host: Genome) => Genome;
   /** Most parasites that the world holds. */
   most: number;
 }
@@ -50,7 +66,7 @@ export class Parasites {
       }
       dead.add(cell);
       // Programs never change during a life, so the key can be the program itself.
-      for (let i = 0; i < brood; i++) next.push(this.#rng.chance(learn) ? (mutated ? mutated(key) : host) : key);
+      for (let i = 0; i < brood; i++) next.push(this.#rng.chance(learn) ? (mutated ? mutated(key, host) : host) : key);
     }
     // Over the limit, those that stay are chosen at random.
     while (next.length > most) {
