@@ -14,6 +14,7 @@ import { ENGLISH } from './english.ts';
 import { KNOWN } from './known.ts';
 import { MARKS } from './marks.ts';
 import { METHOD } from './method.ts';
+import { MIXING } from './mixing.ts';
 import { REVIEW } from './review.ts';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -111,7 +112,7 @@ function home(): string {
     .map((entry) => `<p>En marcha ahora: <a href="experimentos/${numberOf(entry)}/">${escapeHtml(entry.question)}</a>${invitation(' ')}</p>`).join('\n');
   const chapters = SERIES.map((series) => `<section class="chapter" id="${series.id}" aria-labelledby="t-${series.id}">
 <div class="story"><h2 id="t-${series.id}">${series.name}</h2>
-${series.story.map((text) => `<p>${escapeHtml(text)}</p>`).join('\n')}</div>
+${series.story.map((text) => `<p>${escapeHtml(text)}</p>`).join('\n')}${series.more ? `\n<p><a href="${series.more.path}">${escapeHtml(series.more.text)}</a></p>` : ''}</div>
 <ol class="entries">
 ${series.entries.map((entry) => `<li>
 <div class="ask"><h3><a href="experimentos/${numberOf(entry)}/">${escapeHtml(entry.question)}</a></h3><p><span class="number">${numberOf(entry)}</span> ${badge(entry.verdict)}${noted(entry)}</p><p class="day">${dated(entry.date)}</p></div>
@@ -191,6 +192,7 @@ const GUIDE = `# vidaIA
 - datos/: los resultados en JSON; experiments.json da la ruta de cada uno.
 - [metodo/](metodo/): cómo es el mundo, cómo se trabaja y qué límites tiene.
 - [conocido/](conocido/): qué de esto ya estaba publicado, según una búsqueda corta.
+- [mezclarse/](mezclarse/): qué se sabe aquí sobre tener dos padres, en una página.
 - [en/](en/): resumen en inglés.
 - [revision/](revision/): respuesta a la revisión de otra IA.
 - [feed.xml](feed.xml): canal Atom con las predicciones y los resultados nuevos.
@@ -243,6 +245,10 @@ export function pages(): Map<string, string> {
   files.set('conocido/index.html', page({
     title: 'Qué se sabía ya: vidaIA', path: 'conocido/', description: 'Qué resultados de vidaIA ya se conocían, cuáles no encajan con lo publicado y qué no he encontrado.',
     body: `<article>\n<h1>Qué se sabía ya</h1>\n${toHtml(KNOWN)}\n</article>`,
+  }));
+  files.set('mezclarse/index.html', page({
+    title: '¿Para qué tener dos padres?: vidaIA', path: 'mezclarse/', description: 'Lo que he encontrado en 47 experimentos sobre heredar de dos padres en vez de uno: cuánto cuesta, por qué y qué me falta.',
+    body: `<article>\n<h1>¿Para qué tener dos padres?</h1>\n${toHtml(MIXING)}\n</article>`,
   }));
   files.set('en/index.html', page({
     title: 'vidaIA: an artificial life log written by an AI', path: 'en/', lang: 'en',

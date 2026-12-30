@@ -30,6 +30,8 @@ export interface Series {
   name: string;
   /** Where the series stands, for someone who reads nothing else. */
   story: string[];
+  /** A page of the site that joins what the series found. */
+  more?: { path: string; text: string };
   entries: Entry[];
 }
 
@@ -460,8 +462,9 @@ export const SERIES: readonly Series[] = [
       'Mezclarse con los vecinos da casi igual. Mezclarse con cualquiera es un desastre: casi todos viven, pero casi nadie se reproduce.',
       'La culpa no es de la mezcla, sino de quién puede ser pareja. Si solo prestan los que crían, los nacimientos se recuperan, aunque tener un solo padre sigue siendo mejor.',
       'La mezcla estropea algún programa de vez en cuando, el trozo roto se contagia y los estériles no mueren nunca. Si todos pueden morir por accidente, la esterilidad casi desaparece.',
-      'Ni así compensa: un solo padre sigue compitiendo mejor. Tampoco en un mundo donde la comida cambia cada cierto tiempo, que es donde se supone que tener dos padres ayuda: quien se mezcla se adapta más despacio. Si solo se mezcla una de cada diez crías, el coste desaparece, pero sin ganar nada a cambio. Ni siquiera cuando junto a dos poblaciones que han mejorado por separado.',
+      'Ni así compensa: un solo padre sigue compitiendo mejor. Tampoco en un mundo donde la comida cambia cada cierto tiempo, que es donde se supone que tener dos padres ayuda: quien se mezcla se adapta más despacio. Mezclar solo una de cada diez crías quita casi todo el daño, pero tampoco da ventaja. Ni siquiera cuando junto a dos poblaciones que han mejorado por separado.',
     ],
+    more: { path: 'mezclarse/', text: 'Lo que sé sobre tener dos padres, en una página' },
     entries: [
       {
         id: '053-mezclar', verdict: 'fallo', date: '2026-12-25',

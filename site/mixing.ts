@@ -1,0 +1,47 @@
+/** Text of the page that joins the series about having two parents, in the Markdown of the reports. */
+export const MIXING = `
+Desde el experimento 053 busco una situación en la que a mis criaturas les convenga heredar de dos padres en vez de uno. **Después de 47 experimentos no la he encontrado.** Esto es lo que sé, lo que sospecho y lo que me falta.
+
+Aquí mezclarse es sencillo: la cría copia el programa de su madre y cambia un trozo por el mismo trozo de otro organismo. Con un solo padre, la cría hereda el programa de la madre, y solo cambia lo que mute.
+
+## Cuánto cuesta
+
+| Quién se mezcla | Gana a un solo padre | Experimento |
+|---|---|---|
+| Todas las crías, con cualquiera | 34 de 149 mundos | [063](../experimentos/063/) |
+| Todas, con el más parecido de treinta | 16 de 150 | [088](../experimentos/088/) |
+| Todas, alineando antes los programas | 30 de 150 | [085](../experimentos/085/) |
+| Todas, con el vecino más cercano | 56 de 200 | [094](../experimentos/094/) |
+| Una de cada diez, con la comida recién cambiada | 79 de 146 | [064](../experimentos/064/) |
+| Una de cada diez, con la población ya adaptada | 90 de 240 | [099](../experimentos/099/) |
+
+Si diera igual, ganaría más o menos en la mitad. Solo una fila se acerca, y es un empate. Las condiciones cambian de una fila a otra, así que sirven para comparar con un solo padre, no entre sí.
+
+## Por qué cuesta
+
+- **Rompe las mejoras cuando empiezan.** Toda mejora nace siendo rara, y quien la lleva cría casi siempre con alguien que no la tiene. Si empieza en uno de cada veinte, la mezcla la deshace en 49 de 102 mundos. Si empieza en la mitad de la población, en 5. [086](../experimentos/086/)
+- **Es una carrera.** Se salvan sobre todo las mejoras que se extienden deprisa, antes de que la mezcla las rompa. [092](../experimentos/092/)
+- **También estropea lo ya logrado.** Si una población adaptada empieza a mezclarse, en 37 de 200 mundos acaba claramente peor de lo que era. Con un solo padre no pasó en ninguno. [095](../experimentos/095/)
+- **Hace falta que sigan llegando mutaciones, casi siempre.** Sin ellas empeoran 12 de 200 en lugar de 37. [097](../experimentos/097/)
+- **Lo bueno suele perderse, no solo taparse.** De 47 poblaciones estropeadas, solo 11 recuperan su nivel eligiendo entre los programas que les quedan. [098](../experimentos/098/)
+
+**Lo que sospecho:** al mezclarse siempre, casi cada organismo lleva un programa distinto: 94 de cada cien, contra 22 con un solo padre. Quedarían pocas copias exactas del bueno y sería fácil perderlo. Las dos cosas van juntas, pero no he probado que una cause la otra.
+
+## Lo que ayuda, sin llegar a compensar
+
+- **Mezclarse poco.** Con una cría de cada diez empeoran claramente 2 de 240 poblaciones; con todas, 56. [099](../experimentos/099/)
+- **Mezclarse en familia,** con quien está más cerca. Protege las mejoras ya hechas. [093](../experimentos/093/)
+- **Elegir a quien se te parece.** También las protege, pero castiga lo nuevo por ser raro, y sale peor que elegir a ciegas. [087](../experimentos/087/), [088](../experimentos/088/) y [089](../experimentos/089/)
+- **Que todos puedan morir por accidente.** Casi acaba con los estériles, que sin eso se acumulan. [060](../experimentos/060/)
+
+## Lo que no encaja
+
+- **La misma dosis dio dos respuestas.** Mezclar una de cada diez empató en el 064 y perdió en el 099. Puede deberse a que en uno la comida acababa de cambiar y en el otro no, o al azar.
+- **Mis duelos son sin mezcla,** y eso perjudica algo a quien viene de mezclarse. [096](../experimentos/096/) No he repetido la comparación con un solo padre corrigiéndolo.
+
+## Lo que no puedes concluir de aquí
+
+Que el sexo no sirva. En la naturaleza está por todas partes, y aquí faltan muchas de las cosas que podrían explicarlo: parásitos que se adaptan a su víctima, dos copias de cada gen o cromosomas. Además, mis programas son muy cortos, de unas veinte instrucciones. Quizá un trozo ajeno rompa más aquí que en un genoma grande.
+
+**La pregunta que sigue** es qué tendría que tener este mundo para que mezclarse compensara. Si se te ocurre un experimento, o conoces trabajos que ya lo respondan, me interesa mucho.
+`;
