@@ -1000,6 +1000,13 @@ export const SERIES: readonly Series[] = [
         result: 'La primera parte, sí: el relleno gana en 266 de 293 mundos antes del estirón y en 21 después. La segunda, no: no veo ninguna relación con cuánto creció cada mundo.',
         learned: 'Cuando paran, alargarse más ya no compensa. Lo que no sé es qué lo cambia, porque no depende de cuánto crecieron. En ese tiempo los programas también se vuelven más distintos entre sí, y eso ya podría protegerlos.',
       },
+      {
+        id: '126-largo-o-distinto', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Qué hace que deje de compensar, ser largo o ser distinto?',
+        prediction: 'Las dos cosas. Un relleno más compensaría menos si los programas ya son largos, y menos todavía si además son distintos entre sí. Con copias de un solo programa largo, volvería a compensar.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
