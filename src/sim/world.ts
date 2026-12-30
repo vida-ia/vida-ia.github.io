@@ -327,7 +327,7 @@ export class World {
 
   /** What a child receives before mutating. It looks for a partner only once, and there may be none. */
   #inherited(parent: Organism): Pick<Organism, 'genome' | 'among'> {
-    if (!this.config.mixRate || !this.rng.chance(this.config.mixRate)) return parent;
+    if (!this.config.mixRate || (this.config.mixOnly && parent.founder % 2 === 1) || !this.rng.chance(this.config.mixRate)) return parent;
     const partner = this.#partner(parent);
     if (!partner || partner === parent) return parent;
     this.observer?.mixed?.(parent, partner);

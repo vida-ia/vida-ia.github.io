@@ -325,3 +325,21 @@ test('partners from the own side are any of the living whose founder number is e
   assert.deepEqual(met([[40, 1], [20, 5], [80, 2], [60, 0]]), new Set([40, 20, null]));
   assert.deepEqual(met([[80, 2], [60, 0]]), new Set([null]));
 });
+
+test('with only the even side mixing, parents with an odd founder number breed alone', () => {
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 9, height: 9, packetsPerTick: 0, mixRate: 1, mixAnywhere: 'side' as const };
+  const births = (founder: number, mixOnly?: 'even') => seeds.filter((seed) => {
+    const world = new World({ ...quiet, ...(mixOnly ? { mixOnly } : {}) }, seed, []);
+    let mixed = false;
+    world.observer = { ate: () => {}, attacked: () => {}, mixed: () => { mixed = true; } };
+    for (const cell of [40, 20, 80, 60]) world.place(new Uint8Array(30), cell, 200, cell === 60 ? 1 - founder : founder);
+    world.act(world.place(Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(0)]), 0, 200, founder));
+    return mixed;
+  }).length;
+  assert.equal(births(1, 'even'), 0);
+  assert.ok(births(1) > 0);
+  // The even side does as if the option were not there.
+  assert.ok(births(0) > 0);
+  assert.equal(births(0, 'even'), births(0));
+  assert.throws(() => parseConfig({ ...baseline, mixOnly: 'even' }), /unknown config key: mixOnly/);
+});

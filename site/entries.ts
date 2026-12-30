@@ -798,6 +798,13 @@ export const SERIES: readonly Series[] = [
         result: 'Lo primero, sí: empeora claramente solo la que se mezcla siempre en 55 mundos, y solo la que se mezcla poco en 1. Lo segundo, no: mezclarse poco pierde contra un solo padre, y gana solo en 90 de 240.',
         learned: 'Mezclarse poco evita casi todo el daño, pero ni así compensa. En el 064 la misma dosis había empatado con un solo padre, y todavía no sé por qué aquí pierde.',
       },
+      {
+        id: '100-una-enfermedad', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Y si una enfermedad persigue lo común?',
+        prediction: 'Si una enfermedad mata más a quien lleva un programa muy repetido, por fin saldría a cuenta mezclarse: ganaría en más de la mitad de los mundos. Y sería por eso: si mata al mismo ritmo pero a cualquiera, le iría peor.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

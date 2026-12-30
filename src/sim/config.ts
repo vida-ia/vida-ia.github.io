@@ -34,6 +34,8 @@ export interface SimConfig {
    * the zone of the parent, any of the living whose founder number is even or odd like that of the parent, the living one the fewest steps away, or the parents of the latest births, dead or not. Only experiments set it; files cannot.
    */
   mixAnywhere?: true | 'zone' | 'side' | 'nearest' | 'breeders';
+  /** Only parents whose founder number is even mix; the others breed alone. Only experiments set it; files cannot. */
+  mixOnly?: 'even';
   /**
    * With partners from the whole world or among the breeders, how many of them the parent meets before keeping the most alike; one
    * at random if missing. Only experiments set it; files cannot.
@@ -58,7 +60,7 @@ export interface SimConfig {
 
 type Kind = 'positive' | 'natural' | 'rate';
 
-type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere' | 'mixAmong' | 'mixCost' | 'amongRate' | 'mixBlind' | 'mixAligned'>;
+type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere' | 'mixOnly' | 'mixAmong' | 'mixCost' | 'amongRate' | 'mixBlind' | 'mixAligned'>;
 
 const KINDS: Record<FileKey, Kind> = {
   width: 'positive',
