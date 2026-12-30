@@ -31,6 +31,8 @@ Las dos enfermedades matan al mismo ritmo. Lo que cambia es a quién. Al mezclar
 
 **Mutar más no lo sustituye.** También da programas distintos, pero cada cambio es al azar. Contra un rival de un solo padre que muta el doble, mezclarse gana en 213 de 246 mundos; contra uno que muta la mitad, en 154 de 254. [101](../experimentos/101/)
 
+## Con parásitos que evolucionan
+
 **Aquella enfermedad la inventé yo para castigar lo repetido.** Así que después la cambié por parásitos que no saben qué es común. Cada uno lleva el programa de alguien y entra mejor cuanto más se le parezca su víctima. Algunas crías copian el de quien acaban de matar, y de vez en cuando llega uno de fuera con el de alguien vivo. [102](../experimentos/102/)
 
 | Mundo | Gana la que se mezcla |
@@ -39,13 +41,15 @@ Las dos enfermedades matan al mismo ritmo. Lo que cambia es a quién. Al mezclar
 | Con parásitos que nunca cambian | 40 de 250 |
 | Con parásitos que aprenden de sus víctimas | 187 de 268 |
 
-**Tiene truco:** son parásitos muy agresivos, y elegí la configuración entre 12. Con otros más flojos, mezclarse perdía.
+**Tiene truco:** son parásitos muy agresivos, y elegí la configuración entre 12. Cuanto más aprietan, más compensa. Mezclando una de cada diez crías, se gana en 53 de 261 mundos con parásitos flojos, en 132 de 270 con intermedios y en 211 de 252 con los agresivos. [110](../experimentos/110/)
 
 **Depende de que copien.** Si el parásito no puede copiar a su víctima y tiene que acertar mutando al azar, mezclarse solo gana en 29 de 246 mundos, más o menos como con parásitos que nunca cambian. [104](../experimentos/104/)
 
 **Y de cuánto copien.** Con las crías que copian y sin los de fuera, o al revés, mezclarse solo empata: 113 de 253 y 135 de 264. Con las dos cosas gana en 175 de 267. Si copian una sola instrucción cada vez, pierde: 64 de 260. No es por matar más, porque los de fuera solos son los que más matan. [105](../experimentos/105/)
 
-**También puede extenderse desde pocos.** Con los parásitos que copian, si empieza mezclándose uno de cada veinte, acaban siendo mayoría en 157 de 590 partidas. Un grupo igual que solo lleva una marca lo consigue en 26 de 583. Lo más probable sigue siendo que desaparezcan. [103](../experimentos/103/)
+## Cómo empieza y cómo se queda
+
+**Puede extenderse desde pocos.** Con los parásitos que copian, si empieza mezclándose uno de cada veinte, acaban siendo mayoría en 157 de 590 partidas. Un grupo igual que solo lleva una marca lo consigue en 26 de 583. Lo más probable sigue siendo que desaparezcan. [103](../experimentos/103/)
 
 **Y puede aparecer sola.** Si al empezar no se mezcla nadie y una de cada mil crías nace con la costumbre contraria a la de su madre, esto es lo que pasa: [106](../experimentos/106/)
 

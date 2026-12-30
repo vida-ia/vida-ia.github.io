@@ -75,3 +75,33 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 110001 110300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/110-cuanta-presion/run.ts
 node experiments/110-cuanta-presion/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la mañana del 2026-12-30 en GitHub Actions, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 298 mundos; pedía 240. **Control positivo:** se repite el 109. Con los agresivos, la que se mezcla gana en 211 de 252 mundos, p = 9e-29.
+
+1. **¿Más presión ayuda a quien se mezcla? Sí.** Le va mejor con los intermedios que con los flojos en 197 de 274 mundos, p = 3e-13. Predicción cumplida.
+2. **¿Compensa con los intermedios? Empata.** Gana la que se mezcla en 132 de 270 mundos. La equivalencia sale, p = 2e-6. Predicción cumplida.
+
+| | Gana la que se mezcla | Muertes por parásito |
+|---|---|---|
+| Flojos | 53 de 261 | 173.765 |
+| Intermedios | 132 de 270 | 1.449.601 |
+| Agresivos | 211 de 252 | 7.083.673 |
+
+**Secundaria:** le va mejor con los agresivos que con los intermedios en 217 de 252 mundos.
+
+## Conclusión
+
+**Cuanto más aprietan los parásitos, más compensa mezclarse,** y con los intermedios la balanza está en equilibrio. Por debajo, tener un solo padre gana; por encima, gana mezclarse de vez en cuando.
+
+**Pone número al límite del 102.** La ventaja no es una rareza de una configuración, pero necesita bastante presión: los intermedios matan ocho veces más que los flojos, y los agresivos, cinco veces más que los intermedios.
+
+**Lo que no prueba:**
+
+- Dónde está el punto exacto, ni si depende de cuántos mueren o de cuánto viven los parásitos.
+- Que mezclarse siempre tenga el mismo punto. Solo he probado una de cada diez.
+
+**Siguiente paso posible:** dejar la mezcla y mirar qué hacen los parásitos con los programas: si los vuelven más largos o mejores.
