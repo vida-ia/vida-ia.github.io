@@ -2132,6 +2132,21 @@
    "data": [
     "datos/123-results.json"
    ]
+  },
+  {
+   "number": "124",
+   "series": "Convivir con parásitos",
+   "question": "¿Paran de alargarse, y qué los para?",
+   "prediction": "Paran pronto. En más de la mitad de los mundos, la longitud cambiaría menos de 3 instrucciones entre los 10.000 y los 50.000 ticks. Y lo que ser largo cuesta ayudaría a pararlos: si fuera gratis, crecerían más desde los 10.000.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/124/",
+   "report": "informes/124.md",
+   "data": []
   }
  ]
 }
