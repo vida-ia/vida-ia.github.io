@@ -69,3 +69,34 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 108001 108300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/108-mantenerse/run.ts
 node experiments/108-mantenerse/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la mañana del 2026-12-30 en GitHub Actions, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 294 mundos; pedía 240. **Control positivo:** se ve el coste conocido. Sin parásitos, la costumbre aguanta menos veces que la marca en 264 de 268 mundos, p = 9e-73.
+
+1. **¿La sostienen los parásitos? Sí.** Aguanta más veces con ellos que sin ellos en 243 de 244 mundos, p = 2e-71. Predicción cumplida.
+2. **¿Aguanta peor que la marca? No se ve.** La marca aguanta más veces en 58 de 116 mundos, justo la mitad, p = 1. Predicción fallada: esperaba que la costumbre cediera terreno.
+
+| | Siguen siendo mayoría | Parte media a los 2.000, 5.000 y 10.000 ticks | Muertes por parásito |
+|---|---|---|---|
+| Con parásitos | 480 de 588 partidas | 87 %, 80 % y 75 % | 2.627.885 |
+| Solo la marca | 499 de 584 | 94 %, 89 % y 80 % | 14.077.182 |
+| Sin parásitos | 59 de 598 | 71 %, 30 % y 11 % | 0 |
+
+**Secundaria:** donde casi todos se mezclan, los parásitos matan a cinco veces menos que donde todos tienen un solo padre.
+
+## Conclusión
+
+**Con estos parásitos, mezclarse se mantiene una vez establecido.** A los 10.000 ticks sigue siendo mayoría en 480 de 588 partidas, más o menos lo mismo que si la costumbre no costara nada. Sin parásitos se pierde en nueve de cada diez.
+
+Junto con el 106, la costumbre puede aparecer, imponerse y quedarse, siempre que los parásitos copien de cerca.
+
+**Lo que no prueba:**
+
+- Que aguante exactamente igual que la marca. No planeé una prueba de equivalencia para esto.
+- Que aguante mucho más tiempo.
+- Por qué. Esperaba que, al matar menos los parásitos, volviera a compensar un solo padre, y no se ha visto. No he medido la causa.
+
+**Siguiente paso posible:** si hace falta mezclarse siempre, o basta con hacerlo de vez en cuando.
