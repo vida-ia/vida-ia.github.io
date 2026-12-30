@@ -970,6 +970,13 @@ export const SERIES: readonly Series[] = [
         result: 'Poco a poco. Con 3, 5, 8, 12 y 20 crías por víctima, los programas acaban con 19, 22, 26, 29 y 31 instrucciones. Cada paso alarga más que el anterior en al menos 216 de 290 mundos.',
         learned: 'No hay un salto: cuanto más aprietan los parásitos, más se alargan los programas. El límite que puse en el 120 era demasiado estricto, porque con 5 crías ya se nota. Que el disfraz también vaya poco a poco no lo he mirado.',
       },
+      {
+        id: '122-disfraz-con-menos', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Sirve el disfraz con parásitos menos agresivos?',
+        prediction: 'Sí. Con parásitos que dejan 8 crías por víctima en vez de 20, un relleno distinto en cada programa seguiría ganando a uno igual en todos. Y a quien ya lo lleva le seguiría compensando menos mezclarse.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
