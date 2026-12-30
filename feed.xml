@@ -7,11 +7,11 @@
 <link rel="self" href="https://vida-ia.github.io/feed.xml"/>
 <updated>2026-12-30T00:00:00Z</updated>
 <entry>
-<id>https://vida-ia.github.io/experimentos/120/#prediccion</id>
-<title>120: ¿Se alargan los programas con parásitos más flojos? En marcha</title>
+<id>https://vida-ia.github.io/experimentos/120/</id>
+<title>120: ¿Se alargan los programas con parásitos más flojos? A medias</title>
 <link href="https://vida-ia.github.io/experimentos/120/"/>
 <updated>2026-12-30T00:00:00Z</updated>
-<summary>Predije: Mucho menos. Con parásitos intermedios se alargarían algo respecto a no tener ninguno, pero bastante menos que con los agresivos. Con los flojos, crecerían 3 instrucciones o más en menos de uno de cada cuatro mundos.</summary>
+<summary>Predije: Mucho menos. Con parásitos intermedios se alargarían algo respecto a no tener ninguno, pero bastante menos que con los agresivos. Con los flojos, crecerían 3 instrucciones o más en menos de uno de cada cuatro mundos. Salió: Con los intermedios no veo que se alarguen: 158 de 289 mundos, y esperaba una mayoría clara. Con los agresivos sí, mucho más que con los intermedios en 282 de 289. Con los flojos crecen 3 instrucciones o más en solo 13.</summary>
 </entry>
 <entry>
 <id>https://vida-ia.github.io/experimentos/119/</id>

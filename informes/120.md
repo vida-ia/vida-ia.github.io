@@ -65,3 +65,33 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 120001 120300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/120-parasitos-mas-flojos/run.ts
 node experiments/120-parasitos-mas-flojos/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la noche del 2026-12-30 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 289 mundos; pedía 240. **Control positivo:** con los agresivos se alargan en 281 de 289, p = 2e-72.
+
+1. **¿Se alargan con los intermedios? No lo veo.** Son más largos que sin parásitos en 158 de 289 mundos, p = 0,13. **Predicción fallada.** El ensayo dio 23 de 30.
+2. **¿Menos que con los agresivos? Sí.** Con los agresivos son más largos en 282 de 289, p = 6e-74. Predicción cumplida.
+3. **¿Casi nada con los flojos? Sí.** Crecen 3 instrucciones o más en 13 de 289, el 4 %, p = 7e-21 contra uno de cada cuatro. Predicción cumplida.
+
+| Mediana | Sin parásitos | Flojos | Intermedios | Agresivos |
+|---|---|---|---|---|
+| Instrucciones por programa | 18,2 | 18,3 | 18,9 | **30,4** |
+| Programas distintos | 199 | 200 | 204 | 258 |
+| Muertes por parásitos | | 295 | 6.922 | 48.671 |
+| Parásitos vivos al final | | 3 | 100 | 5.840 |
+| Mundos donde crecen 3 instrucciones o más | | 13 | 19 | **259** |
+
+## Conclusión
+
+**El alargamiento necesita parásitos agresivos.** Con los intermedios casi nunca crecen 3 instrucciones o más, 19 mundos de 289, y no puedo decir que crezcan algo.
+
+**Esto limita toda la serie, del 111 al 119.** Lo que cuentan esos experimentos sobre alargarse, disfrazarse y competir con la mezcla vale para una presión muy fuerte. En la mezcla pasa algo parecido: según el 110, con parásitos flojos gana un solo padre.
+
+**Lo que no prueba:**
+
+- Que con los intermedios no crezcan nada. "No lo veo" no es "no lo hay", y no preparé una prueba de equivalencia.
+- Dónde está el umbral. Entre 3 y 20 crías por víctima no he mirado nada.
+- Que con mucho más tiempo los intermedios no acaben haciendo lo mismo.
