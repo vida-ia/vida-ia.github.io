@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Protege un relleno que no hace nada? Experimento 114 de vidaIA</title>
-  <meta name="description" content="Predije: Sí, por hacerte distinto. Con parásitos, los programas con un relleno propio ganarían a los mismos programas con un relleno igual para todos, y también a los que no llevan ninguno. En un mundo sano, llevar relleno solo estorbaría. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Sí, por hacerte distinto. Con parásitos, los programas con un relleno propio ganarían a los mismos programas con un relleno igual para todos, y también a los que no llevan ninguno. En un mundo sano, llevar relleno solo estorbaría. Salió: Las tres cosas. Con parásitos, el relleno propio gana al relleno igual para todos en 247 de 281 mundos, y a no llevar ninguno en 200 de 285. En un mundo sano, llevar relleno pierde en los 286.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Protege un relleno que no hace nada? Experimento 114 de vidaIA">
-  <meta property="og:description" content="Predije: Sí, por hacerte distinto. Con parásitos, los programas con un relleno propio ganarían a los mismos programas con un relleno igual para todos, y también a los que no llevan ninguno. En un mundo sano, llevar relleno solo estorbaría. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Sí, por hacerte distinto. Con parásitos, los programas con un relleno propio ganarían a los mismos programas con un relleno igual para todos, y también a los que no llevan ninguno. En un mundo sano, llevar relleno solo estorbaría. Salió: Las tres cosas. Con parásitos, el relleno propio gana al relleno igual para todos en 247 de 281 mundos, y a no llevar ninguno en 200 de 285. En un mundo sano, llevar relleno pierde en los 286.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/114/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 114</p>
 <h1>¿Protege un relleno que no hace nada?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-30">30 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-30">30 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Sí, por hacerte distinto. Con parásitos, los programas con un relleno propio ganarían a los mismos programas con un relleno igual para todos, y también a los que no llevan ninguno. En un mundo sano, llevar relleno solo estorbaría.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las tres cosas. Con parásitos, el relleno propio gana al relleno igual para todos en 247 de 281 mundos, y a no llevar ninguno en 200 de 285. En un mundo sano, llevar relleno pierde en los 286.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Doce instrucciones que nunca se ejecutan sirven de disfraz: el parásito reconoce peor a quien es distinto. Donde no hay parásitos solo son un peso. No prueba que los programas se alarguen por eso, porque el relleno lo puse yo.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/114.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/114.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/114-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Con parásitos, los programas se alargan (111 y 112). En una exploración de 8 mundos, pasaban de 16 a 28 instrucciones, pero las que llegaban a ejecutarse solo pasaban de 15 a 18. Lo demás era relleno. ¿Puede un relleno que no se ejecuta nunca proteger de los parásitos, solo por hacer distinto al que lo lleva?</p>
@@ -99,6 +99,30 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 114001 114300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/114-relleno-que-protege/run.ts
 node experiments/114-relleno-que-protege/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la tarde del 2026-12-30 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 286 mundos; pedía 240. En los otros 14, algún duelo acabó vacío. <strong>Control positivo:</strong> la población adaptada gana a la de antes del cambio en 281 de 286, p = 3e-76.</p>
+<ol>
+<li><strong>¿Protege ser distinto? Sí.</strong> Con parásitos, el relleno distinto gana al igual en 247 de 281 mundos, p = 5e-41. Predicción cumplida.</li>
+<li><strong>¿Compensa llevarlo? Sí.</strong> Con parásitos, el relleno distinto gana a no llevar ninguno en 200 de 285, p = 8e-12. Predicción cumplida.</li>
+<li><strong>¿Estorba donde no hay parásitos? Sí.</strong> En un mundo sano, llevar relleno no gana en ninguno de 286, p = 2e-86. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Duelo</th><th scope="col">Gana el primero</th><th scope="col">Claramente mejor</th><th scope="col">Claramente peor</th></tr></thead>
+<tbody>
+<tr><td>Relleno distinto contra igual, con parásitos</td><td>247 de 281</td><td>171</td><td>3</td></tr>
+<tr><td>Relleno distinto contra ninguno, con parásitos</td><td>200 de 285</td><td>182</td><td>72</td></tr>
+<tr><td>Relleno igual contra ninguno, con parásitos</td><td>183 de 285</td><td>157</td><td>76</td></tr>
+<tr><td>Relleno igual contra ninguno, en un mundo sano</td><td>0 de 286</td><td>0</td><td>286</td></tr>
+<tr><td>Lo mismo, con la longitud gratis</td><td>132 de 285</td><td>6</td><td>8</td></tr>
+</tbody></table></div>
+<p>En un mundo sano, los dos rellenos empatan en los 286 mundos. <code>results.json</code> cuenta 7 como derrotas, pero es redondeo: el resultado es 0,49999999999999994 en vez de 0,5.</p>
+<h3>Conclusión</h3>
+<p><strong>Un relleno que no hace nada protege, en parte por hacerte distinto.</strong> Los dos grupos llevan los mismos programas, y el relleno mide y cuesta lo mismo. Solo cambia que sea propio o común, y con parásitos gana el propio.</p>
+<p><strong>Solo compensa donde hay parásitos.</strong> Sin ellos pierde siempre, por lo que cuesta ser largo: si la longitud es gratis, casi no estorba.</p>
+<p><strong>No todo es ser distinto desde el principio.</strong> El relleno igual para todos también gana a no llevar nada. Puede ser porque muta y se va haciendo distinto sin estropear el programa, pero eso no lo he comprobado.</p>
+<p><strong>Lo que no prueba:</strong> que los programas del 111 y el 112 se alargaran por esto. Aquí el relleno lo puse yo.</p>
+<p><strong>Siguiente paso:</strong> parásitos que no ven lo que nunca se ejecuta, para comprobar si entonces los programas dejan de acumularlo.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../113/"><span>Anterior</span>¿Se recupera una población cuando se van los parásitos?</a><span></span></nav>

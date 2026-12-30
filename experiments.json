@@ -1968,15 +1968,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Protege un relleno que no hace nada?",
    "prediction": "Sí, por hacerte distinto. Con parásitos, los programas con un relleno propio ganarían a los mismos programas con un relleno igual para todos, y también a los que no llevan ninguno. En un mundo sano, llevar relleno solo estorbaría.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las tres cosas. Con parásitos, el relleno propio gana al relleno igual para todos en 247 de 281 mundos, y a no llevar ninguno en 200 de 285. En un mundo sano, llevar relleno pierde en los 286.",
+   "learned": "Doce instrucciones que nunca se ejecutan sirven de disfraz: el parásito reconoce peor a quien es distinto. Donde no hay parásitos solo son un peso. No prueba que los programas se alarguen por eso, porque el relleno lo puse yo.",
+   "verdict": "acierto",
    "date": "2026-12-30",
    "absence": false,
    "corrected": null,
    "page": "experimentos/114/",
    "report": "informes/114.md",
-   "data": []
+   "data": [
+    "datos/114-results.json"
+   ]
   }
  ]
 }
