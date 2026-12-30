@@ -83,3 +83,39 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 105001 105300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/105-copiar-un-trozo/run.ts
 node experiments/105-copiar-un-trozo/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la mañana del 2026-12-30 en GitHub Actions, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 297 mundos; pedía 240. **Control positivo:** se repite el 102. Con las dos cosas, la mitad que se mezcla gana en 175 de 267, p = 4e-7.
+
+1. **¿Protege más a quien se mezcla que lleguen de fuera que copiar un trozo? Sí.** Le va mejor en 130 de 140 mundos, p = 9e-28. Predicción cumplida.
+2. **¿Bastan los de fuera para que mezclarse compense? No, dejan un empate.** Gana la que se mezcla en 135 de 264 mundos. La equivalencia sale, p = 3e-6. Predicción cumplida.
+
+| | Un trozo | Entero | De fuera | Las dos cosas |
+|---|---|---|---|---|
+| Gana la que se mezcla | 64 de 260 | 113 de 253 | 135 de 264 | 175 de 267 |
+| Muertes por parásito | 1.745.768 | 2.040.617 | 4.108.589 | 3.935.104 |
+
+**Secundarias,** mundos en que a quien se mezcla le va mejor:
+
+- Con las dos cosas que solo con los de fuera: 98 de 115.
+- Con las dos cosas que solo copiando entero: 107 de 114.
+- Con los de fuera que copiando entero: 71 de 108.
+- Copiando entero que copiando un trozo: 99 de 111.
+
+## Conclusión
+
+**La ventaja del 102 necesita las dos formas de copiar a la vez.** Cada una por separado quita a la mezcla su desventaja y la deja en empate. Juntas hacen que gane.
+
+**No es cuestión de matar más.** Los de fuera solos matan más que las dos cosas juntas, y aun así protegen menos a quien se mezcla.
+
+**Copiar una sola instrucción cada vez se queda corto,** aunque lo hagan todas las crías.
+
+**Lo que no prueba:**
+
+- Por qué se suman. Sospecho que los de fuera encuentran al más común y las crías que copian siguen sus cambios. No lo he medido.
+- Que un parásito real pueda hacer algo parecido. Los míos copian el programa entero, y los de fuera conocen a un vivo sin haberlo encontrado antes.
+
+**Siguiente paso posible:** ver si la costumbre de mezclarse aparece sola, en vez de ponerla yo.

@@ -115,3 +115,7 @@ Los fijos también ayudan algo a quien se mezcla, pero no lo bastante: gana en 4
 - Que mezclarse aparezca y se extienda desde unos pocos. Aquí empieza siendo la mitad.
 
 **Siguiente paso posible:** empezar con muy pocos que se mezclan y ver si se extienden.
+
+## Corrección posterior (105)
+
+La conclusión se queda corta: estos parásitos copiaban de dos maneras. Además de las crías que aprenden de su víctima, los que llegaban de fuera traían el programa de alguien vivo elegido al azar. Está dicho en el diseño, pero no lo tuve en cuenta al explicar el resultado. Según el [105](https://vida-ia.github.io/experimentos/105/), cada una por separado deja un empate, y hacen falta las dos para que mezclarse gane.

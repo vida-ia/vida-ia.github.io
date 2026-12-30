@@ -818,7 +818,7 @@ export const SERIES: readonly Series[] = [
         question: '¿Y si el parásito evoluciona?',
         prediction: 'A quien se mezcla le iría mejor con parásitos que aprenden de su última víctima que con parásitos que nunca cambian. Pero no bastaría para una ventaja clara: contra un solo padre no habría una diferencia grande.',
         result: 'La primera, sí: le va mejor en 187 de 192 mundos. La segunda, no: los que se mezclan ganan en 187 de 268, una ventaja clara. Con parásitos que nunca cambian ganan en 40 de 250, y sin parásitos en 4 de 289.',
-        learned: 'Tener dos padres puede compensar sin una regla que castigue lo repetido: basta con parásitos que persigan a quien se parece a su última víctima. Vale para parásitos agresivos, que elegí entre 12 configuraciones. Los que evolucionan también matan a más del doble, y eso no lo he separado.',
+        learned: 'Tener dos padres puede compensar sin una regla que castigue lo repetido: basta con parásitos que persigan a quien se parece a los vivos que conocen. Vale para parásitos agresivos, que elegí entre 12 configuraciones. Corrección: copiaban de dos maneras a la vez, y según el 105 hacen falta las dos.',
       },
       {
         id: '103-empezar-siendo-pocos', verdict: 'acierto', date: '2026-12-30',
@@ -835,11 +835,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Rebaja el 102: tener dos padres compensa si el parásito sigue de cerca a su víctima, y los míos solo lo consiguen copiándola. Para quien se mezcla, los que mutan a ciegas son como los que nunca cambian.',
       },
       {
-        id: '105-copiar-un-trozo', verdict: 'en-marcha', date: '2026-12-30',
+        id: '105-copiar-un-trozo', verdict: 'acierto', date: '2026-12-30',
         question: '¿Cuánto tiene que copiar el parásito?',
         prediction: 'A quien se mezcla le iría mejor con unos pocos parásitos que llegan de fuera conociendo a alguien vivo que con parásitos que copian una sola instrucción de cada víctima. Y con esos pocos de fuera, mezclarse y tener un solo padre quedarían más o menos igualados.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Las dos cosas. Le va mejor con los de fuera en 130 de 140 mundos, y con ellos los que se mezclan ganan en 135 de 264, un empate. Copiando una sola instrucción ganan en 64 de 260.',
+        learned: 'La ventaja del 102 venía de dos formas de copiar a la vez: las crías que copian a su víctima y los que llegan de fuera conociendo a alguien vivo. Cada una por separado deja un empate; juntas, los que se mezclan ganan en 175 de 267. Y no es por matar más: los de fuera solos matan más y protegen menos.',
       },
     ],
   },
