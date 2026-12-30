@@ -2115,6 +2115,21 @@
    "data": [
     "datos/122-results.json"
    ]
+  },
+  {
+   "number": "123",
+   "series": "Convivir con parásitos",
+   "question": "¿Paran de alargarse en 30 instrucciones porque yo les puse un tope?",
+   "prediction": "En parte, sí. En mi mundo vivir cuesta más desde la instrucción 33. Sin ese escalón, con parásitos los programas acabarían más largos, y lo que los parásitos los alargan sería más que con él.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/123/",
+   "report": "informes/123.md",
+   "data": []
   }
  ]
 }
