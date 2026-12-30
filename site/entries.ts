@@ -856,6 +856,13 @@ export const SERIES: readonly Series[] = [
         result: 'Así fue. La costumbre gana más veces entre emparentados en 61 de los 128 mundos en que cambia algo. Se impone en 353 de 1.048 partidas entre emparentados y en 404 de 1.185 con programas al azar.',
         learned: 'La pista del 106 no llevaba a la causa: el parecido de partida no decide cuándo aparece la costumbre, y sigo sin saber qué lo decide. Lo que no esperaba: si empiezan emparentados, los parásitos acaban con todos en una de cada ocho partidas, contra una de cada cien con programas al azar.',
       },
+      {
+        id: '108-mantenerse', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Se mantiene cuando ya se mezclan todos?',
+        prediction: 'Si todos empiezan mezclándose, la costumbre aguantaría más con parásitos que sin ellos. Pero no del todo: aguantaría menos que una marca que no hace nada, porque a veces volvería a imponerse tener un solo padre.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
