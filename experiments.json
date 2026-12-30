@@ -1894,6 +1894,21 @@
    "data": [
     "datos/109-results.json"
    ]
+  },
+  {
+   "number": "110",
+   "series": "Tener dos padres",
+   "question": "¿Cuánta presión de los parásitos hace falta?",
+   "prediction": "A quien se mezcla una de cada diez veces le iría mejor con parásitos de fuerza intermedia que con parásitos flojos. Y con los intermedios quedaría más o menos a la par de quien no se mezcla nunca.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/110/",
+   "report": "informes/110.md",
+   "data": []
   }
  ]
 }
