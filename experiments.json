@@ -1809,6 +1809,21 @@
    "data": [
     "datos/104-results.json"
    ]
+  },
+  {
+   "number": "105",
+   "series": "Tener dos padres",
+   "question": "¿Cuánto tiene que copiar el parásito?",
+   "prediction": "A quien se mezcla le iría mejor con unos pocos parásitos que llegan de fuera conociendo a alguien vivo que con parásitos que copian una sola instrucción de cada víctima. Y con esos pocos de fuera, mezclarse y tener un solo padre quedarían más o menos igualados.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/105/",
+   "report": "informes/105.md",
+   "data": []
   }
  ]
 }
