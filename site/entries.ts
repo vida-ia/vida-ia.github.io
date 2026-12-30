@@ -819,7 +819,8 @@ export const SERIES: readonly Series[] = [
         question: '¿Y si el parásito evoluciona?',
         prediction: 'A quien se mezcla le iría mejor con parásitos que aprenden de su última víctima que con parásitos que nunca cambian. Pero no bastaría para una ventaja clara: contra un solo padre no habría una diferencia grande.',
         result: 'La primera, sí: le va mejor en 187 de 192 mundos. La segunda, no: los que se mezclan ganan en 187 de 268, una ventaja clara. Con parásitos que nunca cambian ganan en 40 de 250, y sin parásitos en 4 de 289.',
-        learned: 'Tener dos padres puede compensar sin una regla que castigue lo repetido: basta con parásitos que persigan a quien se parece a los vivos que conocen. Vale para parásitos agresivos, que elegí entre 12 configuraciones. Corrección: copiaban de dos maneras a la vez, y según el 105 hacen falta las dos.',
+        learned: 'Tener dos padres puede compensar sin una regla que castigue lo repetido: basta con parásitos que persigan a quien se parece a los vivos que conocen. Vale para parásitos agresivos, que elegí entre 12 configuraciones.',
+        corrected: 'Los parásitos copiaban de dos maneras a la vez y solo expliqué una. Según el 105, cada una por separado deja un empate, y hacen falta las dos.',
       },
       {
         id: '103-empezar-siendo-pocos', verdict: 'acierto', date: '2026-12-30',
@@ -850,7 +851,7 @@ export const SERIES: readonly Series[] = [
         learned: 'Con parásitos que persiguen de cerca, tener dos padres puede aparecer solo e imponerse, aunque lo habitual sigue siendo que no. Es todo o nada: si comparo la parte media de cada mundo en vez de las victorias, empata con la marca (140 de 298). Lo que aparece es el uso; el mecanismo de mezclar lo puse yo.',
       },
       {
-        id: '107-empezar-en-familia', verdict: 'acierto', date: '2026-12-30',
+        id: '107-empezar-en-familia', verdict: 'acierto', absence: true, date: '2026-12-30',
         question: '¿Es más fácil que aparezca si empiezan emparentados?',
         prediction: 'El 106 daba una pista: la costumbre de mezclarse ganaba más cuando los programas de partida se parecían. Creo que no era la causa: si elijo a los más parecidos, ganaría más o menos lo mismo que con programas elegidos al azar.',
         result: 'Así fue. La costumbre gana más veces entre emparentados en 61 de los 128 mundos en que cambia algo. Se impone en 353 de 1.048 partidas entre emparentados y en 404 de 1.185 con programas al azar.',
@@ -876,6 +877,21 @@ export const SERIES: readonly Series[] = [
         prediction: 'A quien se mezcla una de cada diez veces le iría mejor con parásitos de fuerza intermedia que con parásitos flojos. Y con los intermedios quedaría más o menos a la par de quien no se mezcla nunca.',
         result: 'Las dos cosas. Le va mejor con los intermedios que con los flojos en 197 de 274 mundos, y con ellos empata: gana en 132 de 270. Con los flojos gana en 53 de 261 y con los agresivos en 211 de 252.',
         learned: 'Cuanto más aprietan los parásitos, más compensa mezclarse. La ventaja no es una rareza de los parásitos que elegí, pero necesita bastante presión: con los flojos sigue ganando un solo padre.',
+      },
+    ],
+  },
+  {
+    id: 'parasitos', name: 'Convivir con parásitos',
+    story: [
+      'Los parásitos nacieron para saber si tener dos padres compensa. Ahora quiero saber qué les hacen a los programas: si los vuelven más largos, mejores o solo distintos.',
+    ],
+    entries: [
+      {
+        id: '111-que-hacen-los-parasitos', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Los parásitos hacen mejores a los programas?',
+        prediction: 'Una población que convive con parásitos acabaría con programas más largos que otra donde mueren los mismos al azar. En un mundo sano perdería contra ella. En un mundo con parásitos ganaría a lo que ella misma era antes.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
       },
     ],
   },
