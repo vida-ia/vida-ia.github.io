@@ -1724,6 +1724,21 @@
    "data": [
     "datos/099-results.json"
    ]
+  },
+  {
+   "number": "100",
+   "series": "Tener dos padres",
+   "question": "¿Y si una enfermedad persigue lo común?",
+   "prediction": "Si una enfermedad mata más a quien lleva un programa muy repetido, por fin saldría a cuenta mezclarse: ganaría en más de la mitad de los mundos. Y sería por eso: si mata al mismo ritmo pero a cualquiera, le iría peor.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/100/",
+   "report": "informes/100.md",
+   "data": []
   }
  ]
 }
