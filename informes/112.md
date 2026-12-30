@@ -64,3 +64,39 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 112001 112300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/112-es-solo-un-truco/run.ts
 node experiments/112-es-solo-un-truco/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado al mediodía del 2026-12-30 en GitHub Actions. Datos en `results.json`.
+
+**Un error mío:** el análisis que publiqué llamaba segunda prueba principal al duelo contra las muertes a ciegas, y no a la que dice este prerregistro. Vale lo escrito aquí. Las dos cuentas ya las hacía aquel análisis, así que después de ver los datos solo he cambiado cuál va como principal.
+
+**Validez:** se cumple. Cuentan 298 mundos; pedía 240. **Control positivo:** la población adaptada gana a la de antes del cambio en 290 de 298, p = 6e-75.
+
+1. **¿Se alargan aunque desplazarse no sirva? Sí.** Acaban más largos que con muertes a ciegas en 284 de 298 mundos, p = 2e-66. Predicción cumplida.
+2. **¿Más o menos que con los que comparan por posición? Más.** En 243 de 298, p = 2e-29. Predicción cumplida.
+
+| Mediana | Al separarse | Por posición | Alinean | Muertes a ciegas |
+|---|---|---|---|---|
+| Instrucciones por programa | 18,7 | 27,4 | **30,4** | 18,5 |
+| Programas distintos | 206 | 254 | 258 | 191 |
+| Muertes de más | | 24.280 | 48.868 | 54.607 |
+
+**La población con parásitos que alinean, en un mundo sano:**
+
+| Contra | Gana |
+|---|---|
+| Su propio pasado | 82 de 298 |
+| La de muertes a ciegas | 57 de 298 |
+| La de parásitos que comparan por posición | 90 de 298 |
+
+## Conclusión
+
+**Alargarse no es solo un truco para desplazar las instrucciones.** Con parásitos a los que eso no despista, los programas se alargan igual, e incluso algo más.
+
+**Lo que no prueba:**
+
+- Que alinear los alargue más. Esos parásitos también matan el doble, y puede ser por eso.
+- Para qué sirven las instrucciones de más. Cada una sigue contando como una diferencia, así que alargarse puede ser una forma más de alejarse del parásito.
+
+**Siguiente paso:** ver si el daño en un mundo sano tiene vuelta atrás, y cuánto se debe a que ser largo se paga.

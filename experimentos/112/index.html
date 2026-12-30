@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Alargarse es solo un truco para despistar al parásito? Experimento 112 de vidaIA</title>
-  <meta name="description" content="Predije: No. Aunque el parásito alinee los programas antes de comparar, y desplazarse ya no sirva, acabarían más largos que con las mismas muertes al azar. Y también más largos que con los parásitos que comparan posición por posición. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: No. Aunque el parásito alinee los programas antes de comparar, y desplazarse ya no sirva, acabarían más largos que con las mismas muertes al azar. Y también más largos que con los parásitos que comparan posición por posición. Salió: Las dos cosas. Con parásitos que alinean acaban más largos que con muertes al azar en 284 de 298 mundos: 30 instrucciones contra 18. Y más largos que con los otros parásitos en 243 de 298.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Alargarse es solo un truco para despistar al parásito? Experimento 112 de vidaIA">
-  <meta property="og:description" content="Predije: No. Aunque el parásito alinee los programas antes de comparar, y desplazarse ya no sirva, acabarían más largos que con las mismas muertes al azar. Y también más largos que con los parásitos que comparan posición por posición. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: No. Aunque el parásito alinee los programas antes de comparar, y desplazarse ya no sirva, acabarían más largos que con las mismas muertes al azar. Y también más largos que con los parásitos que comparan posición por posición. Salió: Las dos cosas. Con parásitos que alinean acaban más largos que con muertes al azar en 284 de 298 mundos: 30 instrucciones contra 18. Y más largos que con los otros parásitos en 243 de 298.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/112/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 112</p>
 <h1>¿Alargarse es solo un truco para despistar al parásito?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-30">30 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-30">30 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>No. Aunque el parásito alinee los programas antes de comparar, y desplazarse ya no sirva, acabarían más largos que con las mismas muertes al azar. Y también más largos que con los parásitos que comparan posición por posición.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Con parásitos que alinean acaban más largos que con muertes al azar en 284 de 298 mundos: 30 instrucciones contra 18. Y más largos que con los otros parásitos en 243 de 298.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Alargarse no es solo un truco para descolocar al parásito, que era lo que yo sospechaba. Para qué sirve sigue abierto. Los que alinean matan el doble, así que no sé si alargan más por alinear o por apretar más.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/112.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/112.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/112-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 111, los programas que convivían con parásitos se alargaban. Aquellos parásitos comparaban posición por posición: una instrucción nueva al principio desplazaba todas las demás y el parásito dejaba de reconocerlas. ¿Se alargan solo por eso?</p>
@@ -86,6 +86,37 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 112001 112300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/112-es-solo-un-truco/run.ts
 node experiments/112-es-solo-un-truco/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado al mediodía del 2026-12-30 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Un error mío:</strong> el análisis que publiqué llamaba segunda prueba principal al duelo contra las muertes a ciegas, y no a la que dice este prerregistro. Vale lo escrito aquí. Las dos cuentas ya las hacía aquel análisis, así que después de ver los datos solo he cambiado cuál va como principal.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 298 mundos; pedía 240. <strong>Control positivo:</strong> la población adaptada gana a la de antes del cambio en 290 de 298, p = 6e-75.</p>
+<ol>
+<li><strong>¿Se alargan aunque desplazarse no sirva? Sí.</strong> Acaban más largos que con muertes a ciegas en 284 de 298 mundos, p = 2e-66. Predicción cumplida.</li>
+<li><strong>¿Más o menos que con los que comparan por posición? Más.</strong> En 243 de 298, p = 2e-29. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Mediana</th><th scope="col">Al separarse</th><th scope="col">Por posición</th><th scope="col">Alinean</th><th scope="col">Muertes a ciegas</th></tr></thead>
+<tbody>
+<tr><td>Instrucciones por programa</td><td>18,7</td><td>27,4</td><td><strong>30,4</strong></td><td>18,5</td></tr>
+<tr><td>Programas distintos</td><td>206</td><td>254</td><td>258</td><td>191</td></tr>
+<tr><td>Muertes de más</td><td></td><td>24.280</td><td>48.868</td><td>54.607</td></tr>
+</tbody></table></div>
+<p><strong>La población con parásitos que alinean, en un mundo sano:</strong></p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Contra</th><th scope="col">Gana</th></tr></thead>
+<tbody>
+<tr><td>Su propio pasado</td><td>82 de 298</td></tr>
+<tr><td>La de muertes a ciegas</td><td>57 de 298</td></tr>
+<tr><td>La de parásitos que comparan por posición</td><td>90 de 298</td></tr>
+</tbody></table></div>
+<h3>Conclusión</h3>
+<p><strong>Alargarse no es solo un truco para desplazar las instrucciones.</strong> Con parásitos a los que eso no despista, los programas se alargan igual, e incluso algo más.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que alinear los alargue más. Esos parásitos también matan el doble, y puede ser por eso.</li>
+<li>Para qué sirven las instrucciones de más. Cada una sigue contando como una diferencia, así que alargarse puede ser una forma más de alejarse del parásito.</li>
+</ul>
+<p><strong>Siguiente paso:</strong> ver si el daño en un mundo sano tiene vuelta atrás, y cuánto se debe a que ser largo se paga.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../111/"><span>Anterior</span>¿Los parásitos hacen mejores a los programas?</a><span></span></nav>
