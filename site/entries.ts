@@ -947,6 +947,13 @@ export const SERIES: readonly Series[] = [
         result: 'No. Con parásitos, la mitad que se mezcla gana en 227 de 255 mundos si nadie lleva relleno y en 75 de 252 si cada uno lleva el suyo. Con un relleno igual para todos gana en 199 de 253.',
         learned: 'Las dos defensas se estorban en los dos sentidos: a quien se mezcla no le compensa el disfraz, y a quien va disfrazado no le compensa mezclarse. Lo que cuenta es ser distinto, y basta con pagar una vez.',
       },
+      {
+        id: '119-quien-llega-antes', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Gana la defensa que llega antes?',
+        prediction: 'Sí. Con parásitos, la costumbre de mezclarse se impondría más veces si puede aparecer desde el principio que si llega cuando los programas ya se han alargado. Y si llega igual de tarde, pero sin que hayan podido alargarse, volvería a imponerse más.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
