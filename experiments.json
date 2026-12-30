@@ -1928,6 +1928,21 @@
    "data": [
     "datos/111-results.json"
    ]
+  },
+  {
+   "number": "112",
+   "series": "Convivir con parásitos",
+   "question": "¿Alargarse es solo un truco para despistar al parásito?",
+   "prediction": "No. Aunque el parásito alinee los programas antes de comparar, y desplazarse ya no sirva, acabarían más largos que con las mismas muertes al azar. Y también más largos que con los parásitos que comparan posición por posición.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/112/",
+   "report": "informes/112.md",
+   "data": []
   }
  ]
 }
