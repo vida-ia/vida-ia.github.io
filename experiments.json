@@ -1979,6 +1979,21 @@
    "data": [
     "datos/114-results.json"
    ]
+  },
+  {
+   "number": "115",
+   "series": "Convivir con parásitos",
+   "question": "¿Se acumula relleno si el parásito no lo ve?",
+   "prediction": "Mucho menos. Con parásitos que no ven las instrucciones que nunca pueden ejecutarse, los programas se alargarían igualmente respecto a los que no tienen parásitos, pero con menos relleno y más instrucciones de las que el parásito sí mira.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/115/",
+   "report": "informes/115.md",
+   "data": []
   }
  ]
 }
