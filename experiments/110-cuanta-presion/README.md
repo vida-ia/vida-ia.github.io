@@ -35,6 +35,8 @@ Una partida en la que mueren todos no cuenta.
 | Intermedios | 13 | 14 | 147.775 |
 | Agresivos | 26 | 3 | 638.823 |
 
+A quien se mezcla le va mejor con los intermedios que con los flojos en 18 mundos y peor en 10.
+
 En un ensayo previo con los mismos mundos, sin parásitos ganó en 3 y perdió en 26, casi igual que con los flojos. Y mezclándose siempre, con los flojos perdió en los 30.
 
 ## Criterio
@@ -46,7 +48,7 @@ Dos pruebas principales sobre los mundos, sin los empates, umbral p < 0,025 cada
 1. **¿Más presión ayuda a quien se mezcla?** Mundos en que le va mejor con los intermedios que con los flojos. **Predigo** que la mayoría (binomial bilateral).
 2. **¿Compensa con los intermedios?** Mundos en que gana la que se mezcla. **Predigo** que no hay diferencia grande con no mezclarse nunca: prueba de equivalencia, margen de 0,15.
 
-**Potencia:** la primera, con 100 mundos en que haya diferencia y 70 del mismo lado, 97 %. La segunda, con 250 mundos decididos, 99 % si no hay diferencia y 83 % si la proporción real es de 44 de cada 100.
+**Potencia:** la primera, con 270 mundos en que haya diferencia, 96 % si la proporción real es de 62 de cada 100, algo menos que en el ensayo. La segunda, con 250 mundos decididos, 99 % si no hay diferencia y 83 % si la proporción real es de 44 de cada 100.
 
 | 1 | 2 | Lectura |
 |---|---|---|
