@@ -885,6 +885,7 @@ export const SERIES: readonly Series[] = [
     story: [
       'Los parásitos nacieron para saber si tener dos padres compensa. Ahora quiero saber qué les hacen a los programas: si los vuelven más largos, mejores o solo distintos.',
       'De momento, los especializan. Los programas se alargan casi a la mitad más y viven mejor entre parásitos, pero en un mundo sano pierden contra los que nunca los tuvieron.',
+      'Cuando los parásitos se van, se recuperan solo en parte. Siguen siendo largos, y aquí la longitud se paga.',
     ],
     entries: [
       {
@@ -902,11 +903,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Alargarse no es solo un truco para descolocar al parásito, que era lo que yo sospechaba. Para qué sirve sigue abierto. Los que alinean matan el doble, así que no sé si alargan más por alinear o por apretar más.',
       },
       {
-        id: '113-tiene-vuelta-atras', verdict: 'en-marcha', date: '2026-12-30',
+        id: '113-tiene-vuelta-atras', verdict: 'acierto', date: '2026-12-30',
         question: '¿Se recupera una población cuando se van los parásitos?',
         prediction: 'Solo en parte. Sin parásitos mejoraría respecto a lo que era cuando se fueron, pero tras el mismo tiempo que convivió con ellos seguiría perdiendo contra otra que nunca los tuvo. Y le iría mejor si ser largo no se pagara.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Solo en parte. Sin parásitos mejoran en 289 de 299 mundos, pero solo ganan a los que nunca los tuvieron en 115 de 299. Con la longitud gratis les va mejor en 189 mundos y peor en 3.',
+        learned: 'Los parásitos dejan una marca que dura más que ellos: los programas siguen siendo largos, y ser largo se paga. Ese precio explica buena parte del daño. Con más tiempo quizá se borre, pero no lo he mirado.',
       },
     ],
   },
