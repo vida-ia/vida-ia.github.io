@@ -2002,15 +2002,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Se alargan los programas si ya se mezclan?",
    "prediction": "Casi nada. Con parásitos, los que se mezclan acabarían más cortos que los de un solo padre, y en menos de uno de cada cuatro mundos crecerían 3 instrucciones o más respecto a los mismos sin parásitos.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Casi nada. Con parásitos, los que se mezclan son más largos que los de un solo padre en solo 13 de 289 mundos, y crecen 3 instrucciones o más en 26. Con un solo padre crecen en 254.",
+   "learned": "Quien se mezcla no se alarga aunque haya parásitos, que además matan muchísimo menos. Mezclarse y alargarse parecen dos defensas contra lo mismo. Queda saber si no lo necesitan o si mezclarse lo impide.",
+   "verdict": "acierto",
    "date": "2026-12-30",
    "absence": false,
    "corrected": null,
    "page": "experimentos/116/",
    "report": "informes/116.md",
-   "data": []
+   "data": [
+    "datos/116-results.json"
+   ]
   }
  ]
 }
