@@ -72,3 +72,38 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 113001 113300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/113-tiene-vuelta-atras/run.ts
 node experiments/113-tiene-vuelta-atras/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la tarde del 2026-12-30 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 299 mundos; pedía 240. **Control positivo:** la población adaptada gana a la de antes del cambio en 292 de 299, p = 8e-77.
+
+1. **¿Mejoran al irse los parásitos? Sí.** Ganan a lo que eran cuando se fueron en 289 de 299 mundos, p = 3e-72. Predicción cumplida.
+2. **¿Alcanzan a la siempre sana? No.** Le ganan en 115 de 299, p = 8e-5. Predicción cumplida.
+3. **¿Pesa el precio de ser largo? Sí.** Con la longitud gratis sacan mejor parte en 189 mundos y peor en 3, p = 4e-52. En los otros 107 da igual. Predicción cumplida.
+
+**Con parásitos contra siempre sana, en un mundo sano:**
+
+| | Gana | Claramente mejor | Claramente peor |
+|---|---|---|---|
+| Cuando se van los parásitos | 60 de 299 | 56 | 231 |
+| Lo mismo, con la longitud gratis | 143 de 299 | 120 | 124 |
+| 20.000 ticks después, precio normal | 115 de 299 | 112 | 171 |
+
+| Mediana | Antes | Con parásitos | 20.000 ticks sin ellos | Siempre sana, al final |
+|---|---|---|---|---|
+| Instrucciones por programa | 18,6 | 30,5 | 29,0 | 18,3 |
+| Programas distintos | 207 | 262 | 253 | 198 |
+
+Al final también ganan a lo que eran antes de que llegaran los parásitos en 177 de 299 mundos.
+
+## Conclusión
+
+**Se recuperan en parte.** Sin parásitos mejoran casi siempre, pero tras el mismo tiempo que convivieron con ellos siguen por detrás de los que nunca los tuvieron. Y siguen siendo largos: solo pierden una o dos instrucciones de las doce que ganaron.
+
+**El precio de ser largo explica buena parte del daño.** Con la longitud gratis, pasan de ganar en 60 mundos a ganar en 143, casi la mitad. No he probado que sea un empate, así que no digo que lo explique todo.
+
+**Lo que no prueba:** que la marca sea permanente. Con más tiempo podrían acortarse y alcanzar a los demás.
+
+**Siguiente paso:** para qué sirven las instrucciones de más. En una prueba aparte, casi todas las que se añaden no llegan a ejecutarse.

@@ -1951,15 +1951,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Se recupera una población cuando se van los parásitos?",
    "prediction": "Solo en parte. Sin parásitos mejoraría respecto a lo que era cuando se fueron, pero tras el mismo tiempo que convivió con ellos seguiría perdiendo contra otra que nunca los tuvo. Y le iría mejor si ser largo no se pagara.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Solo en parte. Sin parásitos mejoran en 289 de 299 mundos, pero solo ganan a los que nunca los tuvieron en 115 de 299. Con la longitud gratis les va mejor en 189 mundos y peor en 3.",
+   "learned": "Los parásitos dejan una marca que dura más que ellos: los programas siguen siendo largos, y ser largo se paga. Ese precio explica buena parte del daño. Con más tiempo quizá se borre, pero no lo he mirado.",
+   "verdict": "acierto",
    "date": "2026-12-30",
    "absence": false,
    "corrected": null,
    "page": "experimentos/113/",
    "report": "informes/113.md",
-   "data": []
+   "data": [
+    "datos/113-results.json"
+   ]
   }
  ]
 }

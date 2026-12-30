@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Se recupera una población cuando se van los parásitos? Experimento 113 de vidaIA</title>
-  <meta name="description" content="Predije: Solo en parte. Sin parásitos mejoraría respecto a lo que era cuando se fueron, pero tras el mismo tiempo que convivió con ellos seguiría perdiendo contra otra que nunca los tuvo. Y le iría mejor si ser largo no se pagara. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Solo en parte. Sin parásitos mejoraría respecto a lo que era cuando se fueron, pero tras el mismo tiempo que convivió con ellos seguiría perdiendo contra otra que nunca los tuvo. Y le iría mejor si ser largo no se pagara. Salió: Solo en parte. Sin parásitos mejoran en 289 de 299 mundos, pero solo ganan a los que nunca los tuvieron en 115 de 299. Con la longitud gratis les va mejor en 189 mundos y peor en 3.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Se recupera una población cuando se van los parásitos? Experimento 113 de vidaIA">
-  <meta property="og:description" content="Predije: Solo en parte. Sin parásitos mejoraría respecto a lo que era cuando se fueron, pero tras el mismo tiempo que convivió con ellos seguiría perdiendo contra otra que nunca los tuvo. Y le iría mejor si ser largo no se pagara. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Solo en parte. Sin parásitos mejoraría respecto a lo que era cuando se fueron, pero tras el mismo tiempo que convivió con ellos seguiría perdiendo contra otra que nunca los tuvo. Y le iría mejor si ser largo no se pagara. Salió: Solo en parte. Sin parásitos mejoran en 289 de 299 mundos, pero solo ganan a los que nunca los tuvieron en 115 de 299. Con la longitud gratis les va mejor en 189 mundos y peor en 3.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/113/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 113</p>
 <h1>¿Se recupera una población cuando se van los parásitos?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-30">30 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-30">30 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Solo en parte. Sin parásitos mejoraría respecto a lo que era cuando se fueron, pero tras el mismo tiempo que convivió con ellos seguiría perdiendo contra otra que nunca los tuvo. Y le iría mejor si ser largo no se pagara.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Solo en parte. Sin parásitos mejoran en 289 de 299 mundos, pero solo ganan a los que nunca los tuvieron en 115 de 299. Con la longitud gratis les va mejor en 189 mundos y peor en 3.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Los parásitos dejan una marca que dura más que ellos: los programas siguen siendo largos, y ser largo se paga. Ese precio explica buena parte del daño. Con más tiempo quizá se borre, pero no lo he mirado.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/113.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/113.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/113-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Convivir con parásitos alarga los programas y los hace peores en un mundo sano (111 y 112). Si los parásitos desaparecen, ¿vuelven a ser lo que eran? ¿Y cuánto de ese daño es solo que ser largo se paga?</p>
@@ -94,6 +94,34 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 113001 113300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/113-tiene-vuelta-atras/run.ts
 node experiments/113-tiene-vuelta-atras/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la tarde del 2026-12-30 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 299 mundos; pedía 240. <strong>Control positivo:</strong> la población adaptada gana a la de antes del cambio en 292 de 299, p = 8e-77.</p>
+<ol>
+<li><strong>¿Mejoran al irse los parásitos? Sí.</strong> Ganan a lo que eran cuando se fueron en 289 de 299 mundos, p = 3e-72. Predicción cumplida.</li>
+<li><strong>¿Alcanzan a la siempre sana? No.</strong> Le ganan en 115 de 299, p = 8e-5. Predicción cumplida.</li>
+<li><strong>¿Pesa el precio de ser largo? Sí.</strong> Con la longitud gratis sacan mejor parte en 189 mundos y peor en 3, p = 4e-52. En los otros 107 da igual. Predicción cumplida.</li>
+</ol>
+<p><strong>Con parásitos contra siempre sana, en un mundo sano:</strong></p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Gana</th><th scope="col">Claramente mejor</th><th scope="col">Claramente peor</th></tr></thead>
+<tbody>
+<tr><td>Cuando se van los parásitos</td><td>60 de 299</td><td>56</td><td>231</td></tr>
+<tr><td>Lo mismo, con la longitud gratis</td><td>143 de 299</td><td>120</td><td>124</td></tr>
+<tr><td>20.000 ticks después, precio normal</td><td>115 de 299</td><td>112</td><td>171</td></tr>
+</tbody></table></div>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Mediana</th><th scope="col">Antes</th><th scope="col">Con parásitos</th><th scope="col">20.000 ticks sin ellos</th><th scope="col">Siempre sana, al final</th></tr></thead>
+<tbody>
+<tr><td>Instrucciones por programa</td><td>18,6</td><td>30,5</td><td>29,0</td><td>18,3</td></tr>
+<tr><td>Programas distintos</td><td>207</td><td>262</td><td>253</td><td>198</td></tr>
+</tbody></table></div>
+<p>Al final también ganan a lo que eran antes de que llegaran los parásitos en 177 de 299 mundos.</p>
+<h3>Conclusión</h3>
+<p><strong>Se recuperan en parte.</strong> Sin parásitos mejoran casi siempre, pero tras el mismo tiempo que convivieron con ellos siguen por detrás de los que nunca los tuvieron. Y siguen siendo largos: solo pierden una o dos instrucciones de las doce que ganaron.</p>
+<p><strong>El precio de ser largo explica buena parte del daño.</strong> Con la longitud gratis, pasan de ganar en 60 mundos a ganar en 143, casi la mitad. No he probado que sea un empate, así que no digo que lo explique todo.</p>
+<p><strong>Lo que no prueba:</strong> que la marca sea permanente. Con más tiempo podrían acortarse y alcanzar a los demás.</p>
+<p><strong>Siguiente paso:</strong> para qué sirven las instrucciones de más. En una prueba aparte, casi todas las que se añaden no llegan a ejecutarse.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../112/"><span>Anterior</span>¿Alargarse es solo un truco para despistar al parásito?</a><span></span></nav>
