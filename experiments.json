@@ -1877,6 +1877,21 @@
    "data": [
     "datos/108-results.json"
    ]
+  },
+  {
+   "number": "109",
+   "series": "Tener dos padres",
+   "question": "¿Basta con mezclarse de vez en cuando?",
+   "prediction": "Con parásitos que copian de cerca, mezclarse solo en una de cada diez crías ganaría a no hacerlo nunca. Y contra mezclarse siempre no habría una diferencia grande.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/109/",
+   "report": "informes/109.md",
+   "data": []
   }
  ]
 }
