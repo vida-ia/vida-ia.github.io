@@ -2053,15 +2053,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Gana la defensa que llega antes?",
    "prediction": "Sí. Con parásitos, la costumbre de mezclarse se impondría más veces si puede aparecer desde el principio que si llega cuando los programas ya se han alargado. Y si llega igual de tarde, pero sin que hayan podido alargarse, volvería a imponerse más.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. De 542 partidas de cada tipo, la mezcla se impone en 350 si puede aparecer pronto, en 231 si llega con los programas ya alargados y en 370 si llega igual de tarde pero no habían podido alargarse. Por suerte, en 84.",
+   "learned": "Llegar antes da ventaja: si los programas ya se han alargado, a la mezcla le cuesta más imponerse, aunque a menudo lo consigue. No sé si es solo por la longitud, porque a los que no dejé alargarse los parásitos los matan más.",
+   "verdict": "acierto",
    "date": "2026-12-30",
    "absence": false,
    "corrected": null,
    "page": "experimentos/119/",
    "report": "informes/119.md",
-   "data": []
+   "data": [
+    "datos/119-results.json"
+   ]
   }
  ]
 }
