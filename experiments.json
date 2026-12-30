@@ -1707,6 +1707,21 @@
    "data": [
     "datos/098-results.json"
    ]
+  },
+  {
+   "number": "099",
+   "series": "Tener dos padres",
+   "question": "¿Basta con mezclarse poco?",
+   "prediction": "Mezclando una cría de cada diez, muchas menos poblaciones acabarían claramente peor que mezclándolas todas. Pero contra un solo padre no habría una diferencia grande: sin daño, pero sin ventaja.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/099/",
+   "report": "informes/099.md",
+   "data": []
   }
  ]
 }
