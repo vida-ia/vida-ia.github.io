@@ -894,6 +894,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las tres cosas. Los programas acaban más largos en 282 de 298 mundos: 27 instrucciones contra 18. En un mundo sano solo ganan a los otros en 74 de 298. Y con parásitos ganan a su pasado en 268 de 296.',
         learned: 'Los parásitos especializan: hacen programas más largos, mejores para vivir entre parásitos y peores para vivir sin ellos. No es por morir más, porque las mismas muertes al azar no cambian nada de eso. Más largo no significa más complejo: puede ser solo un truco para despistarlos.',
       },
+      {
+        id: '112-es-solo-un-truco', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Alargarse es solo un truco para despistar al parásito?',
+        prediction: 'No. Aunque el parásito alinee los programas antes de comparar, y desplazarse ya no sirva, acabarían más largos que con las mismas muertes al azar. Y también más largos que con los parásitos que comparan posición por posición.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

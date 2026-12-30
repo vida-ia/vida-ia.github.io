@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { approach, differences, Parasites } from '../experiments/102-parasitos/parasites.ts';
+import { approach, differences, Parasites, within } from '../experiments/102-parasitos/parasites.ts';
 import { Rng } from '../src/sim/rng.ts';
 
 const program = (...bytes: number[]) => Uint8Array.from(bytes);
@@ -77,4 +77,35 @@ test('those that change their key can look at the host that they killed', () => 
   const seen: Uint8Array[] = [];
   new Parasites({ ...rules, learn: 1, mutated: (key, dead) => { seen.push(dead); return key; } }, [program(1, 1, 1)], new Rng(1)).step(1, () => host);
   assert.deepEqual(seen, [host, host, host, host]);
+});
+
+/** The usual table of the edit distance, without any shortcut. */
+function distance(a: Uint8Array, b: Uint8Array): number {
+  const at = (g: Uint8Array, i: number) => g.slice(i * 3, i * 3 + 3).join();
+  const table = Array.from({ length: a.length / 3 + 1 }, (_, i) => Array.from({ length: b.length / 3 + 1 }, (_, j) => i + j));
+  for (let i = 1; i < table.length; i++) {
+    for (let j = 1; j < table[0].length; j++) {
+      table[i][j] = Math.min(table[i - 1][j] + 1, table[i][j - 1] + 1, table[i - 1][j - 1] + (at(a, i - 1) === at(b, j - 1) ? 0 : 1));
+    }
+  }
+  return table[a.length / 3][b.length / 3];
+}
+
+test('within says whether so many changes, insertions and losses turn one program into another', () => {
+  const rng = new Rng(5);
+  const some = () => program(...Array.from({ length: 1 + rng.below(9) }, () => rng.below(3)).flatMap((v) => [v, 1, v]));
+  for (let i = 0; i < 3_000; i++) {
+    const [a, b, limit] = [some(), some(), rng.below(8)];
+    assert.equal(within(a, b, limit), distance(a, b) <= limit);
+  }
+});
+
+test('to a parasite that lines programs up, an instruction put first is only one difference', () => {
+  const key = program(1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4);
+  const shifted = program(9, 9, 9, 1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4);
+  const entered = (aligned: boolean, host: Uint8Array) => Array.from({ length: 2_000 }, (_, seed) =>
+    new Parasites({ ...rules, ...(aligned ? { aligned } : {}) }, [key], new Rng(seed)).step(1, () => host).size).reduce((a, b) => a + b);
+  assert.equal(entered(true, key), 2_000);
+  assert.ok(Math.abs(entered(true, shifted) - 1_000) < 100);
+  assert.ok(entered(false, shifted) < 150);
 });
