@@ -888,6 +888,7 @@ export const SERIES: readonly Series[] = [
       'Cuando los parásitos se van, se recuperan solo en parte. Siguen siendo largos, y aquí la longitud se paga.',
       'Un relleno que no hace nada puede servir de disfraz: protege de los parásitos, sobre todo si es distinto en cada programa.',
       'Y los programas lo acumulan ellos solos, pero solo si el parásito lo ve. Si no, crecen por la parte que sí mira.',
+      'Quien se mezcla con otro padre casi no se alarga, aunque haya parásitos.',
     ],
     entries: [
       {
@@ -926,11 +927,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Los programas crecen donde el parásito mira. Acumulaban relleno porque disfrazaba: cuando deja de verse, crecen igual, pero con instrucciones que podrían ejecutarse. Eso no quiere decir que sirvan para algo.',
       },
       {
-        id: '116-dos-defensas', verdict: 'en-marcha', date: '2026-12-30',
+        id: '116-dos-defensas', verdict: 'acierto', date: '2026-12-30',
         question: '¿Se alargan los programas si ya se mezclan?',
         prediction: 'Casi nada. Con parásitos, los que se mezclan acabarían más cortos que los de un solo padre, y en menos de uno de cada cuatro mundos crecerían 3 instrucciones o más respecto a los mismos sin parásitos.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Casi nada. Con parásitos, los que se mezclan son más largos que los de un solo padre en solo 13 de 289 mundos, y crecen 3 instrucciones o más en 26. Con un solo padre crecen en 254.',
+        learned: 'Quien se mezcla no se alarga aunque haya parásitos, que además matan muchísimo menos. Mezclarse y alargarse parecen dos defensas contra lo mismo. Queda saber si no lo necesitan o si mezclarse lo impide.',
       },
     ],
   },
