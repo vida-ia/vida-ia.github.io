@@ -66,3 +66,34 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 118001 118300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/118-al-reves/run.ts
 node experiments/118-al-reves/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la tarde del 2026-12-30 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple, con menos margen que otras veces. Cuentan 256 mundos; pedía 240. En los otros 44, alguna partida con parásitos acabó vacía. **Control positivo:** sin relleno y con parásitos, mezclarse gana en 227 de 255, p = 7e-40.
+
+1. **¿Compensa menos mezclarse con disfraz? Sí.** A la mitad que se mezcla le va mejor con relleno propio que sin nada en 17 mundos y peor en 230, p = 7e-49. Predicción cumplida.
+2. **¿Es por ser distintos, y no por llevar relleno? Sí.** Le va mejor con relleno propio que con relleno igual en 24 mundos y peor en 219, p = 1e-40. Predicción cumplida.
+
+**Los 44 mundos descartados no cambian la lectura.** Si contara en contra de la predicción cada mundo sin resultado en alguna de las dos partidas comparadas, saldrían 52 de 291 y 62 de 287.
+
+| Las dos mitades llevan | Gana la que se mezcla | Claramente mejor | Claramente peor | Muertes por parásitos, mediana |
+|---|---|---|---|---|
+| Nada, con parásitos | **227 de 255** | 203 | 13 | 4.380 |
+| Relleno igual, con parásitos | 199 de 253 | 174 | 30 | 1.817 |
+| Relleno propio, con parásitos | **75 de 252** | 32 | 98 | 1.250 |
+| Nada, en un mundo sano | 3 de 256 | 1 | 241 | |
+| Relleno propio, en un mundo sano | 9 de 254 | 4 | 222 | |
+
+## Conclusión
+
+**Si ya vas disfrazado, mezclarte deja de compensar.** No solo gana menos: con el relleno propio pierde en la mayoría de los mundos, aunque haya parásitos.
+
+**Las dos defensas se estorban en los dos sentidos.** El 117 mostró que a quien se mezcla el disfraz no le compensa. Aquí, a quien va disfrazado no le compensa mezclarse. Cada una protege de lo mismo y tiene su precio.
+
+**Cuenta sobre todo ser distinto.** Con el mismo relleno para todos, mezclarse sigue ganando casi siempre, aunque también algo menos que sin nada.
+
+**No es que el relleno encarezca mezclarse.** En un mundo sano, la mitad que se mezcla sale algo mejor parada con relleno, no peor.
+
+**Lo que no prueba:** cuál de las dos defensas acabaría ganando si aparecieran solas y a la vez. Aquí el disfraz lo pongo yo, y lo llevan todos desde el principio.

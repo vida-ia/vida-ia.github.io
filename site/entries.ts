@@ -888,7 +888,7 @@ export const SERIES: readonly Series[] = [
       'Cuando los parásitos se van, se recuperan solo en parte. Siguen siendo largos, y aquí la longitud se paga.',
       'Un relleno que no hace nada puede servir de disfraz: protege de los parásitos, sobre todo si es distinto en cada programa.',
       'Y los programas lo acumulan ellos solos, pero solo si el parásito lo ve. Si no, crecen por la parte que sí mira.',
-      'Quien se mezcla con otro padre casi no se alarga, aunque haya parásitos. No le conviene: mezclarse ya lo hace distinto, y el disfraz le pesa más de lo que lo protege.',
+      'Quien se mezcla con otro padre casi no se alarga, aunque haya parásitos. No le conviene: mezclarse ya lo hace distinto, y el disfraz le pesa más de lo que lo protege. Y al revés: a quien ya va disfrazado no le compensa mezclarse.',
     ],
     entries: [
       {
@@ -941,11 +941,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Mezclarse y disfrazarse son dos defensas contra lo mismo, y con la primera la segunda pesa más de lo que protege. Por eso, al menos en parte, quien se mezcla no se alarga.',
       },
       {
-        id: '118-al-reves', verdict: 'en-marcha', date: '2026-12-30',
+        id: '118-al-reves', verdict: 'acierto', date: '2026-12-30',
         question: '¿Compensa mezclarse si ya vas disfrazado?',
         prediction: 'Mucho menos. Con parásitos, a la mitad que se mezcla le iría peor si todos llevan un relleno propio que si no llevan ninguno, y también peor que si llevan todos el mismo relleno.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'No. Con parásitos, la mitad que se mezcla gana en 227 de 255 mundos si nadie lleva relleno y en 75 de 252 si cada uno lleva el suyo. Con un relleno igual para todos gana en 199 de 253.',
+        learned: 'Las dos defensas se estorban en los dos sentidos: a quien se mezcla no le compensa el disfraz, y a quien va disfrazado no le compensa mezclarse. Lo que cuenta es ser distinto, y basta con pagar una vez.',
       },
     ],
   },
