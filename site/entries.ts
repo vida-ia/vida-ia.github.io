@@ -813,6 +813,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Mutar el doble solo le va mejor que lo normal en 9 de 102 mundos. Y contra quien muta la mitad, los que se mezclan ganan en 154 de 254.',
         learned: 'Mutar más también da programas distintos, pero cada cambio es al azar y el precio supera a la protección. Mezclarse da esa variedad más barata, y todavía no sé por qué. Una parte de la ventaja del 100 venía de que su rival mutaba de más.',
       },
+      {
+        id: '102-parasitos', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Y si el parásito evoluciona?',
+        prediction: 'A quien se mezcla le iría mejor con parásitos que aprenden de su última víctima que con parásitos que nunca cambian. Pero no bastaría para una ventaja clara: contra un solo padre no habría una diferencia grande.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
