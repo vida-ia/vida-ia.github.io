@@ -1900,15 +1900,17 @@
    "series": "Tener dos padres",
    "question": "¿Cuánta presión de los parásitos hace falta?",
    "prediction": "A quien se mezcla una de cada diez veces le iría mejor con parásitos de fuerza intermedia que con parásitos flojos. Y con los intermedios quedaría más o menos a la par de quien no se mezcla nunca.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Le va mejor con los intermedios que con los flojos en 197 de 274 mundos, y con ellos empata: gana en 132 de 270. Con los flojos gana en 53 de 261 y con los agresivos en 211 de 252.",
+   "learned": "Cuanto más aprietan los parásitos, más compensa mezclarse. La ventaja no es una rareza de los parásitos que elegí, pero necesita bastante presión: con los flojos sigue ganando un solo padre.",
+   "verdict": "acierto",
    "date": "2026-12-30",
    "absence": false,
    "corrected": null,
    "page": "experimentos/110/",
    "report": "informes/110.md",
-   "data": []
+   "data": [
+    "datos/110-results.json"
+   ]
   }
  ]
 }

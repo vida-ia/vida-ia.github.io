@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Cuánta presión de los parásitos hace falta? Experimento 110 de vidaIA</title>
-  <meta name="description" content="Predije: A quien se mezcla una de cada diez veces le iría mejor con parásitos de fuerza intermedia que con parásitos flojos. Y con los intermedios quedaría más o menos a la par de quien no se mezcla nunca. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: A quien se mezcla una de cada diez veces le iría mejor con parásitos de fuerza intermedia que con parásitos flojos. Y con los intermedios quedaría más o menos a la par de quien no se mezcla nunca. Salió: Las dos cosas. Le va mejor con los intermedios que con los flojos en 197 de 274 mundos, y con ellos empata: gana en 132 de 270. Con los flojos gana en 53 de 261 y con los agresivos en 211 de 252.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Cuánta presión de los parásitos hace falta? Experimento 110 de vidaIA">
-  <meta property="og:description" content="Predije: A quien se mezcla una de cada diez veces le iría mejor con parásitos de fuerza intermedia que con parásitos flojos. Y con los intermedios quedaría más o menos a la par de quien no se mezcla nunca. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: A quien se mezcla una de cada diez veces le iría mejor con parásitos de fuerza intermedia que con parásitos flojos. Y con los intermedios quedaría más o menos a la par de quien no se mezcla nunca. Salió: Las dos cosas. Le va mejor con los intermedios que con los flojos en 197 de 274 mundos, y con ellos empata: gana en 132 de 270. Con los flojos gana en 53 de 261 y con los agresivos en 211 de 252.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/110/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 110</p>
 <h1>¿Cuánta presión de los parásitos hace falta?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-30">30 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-30">30 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>A quien se mezcla una de cada diez veces le iría mejor con parásitos de fuerza intermedia que con parásitos flojos. Y con los intermedios quedaría más o menos a la par de quien no se mezcla nunca.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Le va mejor con los intermedios que con los flojos en 197 de 274 mundos, y con ellos empata: gana en 132 de 270. Con los flojos gana en 53 de 261 y con los agresivos en 211 de 252.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Cuanto más aprietan los parásitos, más compensa mezclarse. La ventaja no es una rareza de los parásitos que elegí, pero necesita bastante presión: con los flojos sigue ganando un solo padre.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/110.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/110.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/110-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Desde el 102 arrastro un límite: elegí parásitos muy agresivos, porque con otros más flojos mezclarse perdía. El 109 vio que basta con mezclarse una de cada diez veces, que cuesta menos. ¿Cuánta presión necesita esa dosis para compensar?</p>
@@ -95,6 +95,30 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 110001 110300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/110-cuanta-presion/run.ts
 node experiments/110-cuanta-presion/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la mañana del 2026-12-30 en GitHub Actions, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 298 mundos; pedía 240. <strong>Control positivo:</strong> se repite el 109. Con los agresivos, la que se mezcla gana en 211 de 252 mundos, p = 9e-29.</p>
+<ol>
+<li><strong>¿Más presión ayuda a quien se mezcla? Sí.</strong> Le va mejor con los intermedios que con los flojos en 197 de 274 mundos, p = 3e-13. Predicción cumplida.</li>
+<li><strong>¿Compensa con los intermedios? Empata.</strong> Gana la que se mezcla en 132 de 270 mundos. La equivalencia sale, p = 2e-6. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Gana la que se mezcla</th><th scope="col">Muertes por parásito</th></tr></thead>
+<tbody>
+<tr><td>Flojos</td><td>53 de 261</td><td>173.765</td></tr>
+<tr><td>Intermedios</td><td>132 de 270</td><td>1.449.601</td></tr>
+<tr><td>Agresivos</td><td>211 de 252</td><td>7.083.673</td></tr>
+</tbody></table></div>
+<p><strong>Secundaria:</strong> le va mejor con los agresivos que con los intermedios en 217 de 252 mundos.</p>
+<h3>Conclusión</h3>
+<p><strong>Cuanto más aprietan los parásitos, más compensa mezclarse,</strong> y con los intermedios la balanza está en equilibrio. Por debajo, tener un solo padre gana; por encima, gana mezclarse de vez en cuando.</p>
+<p><strong>Pone número al límite del 102.</strong> La ventaja no es una rareza de una configuración, pero necesita bastante presión: los intermedios matan ocho veces más que los flojos, y los agresivos, cinco veces más que los intermedios.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Dónde está el punto exacto, ni si depende de cuántos mueren o de cuánto viven los parásitos.</li>
+<li>Que mezclarse siempre tenga el mismo punto. Solo he probado una de cada diez.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> dejar la mezcla y mirar qué hacen los parásitos con los programas: si los vuelven más largos o mejores.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../109/"><span>Anterior</span>¿Basta con mezclarse de vez en cuando?</a><span></span></nav>
