@@ -1781,15 +1781,17 @@
    "series": "Tener dos padres",
    "question": "¿Se extienden si empiezan siendo pocos?",
    "prediction": "Con parásitos que evolucionan, uno de cada veinte que se mezcle se extendería más que un grupo igual que solo lleva una marca. Pero lo más habitual seguiría siendo que desaparezcan: se impondrían en menos de la mitad de los mundos.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Les va mejor mezclándose que con solo la marca en 113 de 140 mundos. Y se imponen, en alguna de sus dos partidas, en 111 de 295.",
+   "learned": "Tener dos padres puede extenderse desde pocos: acaba siendo mayoría en 157 de 590 partidas, unas seis veces más que por suerte. Lo más probable sigue siendo que se pierda, y sin parásitos se pierde casi siempre. A esos pocos los puse yo: no he visto que la costumbre aparezca sola.",
+   "verdict": "acierto",
    "date": "2026-12-30",
    "absence": false,
    "corrected": null,
    "page": "experimentos/103/",
    "report": "informes/103.md",
-   "data": []
+   "data": [
+    "datos/103-results.json"
+   ]
   }
  ]
 }

@@ -73,3 +73,32 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 103001 103300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/103-empezar-siendo-pocos/run.ts
 node experiments/103-empezar-siendo-pocos/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-30 en GitHub Actions, sin paradas. Antes, el ensayo local se paró una vez por falta de memoria y se reanudó; no afecta a estos datos. Están en `results.json`.
+
+**Validez:** se cumple. Cuentan 295 mundos; pedía 240. **Control positivo:** sin parásitos, los pocos acaban siendo menos que al empezar en 293 de 295.
+
+1. **¿Se extienden más de lo que haría la suerte? Sí.** Les va mejor mezclándose que con solo la marca en 113 de 140 mundos, p = 1e-13. En los otros 155 da igual, casi siempre porque desaparecen de las dos maneras. Predicción cumplida.
+2. **¿Es lo habitual? No.** Acaban siendo más de la mitad, en alguna de sus dos partidas, en 111 de 295 mundos, p = 3e-5. Predicción cumplida.
+
+| | Partidas | Los pocos acaban siendo mayoría | Desaparecen | Parte media al final |
+|---|---|---|---|---|
+| Se mezclan | 590 | 157 | 428 | 26 % |
+| Solo la marca | 583 | 26 | 543 | 4 % |
+| Sin parásitos | 600 | 1 | 597 | 0,2 % |
+
+Empiezan siendo el 5 %. La marca se queda en el 4 %, que es lo que se espera de la suerte.
+
+## Conclusión
+
+**Con parásitos que evolucionan, tener dos padres puede extenderse desde uno de cada veinte.** Se impone en 157 de 590 partidas, unas seis veces más que por suerte. Aun así, lo más probable es que desaparezca. Sin parásitos, desaparece casi siempre.
+
+**Lo que no prueba:**
+
+- Que la costumbre aparezca sola. A los que se mezclan los puse yo, y eran 60.
+- Que pase con parásitos menos agresivos, o que tengan que acertar la llave a ciegas en vez de copiarla.
+- Por qué se pierde en la mayoría de las partidas. No he separado la mala suerte del principio de lo que cuesta mezclarse.
+
+**Siguiente paso posible:** parásitos que no copien a su víctima, sino que muten a ciegas como ella.

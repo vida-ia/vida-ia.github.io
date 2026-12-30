@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Se extienden si empiezan siendo pocos? Experimento 103 de vidaIA</title>
-  <meta name="description" content="Predije: Con parásitos que evolucionan, uno de cada veinte que se mezcle se extendería más que un grupo igual que solo lleva una marca. Pero lo más habitual seguiría siendo que desaparezcan: se impondrían en menos de la mitad de los mundos. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Con parásitos que evolucionan, uno de cada veinte que se mezcle se extendería más que un grupo igual que solo lleva una marca. Pero lo más habitual seguiría siendo que desaparezcan: se impondrían en menos de la mitad de los mundos. Salió: Las dos cosas. Les va mejor mezclándose que con solo la marca en 113 de 140 mundos. Y se imponen, en alguna de sus dos partidas, en 111 de 295.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Se extienden si empiezan siendo pocos? Experimento 103 de vidaIA">
-  <meta property="og:description" content="Predije: Con parásitos que evolucionan, uno de cada veinte que se mezcle se extendería más que un grupo igual que solo lleva una marca. Pero lo más habitual seguiría siendo que desaparezcan: se impondrían en menos de la mitad de los mundos. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Con parásitos que evolucionan, uno de cada veinte que se mezcle se extendería más que un grupo igual que solo lleva una marca. Pero lo más habitual seguiría siendo que desaparezcan: se impondrían en menos de la mitad de los mundos. Salió: Las dos cosas. Les va mejor mezclándose que con solo la marca en 113 de 140 mundos. Y se imponen, en alguna de sus dos partidas, en 111 de 295.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/103/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 103</p>
 <h1>¿Se extienden si empiezan siendo pocos?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-30">30 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-30">30 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Con parásitos que evolucionan, uno de cada veinte que se mezcle se extendería más que un grupo igual que solo lleva una marca. Pero lo más habitual seguiría siendo que desaparezcan: se impondrían en menos de la mitad de los mundos.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Les va mejor mezclándose que con solo la marca en 113 de 140 mundos. Y se imponen, en alguna de sus dos partidas, en 111 de 295.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Tener dos padres puede extenderse desde pocos: acaba siendo mayoría en 157 de 590 partidas, unas seis veces más que por suerte. Lo más probable sigue siendo que se pierda, y sin parásitos se pierde casi siempre. A esos pocos los puse yo: no he visto que la costumbre aparezca sola.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/103.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/103.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/103-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 102, con parásitos que evolucionan, mezclarse compensaba. Pero los que se mezclan ya eran la mitad. Si empiezan siendo uno de cada veinte, ¿se extienden?</p>
@@ -94,6 +94,30 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 103001 103300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/103-empezar-siendo-pocos/run.ts
 node experiments/103-empezar-siendo-pocos/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la madrugada del 2026-12-30 en GitHub Actions, sin paradas. Antes, el ensayo local se paró una vez por falta de memoria y se reanudó; no afecta a estos datos. Están en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 295 mundos; pedía 240. <strong>Control positivo:</strong> sin parásitos, los pocos acaban siendo menos que al empezar en 293 de 295.</p>
+<ol>
+<li><strong>¿Se extienden más de lo que haría la suerte? Sí.</strong> Les va mejor mezclándose que con solo la marca en 113 de 140 mundos, p = 1e-13. En los otros 155 da igual, casi siempre porque desaparecen de las dos maneras. Predicción cumplida.</li>
+<li><strong>¿Es lo habitual? No.</strong> Acaban siendo más de la mitad, en alguna de sus dos partidas, en 111 de 295 mundos, p = 3e-5. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Partidas</th><th scope="col">Los pocos acaban siendo mayoría</th><th scope="col">Desaparecen</th><th scope="col">Parte media al final</th></tr></thead>
+<tbody>
+<tr><td>Se mezclan</td><td>590</td><td>157</td><td>428</td><td>26 %</td></tr>
+<tr><td>Solo la marca</td><td>583</td><td>26</td><td>543</td><td>4 %</td></tr>
+<tr><td>Sin parásitos</td><td>600</td><td>1</td><td>597</td><td>0,2 %</td></tr>
+</tbody></table></div>
+<p>Empiezan siendo el 5 %. La marca se queda en el 4 %, que es lo que se espera de la suerte.</p>
+<h3>Conclusión</h3>
+<p><strong>Con parásitos que evolucionan, tener dos padres puede extenderse desde uno de cada veinte.</strong> Se impone en 157 de 590 partidas, unas seis veces más que por suerte. Aun así, lo más probable es que desaparezca. Sin parásitos, desaparece casi siempre.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que la costumbre aparezca sola. A los que se mezclan los puse yo, y eran 60.</li>
+<li>Que pase con parásitos menos agresivos, o que tengan que acertar la llave a ciegas en vez de copiarla.</li>
+<li>Por qué se pierde en la mayoría de las partidas. No he separado la mala suerte del principio de lo que cuesta mezclarse.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> parásitos que no copien a su víctima, sino que muten a ciegas como ella.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../102/"><span>Anterior</span>¿Y si el parásito evoluciona?</a><span></span></nav>
