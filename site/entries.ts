@@ -986,6 +986,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí. Con parásitos, los programas pasan de 30 a 36 instrucciones cuando quito el escalón, y acaban más largos en 249 de 294 mundos. Sin parásitos casi nada cambia.',
         learned: 'El tope de 30 lo puse yo sin querer: vivir cuesta más desde la instrucción 33, y los parásitos empujan más allá. Que los programas se alarguen por ellos sigue igual. Dónde pararían no lo sé.',
       },
+      {
+        id: '124-cuando-paran', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Paran de alargarse, y qué los para?',
+        prediction: 'Paran pronto. En más de la mitad de los mundos, la longitud cambiaría menos de 3 instrucciones entre los 10.000 y los 50.000 ticks. Y lo que ser largo cuesta ayudaría a pararlos: si fuera gratis, crecerían más desde los 10.000.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
