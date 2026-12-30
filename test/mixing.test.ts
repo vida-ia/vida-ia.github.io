@@ -374,3 +374,22 @@ test('some children can change to the other side of founder numbers', () => {
   assert.ok(sides(7, { switchRate: 1 }).every((f) => f === 6));
   assert.throws(() => parseConfig({ ...baseline, switchRate: 1 }), /unknown config key: switchRate/);
 });
+
+test('parents with an odd founder number can mix less often than the others', () => {
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 9, height: 9, packetsPerTick: 0, mixAnywhere: 'side' as const };
+  const many = Array.from({ length: 200 }, (_, i) => i);
+  const births = (founder: number, extra: object) => many.filter((seed) => {
+    const world = new World({ ...quiet, ...extra }, seed, []);
+    let mixed = false;
+    world.observer = { ate: () => {}, attacked: () => {}, mixed: () => { mixed = true; } };
+    for (const cell of [40, 20, 80, 60]) world.place(new Uint8Array(30), cell, 200, founder);
+    world.act(world.place(Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(0)]), 0, 200, founder));
+    return mixed;
+  }).length;
+  const all = births(1, { mixRate: 1 });
+  const half = births(1, { mixRate: 1, oddMixRate: 0.5 });
+  assert.ok(half > all * 0.3 && half < all * 0.7);
+  assert.equal(births(1, { mixRate: 1, oddMixRate: 0 }), 0);
+  assert.equal(births(0, { mixRate: 1, oddMixRate: 0 }), births(0, { mixRate: 1 }));
+  assert.throws(() => parseConfig({ ...baseline, oddMixRate: 0 }), /unknown config key: oddMixRate/);
+});

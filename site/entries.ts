@@ -863,6 +863,13 @@ export const SERIES: readonly Series[] = [
         result: 'La primera, sí: aguanta más con parásitos que sin ellos en 243 de 244 mundos. La segunda, no: contra la marca queda justo a la mitad, 58 de 116.',
         learned: 'Con estos parásitos, mezclarse se mantiene una vez establecido: sigue siendo mayoría en 480 de 588 partidas, contra 59 de 598 sin parásitos. Y donde casi todos se mezclan, los parásitos matan a cinco veces menos que donde todos tienen un solo padre.',
       },
+      {
+        id: '109-de-vez-en-cuando', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Basta con mezclarse de vez en cuando?',
+        prediction: 'Con parásitos que copian de cerca, mezclarse solo en una de cada diez crías ganaría a no hacerlo nunca. Y contra mezclarse siempre no habría una diferencia grande.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
