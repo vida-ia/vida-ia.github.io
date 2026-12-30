@@ -1962,6 +1962,21 @@
    "data": [
     "datos/113-results.json"
    ]
+  },
+  {
+   "number": "114",
+   "series": "Convivir con parásitos",
+   "question": "¿Protege un relleno que no hace nada?",
+   "prediction": "Sí, por hacerte distinto. Con parásitos, los programas con un relleno propio ganarían a los mismos programas con un relleno igual para todos, y también a los que no llevan ninguno. En un mundo sano, llevar relleno solo estorbaría.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/114/",
+   "report": "informes/114.md",
+   "data": []
   }
  ]
 }
