@@ -36,6 +36,8 @@ export interface SimConfig {
   mixAnywhere?: true | 'zone' | 'side' | 'nearest' | 'breeders';
   /** Only parents whose founder number is even mix; the others breed alone. Only experiments set it; files cannot. */
   mixOnly?: 'even';
+  /** Mutation of the children of parents whose founder number is odd, instead of the common one. Only experiments set it; files cannot. */
+  oddRates?: MutationRates;
   /**
    * With partners from the whole world or among the breeders, how many of them the parent meets before keeping the most alike; one
    * at random if missing. Only experiments set it; files cannot.
@@ -58,9 +60,11 @@ export interface SimConfig {
   duplicateRate: number;
 }
 
+export type MutationRates = Pick<SimConfig, 'byteMutationRate' | 'insertRate' | 'deleteRate' | 'duplicateRate'>;
+
 type Kind = 'positive' | 'natural' | 'rate';
 
-type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere' | 'mixOnly' | 'mixAmong' | 'mixCost' | 'amongRate' | 'mixBlind' | 'mixAligned'>;
+type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere' | 'mixOnly' | 'oddRates' | 'mixAmong' | 'mixCost' | 'amongRate' | 'mixBlind' | 'mixAligned'>;
 
 const KINDS: Record<FileKey, Kind> = {
   width: 'positive',

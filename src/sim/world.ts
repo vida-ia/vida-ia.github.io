@@ -260,7 +260,7 @@ export class World {
     if (energy === 0 || this.#grid[target] || !this.#passes(organism.cell, target)) return;
     organism.energy -= energy;
     const inherited = this.#inherited(organism);
-    const genome = mutate(inherited.genome, this.config, this.rng);
+    const genome = mutate(inherited.genome, organism.founder % 2 === 1 ? (this.config.oddRates ?? this.config) : this.config, this.rng);
     const child = this.#add(genome, target, energy, organism.founder, organism.id, organism.generation + 1);
     if (inherited.among !== undefined) child.among = inherited.among;
     if (this.config.amongRate && this.rng.chance(this.config.amongRate)) {

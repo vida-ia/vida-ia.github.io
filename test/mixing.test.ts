@@ -343,3 +343,19 @@ test('with only the even side mixing, parents with an odd founder number breed a
   assert.equal(births(0, 'even'), births(0));
   assert.throws(() => parseConfig({ ...baseline, mixOnly: 'even' }), /unknown config key: mixOnly/);
 });
+
+test('children of parents with an odd founder number can mutate at their own rates', () => {
+  const still = { ...withoutMutation(parseConfig(baseline)), width: 9, height: 9, packetsPerTick: 0 };
+  const oddRates = { byteMutationRate: 1, insertRate: 0, deleteRate: 0, duplicateRate: 0 };
+  const changed = (founder: number, extra: object) => seeds.filter((seed) => {
+    const world = new World({ ...still, ...extra }, seed, []);
+    const mother = world.place(Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(0)]), 0, 200, founder);
+    world.act(mother);
+    const child = world.organisms().find((o) => o !== mother);
+    return child !== undefined && child.genome.join() !== mother.genome.join();
+  }).length;
+  assert.equal(changed(1, {}), 0);
+  assert.equal(changed(0, { oddRates }), 0);
+  assert.ok(changed(1, { oddRates }) > 0);
+  assert.throws(() => parseConfig({ ...baseline, oddRates }), /unknown config key: oddRates/);
+});

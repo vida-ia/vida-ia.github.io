@@ -1,4 +1,4 @@
-import type { SimConfig } from './config.ts';
+import type { MutationRates } from './config.ts';
 import { MAX_INSTRUCTIONS } from './genome.ts';
 import type { Genome } from './genome.ts';
 import type { Rng } from './rng.ts';
@@ -15,7 +15,7 @@ function insertAt(genome: Genome, instruction: number, block: Uint8Array): Genom
 }
 
 /** Returns a mutated copy; the parent is never modified. */
-export function mutate(parent: Genome, config: SimConfig, rng: Rng): Genome {
+export function mutate(parent: Genome, config: MutationRates, rng: Rng): Genome {
   let genome: Genome = parent.slice();
   for (let i = 0; i < genome.length; i++) {
     if (rng.chance(config.byteMutationRate)) genome[i] += 1 + rng.below(255);

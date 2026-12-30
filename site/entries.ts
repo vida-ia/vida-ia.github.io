@@ -806,6 +806,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Con la enfermedad que persigue lo común, la mitad que se mezcla gana en 179 de 265 mundos. Si mata al mismo ritmo pero a cualquiera, le va peor en los 209 mundos donde hay diferencia.',
         learned: 'Es la primera situación en que mezclarse compensa aquí. Que casi nadie lleve el mismo programa, que hasta ahora era un defecto, se vuelve una defensa. Pero la enfermedad la inventé yo: falta ver si pasa con un parásito que evolucione.',
       },
+      {
+        id: '101-mutar-mas', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Basta con mutar más?',
+        prediction: 'Con la enfermedad que persigue lo común, mutar el doble no protegería a quien tiene un solo padre: le iría peor que con la mutación normal. Y aunque mute la mitad, que es lo que mejor le fue en el ensayo, ganarían los que se mezclan.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
