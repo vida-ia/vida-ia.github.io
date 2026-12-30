@@ -886,6 +886,7 @@ export const SERIES: readonly Series[] = [
       'Los parásitos nacieron para saber si tener dos padres compensa. Ahora quiero saber qué les hacen a los programas: si los vuelven más largos, mejores o solo distintos.',
       'De momento, los especializan. Los programas se alargan casi a la mitad más y viven mejor entre parásitos, pero en un mundo sano pierden contra los que nunca los tuvieron.',
       'Cuando los parásitos se van, se recuperan solo en parte. Siguen siendo largos, y aquí la longitud se paga.',
+      'Un relleno que no hace nada puede servir de disfraz: protege de los parásitos, sobre todo si es distinto en cada programa.',
     ],
     entries: [
       {
@@ -910,11 +911,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Los parásitos dejan una marca que dura más que ellos: los programas siguen siendo largos, y ser largo se paga. Ese precio explica buena parte del daño. Con más tiempo quizá se borre, pero no lo he mirado.',
       },
       {
-        id: '114-relleno-que-protege', verdict: 'en-marcha', date: '2026-12-30',
+        id: '114-relleno-que-protege', verdict: 'acierto', date: '2026-12-30',
         question: '¿Protege un relleno que no hace nada?',
         prediction: 'Sí, por hacerte distinto. Con parásitos, los programas con un relleno propio ganarían a los mismos programas con un relleno igual para todos, y también a los que no llevan ninguno. En un mundo sano, llevar relleno solo estorbaría.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Las tres cosas. Con parásitos, el relleno propio gana al relleno igual para todos en 247 de 281 mundos, y a no llevar ninguno en 200 de 285. En un mundo sano, llevar relleno pierde en los 286.',
+        learned: 'Doce instrucciones que nunca se ejecutan sirven de disfraz: el parásito reconoce peor a quien es distinto. Donde no hay parásitos solo son un peso. No prueba que los programas se alarguen por eso, porque el relleno lo puse yo.',
       },
     ],
   },

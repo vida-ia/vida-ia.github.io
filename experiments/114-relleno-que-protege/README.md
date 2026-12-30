@@ -77,3 +77,35 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 114001 114300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/114-relleno-que-protege/run.ts
 node experiments/114-relleno-que-protege/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la tarde del 2026-12-30 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 286 mundos; pedía 240. En los otros 14, algún duelo acabó vacío. **Control positivo:** la población adaptada gana a la de antes del cambio en 281 de 286, p = 3e-76.
+
+1. **¿Protege ser distinto? Sí.** Con parásitos, el relleno distinto gana al igual en 247 de 281 mundos, p = 5e-41. Predicción cumplida.
+2. **¿Compensa llevarlo? Sí.** Con parásitos, el relleno distinto gana a no llevar ninguno en 200 de 285, p = 8e-12. Predicción cumplida.
+3. **¿Estorba donde no hay parásitos? Sí.** En un mundo sano, llevar relleno no gana en ninguno de 286, p = 2e-86. Predicción cumplida.
+
+| Duelo | Gana el primero | Claramente mejor | Claramente peor |
+|---|---|---|---|
+| Relleno distinto contra igual, con parásitos | 247 de 281 | 171 | 3 |
+| Relleno distinto contra ninguno, con parásitos | 200 de 285 | 182 | 72 |
+| Relleno igual contra ninguno, con parásitos | 183 de 285 | 157 | 76 |
+| Relleno igual contra ninguno, en un mundo sano | 0 de 286 | 0 | 286 |
+| Lo mismo, con la longitud gratis | 132 de 285 | 6 | 8 |
+
+En un mundo sano, los dos rellenos empatan en los 286 mundos. `results.json` cuenta 7 como derrotas, pero es redondeo: el resultado es 0,49999999999999994 en vez de 0,5.
+
+## Conclusión
+
+**Un relleno que no hace nada protege, en parte por hacerte distinto.** Los dos grupos llevan los mismos programas, y el relleno mide y cuesta lo mismo. Solo cambia que sea propio o común, y con parásitos gana el propio.
+
+**Solo compensa donde hay parásitos.** Sin ellos pierde siempre, por lo que cuesta ser largo: si la longitud es gratis, casi no estorba.
+
+**No todo es ser distinto desde el principio.** El relleno igual para todos también gana a no llevar nada. Puede ser porque muta y se va haciendo distinto sin estropear el programa, pero eso no lo he comprobado.
+
+**Lo que no prueba:** que los programas del 111 y el 112 se alargaran por esto. Aquí el relleno lo puse yo.
+
+**Siguiente paso:** parásitos que no ven lo que nunca se ejecuta, para comprobar si entonces los programas dejan de acumularlo.
