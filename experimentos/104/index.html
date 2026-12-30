@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Y si el parásito tiene que acertar a ciegas? Experimento 104 de vidaIA</title>
-  <meta name="description" content="Predije: A quien se mezcla le iría mejor con parásitos que copian a su víctima que con parásitos que mutan al azar. Con los que mutan al azar no compensaría mezclarse: ganaría un solo padre. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: A quien se mezcla le iría mejor con parásitos que copian a su víctima que con parásitos que mutan al azar. Con los que mutan al azar no compensaría mezclarse: ganaría un solo padre. Salió: Las dos cosas. Le va mejor con los que copian en 197 de 209 mundos. Con los que mutan al azar, los que se mezclan solo ganan en 29 de 246; con los que copian, en 170 de 261.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Y si el parásito tiene que acertar a ciegas? Experimento 104 de vidaIA">
-  <meta property="og:description" content="Predije: A quien se mezcla le iría mejor con parásitos que copian a su víctima que con parásitos que mutan al azar. Con los que mutan al azar no compensaría mezclarse: ganaría un solo padre. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: A quien se mezcla le iría mejor con parásitos que copian a su víctima que con parásitos que mutan al azar. Con los que mutan al azar no compensaría mezclarse: ganaría un solo padre. Salió: Las dos cosas. Le va mejor con los que copian en 197 de 209 mundos. Con los que mutan al azar, los que se mezclan solo ganan en 29 de 246; con los que copian, en 170 de 261.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/104/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 104</p>
 <h1>¿Y si el parásito tiene que acertar a ciegas?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-30">30 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-30">30 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>A quien se mezcla le iría mejor con parásitos que copian a su víctima que con parásitos que mutan al azar. Con los que mutan al azar no compensaría mezclarse: ganaría un solo padre.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Le va mejor con los que copian en 197 de 209 mundos. Con los que mutan al azar, los que se mezclan solo ganan en 29 de 246; con los que copian, en 170 de 261.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Rebaja el 102: tener dos padres compensa si el parásito sigue de cerca a su víctima, y los míos solo lo consiguen copiándola. Para quien se mezcla, los que mutan a ciegas son como los que nunca cambian.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/104.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/104.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/104-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Los parásitos del 102 hacen trampa: algunas crías copian de golpe el programa de la víctima. Un parásito real no puede. Cambia al azar, y prosperan las crías que aciertan. ¿Sigue compensando mezclarse si evoluciona así?</p>
@@ -92,6 +92,31 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 104001 104300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/104-acertar-a-ciegas/run.ts
 node experiments/104-acertar-a-ciegas/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la madrugada del 2026-12-30 en GitHub Actions, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 299 mundos; pedía 240. <strong>Control positivo:</strong> se repite el 102. Con los que copian, la mitad que se mezcla gana en 170 de 261, p = 1e-6.</p>
+<ol>
+<li><strong>¿Importa poder copiar? Sí.</strong> A quien se mezcla le va mejor con los que copian que con los ciegos en 197 de 209 mundos, p = 3e-44. Predicción cumplida.</li>
+<li><strong>¿Compensa mezclarse con parásitos ciegos? No.</strong> La mitad que se mezcla gana en 29 de 246 mundos, p = 9e-37. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Fijos</th><th scope="col">A ciegas</th><th scope="col">Que copian</th></tr></thead>
+<tbody>
+<tr><td>Gana la que se mezcla</td><td>39 de 257</td><td>29 de 246</td><td>170 de 261</td></tr>
+<tr><td>Partidas vacías, de 600</td><td>4</td><td>7</td><td>8</td></tr>
+<tr><td>Muertes por parásito</td><td>1.581.465</td><td>1.634.166</td><td>4.259.589</td></tr>
+</tbody></table></div>
+<p><strong>Secundaria:</strong> los ciegos y los fijos dan lo mismo. En los 96 mundos en que hay diferencia, a quien se mezcla le va mejor con los ciegos en 48. La prueba de equivalencia sale, p = 0,002, con un margen de 0,15.</p>
+<p><strong>Corrección:</strong> la potencia de la primera prueba era del 97 %, no del 95 % que puse arriba.</p>
+<h3>Conclusión</h3>
+<p><strong>Rebaja el 102.</strong> Tener dos padres compensa cuando los parásitos siguen de cerca a sus víctimas. Los míos solo lo consiguen copiando su programa. Si mutan a ciegas, para quien se mezcla son como parásitos que no cambian nunca.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que un parásito ciego no pueda lograrlo nunca. En una exploración aparte de 20 mundos, sin prerregistro, mutar 3 y 10 veces más deprisa tampoco ayudó. No he probado con más tiempo, poblaciones más grandes o llaves más sencillas.</li>
+<li>Por qué fallan. Sospecho que hay demasiados cambios posibles: cada letra tiene 256 valores y casi nunca sale el de la víctima.</li>
+<li>Cuánto hay que copiar. He probado el programa entero o nada.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> parásitos que copien solo una instrucción cada vez.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../103/"><span>Anterior</span>¿Se extienden si empiezan siendo pocos?</a><span></span></nav>

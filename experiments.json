@@ -1798,15 +1798,17 @@
    "series": "Tener dos padres",
    "question": "¿Y si el parásito tiene que acertar a ciegas?",
    "prediction": "A quien se mezcla le iría mejor con parásitos que copian a su víctima que con parásitos que mutan al azar. Con los que mutan al azar no compensaría mezclarse: ganaría un solo padre.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Le va mejor con los que copian en 197 de 209 mundos. Con los que mutan al azar, los que se mezclan solo ganan en 29 de 246; con los que copian, en 170 de 261.",
+   "learned": "Rebaja el 102: tener dos padres compensa si el parásito sigue de cerca a su víctima, y los míos solo lo consiguen copiándola. Para quien se mezcla, los que mutan a ciegas son como los que nunca cambian.",
+   "verdict": "acierto",
    "date": "2026-12-30",
    "absence": false,
    "corrected": null,
    "page": "experimentos/104/",
    "report": "informes/104.md",
-   "data": []
+   "data": [
+    "datos/104-results.json"
+   ]
   }
  ]
 }

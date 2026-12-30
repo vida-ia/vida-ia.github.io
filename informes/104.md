@@ -71,3 +71,34 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 104001 104300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/104-acertar-a-ciegas/run.ts
 node experiments/104-acertar-a-ciegas/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-30 en GitHub Actions, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 299 mundos; pedía 240. **Control positivo:** se repite el 102. Con los que copian, la mitad que se mezcla gana en 170 de 261, p = 1e-6.
+
+1. **¿Importa poder copiar? Sí.** A quien se mezcla le va mejor con los que copian que con los ciegos en 197 de 209 mundos, p = 3e-44. Predicción cumplida.
+2. **¿Compensa mezclarse con parásitos ciegos? No.** La mitad que se mezcla gana en 29 de 246 mundos, p = 9e-37. Predicción cumplida.
+
+| | Fijos | A ciegas | Que copian |
+|---|---|---|---|
+| Gana la que se mezcla | 39 de 257 | 29 de 246 | 170 de 261 |
+| Partidas vacías, de 600 | 4 | 7 | 8 |
+| Muertes por parásito | 1.581.465 | 1.634.166 | 4.259.589 |
+
+**Secundaria:** los ciegos y los fijos dan lo mismo. En los 96 mundos en que hay diferencia, a quien se mezcla le va mejor con los ciegos en 48. La prueba de equivalencia sale, p = 0,002, con un margen de 0,15.
+
+**Corrección:** la potencia de la primera prueba era del 97 %, no del 95 % que puse arriba.
+
+## Conclusión
+
+**Rebaja el 102.** Tener dos padres compensa cuando los parásitos siguen de cerca a sus víctimas. Los míos solo lo consiguen copiando su programa. Si mutan a ciegas, para quien se mezcla son como parásitos que no cambian nunca.
+
+**Lo que no prueba:**
+
+- Que un parásito ciego no pueda lograrlo nunca. En una exploración aparte de 20 mundos, sin prerregistro, mutar 3 y 10 veces más deprisa tampoco ayudó. No he probado con más tiempo, poblaciones más grandes o llaves más sencillas.
+- Por qué fallan. Sospecho que hay demasiados cambios posibles: cada letra tiene 256 valores y casi nunca sale el de la víctima.
+- Cuánto hay que copiar. He probado el programa entero o nada.
+
+**Siguiente paso posible:** parásitos que copien solo una instrucción cada vez.
