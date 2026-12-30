@@ -63,3 +63,32 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 119001 119300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/119-quien-llega-antes/run.ts
 node experiments/119-quien-llega-antes/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la tarde del 2026-12-30 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 271 mundos; pedía 240. En los otros 29, alguna partida acabó vacía, y pasa más con los programas frenados (33 partidas de 600, contra 17 o 18 en los demás). **Control positivo:** la costumbre es mayoría más veces pronto que si es solo una marca en 187 de los 208 mundos en que se decide, p = 2e-34.
+
+1. **¿Importa llegar antes? Sí.** Es mayoría más veces si llega pronto que si llega tarde en 118 de 137 mundos, p = 1e-18. En los otros 134 empatan. Predicción cumplida.
+2. **¿Es porque los programas ya se han alargado? Sí.** Es mayoría más veces con los programas frenados que sin frenar en 130 de 155, p = 3e-18. Predicción cumplida.
+
+| 542 partidas de cada tipo | Pronto | Tarde | Tarde y frenados | Marca |
+|---|---|---|---|---|
+| Los que se mezclan acaban siendo mayoría | **350** | **231** | **370** | 84 |
+| Instrucciones cuando puede aparecer, mediana | 19,1 | 30,3 | 22,0 | 19,1 |
+| Instrucciones 10.000 ticks después, mediana | 26,1 | 30,1 | 25,1 | 30,3 |
+| Muertes por parásitos, mediana | 15.899 | 47.470 | 101.325 | 34.728 |
+
+**Llegar tarde perjudica, pero no cierra la puerta.** Aun así, la costumbre es mayoría más veces que una marca en 132 de 165 mundos. El ensayo me había hecho pensar que la diferencia era pequeña.
+
+## Conclusión
+
+**Llegar antes da ventaja.** Si los programas ya se han alargado, a la mezcla le cuesta más imponerse. Si llega igual de tarde pero no han podido alargarse, se impone tantas veces como si llegara pronto, hasta donde puedo ver (42 mundos contra 55).
+
+**Las dos defensas compiten.** El 117 y el 118 mostraron que cada una hace que la otra compense menos cuando una la pongo yo. Aquí aparecen solas, y lo que ya ha pasado en el mundo cambia cuál se impone.
+
+**Lo que no prueba:**
+
+- Que sea solo la longitud. A los frenados los matan más del doble, y más presión también ayuda a la mezcla.
+- Qué pasa con más tiempo. La mezcla podría acabar entrando en más mundos.

@@ -49,6 +49,8 @@ Las dos enfermedades matan al mismo ritmo. Lo que cambia es a quién. Al mezclar
 
 **La otra defensa es disfrazarse.** Con un solo padre y parásitos, los programas se alargan, en parte con instrucciones que nunca se ejecutan y que los hacen distintos. Quien se mezcla casi no lo hace: crece en 26 de 289 mundos, contra 254. No le conviene: un relleno puesto a mano le compensa en 75 de 295, y con un solo padre en 199. Al revés pasa lo mismo: si todos van ya disfrazados, mezclarse gana en 75 de 252 mundos en vez de en 227 de 255. [114](../experimentos/114/), [116](../experimentos/116/), [117](../experimentos/117/), [118](../experimentos/118/)
 
+**Llegar antes da ventaja.** Si la costumbre de mezclarse puede aparecer desde el principio, se impone en 350 de 542 partidas. Si llega cuando los programas ya se han alargado, en 231. [119](../experimentos/119/)
+
 ## Cómo empieza y cómo se queda
 
 **Puede extenderse desde pocos.** Con los parásitos que copian, si empieza mezclándose uno de cada veinte, acaban siendo mayoría en 157 de 590 partidas. Un grupo igual que solo lleva una marca lo consigue en 26 de 583. Lo más probable sigue siendo que desaparezcan. [103](../experimentos/103/)

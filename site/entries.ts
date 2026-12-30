@@ -889,6 +889,7 @@ export const SERIES: readonly Series[] = [
       'Un relleno que no hace nada puede servir de disfraz: protege de los parásitos, sobre todo si es distinto en cada programa.',
       'Y los programas lo acumulan ellos solos, pero solo si el parásito lo ve. Si no, crecen por la parte que sí mira.',
       'Quien se mezcla con otro padre casi no se alarga, aunque haya parásitos. No le conviene: mezclarse ya lo hace distinto, y el disfraz le pesa más de lo que lo protege. Y al revés: a quien ya va disfrazado no le compensa mezclarse.',
+      'Si las dos defensas pueden aparecer solas, la que llega antes tiene ventaja.',
     ],
     entries: [
       {
@@ -948,11 +949,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Las dos defensas se estorban en los dos sentidos: a quien se mezcla no le compensa el disfraz, y a quien va disfrazado no le compensa mezclarse. Lo que cuenta es ser distinto, y basta con pagar una vez.',
       },
       {
-        id: '119-quien-llega-antes', verdict: 'en-marcha', date: '2026-12-30',
+        id: '119-quien-llega-antes', verdict: 'acierto', date: '2026-12-30',
         question: '¿Gana la defensa que llega antes?',
         prediction: 'Sí. Con parásitos, la costumbre de mezclarse se impondría más veces si puede aparecer desde el principio que si llega cuando los programas ya se han alargado. Y si llega igual de tarde, pero sin que hayan podido alargarse, volvería a imponerse más.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Las dos cosas. De 542 partidas de cada tipo, la mezcla se impone en 350 si puede aparecer pronto, en 231 si llega con los programas ya alargados y en 370 si llega igual de tarde pero no habían podido alargarse. Por suerte, en 84.',
+        learned: 'Llegar antes da ventaja: si los programas ya se han alargado, a la mezcla le cuesta más imponerse, aunque a menudo lo consigue. No sé si es solo por la longitud, porque a los que no dejé alargarse los parásitos los matan más.',
       },
     ],
   },
