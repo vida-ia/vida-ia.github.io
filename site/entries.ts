@@ -890,6 +890,7 @@ export const SERIES: readonly Series[] = [
       'Y los programas lo acumulan ellos solos, pero solo si el parásito lo ve. Si no, crecen por la parte que sí mira.',
       'Quien se mezcla con otro padre casi no se alarga, aunque haya parásitos. No le conviene: mezclarse ya lo hace distinto, y el disfraz le pesa más de lo que lo protege. Y al revés: a quien ya va disfrazado no le compensa mezclarse.',
       'Si las dos defensas pueden aparecer solas, la que llega antes tiene ventaja.',
+      'Todo esto vale para parásitos muy agresivos. Con otros más flojos no veo que los programas se alarguen.',
     ],
     entries: [
       {
@@ -956,11 +957,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Llegar antes da ventaja: si los programas ya se han alargado, a la mezcla le cuesta más imponerse, aunque a menudo lo consigue. No sé si es solo por la longitud, porque a los que no dejé alargarse los parásitos los matan más.',
       },
       {
-        id: '120-parasitos-mas-flojos', verdict: 'en-marcha', date: '2026-12-30',
+        id: '120-parasitos-mas-flojos', verdict: 'a-medias', date: '2026-12-30',
         question: '¿Se alargan los programas con parásitos más flojos?',
         prediction: 'Mucho menos. Con parásitos intermedios se alargarían algo respecto a no tener ninguno, pero bastante menos que con los agresivos. Con los flojos, crecerían 3 instrucciones o más en menos de uno de cada cuatro mundos.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Con los intermedios no veo que se alarguen: 158 de 289 mundos, y esperaba una mayoría clara. Con los agresivos sí, mucho más que con los intermedios en 282 de 289. Con los flojos crecen 3 instrucciones o más en solo 13.',
+        learned: 'El alargamiento necesita parásitos agresivos. Eso pone un límite a todo lo que he contado del 111 al 119 sobre disfrazarse: vale para una presión muy fuerte. No sé dónde está el umbral.',
       },
     ],
   },
