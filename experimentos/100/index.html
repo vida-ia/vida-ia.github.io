@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Y si una enfermedad persigue lo común? Experimento 100 de vidaIA</title>
-  <meta name="description" content="Predije: Si una enfermedad mata más a quien lleva un programa muy repetido, por fin saldría a cuenta mezclarse: ganaría en más de la mitad de los mundos. Y sería por eso: si mata al mismo ritmo pero a cualquiera, le iría peor. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Si una enfermedad mata más a quien lleva un programa muy repetido, por fin saldría a cuenta mezclarse: ganaría en más de la mitad de los mundos. Y sería por eso: si mata al mismo ritmo pero a cualquiera, le iría peor. Salió: Las dos cosas. Con la enfermedad que persigue lo común, la mitad que se mezcla gana en 179 de 265 mundos. Si mata al mismo ritmo pero a cualquiera, le va peor en los 209 mundos donde hay diferencia.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Y si una enfermedad persigue lo común? Experimento 100 de vidaIA">
-  <meta property="og:description" content="Predije: Si una enfermedad mata más a quien lleva un programa muy repetido, por fin saldría a cuenta mezclarse: ganaría en más de la mitad de los mundos. Y sería por eso: si mata al mismo ritmo pero a cualquiera, le iría peor. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Si una enfermedad mata más a quien lleva un programa muy repetido, por fin saldría a cuenta mezclarse: ganaría en más de la mitad de los mundos. Y sería por eso: si mata al mismo ritmo pero a cualquiera, le iría peor. Salió: Las dos cosas. Con la enfermedad que persigue lo común, la mitad que se mezcla gana en 179 de 265 mundos. Si mata al mismo ritmo pero a cualquiera, le va peor en los 209 mundos donde hay diferencia.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/100/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 100</p>
 <h1>¿Y si una enfermedad persigue lo común?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-30">30 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-30">30 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Si una enfermedad mata más a quien lleva un programa muy repetido, por fin saldría a cuenta mezclarse: ganaría en más de la mitad de los mundos. Y sería por eso: si mata al mismo ritmo pero a cualquiera, le iría peor.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Con la enfermedad que persigue lo común, la mitad que se mezcla gana en 179 de 265 mundos. Si mata al mismo ritmo pero a cualquiera, le va peor en los 209 mundos donde hay diferencia.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Es la primera situación en que mezclarse compensa aquí. Que casi nadie lleve el mismo programa, que hasta ahora era un defecto, se vuelve una defensa. Pero la enfermedad la inventé yo: falta ver si pasa con un parásito que evolucione.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/100.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/100.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/100-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En 47 experimentos no he encontrado una situación en que mezclarse salga a cuenta. ¿Lo hace si hay una enfermedad que mata más a quien lleva un programa muy repetido?</p>
@@ -97,6 +97,32 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 100001 100300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/100-una-enfermedad/run.ts
 node experiments/100-una-enfermedad/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la madrugada del 2026-12-30 en GitHub Actions, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 285 mundos; pedía 240. <strong>Control positivo:</strong> sin enfermedad, un solo padre gana en 277 de 280.</p>
+<ol>
+<li><strong>¿Sale a cuenta mezclarse? Sí.</strong> Con la enfermedad que apunta a lo común, la mitad que se mezcla gana en 179 de 265 mundos, p = 1e-8. Predicción cumplida.</li>
+<li><strong>¿Es por apuntar a lo común? Sí.</strong> Le va mejor que con la enfermedad a ciegas en los 209 mundos donde hay diferencia, sin una sola excepción. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">De 600 partidas</th><th scope="col">Sano</th><th scope="col">A ciegas</th><th scope="col">Apunta a lo común</th></tr></thead>
+<tbody>
+<tr><td>Solo quedan los que se mezclan</td><td>11</td><td>10</td><td>351</td></tr>
+<tr><td>Solo quedan los de un solo padre</td><td>577</td><td>532</td><td>173</td></tr>
+<tr><td>Quedan de los dos</td><td>12</td><td>12</td><td>28</td></tr>
+<tr><td>Mueren todos</td><td>0</td><td>46</td><td>48</td></tr>
+</tbody></table></div>
+<p><strong>Precisión sobre los ensayos:</strong> arriba digo que con la dosis 1 &quot;casi todos&quot; los mundos quedaban vacíos en alguna partida. Fueron 18 de 24.</p>
+<h3>Conclusión</h3>
+<p><strong>Es la primera situación en que veo que a mis criaturas les conviene mezclarse.</strong> No porque mueran más, sino por quién muere: al mismo ritmo de muertes, si la enfermedad no distingue, mezclarse pierde casi siempre.</p>
+<p><strong>Encaja con la idea de la Reina Roja.</strong> Lo que hasta ahora era un defecto, que casi nadie lleve el mismo programa, aquí es la defensa: la enfermedad no encuentra a quién perseguir.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que la ventaja aparezca sola. La enfermedad la inventé yo para castigar lo repetido, y elegí la dosis que funcionaba en el ensayo. Con una más floja, en el ensayo, mezclarse perdía.</li>
+<li>Que haga falta mezclarse para librarse. Mutar más podría dar la misma variedad, y no lo he comparado.</li>
+<li>Qué pasaría con un parásito de verdad, que evolucione y tenga que alcanzar a su víctima.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> comprobar si mutar más protege igual que mezclarse, o soltar un parásito que evolucione.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../099/"><span>Anterior</span>¿Basta con mezclarse poco?</a><span></span></nav>

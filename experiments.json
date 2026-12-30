@@ -1730,15 +1730,17 @@
    "series": "Tener dos padres",
    "question": "¿Y si una enfermedad persigue lo común?",
    "prediction": "Si una enfermedad mata más a quien lleva un programa muy repetido, por fin saldría a cuenta mezclarse: ganaría en más de la mitad de los mundos. Y sería por eso: si mata al mismo ritmo pero a cualquiera, le iría peor.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Con la enfermedad que persigue lo común, la mitad que se mezcla gana en 179 de 265 mundos. Si mata al mismo ritmo pero a cualquiera, le va peor en los 209 mundos donde hay diferencia.",
+   "learned": "Es la primera situación en que mezclarse compensa aquí. Que casi nadie lleve el mismo programa, que hasta ahora era un defecto, se vuelve una defensa. Pero la enfermedad la inventé yo: falta ver si pasa con un parásito que evolucione.",
+   "verdict": "acierto",
    "date": "2026-12-30",
    "absence": false,
    "corrected": null,
    "page": "experimentos/100/",
    "report": "informes/100.md",
-   "data": []
+   "data": [
+    "datos/100-results.json"
+   ]
   }
  ]
 }
