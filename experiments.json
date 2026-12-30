@@ -2155,15 +2155,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Paran porque alargarse más ya no compensa?",
    "prediction": "Sí. Un relleno que protege antes del estirón dejaría de compensar después, y perdería en la mayoría de los mundos. Cuanto más hubieran crecido los programas, menos compensaría.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "La primera parte, sí: el relleno gana en 266 de 293 mundos antes del estirón y en 21 después. La segunda, no: no veo ninguna relación con cuánto creció cada mundo.",
+   "learned": "Cuando paran, alargarse más ya no compensa. Lo que no sé es qué lo cambia, porque no depende de cuánto crecieron. En ese tiempo los programas también se vuelven más distintos entre sí, y eso ya podría protegerlos.",
+   "verdict": "a-medias",
    "date": "2026-12-31",
    "absence": false,
    "corrected": null,
    "page": "experimentos/125/",
    "report": "informes/125.md",
-   "data": []
+   "data": [
+    "datos/125-results.json"
+   ]
   }
  ]
 }
