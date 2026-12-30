@@ -66,3 +66,35 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 115001 115300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/115-donde-no-miran/run.ts
 node experiments/115-donde-no-miran/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la tarde del 2026-12-30 en GitHub Actions. La espera desde el ordenador local se cortó una vez y se retomó sobre la misma tanda; los mundos no se vieron afectados. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 297 mundos; pedía 240. **Control positivo:** con parásitos que lo ven todo hay más relleno que sin parásitos en 269 de 297, p = 1e-50.
+
+1. **¿Se acumula menos relleno si no se ve? Sí.** Solo hay más que con los que lo ven todo en 51 de 297 mundos, p = 9e-32. Predicción cumplida.
+2. **¿Se alargan de todos modos? Sí.** Son más largos que sin parásitos en 290 de 297, p = 3e-76. Predicción cumplida.
+3. **¿Crece lo que sí se ve? Sí.** Hay más instrucciones que podrían ejecutarse en 230 de 297, p = 4e-22. Predicción cumplida.
+
+| Mediana, por programa | Al separarse | Sin parásitos | Lo ven todo | No ven el relleno |
+|---|---|---|---|---|
+| Instrucciones | 18,3 | 18,1 | 30,3 | 30,3 |
+| Podrían ejecutarse | 17,1 | 17,1 | 23,5 | **27,7** |
+| No pueden ejecutarse nunca | 1,0 | 1,0 | 6,6 | **2,0** |
+| Se ejecutan en 3.000 pasos al azar | 16,7 | 16,7 | 20,8 | 23,0 |
+
+Las dos poblaciones con parásitos crecen igual de largas: una supera a la otra en 148 mundos, y al revés en 149.
+
+## Conclusión
+
+**Los programas crecen donde el parásito mira.** Si ve el programa entero, buena parte de lo que añaden es relleno que no puede ejecutarse. Si no ve el relleno, crecen lo mismo, pero casi todo con instrucciones que podrían ejecutarse.
+
+**Entonces el relleno se acumulaba porque disfrazaba.** Lo único que cambia entre las dos poblaciones es si el parásito lo ve. El 114 mostró que un relleno puesto a mano protege, y esto apunta a que los programas llegan solos a lo mismo.
+
+**Lo que no prueba:**
+
+- Que lo que crece ahora sirva para algo. Que pueda ejecutarse no quiere decir que sea útil.
+- Que todo el relleno sea disfraz. Con parásitos que no lo ven sigue habiendo algo más que sin parásitos, en 208 de 297 mundos.
+
+**Siguiente paso:** mezclarse también hace distintos a los hijos. ¿Se alargan los programas si ya se mezclan?

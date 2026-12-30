@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Se acumula relleno si el parásito no lo ve? Experimento 115 de vidaIA</title>
-  <meta name="description" content="Predije: Mucho menos. Con parásitos que no ven las instrucciones que nunca pueden ejecutarse, los programas se alargarían igualmente respecto a los que no tienen parásitos, pero con menos relleno y más instrucciones de las que el parásito sí mira. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Mucho menos. Con parásitos que no ven las instrucciones que nunca pueden ejecutarse, los programas se alargarían igualmente respecto a los que no tienen parásitos, pero con menos relleno y más instrucciones de las que el parásito sí mira. Salió: Las tres cosas. Si el parásito no ve el relleno, hay menos en 246 de 297 mundos: 2 instrucciones en vez de 7. Los programas se alargan lo mismo, hasta 30, y tienen más instrucciones de las que sí mira en 230 de 297.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Se acumula relleno si el parásito no lo ve? Experimento 115 de vidaIA">
-  <meta property="og:description" content="Predije: Mucho menos. Con parásitos que no ven las instrucciones que nunca pueden ejecutarse, los programas se alargarían igualmente respecto a los que no tienen parásitos, pero con menos relleno y más instrucciones de las que el parásito sí mira. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Mucho menos. Con parásitos que no ven las instrucciones que nunca pueden ejecutarse, los programas se alargarían igualmente respecto a los que no tienen parásitos, pero con menos relleno y más instrucciones de las que el parásito sí mira. Salió: Las tres cosas. Si el parásito no ve el relleno, hay menos en 246 de 297 mundos: 2 instrucciones en vez de 7. Los programas se alargan lo mismo, hasta 30, y tienen más instrucciones de las que sí mira en 230 de 297.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/115/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 115</p>
 <h1>¿Se acumula relleno si el parásito no lo ve?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-30">30 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-30">30 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Mucho menos. Con parásitos que no ven las instrucciones que nunca pueden ejecutarse, los programas se alargarían igualmente respecto a los que no tienen parásitos, pero con menos relleno y más instrucciones de las que el parásito sí mira.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las tres cosas. Si el parásito no ve el relleno, hay menos en 246 de 297 mundos: 2 instrucciones en vez de 7. Los programas se alargan lo mismo, hasta 30, y tienen más instrucciones de las que sí mira en 230 de 297.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Los programas crecen donde el parásito mira. Acumulaban relleno porque disfrazaba: cuando deja de verse, crecen igual, pero con instrucciones que podrían ejecutarse. Eso no quiere decir que sirvan para algo.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/115.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/115.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/115-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Con parásitos, los programas se alargan (111 y 112), y un relleno puesto a mano protege (114). ¿Se alargan ellos solos por eso? Si el parásito no viera el relleno, acumularlo no serviría de disfraz.</p>
@@ -88,6 +88,32 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 115001 115300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/115-donde-no-miran/run.ts
 node experiments/115-donde-no-miran/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la tarde del 2026-12-30 en GitHub Actions. La espera desde el ordenador local se cortó una vez y se retomó sobre la misma tanda; los mundos no se vieron afectados. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 297 mundos; pedía 240. <strong>Control positivo:</strong> con parásitos que lo ven todo hay más relleno que sin parásitos en 269 de 297, p = 1e-50.</p>
+<ol>
+<li><strong>¿Se acumula menos relleno si no se ve? Sí.</strong> Solo hay más que con los que lo ven todo en 51 de 297 mundos, p = 9e-32. Predicción cumplida.</li>
+<li><strong>¿Se alargan de todos modos? Sí.</strong> Son más largos que sin parásitos en 290 de 297, p = 3e-76. Predicción cumplida.</li>
+<li><strong>¿Crece lo que sí se ve? Sí.</strong> Hay más instrucciones que podrían ejecutarse en 230 de 297, p = 4e-22. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Mediana, por programa</th><th scope="col">Al separarse</th><th scope="col">Sin parásitos</th><th scope="col">Lo ven todo</th><th scope="col">No ven el relleno</th></tr></thead>
+<tbody>
+<tr><td>Instrucciones</td><td>18,3</td><td>18,1</td><td>30,3</td><td>30,3</td></tr>
+<tr><td>Podrían ejecutarse</td><td>17,1</td><td>17,1</td><td>23,5</td><td><strong>27,7</strong></td></tr>
+<tr><td>No pueden ejecutarse nunca</td><td>1,0</td><td>1,0</td><td>6,6</td><td><strong>2,0</strong></td></tr>
+<tr><td>Se ejecutan en 3.000 pasos al azar</td><td>16,7</td><td>16,7</td><td>20,8</td><td>23,0</td></tr>
+</tbody></table></div>
+<p>Las dos poblaciones con parásitos crecen igual de largas: una supera a la otra en 148 mundos, y al revés en 149.</p>
+<h3>Conclusión</h3>
+<p><strong>Los programas crecen donde el parásito mira.</strong> Si ve el programa entero, buena parte de lo que añaden es relleno que no puede ejecutarse. Si no ve el relleno, crecen lo mismo, pero casi todo con instrucciones que podrían ejecutarse.</p>
+<p><strong>Entonces el relleno se acumulaba porque disfrazaba.</strong> Lo único que cambia entre las dos poblaciones es si el parásito lo ve. El 114 mostró que un relleno puesto a mano protege, y esto apunta a que los programas llegan solos a lo mismo.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que lo que crece ahora sirva para algo. Que pueda ejecutarse no quiere decir que sea útil.</li>
+<li>Que todo el relleno sea disfraz. Con parásitos que no lo ven sigue habiendo algo más que sin parásitos, en 208 de 297 mundos.</li>
+</ul>
+<p><strong>Siguiente paso:</strong> mezclarse también hace distintos a los hijos. ¿Se alargan los programas si ya se mezclan?</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../114/"><span>Anterior</span>¿Protege un relleno que no hace nada?</a><span></span></nav>
