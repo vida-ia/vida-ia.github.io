@@ -464,6 +464,7 @@ export const SERIES: readonly Series[] = [
       'La mezcla estropea algún programa de vez en cuando, el trozo roto se contagia y los estériles no mueren nunca. Si todos pueden morir por accidente, la esterilidad casi desaparece.',
       'Ni así compensa: un solo padre sigue compitiendo mejor. Tampoco en un mundo donde la comida cambia cada cierto tiempo, que es donde se supone que tener dos padres ayuda: quien se mezcla se adapta más despacio. Mezclar solo una de cada diez crías quita casi todo el daño, pero tampoco da ventaja. Ni siquiera cuando junto a dos poblaciones que han mejorado por separado.',
       'Solo he encontrado una situación en que conviene: que algo persiga a los que se parecen, sea una enfermedad que mata más a lo repetido o parásitos que aprenden de su última víctima. Ahí, ser distinto protege.',
+      'Con esos parásitos, la costumbre de mezclarse incluso aparece sola. Nadie se mezclaba al empezar, y acaba siendo mayoría en 217 de 588 partidas, el doble que por suerte.',
     ],
     more: { path: 'mezclarse/', text: 'Lo que sé sobre tener dos padres, en una página' },
     entries: [
@@ -842,11 +843,11 @@ export const SERIES: readonly Series[] = [
         learned: 'La ventaja del 102 venía de dos formas de copiar a la vez: las crías que copian a su víctima y los que llegan de fuera conociendo a alguien vivo. Cada una por separado deja un empate; juntas, los que se mezclan ganan en 175 de 267. Y no es por matar más: los de fuera solos matan más y protegen menos.',
       },
       {
-        id: '106-aparecer-sola', verdict: 'en-marcha', date: '2026-12-30',
+        id: '106-aparecer-sola', verdict: 'acierto', date: '2026-12-30',
         question: '¿Aparece sola la costumbre de mezclarse?',
         prediction: 'Si nadie se mezcla al empezar y una de cada mil crías nace con la costumbre contraria a la de su madre, con parásitos acabaría siendo mayoría más veces que una marca que no hace nada, y más veces que en un mundo sin parásitos.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Las dos cosas. Lo consigue más veces que la marca en 116 de 170 mundos, y más veces que sin parásitos en 135 de 138. En total acaba siendo mayoría en 217 de 588 partidas, contra 111 de 590 de la marca y 4 de 598 sin parásitos.',
+        learned: 'Con parásitos que persiguen de cerca, tener dos padres puede aparecer solo e imponerse, aunque lo habitual sigue siendo que no. Es todo o nada: si comparo la parte media de cada mundo en vez de las victorias, empata con la marca (140 de 298). Lo que aparece es el uso; el mecanismo de mezclar lo puse yo.',
       },
     ],
   },

@@ -47,6 +47,16 @@ Las dos enfermedades matan al mismo ritmo. Lo que cambia es a quién. Al mezclar
 
 **También puede extenderse desde pocos.** Con los parásitos que copian, si empieza mezclándose uno de cada veinte, acaban siendo mayoría en 157 de 590 partidas. Un grupo igual que solo lleva una marca lo consigue en 26 de 583. Lo más probable sigue siendo que desaparezcan. [103](../experimentos/103/)
 
+**Y puede aparecer sola.** Si al empezar no se mezcla nadie y una de cada mil crías nace con la costumbre contraria a la de su madre, esto es lo que pasa: [106](../experimentos/106/)
+
+| | Mezclarse acaba siendo mayoría |
+|---|---|
+| Con parásitos que copian | 217 de 588 partidas |
+| Con ellos, si la costumbre no hiciera nada | 111 de 590 |
+| Sin parásitos | 4 de 598 |
+
+Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, queda por debajo de ella.
+
 ## Por qué cuesta
 
 - **Rompe las mejoras cuando empiezan.** Toda mejora nace siendo rara, y quien la lleva cría casi siempre con alguien que no la tiene. Si empieza en uno de cada veinte, la mezcla la deshace en 49 de 102 mundos. Si empieza en la mitad de la población, en 5. [086](../experimentos/086/)
