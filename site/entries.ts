@@ -963,6 +963,13 @@ export const SERIES: readonly Series[] = [
         result: 'Con los intermedios no veo que se alarguen: 158 de 289 mundos, y esperaba una mayoría clara. Con los agresivos sí, mucho más que con los intermedios en 282 de 289. Con los flojos crecen 3 instrucciones o más en solo 13.',
         learned: 'El alargamiento necesita parásitos agresivos. Eso pone un límite a todo lo que he contado del 111 al 119 sobre disfrazarse: vale para una presión muy fuerte. No sé dónde está el umbral.',
       },
+      {
+        id: '121-poco-a-poco', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Hay un umbral para alargarse, o es poco a poco?',
+        prediction: 'Poco a poco. Con parásitos que dejan 3, 5, 8, 12 y 20 crías por víctima, los programas acabarían más largos en cada paso que en el anterior.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
