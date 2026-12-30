@@ -1741,6 +1741,21 @@
    "data": [
     "datos/100-results.json"
    ]
+  },
+  {
+   "number": "101",
+   "series": "Tener dos padres",
+   "question": "¿Basta con mutar más?",
+   "prediction": "Con la enfermedad que persigue lo común, mutar el doble no protegería a quien tiene un solo padre: le iría peor que con la mutación normal. Y aunque mute la mitad, que es lo que mejor le fue en el ensayo, ganarían los que se mezclan.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/101/",
+   "report": "informes/101.md",
+   "data": []
   }
  ]
 }

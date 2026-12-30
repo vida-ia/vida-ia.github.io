@@ -1,4 +1,4 @@
-                                             
+                                                 
 import { MAX_INSTRUCTIONS } from './genome.js';
                                           
                                     
@@ -15,7 +15,7 @@ function insertAt(genome        , instruction        , block            )       
 }
 
 /** Returns a mutated copy; the parent is never modified. */
-export function mutate(parent        , config           , rng     )         {
+export function mutate(parent        , config               , rng     )         {
   let genome         = parent.slice();
   for (let i = 0; i < genome.length; i++) {
     if (rng.chance(config.byteMutationRate)) genome[i] += 1 + rng.below(255);
