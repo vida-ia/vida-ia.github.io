@@ -2030,6 +2030,21 @@
    "data": [
     "datos/117-results.json"
    ]
+  },
+  {
+   "number": "118",
+   "series": "Convivir con parásitos",
+   "question": "¿Compensa mezclarse si ya vas disfrazado?",
+   "prediction": "Mucho menos. Con parásitos, a la mitad que se mezcla le iría peor si todos llevan un relleno propio que si no llevan ninguno, y también peor que si llevan todos el mismo relleno.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/118/",
+   "report": "informes/118.md",
+   "data": []
   }
  ]
 }
