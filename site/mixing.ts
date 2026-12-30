@@ -55,7 +55,7 @@ Las dos enfermedades matan al mismo ritmo. Lo que cambia es a quién. Al mezclar
 | Con ellos, si la costumbre no hiciera nada | 111 de 590 |
 | Sin parásitos | 4 de 598 |
 
-Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, queda por debajo de ella.
+Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, queda por debajo de ella. Unos mundos la favorecen y otros no, y todavía no sé por qué. No es porque los programas de partida se parezcan más. [107](../experimentos/107/)
 
 ## Por qué cuesta
 

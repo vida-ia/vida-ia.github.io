@@ -67,3 +67,33 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 107001 107300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/107-empezar-en-familia/run.ts
 node experiments/107-empezar-en-familia/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la mañana del 2026-12-30 en GitHub Actions, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 279 mundos; pedía 240. **Control positivo:** se repite el 106. Con programas al azar, la costumbre acaba siendo mayoría más veces que la marca en 122 de 188 mundos, p = 5e-5.
+
+**¿Gana más entre emparentados? No hay diferencia grande.** De los 128 mundos en que cambia algo, la costumbre gana más veces entre emparentados en 61. La equivalencia sale, p = 0,002. Predicción cumplida.
+
+| | La costumbre acaba siendo mayoría | La marca | Partidas vacías, de 1.196 | Instrucciones distintas entre dos programas |
+|---|---|---|---|---|
+| Emparentados | 353 de 1.048 | 179 de 1.053 | 148 y 143 | 7,9 |
+| Al azar | 404 de 1.185 | 168 de 1.185 | 11 y 11 | 14,0 |
+
+**Lo que no esperaba:** entre emparentados mueren todos en una de cada ocho partidas, y al azar en una de cada cien. Los parásitos pasan más fácil entre programas parecidos. Eso resta partidas a los emparentados en la prueba principal, pero no cambia la lectura: contando solo las que acaban con alguien vivo, la costumbre gana en 34 de cada 100 en los dos casos.
+
+**Secundaria:** entre emparentados, la costumbre también supera a la marca, en 120 de 182 mundos.
+
+## Conclusión
+
+**El parecido de partida no decide cuándo aparece la costumbre de mezclarse.** Casi reducirlo a la mitad no cambia cuántas veces se impone. La pista del 106 era una coincidencia, o el parecido iba de la mano de otra cosa que sí importa.
+
+**Empezar parecidos sí es peligroso:** la población entera desaparece con mucha más frecuencia.
+
+**Lo que no prueba:**
+
+- Que el parecido no influya nada. Descarto una diferencia grande, no una pequeña.
+- Qué hace que unos mundos favorezcan la costumbre y otros no. Sigo sin saberlo.
+
+**Siguiente paso posible:** ver si la costumbre se mantiene cuando ya la tienen todos.
