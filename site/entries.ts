@@ -977,6 +977,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Un relleno distinto en cada programa gana a uno igual en todos en 207 de 276 mundos. Y a los que se mezclan les va mejor sin relleno que con el suyo en 227 de 256.',
         learned: 'El disfraz y su competencia con la mezcla no son cosa solo de parásitos muy agresivos. Lo que cambia es si compensa: contra no llevar nada, el relleno propio gana justo en la mitad de los mundos. No sé qué los diferencia.',
       },
+      {
+        id: '123-hasta-donde', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Paran de alargarse en 30 instrucciones porque yo les puse un tope?',
+        prediction: 'En parte, sí. En mi mundo vivir cuesta más desde la instrucción 33. Sin ese escalón, con parásitos los programas acabarían más largos, y lo que los parásitos los alargan sería más que con él.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
