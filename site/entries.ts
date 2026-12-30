@@ -887,6 +887,7 @@ export const SERIES: readonly Series[] = [
       'De momento, los especializan. Los programas se alargan casi a la mitad más y viven mejor entre parásitos, pero en un mundo sano pierden contra los que nunca los tuvieron.',
       'Cuando los parásitos se van, se recuperan solo en parte. Siguen siendo largos, y aquí la longitud se paga.',
       'Un relleno que no hace nada puede servir de disfraz: protege de los parásitos, sobre todo si es distinto en cada programa.',
+      'Y los programas lo acumulan ellos solos, pero solo si el parásito lo ve. Si no, crecen por la parte que sí mira.',
     ],
     entries: [
       {
@@ -918,11 +919,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Doce instrucciones que nunca se ejecutan sirven de disfraz: el parásito reconoce peor a quien es distinto. Donde no hay parásitos solo son un peso. No prueba que los programas se alarguen por eso, porque el relleno lo puse yo.',
       },
       {
-        id: '115-donde-no-miran', verdict: 'en-marcha', date: '2026-12-30',
+        id: '115-donde-no-miran', verdict: 'acierto', date: '2026-12-30',
         question: '¿Se acumula relleno si el parásito no lo ve?',
         prediction: 'Mucho menos. Con parásitos que no ven las instrucciones que nunca pueden ejecutarse, los programas se alargarían igualmente respecto a los que no tienen parásitos, pero con menos relleno y más instrucciones de las que el parásito sí mira.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Las tres cosas. Si el parásito no ve el relleno, hay menos en 246 de 297 mundos: 2 instrucciones en vez de 7. Los programas se alargan lo mismo, hasta 30, y tienen más instrucciones de las que sí mira en 230 de 297.',
+        learned: 'Los programas crecen donde el parásito mira. Acumulaban relleno porque disfrazaba: cuando deja de verse, crecen igual, pero con instrucciones que podrían ejecutarse. Eso no quiere decir que sirvan para algo.',
       },
     ],
   },
