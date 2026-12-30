@@ -917,6 +917,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las tres cosas. Con parásitos, el relleno propio gana al relleno igual para todos en 247 de 281 mundos, y a no llevar ninguno en 200 de 285. En un mundo sano, llevar relleno pierde en los 286.',
         learned: 'Doce instrucciones que nunca se ejecutan sirven de disfraz: el parásito reconoce peor a quien es distinto. Donde no hay parásitos solo son un peso. No prueba que los programas se alarguen por eso, porque el relleno lo puse yo.',
       },
+      {
+        id: '115-donde-no-miran', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Se acumula relleno si el parásito no lo ve?',
+        prediction: 'Mucho menos. Con parásitos que no ven las instrucciones que nunca pueden ejecutarse, los programas se alargarían igualmente respecto a los que no tienen parásitos, pero con menos relleno y más instrucciones de las que el parásito sí mira.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
