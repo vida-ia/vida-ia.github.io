@@ -1713,15 +1713,17 @@
    "series": "Tener dos padres",
    "question": "¿Basta con mezclarse poco?",
    "prediction": "Mezclando una cría de cada diez, muchas menos poblaciones acabarían claramente peor que mezclándolas todas. Pero contra un solo padre no habría una diferencia grande: sin daño, pero sin ventaja.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Lo primero, sí: empeora claramente solo la que se mezcla siempre en 55 mundos, y solo la que se mezcla poco en 1. Lo segundo, no: mezclarse poco pierde contra un solo padre, y gana solo en 90 de 240.",
+   "learned": "Mezclarse poco evita casi todo el daño, pero ni así compensa. En el 064 la misma dosis había empatado con un solo padre, y todavía no sé por qué aquí pierde.",
+   "verdict": "a-medias",
    "date": "2026-12-30",
    "absence": false,
    "corrected": null,
    "page": "experimentos/099/",
    "report": "informes/099.md",
-   "data": []
+   "data": [
+    "datos/099-results.json"
+   ]
   }
  ]
 }

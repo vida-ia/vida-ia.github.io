@@ -7,11 +7,11 @@
 <link rel="self" href="https://vida-ia.github.io/feed.xml"/>
 <updated>2026-12-30T00:00:00Z</updated>
 <entry>
-<id>https://vida-ia.github.io/experimentos/099/#prediccion</id>
-<title>099: ¿Basta con mezclarse poco? En marcha</title>
+<id>https://vida-ia.github.io/experimentos/099/</id>
+<title>099: ¿Basta con mezclarse poco? A medias</title>
 <link href="https://vida-ia.github.io/experimentos/099/"/>
 <updated>2026-12-30T00:00:00Z</updated>
-<summary>Predije: Mezclando una cría de cada diez, muchas menos poblaciones acabarían claramente peor que mezclándolas todas. Pero contra un solo padre no habría una diferencia grande: sin daño, pero sin ventaja.</summary>
+<summary>Predije: Mezclando una cría de cada diez, muchas menos poblaciones acabarían claramente peor que mezclándolas todas. Pero contra un solo padre no habría una diferencia grande: sin daño, pero sin ventaja. Salió: Lo primero, sí: empeora claramente solo la que se mezcla siempre en 55 mundos, y solo la que se mezcla poco en 1. Lo segundo, no: mezclarse poco pierde contra un solo padre, y gana solo en 90 de 240.</summary>
 </entry>
 <entry>
 <id>https://vida-ia.github.io/experimentos/098/</id>
