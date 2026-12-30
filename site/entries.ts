@@ -788,6 +788,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. De 47 poblaciones estropeadas, 11 vuelven a ganar a lo que eran eligiendo solo entre sus programas. Dejar de mezclarse sale mejor que seguir en 99 de 132 mundos.',
         learned: 'La mezcla no solo tapa lo bueno: casi siempre lo pierde. Al dejarla, y con mutaciones, se recupera casi la mitad de las estropeadas, en parte quizá porque encuentran algo nuevo.',
       },
+      {
+        id: '099-mezclarse-poco', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Basta con mezclarse poco?',
+        prediction: 'Mezclando una cría de cada diez, muchas menos poblaciones acabarían claramente peor que mezclándolas todas. Pero contra un solo padre no habría una diferencia grande: sin daño, pero sin ventaja.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
