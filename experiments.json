@@ -2047,6 +2047,21 @@
    "data": [
     "datos/118-results.json"
    ]
+  },
+  {
+   "number": "119",
+   "series": "Convivir con parásitos",
+   "question": "¿Gana la defensa que llega antes?",
+   "prediction": "Sí. Con parásitos, la costumbre de mezclarse se impondría más veces si puede aparecer desde el principio que si llega cuando los programas ya se han alargado. Y si llega igual de tarde, pero sin que hayan podido alargarse, volvería a imponerse más.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/119/",
+   "report": "informes/119.md",
+   "data": []
   }
  ]
 }
