@@ -901,6 +901,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Con parásitos que alinean acaban más largos que con muertes al azar en 284 de 298 mundos: 30 instrucciones contra 18. Y más largos que con los otros parásitos en 243 de 298.',
         learned: 'Alargarse no es solo un truco para descolocar al parásito, que era lo que yo sospechaba. Para qué sirve sigue abierto. Los que alinean matan el doble, así que no sé si alargan más por alinear o por apretar más.',
       },
+      {
+        id: '113-tiene-vuelta-atras', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Se recupera una población cuando se van los parásitos?',
+        prediction: 'Solo en parte. Sin parásitos mejoraría respecto a lo que era cuando se fueron, pero tras el mismo tiempo que convivió con ellos seguiría perdiendo contra otra que nunca los tuvo. Y le iría mejor si ser largo no se pagara.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
