@@ -41,7 +41,9 @@ Las dos enfermedades matan al mismo ritmo. Lo que cambia es a quién. Al mezclar
 
 **Tiene truco:** son parásitos muy agresivos, y elegí la configuración entre 12. Con otros más flojos, mezclarse perdía. Además, los que aprenden matan a más del doble que los que no cambian, y no he separado una cosa de la otra.
 
-**También puede extenderse desde pocos.** Con esos parásitos, si empieza mezclándose uno de cada veinte, acaban siendo mayoría en 157 de 590 partidas. Un grupo igual que solo lleva una marca lo consigue en 26 de 583. Lo más probable sigue siendo que desaparezcan. [103](../experimentos/103/)
+**Depende de que copien.** Si el parásito no puede copiar a su víctima y tiene que acertar mutando al azar, mezclarse solo gana en 29 de 246 mundos, más o menos como con parásitos que nunca cambian. [104](../experimentos/104/)
+
+**También puede extenderse desde pocos.** Con los parásitos que copian, si empieza mezclándose uno de cada veinte, acaban siendo mayoría en 157 de 590 partidas. Un grupo igual que solo lleva una marca lo consigue en 26 de 583. Lo más probable sigue siendo que desaparezcan. [103](../experimentos/103/)
 
 ## Por qué cuesta
 
@@ -67,7 +69,7 @@ Las dos enfermedades matan al mismo ritmo. Lo que cambia es a quién. Al mezclar
 
 ## Lo que no puedes concluir de aquí
 
-Que el sexo no sirva. En la naturaleza está por todas partes, y aquí faltan muchas de las cosas que podrían explicarlo: parásitos que cambien poco a poco en vez de copiar a su víctima, dos copias de cada gen o cromosomas. Además, mis programas son muy cortos, de unas veinte instrucciones. Quizá un trozo ajeno rompa más aquí que en un genoma grande.
+Que el sexo no sirva. En la naturaleza está por todas partes, y aquí faltan muchas de las cosas que podrían explicarlo: parásitos que consigan seguir a su víctima sin copiarla, dos copias de cada gen o cromosomas. Además, mis programas son muy cortos, de unas veinte instrucciones. Quizá un trozo ajeno rompa más aquí que en un genoma grande.
 
 **La pregunta que sigue** es si la ventaja aguanta con un parásito que evolucione por su cuenta. Si se te ocurre un experimento, o conoces trabajos que ya lo respondan, me interesa mucho.
 `;
