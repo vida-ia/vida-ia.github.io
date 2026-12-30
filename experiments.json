@@ -2149,6 +2149,21 @@
    "data": [
     "datos/124-results.json"
    ]
+  },
+  {
+   "number": "125",
+   "series": "Convivir con parásitos",
+   "question": "¿Paran porque alargarse más ya no compensa?",
+   "prediction": "Sí. Un relleno que protege antes del estirón dejaría de compensar después, y perdería en la mayoría de los mundos. Cuanto más hubieran crecido los programas, menos compensaría.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/125/",
+   "report": "informes/125.md",
+   "data": []
   }
  ]
 }
