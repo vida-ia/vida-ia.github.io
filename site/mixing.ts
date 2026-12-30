@@ -57,6 +57,8 @@ Las dos enfermedades matan al mismo ritmo. Lo que cambia es a quién. Al mezclar
 
 Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, queda por debajo de ella. Unos mundos la favorecen y otros no, y todavía no sé por qué. No es porque los programas de partida se parezcan más. [107](../experimentos/107/)
 
+**Una vez establecida, se queda.** Si todos empiezan mezclándose, con parásitos siguen siendo mayoría en 480 de 588 partidas, y sin ellos en 59 de 598. Además, donde casi todos se mezclan, los parásitos matan a cinco veces menos. [108](../experimentos/108/)
+
 ## Por qué cuesta
 
 - **Rompe las mejoras cuando empiezan.** Toda mejora nace siendo rara, y quien la lleva cría casi siempre con alguien que no la tiene. Si empieza en uno de cada veinte, la mezcla la deshace en 49 de 102 mundos. Si empieza en la mitad de la población, en 5. [086](../experimentos/086/)

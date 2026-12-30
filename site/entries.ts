@@ -464,7 +464,7 @@ export const SERIES: readonly Series[] = [
       'La mezcla estropea algún programa de vez en cuando, el trozo roto se contagia y los estériles no mueren nunca. Si todos pueden morir por accidente, la esterilidad casi desaparece.',
       'Ni así compensa: un solo padre sigue compitiendo mejor. Tampoco en un mundo donde la comida cambia cada cierto tiempo, que es donde se supone que tener dos padres ayuda: quien se mezcla se adapta más despacio. Mezclar solo una de cada diez crías quita casi todo el daño, pero tampoco da ventaja. Ni siquiera cuando junto a dos poblaciones que han mejorado por separado.',
       'Solo he encontrado una situación en que conviene: que algo persiga a los que se parecen, sea una enfermedad que mata más a lo repetido o parásitos que aprenden de su última víctima. Ahí, ser distinto protege.',
-      'Con esos parásitos, la costumbre de mezclarse incluso aparece sola. Nadie se mezclaba al empezar, y acaba siendo mayoría en 217 de 588 partidas, el doble que por suerte.',
+      'Con esos parásitos, la costumbre de mezclarse incluso aparece sola. Nadie se mezclaba al empezar, y acaba siendo mayoría en 217 de 588 partidas, el doble que por suerte. Y si ya la tienen todos, se mantiene en 480 de 588.',
     ],
     more: { path: 'mezclarse/', text: 'Lo que sé sobre tener dos padres, en una página' },
     entries: [
@@ -857,11 +857,11 @@ export const SERIES: readonly Series[] = [
         learned: 'La pista del 106 no llevaba a la causa: el parecido de partida no decide cuándo aparece la costumbre, y sigo sin saber qué lo decide. Lo que no esperaba: si empiezan emparentados, los parásitos acaban con todos en una de cada ocho partidas, contra una de cada cien con programas al azar.',
       },
       {
-        id: '108-mantenerse', verdict: 'en-marcha', date: '2026-12-30',
+        id: '108-mantenerse', verdict: 'a-medias', date: '2026-12-30',
         question: '¿Se mantiene cuando ya se mezclan todos?',
         prediction: 'Si todos empiezan mezclándose, la costumbre aguantaría más con parásitos que sin ellos. Pero no del todo: aguantaría menos que una marca que no hace nada, porque a veces volvería a imponerse tener un solo padre.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'La primera, sí: aguanta más con parásitos que sin ellos en 243 de 244 mundos. La segunda, no: contra la marca queda justo a la mitad, 58 de 116.',
+        learned: 'Con estos parásitos, mezclarse se mantiene una vez establecido: sigue siendo mayoría en 480 de 588 partidas, contra 59 de 598 sin parásitos. Y donde casi todos se mezclan, los parásitos matan a cinco veces menos que donde todos tienen un solo padre.',
       },
     ],
   },
