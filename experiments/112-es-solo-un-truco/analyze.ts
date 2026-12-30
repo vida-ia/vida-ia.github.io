@@ -24,9 +24,9 @@ const summary = {
   valid: valid.length,
   control: above(valid.map((r) => r.duels.control! - 0.5)),
   main1: longer('aligned', 'blind'),
-  main2: above(valid.map((r) => r.duels.alignedBlind! - 0.5)),
+  main2: longer('aligned', 'placed'),
   secondary: {
-    longer: { alignedPlaced: longer('aligned', 'placed'), alignedStart: longer('aligned', 'start'), blindStart: longer('blind', 'start') },
+    longer: { alignedStart: longer('aligned', 'start'), blindStart: longer('blind', 'start') },
     duels: Object.fromEntries(DUELS.map((d) => {
       const shares = valid.map((r) => r.duels[d]!);
       return [d, { ...above(shares.map((v) => v - 0.5)), better: shares.filter((v) => v >= 0.75).length, worse: shares.filter((v) => v <= 0.25).length }];
