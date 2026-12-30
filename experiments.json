@@ -1843,6 +1843,21 @@
    "data": [
     "datos/106-results.json"
    ]
+  },
+  {
+   "number": "107",
+   "series": "Tener dos padres",
+   "question": "¿Es más fácil que aparezca si empiezan emparentados?",
+   "prediction": "El 106 daba una pista: la costumbre de mezclarse ganaba más cuando los programas de partida se parecían. Creo que no era la causa: si elijo a los más parecidos, ganaría más o menos lo mismo que con programas elegidos al azar.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/107/",
+   "report": "informes/107.md",
+   "data": []
   }
  ]
 }
