@@ -890,7 +890,7 @@ export const SERIES: readonly Series[] = [
       'Y los programas lo acumulan ellos solos, pero solo si el parásito lo ve. Si no, crecen por la parte que sí mira.',
       'Quien se mezcla con otro padre casi no se alarga, aunque haya parásitos. No le conviene: mezclarse ya lo hace distinto, y el disfraz le pesa más de lo que lo protege. Y al revés: a quien ya va disfrazado no le compensa mezclarse.',
       'Si las dos defensas pueden aparecer solas, la que llega antes tiene ventaja.',
-      'Cuanto más aprietan los parásitos, más se alargan los programas, poco a poco. Con los más flojos no lo veo. Que se paren en unas 30 instrucciones es una regla de mi mundo: sin ella siguen creciendo. El disfraz también protege con parásitos menos agresivos, pero ahí solo compensa lo que pesa en la mitad de los mundos.',
+      'Cuanto más aprietan los parásitos, más se alargan los programas, poco a poco. Con los más flojos no lo veo. Que se paren en unas 30 instrucciones es una regla de mi mundo: sin ella crecen algo más, y luego suelen parar. El disfraz también protege con parásitos menos agresivos, pero ahí solo compensa lo que pesa en la mitad de los mundos.',
     ],
     entries: [
       {
@@ -987,11 +987,11 @@ export const SERIES: readonly Series[] = [
         learned: 'El tope de 30 lo puse yo sin querer: vivir cuesta más desde la instrucción 33, y los parásitos empujan más allá. Que los programas se alarguen por ellos sigue igual. Dónde pararían no lo sé.',
       },
       {
-        id: '124-cuando-paran', verdict: 'en-marcha', date: '2026-12-30',
+        id: '124-cuando-paran', verdict: 'acierto', date: '2026-12-30',
         question: '¿Paran de alargarse, y qué los para?',
         prediction: 'Paran pronto. En más de la mitad de los mundos, la longitud cambiaría menos de 3 instrucciones entre los 10.000 y los 50.000 ticks. Y lo que ser largo cuesta ayudaría a pararlos: si fuera gratis, crecerían más desde los 10.000.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Las dos cosas. La longitud se queda casi igual entre los 10.000 y los 50.000 ticks en 187 de 290 mundos. Y si ser largo es gratis, crecen más desde entonces en 228 de 290.',
+        learned: 'Dan un estirón cuando llegan los parásitos y suelen parar en unas 36 instrucciones. El precio ayuda a pararlos, pero no es todo: en 97 mundos paran aunque sea gratis, y no sé por qué.',
       },
     ],
   },
