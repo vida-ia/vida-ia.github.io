@@ -2064,6 +2064,21 @@
    "data": [
     "datos/119-results.json"
    ]
+  },
+  {
+   "number": "120",
+   "series": "Convivir con parásitos",
+   "question": "¿Se alargan los programas con parásitos más flojos?",
+   "prediction": "Mucho menos. Con parásitos intermedios se alargarían algo respecto a no tener ninguno, pero bastante menos que con los agresivos. Con los flojos, crecerían 3 instrucciones o más en menos de uno de cada cuatro mundos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/120/",
+   "report": "informes/120.md",
+   "data": []
   }
  ]
 }
