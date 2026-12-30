@@ -925,6 +925,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las tres cosas. Si el parásito no ve el relleno, hay menos en 246 de 297 mundos: 2 instrucciones en vez de 7. Los programas se alargan lo mismo, hasta 30, y tienen más instrucciones de las que sí mira en 230 de 297.',
         learned: 'Los programas crecen donde el parásito mira. Acumulaban relleno porque disfrazaba: cuando deja de verse, crecen igual, pero con instrucciones que podrían ejecutarse. Eso no quiere decir que sirvan para algo.',
       },
+      {
+        id: '116-dos-defensas', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Se alargan los programas si ya se mezclan?',
+        prediction: 'Casi nada. Con parásitos, los que se mezclan acabarían más cortos que los de un solo padre, y en menos de uno de cada cuatro mundos crecerían 3 instrucciones o más respecto a los mismos sin parásitos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
