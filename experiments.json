@@ -2019,15 +2019,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Le sirve el disfraz a quien ya se mezcla?",
    "prediction": "No. Con parásitos, el relleno propio haría perder a los programas que se mezclan contra los mismos sin relleno. Y le iría mejor a ese relleno con un solo padre que mezclándose.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "No. Con parásitos, el relleno gana en 75 de 295 mundos si se mezclan y en 199 de 295 con un solo padre. Le va mejor con un solo padre en 217 mundos, y peor en 14.",
+   "learned": "Mezclarse y disfrazarse son dos defensas contra lo mismo, y con la primera la segunda pesa más de lo que protege. Por eso, al menos en parte, quien se mezcla no se alarga.",
+   "verdict": "acierto",
    "date": "2026-12-30",
    "absence": false,
    "corrected": null,
    "page": "experimentos/117/",
    "report": "informes/117.md",
-   "data": []
+   "data": [
+    "datos/117-results.json"
+   ]
   }
  ]
 }

@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Le sirve el disfraz a quien ya se mezcla? Experimento 117 de vidaIA</title>
-  <meta name="description" content="Predije: No. Con parásitos, el relleno propio haría perder a los programas que se mezclan contra los mismos sin relleno. Y le iría mejor a ese relleno con un solo padre que mezclándose. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: No. Con parásitos, el relleno propio haría perder a los programas que se mezclan contra los mismos sin relleno. Y le iría mejor a ese relleno con un solo padre que mezclándose. Salió: No. Con parásitos, el relleno gana en 75 de 295 mundos si se mezclan y en 199 de 295 con un solo padre. Le va mejor con un solo padre en 217 mundos, y peor en 14.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Le sirve el disfraz a quien ya se mezcla? Experimento 117 de vidaIA">
-  <meta property="og:description" content="Predije: No. Con parásitos, el relleno propio haría perder a los programas que se mezclan contra los mismos sin relleno. Y le iría mejor a ese relleno con un solo padre que mezclándose. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: No. Con parásitos, el relleno propio haría perder a los programas que se mezclan contra los mismos sin relleno. Y le iría mejor a ese relleno con un solo padre que mezclándose. Salió: No. Con parásitos, el relleno gana en 75 de 295 mundos si se mezclan y en 199 de 295 con un solo padre. Le va mejor con un solo padre en 217 mundos, y peor en 14.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/117/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 117</p>
 <h1>¿Le sirve el disfraz a quien ya se mezcla?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-30">30 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-30">30 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>No. Con parásitos, el relleno propio haría perder a los programas que se mezclan contra los mismos sin relleno. Y le iría mejor a ese relleno con un solo padre que mezclándose.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>No. Con parásitos, el relleno gana en 75 de 295 mundos si se mezclan y en 199 de 295 con un solo padre. Le va mejor con un solo padre en 217 mundos, y peor en 14.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Mezclarse y disfrazarse son dos defensas contra lo mismo, y con la primera la segunda pesa más de lo que protege. Por eso, al menos en parte, quien se mezcla no se alarga.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/117.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/117.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/117-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Con parásitos, los programas de un solo padre se alargan y los que se mezclan casi nada (116). ¿Es porque a estos no les hace falta, o porque mezclarse lo impide? Si les pongo yo el relleno y no les compensa, es que no les hace falta.</p>
@@ -87,6 +87,33 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 117001 117300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/117-le-sirve-el-disfraz/run.ts
 node experiments/117-le-sirve-el-disfraz/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la tarde del 2026-12-30 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 296 mundos; pedía 240. <strong>Control positivo:</strong> la población adaptada gana a la de antes del cambio en 290 de 296, p = 1e-77.</p>
+<ol>
+<li><strong>¿Compensa el relleno a quien se mezcla? No.</strong> Con parásitos, gana a no llevar ninguno en 75 de 295 mundos, p = 1e-17. Predicción cumplida.</li>
+<li><strong>¿Le va mejor con un solo padre? Sí.</strong> Saca mejor parte en 217 mundos y peor en 14, p = 6e-48. En los otros 65 da igual. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Relleno distinto contra ninguno</th><th scope="col">Gana el relleno</th><th scope="col">Claramente mejor</th><th scope="col">Claramente peor</th></tr></thead>
+<tbody>
+<tr><td>Con parásitos, un solo padre</td><td><strong>199 de 295</strong></td><td>175</td><td>80</td></tr>
+<tr><td>Con parásitos, mezclándose</td><td><strong>75 de 295</strong></td><td>46</td><td>192</td></tr>
+<tr><td>En un mundo sano, mezclándose</td><td>0 de 295</td><td>0</td><td>291</td></tr>
+<tr><td>Lo mismo, con la longitud gratis</td><td>164 de 296</td><td>29</td><td>17</td></tr>
+</tbody></table></div>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Relleno distinto contra relleno igual, con parásitos</th><th scope="col">Gana el distinto</th></tr></thead>
+<tbody>
+<tr><td>Un solo padre</td><td>249 de 286</td></tr>
+<tr><td>Mezclándose</td><td>176 de 274</td></tr>
+</tbody></table></div>
+<p>Con un solo padre sale parecido al 114 (200 de 285). El 14 de 30 del ensayo era azar.</p>
+<h3>Conclusión</h3>
+<p><strong>A quien se mezcla, el disfraz no le compensa.</strong> El mismo relleno, en los mismos programas y contra los mismos parásitos, compensa con un solo padre y pesa más de lo que protege si se mezclan. No es que mezclarse estropee a los rellenados: sin parásitos y con la longitud gratis, no veo que pierdan.</p>
+<p><strong>Eso explica el 116:</strong> si no se alargan es, al menos en parte, porque no les conviene.</p>
+<p><strong>Ser distinto les sigue ayudando algo.</strong> Mezclándose, el relleno propio gana al común en 176 de 274. Protege, pero menos de lo que cuesta.</p>
+<p><strong>Lo que no prueba:</strong> que mezclarse no impida además alargarse. Y un relleno más corto, que cuesta menos, quizá sí compense.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../116/"><span>Anterior</span>¿Se alargan los programas si ya se mezclan?</a><span></span></nav>
