@@ -1826,6 +1826,21 @@
    "data": [
     "datos/105-results.json"
    ]
+  },
+  {
+   "number": "106",
+   "series": "Tener dos padres",
+   "question": "¿Aparece sola la costumbre de mezclarse?",
+   "prediction": "Si nadie se mezcla al empezar y una de cada mil crías nace con la costumbre contraria a la de su madre, con parásitos acabaría siendo mayoría más veces que una marca que no hace nada, y más veces que en un mundo sin parásitos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/106/",
+   "report": "informes/106.md",
+   "data": []
   }
  ]
 }
