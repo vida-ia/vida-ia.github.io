@@ -820,6 +820,13 @@ export const SERIES: readonly Series[] = [
         result: 'La primera, sí: le va mejor en 187 de 192 mundos. La segunda, no: los que se mezclan ganan en 187 de 268, una ventaja clara. Con parásitos que nunca cambian ganan en 40 de 250, y sin parásitos en 4 de 289.',
         learned: 'Tener dos padres puede compensar sin una regla que castigue lo repetido: basta con parásitos que persigan a quien se parece a su última víctima. Vale para parásitos agresivos, que elegí entre 12 configuraciones. Los que evolucionan también matan a más del doble, y eso no lo he separado.',
       },
+      {
+        id: '103-empezar-siendo-pocos', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Se extienden si empiezan siendo pocos?',
+        prediction: 'Con parásitos que evolucionan, uno de cada veinte que se mezcle se extendería más que un grupo igual que solo lleva una marca. Pero lo más habitual seguiría siendo que desaparezcan: se impondrían en menos de la mitad de los mundos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
