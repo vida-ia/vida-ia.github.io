@@ -65,3 +65,34 @@ Si la primera no llega al umbral, digo cuántos empeoran de cada forma y queda s
 seq 97001 97200 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/097-sin-mutacion/run.ts
 node experiments/097-sin-mutacion/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la noche del 2026-12-29 al 30. El equipo se suspendió unos 20 minutos y los mundos a medias siguieron después donde estaban. Veinte de los 200 se repitieron en otra máquina y salieron idénticos byte a byte. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 200 mundos; pedía 170. **Control positivo:** el punto de partida gana a la población de antes del cambio en 196 de 199.
+
+1. **¿Hace falta la mutación? Casi siempre.** Empeora claramente solo la que muta en 33 mundos, y solo la que no muta en 8, p = 0,0001. Predicción cumplida.
+2. **¿Y sin ella?** La que se mezcla sin mutación gana a su punto de partida en 144 de 200, p = 4e-10. Predicción cumplida.
+
+| Contra el punto de partida, de 200 mundos | Mezcla con mutación | Mezcla sin mutación | Un padre sin mutación |
+|---|---|---|---|
+| Gana | 124 | 144 | 167 |
+| Mejora clara | 90 | 48 | 58 |
+| Empeora claramente | 37 | 12 | 2 |
+| Programas distintos por cada cien vivos | 94 | 0,4 | 0,1 |
+
+Al partir había 23 programas distintos por cada cien vivos.
+
+## Conclusión
+
+**Lo que estropea casi siempre es mezclar mientras siguen llegando mutaciones.** Pero la mezcla sola no es inocente: sin mutación empeora claramente en 12 mundos, contra 2 con un solo padre. En el ensayo solo había visto uno. Es un recuento secundario, sin umbral.
+
+**La mutación da y quita.** Mezclándose con ella hay más empeoramientos claros, 37 contra 12, y también más mejoras claras, 90 contra 48.
+
+**Lo que no prueba:**
+
+- Si las mutaciones son malas por sí mismas o solo dan a la mezcla piezas que no encajan.
+- Que tener casi todos los programas distintos sea la causa. Va junto con el daño, pero no lo he cambiado a propósito.
+
+**Siguiente paso posible:** dejar de mezclarse. Si una población estropeada se recupera eligiendo solo entre los programas que ya tiene, lo bueno seguía ahí, sin poder imponerse.
