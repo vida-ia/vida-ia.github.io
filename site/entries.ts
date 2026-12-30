@@ -940,6 +940,13 @@ export const SERIES: readonly Series[] = [
         result: 'No. Con parásitos, el relleno gana en 75 de 295 mundos si se mezclan y en 199 de 295 con un solo padre. Le va mejor con un solo padre en 217 mundos, y peor en 14.',
         learned: 'Mezclarse y disfrazarse son dos defensas contra lo mismo, y con la primera la segunda pesa más de lo que protege. Por eso, al menos en parte, quien se mezcla no se alarga.',
       },
+      {
+        id: '118-al-reves', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Compensa mezclarse si ya vas disfrazado?',
+        prediction: 'Mucho menos. Con parásitos, a la mitad que se mezcla le iría peor si todos llevan un relleno propio que si no llevan ninguno, y también peor que si llevan todos el mismo relleno.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
