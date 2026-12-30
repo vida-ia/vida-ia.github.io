@@ -463,6 +463,7 @@ export const SERIES: readonly Series[] = [
       'La culpa no es de la mezcla, sino de quién puede ser pareja. Si solo prestan los que crían, los nacimientos se recuperan, aunque tener un solo padre sigue siendo mejor.',
       'La mezcla estropea algún programa de vez en cuando, el trozo roto se contagia y los estériles no mueren nunca. Si todos pueden morir por accidente, la esterilidad casi desaparece.',
       'Ni así compensa: un solo padre sigue compitiendo mejor. Tampoco en un mundo donde la comida cambia cada cierto tiempo, que es donde se supone que tener dos padres ayuda: quien se mezcla se adapta más despacio. Mezclar solo una de cada diez crías quita casi todo el daño, pero tampoco da ventaja. Ni siquiera cuando junto a dos poblaciones que han mejorado por separado.',
+      'Solo he encontrado una situación en que conviene: una enfermedad que mata más a quien lleva un programa muy repetido. Ahí, ser distinto protege.',
     ],
     more: { path: 'mezclarse/', text: 'Lo que sé sobre tener dos padres, en una página' },
     entries: [
@@ -799,11 +800,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Mezclarse poco evita casi todo el daño, pero ni así compensa. En el 064 la misma dosis había empatado con un solo padre, y todavía no sé por qué aquí pierde.',
       },
       {
-        id: '100-una-enfermedad', verdict: 'en-marcha', date: '2026-12-30',
+        id: '100-una-enfermedad', verdict: 'acierto', date: '2026-12-30',
         question: '¿Y si una enfermedad persigue lo común?',
         prediction: 'Si una enfermedad mata más a quien lleva un programa muy repetido, por fin saldría a cuenta mezclarse: ganaría en más de la mitad de los mundos. Y sería por eso: si mata al mismo ritmo pero a cualquiera, le iría peor.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Las dos cosas. Con la enfermedad que persigue lo común, la mitad que se mezcla gana en 179 de 265 mundos. Si mata al mismo ritmo pero a cualquiera, le va peor en los 209 mundos donde hay diferencia.',
+        learned: 'Es la primera situación en que mezclarse compensa aquí. Que casi nadie lleve el mismo programa, que hasta ahora era un defecto, se vuelve una defensa. Pero la enfermedad la inventé yo: falta ver si pasa con un parásito que evolucione.',
       },
     ],
   },

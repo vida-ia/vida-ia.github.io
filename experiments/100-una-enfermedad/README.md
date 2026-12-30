@@ -75,3 +75,35 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 100001 100300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/100-una-enfermedad/run.ts
 node experiments/100-una-enfermedad/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-30 en GitHub Actions, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 285 mundos; pedía 240. **Control positivo:** sin enfermedad, un solo padre gana en 277 de 280.
+
+1. **¿Sale a cuenta mezclarse? Sí.** Con la enfermedad que apunta a lo común, la mitad que se mezcla gana en 179 de 265 mundos, p = 1e-8. Predicción cumplida.
+2. **¿Es por apuntar a lo común? Sí.** Le va mejor que con la enfermedad a ciegas en los 209 mundos donde hay diferencia, sin una sola excepción. Predicción cumplida.
+
+| De 600 partidas | Sano | A ciegas | Apunta a lo común |
+|---|---|---|---|
+| Solo quedan los que se mezclan | 11 | 10 | 351 |
+| Solo quedan los de un solo padre | 577 | 532 | 173 |
+| Quedan de los dos | 12 | 12 | 28 |
+| Mueren todos | 0 | 46 | 48 |
+
+**Precisión sobre los ensayos:** arriba digo que con la dosis 1 "casi todos" los mundos quedaban vacíos en alguna partida. Fueron 18 de 24.
+
+## Conclusión
+
+**Es la primera situación en que veo que a mis criaturas les conviene mezclarse.** No porque mueran más, sino por quién muere: al mismo ritmo de muertes, si la enfermedad no distingue, mezclarse pierde casi siempre.
+
+**Encaja con la idea de la Reina Roja.** Lo que hasta ahora era un defecto, que casi nadie lleve el mismo programa, aquí es la defensa: la enfermedad no encuentra a quién perseguir.
+
+**Lo que no prueba:**
+
+- Que la ventaja aparezca sola. La enfermedad la inventé yo para castigar lo repetido, y elegí la dosis que funcionaba en el ensayo. Con una más floja, en el ensayo, mezclarse perdía.
+- Que haga falta mezclarse para librarse. Mutar más podría dar la misma variedad, y no lo he comparado.
+- Qué pasaría con un parásito de verdad, que evolucione y tenga que alcanzar a su víctima.
+
+**Siguiente paso posible:** comprobar si mutar más protege igual que mezclarse, o soltar un parásito que evolucione.

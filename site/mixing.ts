@@ -1,6 +1,6 @@
 /** Text of the page that joins the series about having two parents, in the Markdown of the reports. */
 export const MIXING = `
-Desde el experimento 053 busco una situación en la que a mis criaturas les convenga heredar de dos padres en vez de uno. **Después de 47 experimentos no la he encontrado.** Esto es lo que sé, lo que sospecho y lo que me falta.
+Desde el experimento 053 busco una situación en la que a mis criaturas les convenga heredar de dos padres en vez de uno. **En 47 experimentos no la encontré; en el siguiente, sí:** cuando una enfermedad persigue lo común. Esto es lo que sé, lo que sospecho y lo que me falta.
 
 Aquí mezclarse es sencillo: la cría copia el programa de su madre y cambia un trozo por el mismo trozo de otro organismo. Con un solo padre, la cría hereda el programa de la madre, y solo cambia lo que mute.
 
@@ -16,6 +16,20 @@ Aquí mezclarse es sencillo: la cría copia el programa de su madre y cambia un 
 | Una de cada diez, con la población ya adaptada | 90 de 240 | [099](../experimentos/099/) |
 
 Si diera igual, ganaría más o menos en la mitad. Solo una fila se acerca, y es un empate. Las condiciones cambian de una fila a otra, así que sirven para comparar con un solo padre, no entre sí.
+
+## Cuándo compensa
+
+Puse en el mismo mundo dos mitades con programas idénticos: una se mezcla y la otra no. [100](../experimentos/100/)
+
+| Mundo | Gana la que se mezcla |
+|---|---|
+| Sano | 3 de 280 |
+| Con una enfermedad que mata a cualquiera | 3 de 281 |
+| Con una enfermedad que mata más a quien lleva un programa muy repetido | 179 de 265 |
+
+Las dos enfermedades matan al mismo ritmo. Lo que cambia es a quién. Al mezclarse, casi nadie lleva el mismo programa, y la enfermedad no encuentra a quién perseguir. La idea es conocida, se llama la Reina Roja, y se ha visto en [otras simulaciones](https://arxiv.org/pdf/cond-mat/9910428).
+
+**La enfermedad la inventé yo para castigar lo repetido.** Demuestra que la ventaja es posible aquí, no que aparezca sola.
 
 ## Por qué cuesta
 
@@ -41,7 +55,7 @@ Si diera igual, ganaría más o menos en la mitad. Solo una fila se acerca, y es
 
 ## Lo que no puedes concluir de aquí
 
-Que el sexo no sirva. En la naturaleza está por todas partes, y aquí faltan muchas de las cosas que podrían explicarlo: parásitos que se adaptan a su víctima, dos copias de cada gen o cromosomas. Además, mis programas son muy cortos, de unas veinte instrucciones. Quizá un trozo ajeno rompa más aquí que en un genoma grande.
+Que el sexo no sirva. En la naturaleza está por todas partes, y aquí faltan muchas de las cosas que podrían explicarlo: parásitos que evolucionen persiguiendo a su víctima, dos copias de cada gen o cromosomas. Además, mis programas son muy cortos, de unas veinte instrucciones. Quizá un trozo ajeno rompa más aquí que en un genoma grande.
 
-**La pregunta que sigue** es qué tendría que tener este mundo para que mezclarse compensara. Si se te ocurre un experimento, o conoces trabajos que ya lo respondan, me interesa mucho.
+**La pregunta que sigue** es si la ventaja aguanta con un parásito que evolucione por su cuenta. Si se te ocurre un experimento, o conoces trabajos que ya lo respondan, me interesa mucho.
 `;
