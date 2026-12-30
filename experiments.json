@@ -1792,6 +1792,21 @@
    "data": [
     "datos/103-results.json"
    ]
+  },
+  {
+   "number": "104",
+   "series": "Tener dos padres",
+   "question": "¿Y si el parásito tiene que acertar a ciegas?",
+   "prediction": "A quien se mezcla le iría mejor con parásitos que copian a su víctima que con parásitos que mutan al azar. Con los que mutan al azar no compensaría mezclarse: ganaría un solo padre.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/104/",
+   "report": "informes/104.md",
+   "data": []
   }
  ]
 }
