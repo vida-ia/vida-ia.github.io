@@ -993,6 +993,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. La longitud se queda casi igual entre los 10.000 y los 50.000 ticks en 187 de 290 mundos. Y si ser largo es gratis, crecen más desde entonces en 228 de 290.',
         learned: 'Dan un estirón cuando llegan los parásitos y suelen parar en unas 36 instrucciones. El precio ayuda a pararlos, pero no es todo: en 97 mundos paran aunque sea gratis, y no sé por qué.',
       },
+      {
+        id: '125-por-que-paran', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Paran porque alargarse más ya no compensa?',
+        prediction: 'Sí. Un relleno que protege antes del estirón dejaría de compensar después, y perdería en la mayoría de los mundos. Cuanto más hubieran crecido los programas, menos compensaría.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
