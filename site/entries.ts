@@ -890,7 +890,7 @@ export const SERIES: readonly Series[] = [
       'Y los programas lo acumulan ellos solos, pero solo si el parásito lo ve. Si no, crecen por la parte que sí mira.',
       'Quien se mezcla con otro padre casi no se alarga, aunque haya parásitos. No le conviene: mezclarse ya lo hace distinto, y el disfraz le pesa más de lo que lo protege. Y al revés: a quien ya va disfrazado no le compensa mezclarse.',
       'Si las dos defensas pueden aparecer solas, la que llega antes tiene ventaja.',
-      'Cuanto más aprietan los parásitos, más se alargan los programas, poco a poco. Con los más flojos no lo veo. Que se paren en unas 30 instrucciones es una regla de mi mundo: sin ella crecen algo más, y luego suelen parar. El disfraz también protege con parásitos menos agresivos, pero ahí solo compensa lo que pesa en la mitad de los mundos.',
+      'Cuanto más aprietan los parásitos, más se alargan los programas, poco a poco. Con los más flojos no lo veo. Que se paren en unas 30 instrucciones es una regla de mi mundo: sin ella crecen algo más, y luego suelen parar. Para entonces, alargarse más ya no compensa. El disfraz también protege con parásitos menos agresivos, pero ahí solo compensa lo que pesa en la mitad de los mundos.',
     ],
     entries: [
       {
@@ -994,11 +994,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Dan un estirón cuando llegan los parásitos y suelen parar en unas 36 instrucciones. El precio ayuda a pararlos, pero no es todo: en 97 mundos paran aunque sea gratis, y no sé por qué.',
       },
       {
-        id: '125-por-que-paran', verdict: 'en-marcha', date: '2026-12-31',
+        id: '125-por-que-paran', verdict: 'a-medias', date: '2026-12-31',
         question: '¿Paran porque alargarse más ya no compensa?',
         prediction: 'Sí. Un relleno que protege antes del estirón dejaría de compensar después, y perdería en la mayoría de los mundos. Cuanto más hubieran crecido los programas, menos compensaría.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'La primera parte, sí: el relleno gana en 266 de 293 mundos antes del estirón y en 21 después. La segunda, no: no veo ninguna relación con cuánto creció cada mundo.',
+        learned: 'Cuando paran, alargarse más ya no compensa. Lo que no sé es qué lo cambia, porque no depende de cuánto crecieron. En ese tiempo los programas también se vuelven más distintos entre sí, y eso ya podría protegerlos.',
       },
     ],
   },

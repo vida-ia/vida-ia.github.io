@@ -60,3 +60,35 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 125001 125300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/125-por-que-paran/run.ts
 node experiments/125-por-que-paran/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 293 mundos; pedía 240. **Control positivo:** antes del estirón el relleno gana en 266 de 293, p = 2e-50.
+
+1. **¿Deja de compensar? Sí.** Después del estirón el relleno gana solo en 21 de 293 mundos, p = 8e-57. Predicción cumplida.
+2. **¿Tiene que ver con cuánto crecieron? No lo veo.** La relación es de 0,00, p = 1,0. **Predicción fallada.** En el ensayo era de −0,44.
+
+| Mediana | Antes del estirón | Después |
+|---|---|---|
+| El relleno gana | **266 de 293** | **21 de 293** |
+| Parte del relleno al final | 99 % | 1 % |
+| Instrucciones por programa | 18 | 36 |
+| Parejas de programas casi iguales | 11 % | 4 % |
+
+Compensa menos después que antes en 282 de 288 mundos.
+
+**Mirado aparte, sin umbral:** en los 16 mundos que crecieron menos de 3 instrucciones el relleno aún gana en 9; en los 277 que crecieron más, en 12. Quizá importe haber dado el estirón y no de cuánto fue. Son pocos mundos y lo separé sin que fuera una prueba principal, así que es una pista y nada más.
+
+## Conclusión
+
+**Cuando paran, alargarse más ya no compensa.** El mismo relleno que antes del estirón gana casi siempre, después pierde casi siempre. Encaja con que paren por eso.
+
+**No sé qué lo cambia.** Esperaba que compensara menos cuanto más hubiera crecido cada mundo, y no es así. En esos 20.000 ticks los programas también se vuelven más distintos entre sí, y eso ya protege sin necesidad de relleno.
+
+**Lo que no prueba:**
+
+- Que sea la longitud lo que agota la ventaja.
+- Que una o dos instrucciones más no compensen. Aquí añado 13 de golpe.
+- Que pase igual con los parásitos que ya convivían con ellos: los del duelo son nuevos.
