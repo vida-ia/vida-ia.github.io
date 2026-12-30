@@ -888,7 +888,7 @@ export const SERIES: readonly Series[] = [
       'Cuando los parásitos se van, se recuperan solo en parte. Siguen siendo largos, y aquí la longitud se paga.',
       'Un relleno que no hace nada puede servir de disfraz: protege de los parásitos, sobre todo si es distinto en cada programa.',
       'Y los programas lo acumulan ellos solos, pero solo si el parásito lo ve. Si no, crecen por la parte que sí mira.',
-      'Quien se mezcla con otro padre casi no se alarga, aunque haya parásitos.',
+      'Quien se mezcla con otro padre casi no se alarga, aunque haya parásitos. No le conviene: mezclarse ya lo hace distinto, y el disfraz le pesa más de lo que lo protege.',
     ],
     entries: [
       {
@@ -934,11 +934,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Quien se mezcla no se alarga aunque haya parásitos, que además matan muchísimo menos. Mezclarse y alargarse parecen dos defensas contra lo mismo. Queda saber si no lo necesitan o si mezclarse lo impide.',
       },
       {
-        id: '117-le-sirve-el-disfraz', verdict: 'en-marcha', date: '2026-12-30',
+        id: '117-le-sirve-el-disfraz', verdict: 'acierto', date: '2026-12-30',
         question: '¿Le sirve el disfraz a quien ya se mezcla?',
         prediction: 'No. Con parásitos, el relleno propio haría perder a los programas que se mezclan contra los mismos sin relleno. Y le iría mejor a ese relleno con un solo padre que mezclándose.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'No. Con parásitos, el relleno gana en 75 de 295 mundos si se mezclan y en 199 de 295 con un solo padre. Le va mejor con un solo padre en 217 mundos, y peor en 14.',
+        learned: 'Mezclarse y disfrazarse son dos defensas contra lo mismo, y con la primera la segunda pesa más de lo que protege. Por eso, al menos en parte, quien se mezcla no se alarga.',
       },
     ],
   },

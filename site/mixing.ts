@@ -47,6 +47,8 @@ Las dos enfermedades matan al mismo ritmo. Lo que cambia es a quién. Al mezclar
 
 **Y de cuánto copien.** Con las crías que copian y sin los de fuera, o al revés, mezclarse solo empata: 113 de 253 y 135 de 264. Con las dos cosas gana en 175 de 267. Si copian una sola instrucción cada vez, pierde: 64 de 260. No es por matar más, porque los de fuera solos son los que más matan. [105](../experimentos/105/)
 
+**La otra defensa es disfrazarse.** Con un solo padre y parásitos, los programas se alargan, en parte con instrucciones que nunca se ejecutan y que los hacen distintos. Quien se mezcla casi no lo hace: crece en 26 de 289 mundos, contra 254. No le conviene: un relleno puesto a mano le compensa en 75 de 295, y con un solo padre en 199. [114](../experimentos/114/), [116](../experimentos/116/), [117](../experimentos/117/)
+
 ## Cómo empieza y cómo se queda
 
 **Puede extenderse desde pocos.** Con los parásitos que copian, si empieza mezclándose uno de cada veinte, acaban siendo mayoría en 157 de 590 partidas. Un grupo igual que solo lleva una marca lo consigue en 26 de 583. Lo más probable sigue siendo que desaparezcan. [103](../experimentos/103/)

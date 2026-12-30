@@ -65,3 +65,36 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 117001 117300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/117-le-sirve-el-disfraz/run.ts
 node experiments/117-le-sirve-el-disfraz/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la tarde del 2026-12-30 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 296 mundos; pedía 240. **Control positivo:** la población adaptada gana a la de antes del cambio en 290 de 296, p = 1e-77.
+
+1. **¿Compensa el relleno a quien se mezcla? No.** Con parásitos, gana a no llevar ninguno en 75 de 295 mundos, p = 1e-17. Predicción cumplida.
+2. **¿Le va mejor con un solo padre? Sí.** Saca mejor parte en 217 mundos y peor en 14, p = 6e-48. En los otros 65 da igual. Predicción cumplida.
+
+| Relleno distinto contra ninguno | Gana el relleno | Claramente mejor | Claramente peor |
+|---|---|---|---|
+| Con parásitos, un solo padre | **199 de 295** | 175 | 80 |
+| Con parásitos, mezclándose | **75 de 295** | 46 | 192 |
+| En un mundo sano, mezclándose | 0 de 295 | 0 | 291 |
+| Lo mismo, con la longitud gratis | 164 de 296 | 29 | 17 |
+
+| Relleno distinto contra relleno igual, con parásitos | Gana el distinto |
+|---|---|
+| Un solo padre | 249 de 286 |
+| Mezclándose | 176 de 274 |
+
+Con un solo padre sale parecido al 114 (200 de 285). El 14 de 30 del ensayo era azar.
+
+## Conclusión
+
+**A quien se mezcla, el disfraz no le compensa.** El mismo relleno, en los mismos programas y contra los mismos parásitos, compensa con un solo padre y pesa más de lo que protege si se mezclan. No es que mezclarse estropee a los rellenados: sin parásitos y con la longitud gratis, no veo que pierdan.
+
+**Eso explica el 116:** si no se alargan es, al menos en parte, porque no les conviene.
+
+**Ser distinto les sigue ayudando algo.** Mezclándose, el relleno propio gana al común en 176 de 274. Protege, pero menos de lo que cuesta.
+
+**Lo que no prueba:** que mezclarse no impida además alargarse. Y un relleno más corto, que cuesta menos, quizá sí compense.
