@@ -1860,6 +1860,21 @@
    "data": [
     "datos/107-results.json"
    ]
+  },
+  {
+   "number": "108",
+   "series": "Tener dos padres",
+   "question": "¿Se mantiene cuando ya se mezclan todos?",
+   "prediction": "Si todos empiezan mezclándose, la costumbre aguantaría más con parásitos que sin ellos. Pero no del todo: aguantaría menos que una marca que no hace nada, porque a veces volvería a imponerse tener un solo padre.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/108/",
+   "report": "informes/108.md",
+   "data": []
   }
  ]
 }
