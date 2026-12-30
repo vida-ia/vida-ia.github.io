@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Es más fácil que aparezca si empiezan emparentados? Experimento 107 de vidaIA</title>
-  <meta name="description" content="Predije: El 106 daba una pista: la costumbre de mezclarse ganaba más cuando los programas de partida se parecían. Creo que no era la causa: si elijo a los más parecidos, ganaría más o menos lo mismo que con programas elegidos al azar. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: El 106 daba una pista: la costumbre de mezclarse ganaba más cuando los programas de partida se parecían. Creo que no era la causa: si elijo a los más parecidos, ganaría más o menos lo mismo que con programas elegidos al azar. Salió: Así fue. La costumbre gana más veces entre emparentados en 61 de los 128 mundos en que cambia algo. Se impone en 353 de 1.048 partidas entre emparentados y en 404 de 1.185 con programas al azar.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Es más fácil que aparezca si empiezan emparentados? Experimento 107 de vidaIA">
-  <meta property="og:description" content="Predije: El 106 daba una pista: la costumbre de mezclarse ganaba más cuando los programas de partida se parecían. Creo que no era la causa: si elijo a los más parecidos, ganaría más o menos lo mismo que con programas elegidos al azar. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: El 106 daba una pista: la costumbre de mezclarse ganaba más cuando los programas de partida se parecían. Creo que no era la causa: si elijo a los más parecidos, ganaría más o menos lo mismo que con programas elegidos al azar. Salió: Así fue. La costumbre gana más veces entre emparentados en 61 de los 128 mundos en que cambia algo. Se impone en 353 de 1.048 partidas entre emparentados y en 404 de 1.185 con programas al azar.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/107/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 107</p>
 <h1>¿Es más fácil que aparezca si empiezan emparentados?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-30">30 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-30">30 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>El 106 daba una pista: la costumbre de mezclarse ganaba más cuando los programas de partida se parecían. Creo que no era la causa: si elijo a los más parecidos, ganaría más o menos lo mismo que con programas elegidos al azar.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Así fue. La costumbre gana más veces entre emparentados en 61 de los 128 mundos en que cambia algo. Se impone en 353 de 1.048 partidas entre emparentados y en 404 de 1.185 con programas al azar.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>La pista del 106 no llevaba a la causa: el parecido de partida no decide cuándo aparece la costumbre, y sigo sin saber qué lo decide. Lo que no esperaba: si empiezan emparentados, los parásitos acaban con todos en una de cada ocho partidas, contra una de cada cien con programas al azar.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/107.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/107.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/107-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 106, la costumbre de mezclarse aparecía sola y a veces se imponía. ¿Qué decide cuándo? Parece cosa del mundo: en 82 mundos ganó sus dos partidas, y si cada partida fuera independiente se esperarían unos 39.</p>
@@ -86,6 +86,27 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 107001 107300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/107-empezar-en-familia/run.ts
 node experiments/107-empezar-en-familia/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la mañana del 2026-12-30 en GitHub Actions, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 279 mundos; pedía 240. <strong>Control positivo:</strong> se repite el 106. Con programas al azar, la costumbre acaba siendo mayoría más veces que la marca en 122 de 188 mundos, p = 5e-5.</p>
+<p><strong>¿Gana más entre emparentados? No hay diferencia grande.</strong> De los 128 mundos en que cambia algo, la costumbre gana más veces entre emparentados en 61. La equivalencia sale, p = 0,002. Predicción cumplida.</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">La costumbre acaba siendo mayoría</th><th scope="col">La marca</th><th scope="col">Partidas vacías, de 1.196</th><th scope="col">Instrucciones distintas entre dos programas</th></tr></thead>
+<tbody>
+<tr><td>Emparentados</td><td>353 de 1.048</td><td>179 de 1.053</td><td>148 y 143</td><td>7,9</td></tr>
+<tr><td>Al azar</td><td>404 de 1.185</td><td>168 de 1.185</td><td>11 y 11</td><td>14,0</td></tr>
+</tbody></table></div>
+<p><strong>Lo que no esperaba:</strong> entre emparentados mueren todos en una de cada ocho partidas, y al azar en una de cada cien. Los parásitos pasan más fácil entre programas parecidos. Eso resta partidas a los emparentados en la prueba principal, pero no cambia la lectura: contando solo las que acaban con alguien vivo, la costumbre gana en 34 de cada 100 en los dos casos.</p>
+<p><strong>Secundaria:</strong> entre emparentados, la costumbre también supera a la marca, en 120 de 182 mundos.</p>
+<h3>Conclusión</h3>
+<p><strong>El parecido de partida no decide cuándo aparece la costumbre de mezclarse.</strong> Casi reducirlo a la mitad no cambia cuántas veces se impone. La pista del 106 era una coincidencia, o el parecido iba de la mano de otra cosa que sí importa.</p>
+<p><strong>Empezar parecidos sí es peligroso:</strong> la población entera desaparece con mucha más frecuencia.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que el parecido no influya nada. Descarto una diferencia grande, no una pequeña.</li>
+<li>Qué hace que unos mundos favorezcan la costumbre y otros no. Sigo sin saberlo.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> ver si la costumbre se mantiene cuando ya la tienen todos.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../106/"><span>Anterior</span>¿Aparece sola la costumbre de mezclarse?</a><span></span></nav>

@@ -1849,15 +1849,17 @@
    "series": "Tener dos padres",
    "question": "¿Es más fácil que aparezca si empiezan emparentados?",
    "prediction": "El 106 daba una pista: la costumbre de mezclarse ganaba más cuando los programas de partida se parecían. Creo que no era la causa: si elijo a los más parecidos, ganaría más o menos lo mismo que con programas elegidos al azar.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Así fue. La costumbre gana más veces entre emparentados en 61 de los 128 mundos en que cambia algo. Se impone en 353 de 1.048 partidas entre emparentados y en 404 de 1.185 con programas al azar.",
+   "learned": "La pista del 106 no llevaba a la causa: el parecido de partida no decide cuándo aparece la costumbre, y sigo sin saber qué lo decide. Lo que no esperaba: si empiezan emparentados, los parásitos acaban con todos en una de cada ocho partidas, contra una de cada cien con programas al azar.",
+   "verdict": "acierto",
    "date": "2026-12-30",
    "absence": false,
    "corrected": null,
    "page": "experimentos/107/",
    "report": "informes/107.md",
-   "data": []
+   "data": [
+    "datos/107-results.json"
+   ]
   }
  ]
 }
