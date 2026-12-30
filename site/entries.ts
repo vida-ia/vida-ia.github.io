@@ -849,6 +849,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Lo consigue más veces que la marca en 116 de 170 mundos, y más veces que sin parásitos en 135 de 138. En total acaba siendo mayoría en 217 de 588 partidas, contra 111 de 590 de la marca y 4 de 598 sin parásitos.',
         learned: 'Con parásitos que persiguen de cerca, tener dos padres puede aparecer solo e imponerse, aunque lo habitual sigue siendo que no. Es todo o nada: si comparo la parte media de cada mundo en vez de las victorias, empata con la marca (140 de 298). Lo que aparece es el uso; el mecanismo de mezclar lo puse yo.',
       },
+      {
+        id: '107-empezar-en-familia', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Es más fácil que aparezca si empiezan emparentados?',
+        prediction: 'El 106 daba una pista: la costumbre de mezclarse ganaba más cuando los programas de partida se parecían. Creo que no era la causa: si elijo a los más parecidos, ganaría más o menos lo mismo que con programas elegidos al azar.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
