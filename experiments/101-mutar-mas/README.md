@@ -72,3 +72,33 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 101001 101300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/101-mutar-mas/run.ts
 node experiments/101-mutar-mas/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-30 en GitHub Actions, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 272 mundos; pedía 240. **Control positivo:** se repite el 100. Con la mutación normal, la mitad que se mezcla gana en 166 de 251, p = 4e-7.
+
+1. **¿Mutar el doble ayuda a quien tiene un solo padre? No, le perjudica.** Le va mejor que con la mutación normal en 9 de 102 mundos, p = 1e-18. Predicción cumplida.
+2. **¿Y mutando la mitad? También gana la mezcla,** en 154 de 254 mundos, p = 0,0008. Predicción cumplida.
+
+| Mutación del solo padre | La mitad | Normal | El doble |
+|---|---|---|---|
+| Gana la que se mezcla | 154 de 254 | 166 de 251 | 213 de 246 |
+| Programas distintos por cada cien vivos sin mezcla, a los 2.000 ticks | 20 | 30 | 46 |
+
+**Secundaria:** a quien tiene un solo padre le va mejor mutando la mitad que lo normal en 61 de 95 mundos.
+
+## Conclusión
+
+**Mutar más no sustituye a mezclarse.** Da más programas distintos, pero cada cría nueva es un cambio al azar, y el precio supera a la protección, al menos con el doble. Mezclarse compensa incluso contra un rival que muta la mitad, aunque por menos.
+
+**Corrige un poco el 100:** parte de la ventaja que vi allí venía de que la mutación normal no es la mejor para el rival. La ventaja sigue, pero es menor.
+
+**Lo que no prueba:**
+
+- Por qué mezclar da variedad más barata que mutar. Sospecho que es porque los trozos que junta ya funcionaban en otro programa. No lo he medido.
+- Que la mezcla gane a la mejor mutación posible. No he probado menos de la mitad.
+- Qué pasa si los que se mezclan también cambian de mutación.
+
+**Siguiente paso posible:** cambiar la enfermedad inventada por un parásito que evolucione y tenga que alcanzar a su víctima.

@@ -29,6 +29,8 @@ Puse en el mismo mundo dos mitades con programas idénticos: una se mezcla y la 
 
 Las dos enfermedades matan al mismo ritmo. Lo que cambia es a quién. Al mezclarse, casi nadie lleva el mismo programa, y la enfermedad no encuentra a quién perseguir. La idea es conocida, se llama la Reina Roja, y se ha visto en [otras simulaciones](https://arxiv.org/pdf/cond-mat/9910428).
 
+**Mutar más no lo sustituye.** También da programas distintos, pero cada cambio es al azar. Contra un rival de un solo padre que muta el doble, mezclarse gana en 213 de 246 mundos; contra uno que muta la mitad, en 154 de 254. [101](../experimentos/101/)
+
 **La enfermedad la inventé yo para castigar lo repetido.** Demuestra que la ventaja es posible aquí, no que aparezca sola.
 
 ## Por qué cuesta
