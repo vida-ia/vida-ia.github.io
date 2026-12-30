@@ -41,6 +41,8 @@ Las dos enfermedades matan al mismo ritmo. Lo que cambia es a quién. Al mezclar
 
 **Tiene truco:** son parásitos muy agresivos, y elegí la configuración entre 12. Con otros más flojos, mezclarse perdía. Además, los que aprenden matan a más del doble que los que no cambian, y no he separado una cosa de la otra.
 
+**También puede extenderse desde pocos.** Con esos parásitos, si empieza mezclándose uno de cada veinte, acaban siendo mayoría en 157 de 590 partidas. Un grupo igual que solo lleva una marca lo consigue en 26 de 583. Lo más probable sigue siendo que desaparezcan. [103](../experimentos/103/)
+
 ## Por qué cuesta
 
 - **Rompe las mejoras cuando empiezan.** Toda mejora nace siendo rara, y quien la lleva cría casi siempre con alguien que no la tiene. Si empieza en uno de cada veinte, la mezcla la deshace en 49 de 102 mundos. Si empieza en la mitad de la población, en 5. [086](../experimentos/086/)
