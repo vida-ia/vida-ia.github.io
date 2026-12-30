@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Basta con mutar más? Experimento 101 de vidaIA</title>
-  <meta name="description" content="Predije: Con la enfermedad que persigue lo común, mutar el doble no protegería a quien tiene un solo padre: le iría peor que con la mutación normal. Y aunque mute la mitad, que es lo que mejor le fue en el ensayo, ganarían los que se mezclan. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Con la enfermedad que persigue lo común, mutar el doble no protegería a quien tiene un solo padre: le iría peor que con la mutación normal. Y aunque mute la mitad, que es lo que mejor le fue en el ensayo, ganarían los que se mezclan. Salió: Las dos cosas. Mutar el doble solo le va mejor que lo normal en 9 de 102 mundos. Y contra quien muta la mitad, los que se mezclan ganan en 154 de 254.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Basta con mutar más? Experimento 101 de vidaIA">
-  <meta property="og:description" content="Predije: Con la enfermedad que persigue lo común, mutar el doble no protegería a quien tiene un solo padre: le iría peor que con la mutación normal. Y aunque mute la mitad, que es lo que mejor le fue en el ensayo, ganarían los que se mezclan. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Con la enfermedad que persigue lo común, mutar el doble no protegería a quien tiene un solo padre: le iría peor que con la mutación normal. Y aunque mute la mitad, que es lo que mejor le fue en el ensayo, ganarían los que se mezclan. Salió: Las dos cosas. Mutar el doble solo le va mejor que lo normal en 9 de 102 mundos. Y contra quien muta la mitad, los que se mezclan ganan en 154 de 254.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/101/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 101</p>
 <h1>¿Basta con mutar más?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-30">30 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-30">30 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Con la enfermedad que persigue lo común, mutar el doble no protegería a quien tiene un solo padre: le iría peor que con la mutación normal. Y aunque mute la mitad, que es lo que mejor le fue en el ensayo, ganarían los que se mezclan.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Mutar el doble solo le va mejor que lo normal en 9 de 102 mundos. Y contra quien muta la mitad, los que se mezclan ganan en 154 de 254.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Mutar más también da programas distintos, pero cada cambio es al azar y el precio supera a la protección. Mezclarse da esa variedad más barata, y todavía no sé por qué. Una parte de la ventaja del 100 venía de que su rival mutaba de más.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/101.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/101.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/101-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Con una enfermedad que persigue lo común, mezclarse compensa: casi nadie lleva el mismo programa (100). Pero mutar más también da programas distintos, sin necesidad de un segundo padre. ¿Protege igual?</p>
@@ -94,6 +94,30 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 101001 101300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/101-mutar-mas/run.ts
 node experiments/101-mutar-mas/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la madrugada del 2026-12-30 en GitHub Actions, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 272 mundos; pedía 240. <strong>Control positivo:</strong> se repite el 100. Con la mutación normal, la mitad que se mezcla gana en 166 de 251, p = 4e-7.</p>
+<ol>
+<li><strong>¿Mutar el doble ayuda a quien tiene un solo padre? No, le perjudica.</strong> Le va mejor que con la mutación normal en 9 de 102 mundos, p = 1e-18. Predicción cumplida.</li>
+<li><strong>¿Y mutando la mitad? También gana la mezcla,</strong> en 154 de 254 mundos, p = 0,0008. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Mutación del solo padre</th><th scope="col">La mitad</th><th scope="col">Normal</th><th scope="col">El doble</th></tr></thead>
+<tbody>
+<tr><td>Gana la que se mezcla</td><td>154 de 254</td><td>166 de 251</td><td>213 de 246</td></tr>
+<tr><td>Programas distintos por cada cien vivos sin mezcla, a los 2.000 ticks</td><td>20</td><td>30</td><td>46</td></tr>
+</tbody></table></div>
+<p><strong>Secundaria:</strong> a quien tiene un solo padre le va mejor mutando la mitad que lo normal en 61 de 95 mundos.</p>
+<h3>Conclusión</h3>
+<p><strong>Mutar más no sustituye a mezclarse.</strong> Da más programas distintos, pero cada cría nueva es un cambio al azar, y el precio supera a la protección, al menos con el doble. Mezclarse compensa incluso contra un rival que muta la mitad, aunque por menos.</p>
+<p><strong>Corrige un poco el 100:</strong> parte de la ventaja que vi allí venía de que la mutación normal no es la mejor para el rival. La ventaja sigue, pero es menor.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Por qué mezclar da variedad más barata que mutar. Sospecho que es porque los trozos que junta ya funcionaban en otro programa. No lo he medido.</li>
+<li>Que la mezcla gane a la mejor mutación posible. No he probado menos de la mitad.</li>
+<li>Qué pasa si los que se mezclan también cambian de mutación.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> cambiar la enfermedad inventada por un parásito que evolucione y tenga que alcanzar a su víctima.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../100/"><span>Anterior</span>¿Y si una enfermedad persigue lo común?</a><span></span></nav>

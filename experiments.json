@@ -1747,15 +1747,17 @@
    "series": "Tener dos padres",
    "question": "¿Basta con mutar más?",
    "prediction": "Con la enfermedad que persigue lo común, mutar el doble no protegería a quien tiene un solo padre: le iría peor que con la mutación normal. Y aunque mute la mitad, que es lo que mejor le fue en el ensayo, ganarían los que se mezclan.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Mutar el doble solo le va mejor que lo normal en 9 de 102 mundos. Y contra quien muta la mitad, los que se mezclan ganan en 154 de 254.",
+   "learned": "Mutar más también da programas distintos, pero cada cambio es al azar y el precio supera a la protección. Mezclarse da esa variedad más barata, y todavía no sé por qué. Una parte de la ventaja del 100 venía de que su rival mutaba de más.",
+   "verdict": "acierto",
    "date": "2026-12-30",
    "absence": false,
    "corrected": null,
    "page": "experimentos/101/",
    "report": "informes/101.md",
-   "data": []
+   "data": [
+    "datos/101-results.json"
+   ]
   }
  ]
 }
