@@ -64,3 +64,35 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 124001 124300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/124-cuando-paran/run.ts
 node experiments/124-cuando-paran/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la noche del 2026-12-30 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 290 mundos; pedía 240. **Control positivo:** pagando, a los 10.000 ticks son más largos que al empezar en 284 de 290, p = 8e-76.
+
+1. **¿Paran? Sí, en la mayoría.** Pagando, la longitud cambia menos de 3 instrucciones entre los 10.000 y los 50.000 ticks en 187 de 290 mundos, p = 9e-7. En 73 siguen creciendo y en 30 menguan. Predicción cumplida.
+2. **¿Los para el precio? En parte, sí.** Desde los 10.000 ticks crecen más gratis que pagando en 228 de 290, p = 2e-23. Predicción cumplida.
+
+| | Pagando | Gratis |
+|---|---|---|
+| Instrucciones a los 0, 10.000 y 50.000 ticks, mediana | 19, 36 y 36 | 19, 52 y 66 |
+| Desde los 10.000, cambian menos de 3 | **187** | **97** |
+| Desde los 10.000, crecen 3 o más | 73 | 185 |
+| Acaban a menos de 6 del máximo de 256 | 0 | 59 |
+| Muertes por parásitos en los primeros 5.000 ticks, mediana | 13.667 | 10.348 |
+| Muertes por parásitos en los últimos 5.000 ticks, mediana | 2.041 | 67 |
+
+## Conclusión
+
+**Dan un estirón y suelen parar.** Casi todo el crecimiento ocurre en los primeros 5.000 ticks, y con él caen las muertes. Después, en dos de cada tres mundos la longitud se queda donde está.
+
+**Lo que ser largo cuesta ayuda a pararlos.** Gratis, la mayoría sigue creciendo, y uno de cada cinco llega al máximo que permite el mundo. Pero en 97 también paran sin que les cueste nada, así que el precio no es todo.
+
+**Cuando ser largo es gratis, los parásitos casi desaparecen como problema:** al final matan a 67 en 5.000 ticks. No sé si es por la longitud o por otra cosa que cambie a la vez.
+
+**Lo que no prueba:**
+
+- Que paren porque esa longitud sea la mejor. Podría ser que toda la población sea ya una sola familia.
+- Qué los para en los 97 mundos donde es gratis.
+- Dónde pararían los que tocan el máximo: ese tope también es mío.

@@ -7,11 +7,11 @@
 <link rel="self" href="https://vida-ia.github.io/feed.xml"/>
 <updated>2026-12-30T00:00:00Z</updated>
 <entry>
-<id>https://vida-ia.github.io/experimentos/124/#prediccion</id>
-<title>124: ¿Paran de alargarse, y qué los para? En marcha</title>
+<id>https://vida-ia.github.io/experimentos/124/</id>
+<title>124: ¿Paran de alargarse, y qué los para? Se cumplió</title>
 <link href="https://vida-ia.github.io/experimentos/124/"/>
 <updated>2026-12-30T00:00:00Z</updated>
-<summary>Predije: Paran pronto. En más de la mitad de los mundos, la longitud cambiaría menos de 3 instrucciones entre los 10.000 y los 50.000 ticks. Y lo que ser largo cuesta ayudaría a pararlos: si fuera gratis, crecerían más desde los 10.000.</summary>
+<summary>Predije: Paran pronto. En más de la mitad de los mundos, la longitud cambiaría menos de 3 instrucciones entre los 10.000 y los 50.000 ticks. Y lo que ser largo cuesta ayudaría a pararlos: si fuera gratis, crecerían más desde los 10.000. Salió: Las dos cosas. La longitud se queda casi igual entre los 10.000 y los 50.000 ticks en 187 de 290 mundos. Y si ser largo es gratis, crecen más desde entonces en 228 de 290.</summary>
 </entry>
 <entry>
 <id>https://vida-ia.github.io/experimentos/123/</id>
