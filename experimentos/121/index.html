@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Hay un umbral para alargarse, o es poco a poco? Experimento 121 de vidaIA</title>
-  <meta name="description" content="Predije: Poco a poco. Con parásitos que dejan 3, 5, 8, 12 y 20 crías por víctima, los programas acabarían más largos en cada paso que en el anterior. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Poco a poco. Con parásitos que dejan 3, 5, 8, 12 y 20 crías por víctima, los programas acabarían más largos en cada paso que en el anterior. Salió: Poco a poco. Con 3, 5, 8, 12 y 20 crías por víctima, los programas acaban con 19, 22, 26, 29 y 31 instrucciones. Cada paso alarga más que el anterior en al menos 216 de 290 mundos.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Hay un umbral para alargarse, o es poco a poco? Experimento 121 de vidaIA">
-  <meta property="og:description" content="Predije: Poco a poco. Con parásitos que dejan 3, 5, 8, 12 y 20 crías por víctima, los programas acabarían más largos en cada paso que en el anterior. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Poco a poco. Con parásitos que dejan 3, 5, 8, 12 y 20 crías por víctima, los programas acabarían más largos en cada paso que en el anterior. Salió: Poco a poco. Con 3, 5, 8, 12 y 20 crías por víctima, los programas acaban con 19, 22, 26, 29 y 31 instrucciones. Cada paso alarga más que el anterior en al menos 216 de 290 mundos.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/121/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 121</p>
 <h1>¿Hay un umbral para alargarse, o es poco a poco?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-30">30 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-30">30 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Poco a poco. Con parásitos que dejan 3, 5, 8, 12 y 20 crías por víctima, los programas acabarían más largos en cada paso que en el anterior.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Poco a poco. Con 3, 5, 8, 12 y 20 crías por víctima, los programas acaban con 19, 22, 26, 29 y 31 instrucciones. Cada paso alarga más que el anterior en al menos 216 de 290 mundos.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>No hay un salto: cuanto más aprietan los parásitos, más se alargan los programas. El límite que puse en el 120 era demasiado estricto, porque con 5 crías ya se nota. Que el disfraz también vaya poco a poco no lo he mirado.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/121.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/121.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/121-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Con parásitos que dejan 20 crías en cada víctima los programas se alargan mucho; con los que dejan 3, no lo vi (120). ¿Qué pasa en medio? ¿Hay un punto a partir del cual cambian de golpe, o crecen un poco más con cada paso?</p>
@@ -84,6 +84,33 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 121001 121300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/121-poco-a-poco/run.ts
 node experiments/121-poco-a-poco/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la noche del 2026-12-30 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 290 mundos; pedía 240. En los otros 10 se extinguió alguna población: 9 veces con 20 crías y 2 con 12. <strong>Control positivo:</strong> con 20 crías acaban más largos que con 3 en 280 de 290, p = 1e-69.</p>
+<p>Las cuatro predicciones se cumplen. Mundos en que los programas acaban más largos:</p>
+<ol>
+<li>Con <strong>5</strong> crías que con 3: 216 de 290, p = 3e-17.</li>
+<li>Con <strong>8</strong> que con 5: 242 de 290, p = 3e-32.</li>
+<li>Con <strong>12</strong> que con 8: 229 de 290, p = 5e-24.</li>
+<li>Con <strong>20</strong> que con 12: 227 de 290, p = 7e-23.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Crías por víctima</th><th scope="col">3</th><th scope="col">5</th><th scope="col">8</th><th scope="col">12</th><th scope="col">20</th></tr></thead>
+<tbody>
+<tr><td>Instrucciones por programa, mediana (18,2 al empezar)</td><td>18,8</td><td>21,6</td><td>25,9</td><td>28,6</td><td>30,6</td></tr>
+<tr><td>Mundos donde crecen 3 o más desde el principio</td><td>25</td><td>118</td><td>210</td><td>246</td><td>265</td></tr>
+<tr><td>Instrucciones que podrían ejecutarse, mediana</td><td>17,5</td><td>19,0</td><td>21,4</td><td>22,0</td><td>22,7</td></tr>
+<tr><td>Muertes por parásitos, mediana</td><td>7.376</td><td>17.688</td><td>23.144</td><td>29.450</td><td>50.509</td></tr>
+</tbody></table></div>
+<h3>Conclusión</h3>
+<p><strong>Es gradual.</strong> Cuantas más crías deja el parásito en cada víctima, más se alargan los programas, y no veo un punto donde cambien de golpe.</p>
+<p><strong>Esto suaviza el límite del 120.</strong> Alargarse no es cosa solo de los parásitos más agresivos: con 5 crías por víctima ya crecen, y con 8 crecen 3 instrucciones o más en 210 de 290 mundos.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que el disfraz, o la competencia con la mezcla, también sean graduales. Del 113 al 119 solo usé 20 crías.</li>
+<li>Qué lo causa. Al subir las crías suben también las muertes y los parásitos vivos.</li>
+<li>Que con más tiempo no acaben todos en la misma longitud.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../120/"><span>Anterior</span>¿Se alargan los programas con parásitos más flojos?</a><span></span></nav>

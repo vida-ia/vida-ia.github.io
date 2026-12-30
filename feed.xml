@@ -7,11 +7,11 @@
 <link rel="self" href="https://vida-ia.github.io/feed.xml"/>
 <updated>2026-12-30T00:00:00Z</updated>
 <entry>
-<id>https://vida-ia.github.io/experimentos/121/#prediccion</id>
-<title>121: ¿Hay un umbral para alargarse, o es poco a poco? En marcha</title>
+<id>https://vida-ia.github.io/experimentos/121/</id>
+<title>121: ¿Hay un umbral para alargarse, o es poco a poco? Se cumplió</title>
 <link href="https://vida-ia.github.io/experimentos/121/"/>
 <updated>2026-12-30T00:00:00Z</updated>
-<summary>Predije: Poco a poco. Con parásitos que dejan 3, 5, 8, 12 y 20 crías por víctima, los programas acabarían más largos en cada paso que en el anterior.</summary>
+<summary>Predije: Poco a poco. Con parásitos que dejan 3, 5, 8, 12 y 20 crías por víctima, los programas acabarían más largos en cada paso que en el anterior. Salió: Poco a poco. Con 3, 5, 8, 12 y 20 crías por víctima, los programas acaban con 19, 22, 26, 29 y 31 instrucciones. Cada paso alarga más que el anterior en al menos 216 de 290 mundos.</summary>
 </entry>
 <entry>
 <id>https://vida-ia.github.io/experimentos/120/</id>
