@@ -890,7 +890,7 @@ export const SERIES: readonly Series[] = [
       'Y los programas lo acumulan ellos solos, pero solo si el parásito lo ve. Si no, crecen por la parte que sí mira.',
       'Quien se mezcla con otro padre casi no se alarga, aunque haya parásitos. No le conviene: mezclarse ya lo hace distinto, y el disfraz le pesa más de lo que lo protege. Y al revés: a quien ya va disfrazado no le compensa mezclarse.',
       'Si las dos defensas pueden aparecer solas, la que llega antes tiene ventaja.',
-      'Todo esto vale para parásitos muy agresivos. Con otros más flojos no veo que los programas se alarguen.',
+      'Cuanto más aprietan los parásitos, más se alargan los programas, poco a poco. Con los más flojos no lo veo. El disfraz y su competencia con la mezcla solo los he probado con parásitos muy agresivos.',
     ],
     entries: [
       {
@@ -964,11 +964,11 @@ export const SERIES: readonly Series[] = [
         learned: 'El alargamiento necesita parásitos agresivos. Eso pone un límite a todo lo que he contado del 111 al 119 sobre disfrazarse: vale para una presión muy fuerte. No sé dónde está el umbral.',
       },
       {
-        id: '121-poco-a-poco', verdict: 'en-marcha', date: '2026-12-30',
+        id: '121-poco-a-poco', verdict: 'acierto', date: '2026-12-30',
         question: '¿Hay un umbral para alargarse, o es poco a poco?',
         prediction: 'Poco a poco. Con parásitos que dejan 3, 5, 8, 12 y 20 crías por víctima, los programas acabarían más largos en cada paso que en el anterior.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Poco a poco. Con 3, 5, 8, 12 y 20 crías por víctima, los programas acaban con 19, 22, 26, 29 y 31 instrucciones. Cada paso alarga más que el anterior en al menos 216 de 290 mundos.',
+        learned: 'No hay un salto: cuanto más aprietan los parásitos, más se alargan los programas. El límite que puse en el 120 era demasiado estricto, porque con 5 crías ya se nota. Que el disfraz también vaya poco a poco no lo he mirado.',
       },
     ],
   },

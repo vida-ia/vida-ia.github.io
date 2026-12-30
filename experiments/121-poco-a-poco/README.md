@@ -63,3 +63,35 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 121001 121300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/121-poco-a-poco/run.ts
 node experiments/121-poco-a-poco/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la noche del 2026-12-30 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 290 mundos; pedía 240. En los otros 10 se extinguió alguna población: 9 veces con 20 crías y 2 con 12. **Control positivo:** con 20 crías acaban más largos que con 3 en 280 de 290, p = 1e-69.
+
+Las cuatro predicciones se cumplen. Mundos en que los programas acaban más largos:
+
+1. Con **5** crías que con 3: 216 de 290, p = 3e-17.
+2. Con **8** que con 5: 242 de 290, p = 3e-32.
+3. Con **12** que con 8: 229 de 290, p = 5e-24.
+4. Con **20** que con 12: 227 de 290, p = 7e-23.
+
+| Crías por víctima | 3 | 5 | 8 | 12 | 20 |
+|---|---|---|---|---|---|
+| Instrucciones por programa, mediana (18,2 al empezar) | 18,8 | 21,6 | 25,9 | 28,6 | 30,6 |
+| Mundos donde crecen 3 o más desde el principio | 25 | 118 | 210 | 246 | 265 |
+| Instrucciones que podrían ejecutarse, mediana | 17,5 | 19,0 | 21,4 | 22,0 | 22,7 |
+| Muertes por parásitos, mediana | 7.376 | 17.688 | 23.144 | 29.450 | 50.509 |
+
+## Conclusión
+
+**Es gradual.** Cuantas más crías deja el parásito en cada víctima, más se alargan los programas, y no veo un punto donde cambien de golpe.
+
+**Esto suaviza el límite del 120.** Alargarse no es cosa solo de los parásitos más agresivos: con 5 crías por víctima ya crecen, y con 8 crecen 3 instrucciones o más en 210 de 290 mundos.
+
+**Lo que no prueba:**
+
+- Que el disfraz, o la competencia con la mezcla, también sean graduales. Del 113 al 119 solo usé 20 crías.
+- Qué lo causa. Al subir las crías suben también las muertes y los parásitos vivos.
+- Que con más tiempo no acaben todos en la misma longitud.
