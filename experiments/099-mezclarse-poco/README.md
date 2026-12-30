@@ -72,3 +72,32 @@ Los 200 últimos mundos se calculan en GitHub Actions, con la tarea `.github/wor
 seq 99001 99240 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/099-mezclarse-poco/run.ts
 node experiments/099-mezclarse-poco/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-30, 200 mundos en GitHub Actions y 40 en el equipo de siempre. Los 40 se pararon a los dos minutos por falta de memoria y se volvieron a lanzar desde el principio. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 240 mundos; pedía 200. **Control positivo:** el punto de partida gana a la población de antes del cambio en 235 de 239.
+
+1. **¿Estropea menos? Sí, mucho menos.** Empeora claramente solo la que se mezcla siempre en 55 mundos, y solo la que se mezcla poco en 1, p = 2e-15. Predicción cumplida.
+2. **¿Da ventaja? No, y además cuesta.** Mezclándose poco se gana a no mezclarse nunca en 90 de 240, p = 0,0001. La equivalencia no sale (p = 0,23). **Predicción fallada:** esperaba que no hubiera una diferencia grande.
+
+| Contra el punto de partida, de 240 mundos | Nunca | Poco | Siempre |
+|---|---|---|---|
+| Gana | 210, y un empate | 194 | 136 |
+| Mejora clara | 158 | 138 | 93 |
+| Empeora claramente | 0 | 2 | 56 |
+| Programas distintos por cada cien vivos | 22 | 34 | 94 |
+
+Mezclarse poco gana a mezclarse siempre en 163 de 240.
+
+## Conclusión
+
+**Mezclarse poco evita casi todo el daño, pero sigue sin compensar.** Es la tercera fila de la tabla. Con una cría mezclada de cada diez casi ninguna población empeora, pero un solo padre compite mejor en 150 de 240 mundos.
+
+**No encaja con el 064,** que daba un empate con la misma dosis: 79 de 146. Hay dos diferencias que podrían explicarlo, y no he probado ninguna: allí la población se adaptaba a una comida recién cambiada y aquí ya llevaba 40.000 ticks con ella. También puede ser azar en uno de los dos.
+
+**Lo que no prueba:**
+
+- Que ninguna dosis compense. He probado una.
+- Que no compense si también el duelo es con mezcla. El 096 mostró que a solas se perjudica algo a quien se mezcla.
