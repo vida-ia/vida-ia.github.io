@@ -775,9 +775,16 @@ export const SERIES: readonly Series[] = [
         learned: 'Quien se mezcla se adapta en parte a mezclarse, y mis duelos sin mezcla exageraban algo su desventaja. Aun así, la mayoría de las que empeoran están estropeadas de verdad. Falta saber cómo se estropean.',
       },
       {
-        id: '097-sin-mutacion', verdict: 'en-marcha', date: '2026-12-29',
+        id: '097-sin-mutacion', verdict: 'acierto', date: '2026-12-29',
         question: '¿Se estropean también sin mutación?',
         prediction: 'No. Casi todas las poblaciones que acaban claramente peor al mezclarse serían las que además mutan. Sin mutación, la que se mezcla ganaría a lo que era en la mayoría de los mundos.',
+        result: 'Se cumplen las dos predicciones. Empeora claramente solo la que muta en 33 mundos, y solo la que no muta en 8. Sin mutación, la que se mezcla gana a lo que era en 144 de 200.',
+        learned: 'Lo que estropea casi siempre es mezclar mientras siguen llegando mutaciones. Pero la mezcla sola no es inocente: sin mutación empeora claramente en 12 mundos, contra 2 con un solo padre.',
+      },
+      {
+        id: '098-dejar-de-mezclarse', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Se recuperan si dejan de mezclarse?',
+        prediction: 'De las poblaciones que la mezcla estropeó, menos de la mitad se recuperaría eligiendo solo entre los programas que ya tiene: lo bueno se habría perdido. Dejar de mezclarse, pero seguir mutando, saldría mejor que seguir igual en la mayoría de los mundos.',
         result: 'Todavía calculando.',
         learned: 'Pendiente.',
       },
