@@ -909,6 +909,13 @@ export const SERIES: readonly Series[] = [
         result: 'Solo en parte. Sin parásitos mejoran en 289 de 299 mundos, pero solo ganan a los que nunca los tuvieron en 115 de 299. Con la longitud gratis les va mejor en 189 mundos y peor en 3.',
         learned: 'Los parásitos dejan una marca que dura más que ellos: los programas siguen siendo largos, y ser largo se paga. Ese precio explica buena parte del daño. Con más tiempo quizá se borre, pero no lo he mirado.',
       },
+      {
+        id: '114-relleno-que-protege', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Protege un relleno que no hace nada?',
+        prediction: 'Sí, por hacerte distinto. Con parásitos, los programas con un relleno propio ganarían a los mismos programas con un relleno igual para todos, y también a los que no llevan ninguno. En un mundo sano, llevar relleno solo estorbaría.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
