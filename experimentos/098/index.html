@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Se recuperan si dejan de mezclarse? Experimento 098 de vidaIA</title>
-  <meta name="description" content="Predije: De las poblaciones que la mezcla estropeó, menos de la mitad se recuperaría eligiendo solo entre los programas que ya tiene: lo bueno se habría perdido. Dejar de mezclarse, pero seguir mutando, saldría mejor que seguir igual en la mayoría de los mundos. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: De las poblaciones que la mezcla estropeó, menos de la mitad se recuperaría eligiendo solo entre los programas que ya tiene: lo bueno se habría perdido. Dejar de mezclarse, pero seguir mutando, saldría mejor que seguir igual en la mayoría de los mundos. Salió: Las dos cosas. De 47 poblaciones estropeadas, 11 vuelven a ganar a lo que eran eligiendo solo entre sus programas. Dejar de mezclarse sale mejor que seguir en 99 de 132 mundos.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Se recuperan si dejan de mezclarse? Experimento 098 de vidaIA">
-  <meta property="og:description" content="Predije: De las poblaciones que la mezcla estropeó, menos de la mitad se recuperaría eligiendo solo entre los programas que ya tiene: lo bueno se habría perdido. Dejar de mezclarse, pero seguir mutando, saldría mejor que seguir igual en la mayoría de los mundos. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: De las poblaciones que la mezcla estropeó, menos de la mitad se recuperaría eligiendo solo entre los programas que ya tiene: lo bueno se habría perdido. Dejar de mezclarse, pero seguir mutando, saldría mejor que seguir igual en la mayoría de los mundos. Salió: Las dos cosas. De 47 poblaciones estropeadas, 11 vuelven a ganar a lo que eran eligiendo solo entre sus programas. Dejar de mezclarse sale mejor que seguir en 99 de 132 mundos.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/098/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 098</p>
 <h1>¿Se recuperan si dejan de mezclarse?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-30">30 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-30">30 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>De las poblaciones que la mezcla estropeó, menos de la mitad se recuperaría eligiendo solo entre los programas que ya tiene: lo bueno se habría perdido. Dejar de mezclarse, pero seguir mutando, saldría mejor que seguir igual en la mayoría de los mundos.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. De 47 poblaciones estropeadas, 11 vuelven a ganar a lo que eran eligiendo solo entre sus programas. Dejar de mezclarse sale mejor que seguir en 99 de 132 mundos.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>La mezcla no solo tapa lo bueno: casi siempre lo pierde. Al dejarla, y con mutaciones, se recupera casi la mitad de las estropeadas, en parte quizá porque encuentran algo nuevo.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/098.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/098.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/098-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Algunas poblaciones ya adaptadas quedan claramente peor tras 40.000 ticks mezclándose (095 a 097). Entonces casi cada organismo lleva un programa distinto. ¿Lo bueno sigue ahí, sin poder imponerse, o se ha perdido?</p>
@@ -90,6 +90,30 @@
 <p>Los 200 últimos mundos se calculan en GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>, y los 40 primeros en el equipo de siempre. En el 097 se comprobó que las dos vías dan archivos idénticos.</p>
 <pre tabindex="0"><code>seq 98001 98240 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/098-dejar-de-mezclarse/run.ts
 node experiments/098-dejar-de-mezclarse/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la madrugada del 2026-12-30, 200 mundos en GitHub Actions y 40 en el equipo de siempre, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 240 mundos; pedía 200. <strong>Control positivo:</strong> el punto de partida gana a la población de antes del cambio en 233 de 240.</p>
+<ol>
+<li><strong>¿Seguía ahí lo bueno? Casi nunca.</strong> Quedan estropeadas 47 poblaciones. Eligiendo solo entre los programas que ya tienen, 11 ganan a su punto de partida, p = 0,0003. Predicción cumplida.</li>
+<li><strong>¿Sirve dejarlo? Sí.</strong> Dejar de mezclarse sale mejor que seguir en 99 de 132 mundos, p = 7e-9. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">20.000 ticks después</th><th scope="col">Sigue</th><th scope="col">Deja de mezclarse</th><th scope="col">Solo elige</th></tr></thead>
+<tbody>
+<tr><td>Estropeadas que ganan a lo que eran, de 47</td><td>7</td><td>23</td><td>11</td></tr>
+<tr><td>Estropeadas que siguen claramente peor, de 47</td><td>36</td><td>19</td><td>27</td></tr>
+<tr><td>Todas las que ganan a lo que eran, de 240</td><td>160</td><td>195</td><td>187</td></tr>
+<tr><td>Programas distintos por cada cien vivos</td><td>94</td><td>23</td><td>0,2</td></tr>
+</tbody></table></div>
+<h3>Conclusión</h3>
+<p><strong>En la mayoría de las estropeadas, lo bueno ya no está a mano.</strong> Aunque dejen de mezclarse y de mutar, y solo se imponga lo mejor que tienen, tres de cada cuatro no vuelven a su nivel. En 11 de 47 sí estaba, y la mezcla no lo dejaba imponerse.</p>
+<p><strong>Dejar de mezclarse ayuda, y con mutación más.</strong> Se recuperan 23 de 47, contra 7 si siguen mezclándose. La diferencia con las 11 que solo eligen sugiere que parte de la recuperación es encontrar algo nuevo. Es una comparación secundaria, sin umbral.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que lo bueno no exista en ningún programa. Uno muy escaso puede perderse por azar antes de imponerse, y este diseño no lo distingue.</li>
+<li>Que las piezas hayan desaparecido. Podrían seguir repartidas entre varios programas.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> ver si basta con mezclarse poco, una cría de cada diez, para que las poblaciones no se estropeen.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../097/"><span>Anterior</span>¿Se estropean también sin mutación?</a><span></span></nav>

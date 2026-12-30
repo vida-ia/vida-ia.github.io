@@ -1696,15 +1696,17 @@
    "series": "Tener dos padres",
    "question": "¿Se recuperan si dejan de mezclarse?",
    "prediction": "De las poblaciones que la mezcla estropeó, menos de la mitad se recuperaría eligiendo solo entre los programas que ya tiene: lo bueno se habría perdido. Dejar de mezclarse, pero seguir mutando, saldría mejor que seguir igual en la mayoría de los mundos.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. De 47 poblaciones estropeadas, 11 vuelven a ganar a lo que eran eligiendo solo entre sus programas. Dejar de mezclarse sale mejor que seguir en 99 de 132 mundos.",
+   "learned": "La mezcla no solo tapa lo bueno: casi siempre lo pierde. Al dejarla, y con mutaciones, se recupera casi la mitad de las estropeadas, en parte quizá porque encuentran algo nuevo.",
+   "verdict": "acierto",
    "date": "2026-12-30",
    "absence": false,
    "corrected": null,
    "page": "experimentos/098/",
    "report": "informes/098.md",
-   "data": []
+   "data": [
+    "datos/098-results.json"
+   ]
   }
  ]
 }

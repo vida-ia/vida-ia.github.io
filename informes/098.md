@@ -68,3 +68,32 @@ Los 200 últimos mundos se calculan en GitHub Actions, con la tarea `.github/wor
 seq 98001 98240 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/098-dejar-de-mezclarse/run.ts
 node experiments/098-dejar-de-mezclarse/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-30, 200 mundos en GitHub Actions y 40 en el equipo de siempre, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 240 mundos; pedía 200. **Control positivo:** el punto de partida gana a la población de antes del cambio en 233 de 240.
+
+1. **¿Seguía ahí lo bueno? Casi nunca.** Quedan estropeadas 47 poblaciones. Eligiendo solo entre los programas que ya tienen, 11 ganan a su punto de partida, p = 0,0003. Predicción cumplida.
+2. **¿Sirve dejarlo? Sí.** Dejar de mezclarse sale mejor que seguir en 99 de 132 mundos, p = 7e-9. Predicción cumplida.
+
+| 20.000 ticks después | Sigue | Deja de mezclarse | Solo elige |
+|---|---|---|---|
+| Estropeadas que ganan a lo que eran, de 47 | 7 | 23 | 11 |
+| Estropeadas que siguen claramente peor, de 47 | 36 | 19 | 27 |
+| Todas las que ganan a lo que eran, de 240 | 160 | 195 | 187 |
+| Programas distintos por cada cien vivos | 94 | 23 | 0,2 |
+
+## Conclusión
+
+**En la mayoría de las estropeadas, lo bueno ya no está a mano.** Aunque dejen de mezclarse y de mutar, y solo se imponga lo mejor que tienen, tres de cada cuatro no vuelven a su nivel. En 11 de 47 sí estaba, y la mezcla no lo dejaba imponerse.
+
+**Dejar de mezclarse ayuda, y con mutación más.** Se recuperan 23 de 47, contra 7 si siguen mezclándose. La diferencia con las 11 que solo eligen sugiere que parte de la recuperación es encontrar algo nuevo. Es una comparación secundaria, sin umbral.
+
+**Lo que no prueba:**
+
+- Que lo bueno no exista en ningún programa. Uno muy escaso puede perderse por azar antes de imponerse, y este diseño no lo distingue.
+- Que las piezas hayan desaparecido. Podrían seguir repartidas entre varios programas.
+
+**Siguiente paso posible:** ver si basta con mezclarse poco, una cría de cada diez, para que las poblaciones no se estropeen.
