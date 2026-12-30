@@ -1996,6 +1996,21 @@
    "data": [
     "datos/115-results.json"
    ]
+  },
+  {
+   "number": "116",
+   "series": "Convivir con parásitos",
+   "question": "¿Se alargan los programas si ya se mezclan?",
+   "prediction": "Casi nada. Con parásitos, los que se mezclan acabarían más cortos que los de un solo padre, y en menos de uno de cada cuatro mundos crecerían 3 instrucciones o más respecto a los mismos sin parásitos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/116/",
+   "report": "informes/116.md",
+   "data": []
   }
  ]
 }
