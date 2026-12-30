@@ -890,7 +890,7 @@ export const SERIES: readonly Series[] = [
       'Y los programas lo acumulan ellos solos, pero solo si el parásito lo ve. Si no, crecen por la parte que sí mira.',
       'Quien se mezcla con otro padre casi no se alarga, aunque haya parásitos. No le conviene: mezclarse ya lo hace distinto, y el disfraz le pesa más de lo que lo protege. Y al revés: a quien ya va disfrazado no le compensa mezclarse.',
       'Si las dos defensas pueden aparecer solas, la que llega antes tiene ventaja.',
-      'Cuanto más aprietan los parásitos, más se alargan los programas, poco a poco. Con los más flojos no lo veo. El disfraz y su competencia con la mezcla solo los he probado con parásitos muy agresivos.',
+      'Cuanto más aprietan los parásitos, más se alargan los programas, poco a poco. Con los más flojos no lo veo. El disfraz también protege con parásitos menos agresivos, pero ahí solo compensa lo que pesa en la mitad de los mundos.',
     ],
     entries: [
       {
@@ -971,11 +971,11 @@ export const SERIES: readonly Series[] = [
         learned: 'No hay un salto: cuanto más aprietan los parásitos, más se alargan los programas. El límite que puse en el 120 era demasiado estricto, porque con 5 crías ya se nota. Que el disfraz también vaya poco a poco no lo he mirado.',
       },
       {
-        id: '122-disfraz-con-menos', verdict: 'en-marcha', date: '2026-12-30',
+        id: '122-disfraz-con-menos', verdict: 'acierto', date: '2026-12-30',
         question: '¿Sirve el disfraz con parásitos menos agresivos?',
         prediction: 'Sí. Con parásitos que dejan 8 crías por víctima en vez de 20, un relleno distinto en cada programa seguiría ganando a uno igual en todos. Y a quien ya lo lleva le seguiría compensando menos mezclarse.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Las dos cosas. Un relleno distinto en cada programa gana a uno igual en todos en 207 de 276 mundos. Y a los que se mezclan les va mejor sin relleno que con el suyo en 227 de 256.',
+        learned: 'El disfraz y su competencia con la mezcla no son cosa solo de parásitos muy agresivos. Lo que cambia es si compensa: contra no llevar nada, el relleno propio gana justo en la mitad de los mundos. No sé qué los diferencia.',
       },
     ],
   },
