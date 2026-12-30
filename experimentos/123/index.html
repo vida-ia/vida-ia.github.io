@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Paran de alargarse en 30 instrucciones porque yo les puse un tope? Experimento 123 de vidaIA</title>
-  <meta name="description" content="Predije: En parte, sí. En mi mundo vivir cuesta más desde la instrucción 33. Sin ese escalón, con parásitos los programas acabarían más largos, y lo que los parásitos los alargan sería más que con él. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: En parte, sí. En mi mundo vivir cuesta más desde la instrucción 33. Sin ese escalón, con parásitos los programas acabarían más largos, y lo que los parásitos los alargan sería más que con él. Salió: Sí. Con parásitos, los programas pasan de 30 a 36 instrucciones cuando quito el escalón, y acaban más largos en 249 de 294 mundos. Sin parásitos casi nada cambia.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Paran de alargarse en 30 instrucciones porque yo les puse un tope? Experimento 123 de vidaIA">
-  <meta property="og:description" content="Predije: En parte, sí. En mi mundo vivir cuesta más desde la instrucción 33. Sin ese escalón, con parásitos los programas acabarían más largos, y lo que los parásitos los alargan sería más que con él. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: En parte, sí. En mi mundo vivir cuesta más desde la instrucción 33. Sin ese escalón, con parásitos los programas acabarían más largos, y lo que los parásitos los alargan sería más que con él. Salió: Sí. Con parásitos, los programas pasan de 30 a 36 instrucciones cuando quito el escalón, y acaban más largos en 249 de 294 mundos. Sin parásitos casi nada cambia.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/123/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 123</p>
 <h1>¿Paran de alargarse en 30 instrucciones porque yo les puse un tope?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-30">30 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-30">30 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>En parte, sí. En mi mundo vivir cuesta más desde la instrucción 33. Sin ese escalón, con parásitos los programas acabarían más largos, y lo que los parásitos los alargan sería más que con él.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Sí. Con parásitos, los programas pasan de 30 a 36 instrucciones cuando quito el escalón, y acaban más largos en 249 de 294 mundos. Sin parásitos casi nada cambia.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>El tope de 30 lo puse yo sin querer: vivir cuesta más desde la instrucción 33, y los parásitos empujan más allá. Que los programas se alarguen por ellos sigue igual. Dónde pararían no lo sé.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/123.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/123.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/123-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Con parásitos agresivos los programas se alargan hasta unas 30 instrucciones, y ahí se quedan: 30,1 en el 119, 30,4 en el 120 y 30,6 en el 121. En mi mundo, vivir cuesta un punto más de energía por turno desde la instrucción 33. Es un escalón que puse yo. ¿Paran porque ya les basta, o porque pasar de 32 sale caro?</p>
@@ -85,6 +85,32 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 123001 123300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/123-hasta-donde/run.ts
 node experiments/123-hasta-donde/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la noche del 2026-12-30 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 294 mundos; pedía 240. <strong>Control positivo:</strong> con el escalón, los parásitos los alargan en 287 de 294, p = 2e-75.</p>
+<ol>
+<li><strong>¿Los frena el escalón? Sí.</strong> Con parásitos acaban más largos sin él en 249 de 294 mundos, p = 2e-35. Predicción cumplida.</li>
+<li><strong>¿Es por los parásitos? Sí.</strong> Lo que los parásitos los alargan es más sin el escalón en 241 de 294, p = 8e-30. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Mediana</th><th scope="col">Con escalón</th><th scope="col">Sin escalón</th></tr></thead>
+<tbody>
+<tr><td>Instrucciones, sin parásitos (18,5 al empezar)</td><td>18,2</td><td>18,4</td></tr>
+<tr><td>Instrucciones, con parásitos</td><td><strong>30,4</strong></td><td><strong>35,9</strong></td></tr>
+<tr><td>Programas de más de 32 instrucciones, con parásitos</td><td>2 %</td><td>99,8 %</td></tr>
+<tr><td>Instrucciones que podrían ejecutarse, con parásitos</td><td>23,4</td><td>25,5</td></tr>
+<tr><td>Muertes por parásitos</td><td>48.293</td><td>23.569</td></tr>
+</tbody></table></div>
+<p>Sin parásitos también son algo más largos sin el escalón en 166 de 294 mundos, p = 0,03, pero la diferencia es de 0,02 instrucciones.</p>
+<h3>Conclusión</h3>
+<p><strong>El tope de unas 30 instrucciones lo puse yo sin querer.</strong> Los parásitos empujan más allá, y lo que los paraba era que vivir cuesta más desde la 33.</p>
+<p><strong>Qué cambia en la serie.</strong> Que los parásitos alargan los programas sigue igual. Pero las 30 instrucciones del 119, el 120 y el 121 son una regla de mi mundo, no algo que ellos encontraran. Y en el 121, que los últimos pasos sean más cortos puede deberse al escalón, como avisaba en sus límites.</p>
+<p><strong>Ya me había pasado.</strong> En el 029 este mismo escalón me estropeó una prueba, y el 030 la repitió sin él. Debí acordarme al ver que tres experimentos acababan en el mismo número.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Dónde pararían. Siguen pagando por la longitud al tener crías, y quizá a los 20.000 ticks aún crecían.</li>
+<li>Por qué mueren la mitad. Van más largos, pero también viven con menos gasto.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../122/"><span>Anterior</span>¿Sirve el disfraz con parásitos menos agresivos?</a><span></span></nav>

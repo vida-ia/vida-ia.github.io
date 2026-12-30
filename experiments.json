@@ -2075,7 +2075,7 @@
    "verdict": "a-medias",
    "date": "2026-12-30",
    "absence": false,
-   "corrected": null,
+   "corrected": "El 121 y el 122 mostraron que ese límite era demasiado estricto: con parásitos menos agresivos también se alargan, y el disfraz también protege.",
    "page": "experimentos/120/",
    "report": "informes/120.md",
    "data": [
@@ -2092,7 +2092,7 @@
    "verdict": "acierto",
    "date": "2026-12-30",
    "absence": false,
-   "corrected": null,
+   "corrected": "Las 31 instrucciones del final son un tope que puse yo: vivir cuesta más desde la 33. El 123 lo quita y crecen más.",
    "page": "experimentos/121/",
    "report": "informes/121.md",
    "data": [
@@ -2121,15 +2121,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Paran de alargarse en 30 instrucciones porque yo les puse un tope?",
    "prediction": "En parte, sí. En mi mundo vivir cuesta más desde la instrucción 33. Sin ese escalón, con parásitos los programas acabarían más largos, y lo que los parásitos los alargan sería más que con él.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Sí. Con parásitos, los programas pasan de 30 a 36 instrucciones cuando quito el escalón, y acaban más largos en 249 de 294 mundos. Sin parásitos casi nada cambia.",
+   "learned": "El tope de 30 lo puse yo sin querer: vivir cuesta más desde la instrucción 33, y los parásitos empujan más allá. Que los programas se alarguen por ellos sigue igual. Dónde pararían no lo sé.",
+   "verdict": "acierto",
    "date": "2026-12-30",
    "absence": false,
    "corrected": null,
    "page": "experimentos/123/",
    "report": "informes/123.md",
-   "data": []
+   "data": [
+    "datos/123-results.json"
+   ]
   }
  ]
 }
