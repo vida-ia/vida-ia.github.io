@@ -77,3 +77,35 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 106001 106300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/106-aparecer-sola/run.ts
 node experiments/106-aparecer-sola/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la mañana del 2026-12-30 en GitHub Actions, sin paradas. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 298 mundos; pedía 240. **Control positivo:** se ve el coste conocido. Sin parásitos, la costumbre acaba siendo mayoría menos veces que la marca en 102 de 106 mundos, p = 1e-25.
+
+1. **¿Más que la suerte? Sí.** La costumbre acaba siendo mayoría más veces que la marca en 116 de 170 mundos, p = 2e-6. Predicción cumplida.
+2. **¿Es por los parásitos? Sí.** Lo consigue más veces con ellos que sin ellos en 135 de 138 mundos, p = 3e-36. Predicción cumplida.
+
+| | Acaba siendo mayoría | Desaparece | Parte media a los 2.000, 5.000 y 10.000 ticks |
+|---|---|---|---|
+| Con parásitos | 217 de 588 partidas | 58 | 26 %, 33 % y 35 % |
+| Solo la marca | 111 de 590 | 31 | 6 %, 13 % y 24 % |
+| Sin parásitos | 4 de 598 | 68 | 1 %, 2 % y 3 % |
+
+**La medida que descarté no ve la diferencia.** Si comparo la parte media de cada mundo, la costumbre queda por encima de la marca en 140 de 298, p = 0,32. Las dos cosas son ciertas a la vez: cuando la costumbre gana, gana del todo, y cuando pierde, queda por debajo de lo que haría la suerte.
+
+## Conclusión
+
+**Con estos parásitos, tener dos padres puede aparecer solo e imponerse.** Nadie se mezclaba al empezar, y acaba siendo mayoría en 217 de 588 partidas, el doble que por suerte. Sin parásitos casi nunca pasa.
+
+**No es lo habitual.** En unas seis de cada diez partidas, la mayoría sigue teniendo un solo padre.
+
+**Lo que no prueba:**
+
+- Que la mejora sea general. Es una apuesta a todo o nada: más victorias completas, y también más derrotas claras que la marca.
+- Qué decide que una partida acabe de un lado o del otro.
+- Que se mantenga con el tiempo. Solo he mirado 10.000 ticks.
+- Que pueda aparecer el mecanismo de mezclar. Ese lo puse yo.
+
+**Siguiente paso posible:** qué distingue las partidas en que gana de aquellas en que pierde.
