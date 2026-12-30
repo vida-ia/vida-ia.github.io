@@ -2013,6 +2013,21 @@
    "data": [
     "datos/116-results.json"
    ]
+  },
+  {
+   "number": "117",
+   "series": "Convivir con parásitos",
+   "question": "¿Le sirve el disfraz a quien ya se mezcla?",
+   "prediction": "No. Con parásitos, el relleno propio haría perder a los programas que se mezclan contra los mismos sin relleno. Y le iría mejor a ese relleno con un solo padre que mezclándose.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/117/",
+   "report": "informes/117.md",
+   "data": []
   }
  ]
 }
