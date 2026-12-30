@@ -1758,6 +1758,21 @@
    "data": [
     "datos/101-results.json"
    ]
+  },
+  {
+   "number": "102",
+   "series": "Tener dos padres",
+   "question": "¿Y si el parásito evoluciona?",
+   "prediction": "A quien se mezcla le iría mejor con parásitos que aprenden de su última víctima que con parásitos que nunca cambian. Pero no bastaría para una ventaja clara: contra un solo padre no habría una diferencia grande.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/102/",
+   "report": "informes/102.md",
+   "data": []
   }
  ]
 }
