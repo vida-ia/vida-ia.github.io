@@ -2036,15 +2036,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Compensa mezclarse si ya vas disfrazado?",
    "prediction": "Mucho menos. Con parásitos, a la mitad que se mezcla le iría peor si todos llevan un relleno propio que si no llevan ninguno, y también peor que si llevan todos el mismo relleno.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "No. Con parásitos, la mitad que se mezcla gana en 227 de 255 mundos si nadie lleva relleno y en 75 de 252 si cada uno lleva el suyo. Con un relleno igual para todos gana en 199 de 253.",
+   "learned": "Las dos defensas se estorban en los dos sentidos: a quien se mezcla no le compensa el disfraz, y a quien va disfrazado no le compensa mezclarse. Lo que cuenta es ser distinto, y basta con pagar una vez.",
+   "verdict": "acierto",
    "date": "2026-12-30",
    "absence": false,
    "corrected": null,
    "page": "experimentos/118/",
    "report": "informes/118.md",
-   "data": []
+   "data": [
+    "datos/118-results.json"
+   ]
   }
  ]
 }
