@@ -43,3 +43,13 @@ test('two parasites cannot kill the same host, they starve without hosts, and th
   full.step(1, () => program(1, 1, 1));
   assert.equal(full.keys.length, 12);
 });
+
+test('parasites that mutate never take the program of the host', () => {
+  const key = program(1, 1, 1);
+  const host = program(1, 1, 1);
+  const changed = program(7, 7, 7);
+  const blind = new Parasites({ ...rules, learn: 1, mutated: (k) => (k === key ? changed : k) }, [key], new Rng(1));
+  blind.step(1, () => host);
+  assert.equal(blind.keys.length, 4);
+  assert.ok(blind.keys.every((k) => k === changed));
+});

@@ -827,6 +827,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Les va mejor mezclándose que con solo la marca en 113 de 140 mundos. Y se imponen, en alguna de sus dos partidas, en 111 de 295.',
         learned: 'Tener dos padres puede extenderse desde pocos: acaba siendo mayoría en 157 de 590 partidas, unas seis veces más que por suerte. Lo más probable sigue siendo que se pierda, y sin parásitos se pierde casi siempre. A esos pocos los puse yo: no he visto que la costumbre aparezca sola.',
       },
+      {
+        id: '104-acertar-a-ciegas', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Y si el parásito tiene que acertar a ciegas?',
+        prediction: 'A quien se mezcla le iría mejor con parásitos que copian a su víctima que con parásitos que mutan al azar. Con los que mutan al azar no compensaría mezclarse: ganaría un solo padre.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

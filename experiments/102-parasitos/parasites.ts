@@ -17,6 +17,8 @@ export interface ParasiteRules {
   brood: number;
   /** Chance that one of them carries the program of that host as its key instead of the key of its parent. */
   learn: number;
+  /** If given, those that would learn carry this copy of the key of their parent instead, and nobody looks at the host. */
+  mutated?: (key: Genome) => Genome;
   /** Most parasites that the world holds. */
   most: number;
 }
@@ -35,7 +37,7 @@ export class Parasites {
 
   /** One tick over a world with that many cells; returns the cells of the hosts that die. */
   step(cells: number, hostAt: (cell: number) => Genome | null): Set<number> {
-    const { fit, death, brood, learn, most } = this.#rules;
+    const { fit, death, brood, learn, mutated, most } = this.#rules;
     const next: Genome[] = [];
     const dead = new Set<number>();
     for (const key of this.keys) {
@@ -48,7 +50,7 @@ export class Parasites {
       }
       dead.add(cell);
       // Programs never change during a life, so the key can be the program itself.
-      for (let i = 0; i < brood; i++) next.push(this.#rng.chance(learn) ? host : key);
+      for (let i = 0; i < brood; i++) next.push(this.#rng.chance(learn) ? (mutated ? mutated(key) : host) : key);
     }
     // Over the limit, those that stay are chosen at random.
     while (next.length > most) {
