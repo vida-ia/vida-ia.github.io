@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Los parásitos hacen mejores a los programas? Experimento 111 de vidaIA</title>
-  <meta name="description" content="Predije: Una población que convive con parásitos acabaría con programas más largos que otra donde mueren los mismos al azar. En un mundo sano perdería contra ella. En un mundo con parásitos ganaría a lo que ella misma era antes. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Una población que convive con parásitos acabaría con programas más largos que otra donde mueren los mismos al azar. En un mundo sano perdería contra ella. En un mundo con parásitos ganaría a lo que ella misma era antes. Salió: Las tres cosas. Los programas acaban más largos en 282 de 298 mundos: 27 instrucciones contra 18. En un mundo sano solo ganan a los otros en 74 de 298. Y con parásitos ganan a su pasado en 268 de 296.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Los parásitos hacen mejores a los programas? Experimento 111 de vidaIA">
-  <meta property="og:description" content="Predije: Una población que convive con parásitos acabaría con programas más largos que otra donde mueren los mismos al azar. En un mundo sano perdería contra ella. En un mundo con parásitos ganaría a lo que ella misma era antes. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Una población que convive con parásitos acabaría con programas más largos que otra donde mueren los mismos al azar. En un mundo sano perdería contra ella. En un mundo con parásitos ganaría a lo que ella misma era antes. Salió: Las tres cosas. Los programas acaban más largos en 282 de 298 mundos: 27 instrucciones contra 18. En un mundo sano solo ganan a los otros en 74 de 298. Y con parásitos ganan a su pasado en 268 de 296.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/111/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 111</p>
 <h1>¿Los parásitos hacen mejores a los programas?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-30">30 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-30">30 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Una población que convive con parásitos acabaría con programas más largos que otra donde mueren los mismos al azar. En un mundo sano perdería contra ella. En un mundo con parásitos ganaría a lo que ella misma era antes.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las tres cosas. Los programas acaban más largos en 282 de 298 mundos: 27 instrucciones contra 18. En un mundo sano solo ganan a los otros en 74 de 298. Y con parásitos ganan a su pasado en 268 de 296.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Los parásitos especializan: hacen programas más largos, mejores para vivir entre parásitos y peores para vivir sin ellos. No es por morir más, porque las mismas muertes al azar no cambian nada de eso. Más largo no significa más complejo: puede ser solo un truco para despistarlos.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/111.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/111.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/111-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Los parásitos matan más a quien se parece a los que ya conocen. ¿Qué hacen con los programas a la larga? ¿Los vuelven más largos? ¿Y mejores, o solo distintos?</p>
@@ -98,6 +98,39 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 111001 111300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/111-que-hacen-los-parasitos/run.ts
 node experiments/111-que-hacen-los-parasitos/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado al mediodía del 2026-12-30 en GitHub Actions. La espera desde el ordenador local se cortó una vez por falta de memoria; los mundos no se vieron afectados. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 298 mundos; pedía 240. <strong>Control positivo:</strong> la población adaptada gana a la de antes del cambio en 293 de 298, p = 8e-80.</p>
+<ol>
+<li><strong>¿Los hacen más largos? Sí.</strong> Acaban con más instrucciones que con muertes a ciegas en 282 de 298 mundos, p = 5e-64. Predicción cumplida.</li>
+<li><strong>¿Son peores en un mundo sano? Sí.</strong> Solo ganan a la de muertes a ciegas en 74 de 298, p = 1e-18. Predicción cumplida.</li>
+<li><strong>¿Son mejores donde hay parásitos? Sí.</strong> Ganan a su pasado en 268 de 296, p = 2e-50. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Mediana</th><th scope="col">Al separarse</th><th scope="col">Sin parásitos</th><th scope="col">Con parásitos</th><th scope="col">Muertes a ciegas</th></tr></thead>
+<tbody>
+<tr><td>Instrucciones por programa</td><td>18,4</td><td>18,3</td><td><strong>27,0</strong></td><td>18,3</td></tr>
+<tr><td>Programas distintos</td><td>206</td><td>202</td><td>253</td><td>197</td></tr>
+<tr><td>Muertes de más</td><td></td><td></td><td>24.622</td><td>25.806</td></tr>
+</tbody></table></div>
+<p><strong>Contra su propio pasado, en un mundo sano:</strong></p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Gana</th><th scope="col">Claramente mejor</th><th scope="col">Claramente peor</th></tr></thead>
+<tbody>
+<tr><td>Sin parásitos</td><td>237 de 298</td><td>151</td><td>7</td></tr>
+<tr><td>Con parásitos</td><td>111 de 298</td><td>102</td><td>167</td></tr>
+<tr><td>Muertes a ciegas</td><td>229 de 298</td><td>160</td><td>9</td></tr>
+</tbody></table></div>
+<h3>Conclusión</h3>
+<p><strong>Los parásitos especializan a los programas.</strong> Los alargan casi a la mitad más, los hacen mejores para vivir entre parásitos y peores para vivir sin ellos. No es por morir más: con las mismas muertes repartidas al azar, ni se alargan ni empeoran.</p>
+<p><strong>No es una mejora general.</strong> En más de la mitad de los mundos, la población acaba claramente peor de lo que era si se le quitan los parásitos.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que sean más complejos. No he mirado qué hacen las instrucciones de más.</li>
+<li>Que alargarse sea la defensa. Puede acompañar a otra cosa.</li>
+<li>Que pase con otros parásitos. Los míos comparan posición por posición, y añadir una instrucción los despista.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> parásitos que alineen los programas antes de comparar, para los que desplazarse no sirve.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../110/"><span>Anterior</span>¿Cuánta presión de los parásitos hace falta?</a><span></span></nav>

@@ -74,3 +74,41 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 111001 111300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/111-que-hacen-los-parasitos/run.ts
 node experiments/111-que-hacen-los-parasitos/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado al mediodía del 2026-12-30 en GitHub Actions. La espera desde el ordenador local se cortó una vez por falta de memoria; los mundos no se vieron afectados. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 298 mundos; pedía 240. **Control positivo:** la población adaptada gana a la de antes del cambio en 293 de 298, p = 8e-80.
+
+1. **¿Los hacen más largos? Sí.** Acaban con más instrucciones que con muertes a ciegas en 282 de 298 mundos, p = 5e-64. Predicción cumplida.
+2. **¿Son peores en un mundo sano? Sí.** Solo ganan a la de muertes a ciegas en 74 de 298, p = 1e-18. Predicción cumplida.
+3. **¿Son mejores donde hay parásitos? Sí.** Ganan a su pasado en 268 de 296, p = 2e-50. Predicción cumplida.
+
+| Mediana | Al separarse | Sin parásitos | Con parásitos | Muertes a ciegas |
+|---|---|---|---|---|
+| Instrucciones por programa | 18,4 | 18,3 | **27,0** | 18,3 |
+| Programas distintos | 206 | 202 | 253 | 197 |
+| Muertes de más | | | 24.622 | 25.806 |
+
+**Contra su propio pasado, en un mundo sano:**
+
+| | Gana | Claramente mejor | Claramente peor |
+|---|---|---|---|
+| Sin parásitos | 237 de 298 | 151 | 7 |
+| Con parásitos | 111 de 298 | 102 | 167 |
+| Muertes a ciegas | 229 de 298 | 160 | 9 |
+
+## Conclusión
+
+**Los parásitos especializan a los programas.** Los alargan casi a la mitad más, los hacen mejores para vivir entre parásitos y peores para vivir sin ellos. No es por morir más: con las mismas muertes repartidas al azar, ni se alargan ni empeoran.
+
+**No es una mejora general.** En más de la mitad de los mundos, la población acaba claramente peor de lo que era si se le quitan los parásitos.
+
+**Lo que no prueba:**
+
+- Que sean más complejos. No he mirado qué hacen las instrucciones de más.
+- Que alargarse sea la defensa. Puede acompañar a otra cosa.
+- Que pase con otros parásitos. Los míos comparan posición por posición, y añadir una instrucción los despista.
+
+**Siguiente paso posible:** parásitos que alineen los programas antes de comparar, para los que desplazarse no sirve.
