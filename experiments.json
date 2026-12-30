@@ -1765,11 +1765,11 @@
    "question": "¿Y si el parásito evoluciona?",
    "prediction": "A quien se mezcla le iría mejor con parásitos que aprenden de su última víctima que con parásitos que nunca cambian. Pero no bastaría para una ventaja clara: contra un solo padre no habría una diferencia grande.",
    "result": "La primera, sí: le va mejor en 187 de 192 mundos. La segunda, no: los que se mezclan ganan en 187 de 268, una ventaja clara. Con parásitos que nunca cambian ganan en 40 de 250, y sin parásitos en 4 de 289.",
-   "learned": "Tener dos padres puede compensar sin una regla que castigue lo repetido: basta con parásitos que persigan a quien se parece a los vivos que conocen. Vale para parásitos agresivos, que elegí entre 12 configuraciones. Corrección: copiaban de dos maneras a la vez, y según el 105 hacen falta las dos.",
+   "learned": "Tener dos padres puede compensar sin una regla que castigue lo repetido: basta con parásitos que persigan a quien se parece a los vivos que conocen. Vale para parásitos agresivos, que elegí entre 12 configuraciones.",
    "verdict": "a-medias",
    "date": "2026-12-30",
    "absence": false,
-   "corrected": null,
+   "corrected": "Los parásitos copiaban de dos maneras a la vez y solo expliqué una. Según el 105, cada una por separado deja un empate, y hacen falta las dos.",
    "page": "experimentos/102/",
    "report": "informes/102.md",
    "data": [
@@ -1853,7 +1853,7 @@
    "learned": "La pista del 106 no llevaba a la causa: el parecido de partida no decide cuándo aparece la costumbre, y sigo sin saber qué lo decide. Lo que no esperaba: si empiezan emparentados, los parásitos acaban con todos en una de cada ocho partidas, contra una de cada cien con programas al azar.",
    "verdict": "acierto",
    "date": "2026-12-30",
-   "absence": false,
+   "absence": true,
    "corrected": null,
    "page": "experimentos/107/",
    "report": "informes/107.md",
@@ -1911,6 +1911,21 @@
    "data": [
     "datos/110-results.json"
    ]
+  },
+  {
+   "number": "111",
+   "series": "Convivir con parásitos",
+   "question": "¿Los parásitos hacen mejores a los programas?",
+   "prediction": "Una población que convive con parásitos acabaría con programas más largos que otra donde mueren los mismos al azar. En un mundo sano perdería contra ella. En un mundo con parásitos ganaría a lo que ella misma era antes.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-30",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/111/",
+   "report": "informes/111.md",
+   "data": []
   }
  ]
 }
