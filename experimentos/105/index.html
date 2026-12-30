@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Cuánto tiene que copiar el parásito? Experimento 105 de vidaIA</title>
-  <meta name="description" content="Predije: A quien se mezcla le iría mejor con unos pocos parásitos que llegan de fuera conociendo a alguien vivo que con parásitos que copian una sola instrucción de cada víctima. Y con esos pocos de fuera, mezclarse y tener un solo padre quedarían más o menos igualados. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: A quien se mezcla le iría mejor con unos pocos parásitos que llegan de fuera conociendo a alguien vivo que con parásitos que copian una sola instrucción de cada víctima. Y con esos pocos de fuera, mezclarse y tener un solo padre quedarían más o menos igualados. Salió: Las dos cosas. Le va mejor con los de fuera en 130 de 140 mundos, y con ellos los que se mezclan ganan en 135 de 264, un empate. Copiando una sola instrucción ganan en 64 de 260.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Cuánto tiene que copiar el parásito? Experimento 105 de vidaIA">
-  <meta property="og:description" content="Predije: A quien se mezcla le iría mejor con unos pocos parásitos que llegan de fuera conociendo a alguien vivo que con parásitos que copian una sola instrucción de cada víctima. Y con esos pocos de fuera, mezclarse y tener un solo padre quedarían más o menos igualados. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: A quien se mezcla le iría mejor con unos pocos parásitos que llegan de fuera conociendo a alguien vivo que con parásitos que copian una sola instrucción de cada víctima. Y con esos pocos de fuera, mezclarse y tener un solo padre quedarían más o menos igualados. Salió: Las dos cosas. Le va mejor con los de fuera en 130 de 140 mundos, y con ellos los que se mezclan ganan en 135 de 264, un empate. Copiando una sola instrucción ganan en 64 de 260.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/105/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#mezcla">Tener dos padres</a>, experimento 105</p>
 <h1>¿Cuánto tiene que copiar el parásito?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-30">30 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-30">30 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>A quien se mezcla le iría mejor con unos pocos parásitos que llegan de fuera conociendo a alguien vivo que con parásitos que copian una sola instrucción de cada víctima. Y con esos pocos de fuera, mezclarse y tener un solo padre quedarían más o menos igualados.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Le va mejor con los de fuera en 130 de 140 mundos, y con ellos los que se mezclan ganan en 135 de 264, un empate. Copiando una sola instrucción ganan en 64 de 260.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>La ventaja del 102 venía de dos formas de copiar a la vez: las crías que copian a su víctima y los que llegan de fuera conociendo a alguien vivo. Cada una por separado deja un empate; juntas, los que se mezclan ganan en 175 de 267. Y no es por matar más: los de fuera solos matan más y protegen menos.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/105.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/105.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/105-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Mezclarse compensa con parásitos que copian el programa de su víctima (102), y no con los que mutan a ciegas (104). ¿Basta con copiar un poco?</p>
@@ -102,6 +102,36 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 105001 105300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/105-copiar-un-trozo/run.ts
 node experiments/105-copiar-un-trozo/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la mañana del 2026-12-30 en GitHub Actions, sin paradas. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 297 mundos; pedía 240. <strong>Control positivo:</strong> se repite el 102. Con las dos cosas, la mitad que se mezcla gana en 175 de 267, p = 4e-7.</p>
+<ol>
+<li><strong>¿Protege más a quien se mezcla que lleguen de fuera que copiar un trozo? Sí.</strong> Le va mejor en 130 de 140 mundos, p = 9e-28. Predicción cumplida.</li>
+<li><strong>¿Bastan los de fuera para que mezclarse compense? No, dejan un empate.</strong> Gana la que se mezcla en 135 de 264 mundos. La equivalencia sale, p = 3e-6. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Un trozo</th><th scope="col">Entero</th><th scope="col">De fuera</th><th scope="col">Las dos cosas</th></tr></thead>
+<tbody>
+<tr><td>Gana la que se mezcla</td><td>64 de 260</td><td>113 de 253</td><td>135 de 264</td><td>175 de 267</td></tr>
+<tr><td>Muertes por parásito</td><td>1.745.768</td><td>2.040.617</td><td>4.108.589</td><td>3.935.104</td></tr>
+</tbody></table></div>
+<p><strong>Secundarias,</strong> mundos en que a quien se mezcla le va mejor:</p>
+<ul>
+<li>Con las dos cosas que solo con los de fuera: 98 de 115.</li>
+<li>Con las dos cosas que solo copiando entero: 107 de 114.</li>
+<li>Con los de fuera que copiando entero: 71 de 108.</li>
+<li>Copiando entero que copiando un trozo: 99 de 111.</li>
+</ul>
+<h3>Conclusión</h3>
+<p><strong>La ventaja del 102 necesita las dos formas de copiar a la vez.</strong> Cada una por separado quita a la mezcla su desventaja y la deja en empate. Juntas hacen que gane.</p>
+<p><strong>No es cuestión de matar más.</strong> Los de fuera solos matan más que las dos cosas juntas, y aun así protegen menos a quien se mezcla.</p>
+<p><strong>Copiar una sola instrucción cada vez se queda corto,</strong> aunque lo hagan todas las crías.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Por qué se suman. Sospecho que los de fuera encuentran al más común y las crías que copian siguen sus cambios. No lo he medido.</li>
+<li>Que un parásito real pueda hacer algo parecido. Los míos copian el programa entero, y los de fuera conocen a un vivo sin haberlo encontrado antes.</li>
+</ul>
+<p><strong>Siguiente paso posible:</strong> ver si la costumbre de mezclarse aparece sola, en vez de ponerla yo.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../104/"><span>Anterior</span>¿Y si el parásito tiene que acertar a ciegas?</a><span></span></nav>
