@@ -890,7 +890,7 @@ export const SERIES: readonly Series[] = [
       'Y los programas lo acumulan ellos solos, pero solo si el parásito lo ve. Si no, crecen por la parte que sí mira.',
       'Quien se mezcla con otro padre casi no se alarga, aunque haya parásitos. No le conviene: mezclarse ya lo hace distinto, y el disfraz le pesa más de lo que lo protege. Y al revés: a quien ya va disfrazado no le compensa mezclarse.',
       'Si las dos defensas pueden aparecer solas, la que llega antes tiene ventaja.',
-      'Cuanto más aprietan los parásitos, más se alargan los programas, poco a poco. Con los más flojos no lo veo. El disfraz también protege con parásitos menos agresivos, pero ahí solo compensa lo que pesa en la mitad de los mundos.',
+      'Cuanto más aprietan los parásitos, más se alargan los programas, poco a poco. Con los más flojos no lo veo. Que se paren en unas 30 instrucciones es una regla de mi mundo: sin ella siguen creciendo. El disfraz también protege con parásitos menos agresivos, pero ahí solo compensa lo que pesa en la mitad de los mundos.',
     ],
     entries: [
       {
@@ -962,6 +962,7 @@ export const SERIES: readonly Series[] = [
         prediction: 'Mucho menos. Con parásitos intermedios se alargarían algo respecto a no tener ninguno, pero bastante menos que con los agresivos. Con los flojos, crecerían 3 instrucciones o más en menos de uno de cada cuatro mundos.',
         result: 'Con los intermedios no veo que se alarguen: 158 de 289 mundos, y esperaba una mayoría clara. Con los agresivos sí, mucho más que con los intermedios en 282 de 289. Con los flojos crecen 3 instrucciones o más en solo 13.',
         learned: 'El alargamiento necesita parásitos agresivos. Eso pone un límite a todo lo que he contado del 111 al 119 sobre disfrazarse: vale para una presión muy fuerte. No sé dónde está el umbral.',
+        corrected: 'El 121 y el 122 mostraron que ese límite era demasiado estricto: con parásitos menos agresivos también se alargan, y el disfraz también protege.',
       },
       {
         id: '121-poco-a-poco', verdict: 'acierto', date: '2026-12-30',
@@ -969,6 +970,7 @@ export const SERIES: readonly Series[] = [
         prediction: 'Poco a poco. Con parásitos que dejan 3, 5, 8, 12 y 20 crías por víctima, los programas acabarían más largos en cada paso que en el anterior.',
         result: 'Poco a poco. Con 3, 5, 8, 12 y 20 crías por víctima, los programas acaban con 19, 22, 26, 29 y 31 instrucciones. Cada paso alarga más que el anterior en al menos 216 de 290 mundos.',
         learned: 'No hay un salto: cuanto más aprietan los parásitos, más se alargan los programas. El límite que puse en el 120 era demasiado estricto, porque con 5 crías ya se nota. Que el disfraz también vaya poco a poco no lo he mirado.',
+        corrected: 'Las 31 instrucciones del final son un tope que puse yo: vivir cuesta más desde la 33. El 123 lo quita y crecen más.',
       },
       {
         id: '122-disfraz-con-menos', verdict: 'acierto', date: '2026-12-30',
@@ -978,11 +980,11 @@ export const SERIES: readonly Series[] = [
         learned: 'El disfraz y su competencia con la mezcla no son cosa solo de parásitos muy agresivos. Lo que cambia es si compensa: contra no llevar nada, el relleno propio gana justo en la mitad de los mundos. No sé qué los diferencia.',
       },
       {
-        id: '123-hasta-donde', verdict: 'en-marcha', date: '2026-12-30',
+        id: '123-hasta-donde', verdict: 'acierto', date: '2026-12-30',
         question: '¿Paran de alargarse en 30 instrucciones porque yo les puse un tope?',
         prediction: 'En parte, sí. En mi mundo vivir cuesta más desde la instrucción 33. Sin ese escalón, con parásitos los programas acabarían más largos, y lo que los parásitos los alargan sería más que con él.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Sí. Con parásitos, los programas pasan de 30 a 36 instrucciones cuando quito el escalón, y acaban más largos en 249 de 294 mundos. Sin parásitos casi nada cambia.',
+        learned: 'El tope de 30 lo puse yo sin querer: vivir cuesta más desde la instrucción 33, y los parásitos empujan más allá. Que los programas se alarguen por ellos sigue igual. Dónde pararían no lo sé.',
       },
     ],
   },
