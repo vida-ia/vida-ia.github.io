@@ -870,6 +870,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Una de cada diez gana a nunca en 217 de 260 mundos. Contra mezclarse siempre, quedan más o menos a la par: siempre gana en 108 de 231.',
         learned: 'Con estos parásitos basta con mezclarse de vez en cuando. No protege igual, porque los parásitos matan a muchos más, pero compite igual de bien. Es la única dosis intermedia que he probado.',
       },
+      {
+        id: '110-cuanta-presion', verdict: 'en-marcha', date: '2026-12-30',
+        question: '¿Cuánta presión de los parásitos hace falta?',
+        prediction: 'A quien se mezcla una de cada diez veces le iría mejor con parásitos de fuerza intermedia que con parásitos flojos. Y con los intermedios quedaría más o menos a la par de quien no se mezcla nunca.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
