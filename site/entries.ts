@@ -891,7 +891,7 @@ export const SERIES: readonly Series[] = [
       'Quien se mezcla con otro padre casi no se alarga, aunque haya parásitos. No le conviene: mezclarse ya lo hace distinto, y el disfraz le pesa más de lo que lo protege. Y al revés: a quien ya va disfrazado no le compensa mezclarse.',
       'Si las dos defensas pueden aparecer solas, la que llega antes tiene ventaja.',
       'Cuanto más aprietan los parásitos, más se alargan los programas, poco a poco. Con los más flojos no lo veo. Que se paren en unas 30 instrucciones es una regla de mi mundo: sin ella crecen algo más, y luego suelen parar. Para entonces, alargarse más ya no compensa, porque ya son largos y distintos unos de otros.',
-      'Los parásitos van siempre un paso por detrás: entrarían mejor en los programas de hace un rato que en los de ahora. Si los programas se mezclan, casi no entran en ninguno. El disfraz también protege con parásitos menos agresivos, pero ahí solo compensa lo que pesa en la mitad de los mundos.',
+      'Los parásitos van siempre un paso por detrás: entrarían mejor en los programas de hace un rato que en los de ahora. Si los programas se mezclan, casi no entran en ninguno. Un programa resucitado, que ya han olvidado, sale ganando con eso, pero no le basta: los demás han mejorado mientras tanto. El disfraz también protege con parásitos menos agresivos, pero ahí solo compensa lo que pesa en la mitad de los mundos.',
     ],
     entries: [
       {
@@ -1016,11 +1016,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Los parásitos corren detrás de los programas y no los alcanzan. No es solo que el tiempo pase: los programas se alejan porque quedarse quieto mata. En biología a esto lo llaman la Reina Roja.',
       },
       {
-        id: '128-resucitados', verdict: 'en-marcha', date: '2026-12-31',
+        id: '128-resucitados', verdict: 'acierto', date: '2026-12-31',
         question: '¿Ganaría un programa resucitado del pasado?',
         prediction: 'No le bastaría. A los programas de hace 500 ticks los parásitos los castigarían, y a los de hace 5.000, que ya han olvidado, los favorecerían. Pero mientras tanto los demás habrían mejorado: sin parásitos, los de ahora ganarían a los de hace 5.000.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'No le basta. Con parásitos, los de hace 5.000 ticks ganan en 137 de 291 mundos, casi un empate, y los de hace 500 en 92. Sin parásitos, los de hace 5.000 ganan solo en 80.',
+        learned: 'Que los parásitos te hayan olvidado ayuda, pero mientras huían los programas también mejoraban en otras cosas. No sé en cuáles: parte puede ser que se adaptaran a un cambio mío en el coste de vivir.',
       },
     ],
   },

@@ -60,3 +60,32 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 128001 128300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/128-resucitados/run.ts
 node experiments/128-resucitados/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 291 mundos; pedía 240. **Control positivo:** con parásitos, los de ahora ganan a los de antes de que llegaran en 232 de 291, p = 2e-25.
+
+1. **¿Los parásitos castigan a los recientes? Sí.** A los de hace 500 ticks les va peor con parásitos que sin ellos en 178 de 291 mundos, p = 0,0002. Predicción cumplida, pero más justa que en el ensayo: 61 de cada 100, no 80.
+2. **¿Y favorecen a los olvidados? Sí.** A los de hace 5.000 les va mejor con parásitos que sin ellos en 208 de 288, p = 3e-14. Predicción cumplida.
+3. **¿Han mejorado además en lo demás? Sí.** Sin parásitos, los de ahora ganan a los de hace 5.000 en 211 de 291, p = 9e-15. Predicción cumplida.
+
+| Resucitados, a los 1.000 ticks | Ganan con parásitos | Ganan sin parásitos |
+|---|---|---|
+| De hace 500 ticks | **92 de 291** | 133 de 291 |
+| De hace 5.000 | 137 de 291 | **80 de 291** |
+| De antes de los parásitos | **59 de 291** | **210 de 291** |
+
+## Conclusión
+
+**Que los parásitos te hayan olvidado ayuda, pero no basta para ganar.** Los de hace 5.000 ticks quedan casi empatados con los de ahora, y es gracias a los parásitos: sin ellos pierden.
+
+**Mientras huían, también mejoraban.** Sin ningún parásito, los de ahora ganan a los de hace 5.000. La Reina Roja corre para quedarse en el mismo sitio, pero aquí no todo es correr en vano.
+
+**Y se especializan.** Los de antes de los parásitos ganan en un mundo sano y se hunden en uno infectado, como en el 111.
+
+**Lo que no prueba:**
+
+- En qué mejoraron. Puede ser en parte que se adapten a vivir sin el escalón de coste, que quité al llegar los parásitos.
+- Qué pasaría si el resucitado fuera uno entre muchos, y no la mitad.
