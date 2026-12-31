@@ -2506,6 +2506,21 @@
    "data": [
     "datos/145-results.json"
    ]
+  },
+  {
+   "number": "146",
+   "series": "Convivir con parásitos",
+   "question": "¿Acierta la cuenta con otros precios?",
+   "prediction": "Sí, con un margen del 25 %. Si ser agresivo sale caro, los parásitos se pararían cerca de 3,7 crías por víctima. Con el precio de antes, cerca de 6,1. Y si sale barato, cerca de 9,1.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/146/",
+   "report": "informes/146.md",
+   "data": []
   }
  ]
 }
