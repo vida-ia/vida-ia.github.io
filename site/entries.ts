@@ -1120,6 +1120,13 @@ export const SERIES: readonly Series[] = [
         result: 'Tampoco. Con costumbre le va mejor en 240 de 300 mundos, el 44 % de los vivos en vez del 21 %, pero pierde en 219. Y la parte que podría ejecutarse es menor en 195 de 277 mundos: 20 instrucciones en vez de 28.',
         learned: 'Es lo más cerca que ha estado la mezcla de compensar sin parásitos. Y ordena los programas de otra forma: menos piezas vivas y más relleno. Encaja con que castigue a quien tiene mucho que romper, aunque no prueba que sea por eso.',
       },
+      {
+        id: '143-sin-relleno', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Y si a los programas les quito lo que no usan?',
+        prediction: 'Harían lo mismo que antes, pero aguantarían mucho peor la mezcla. Y aun sin ese relleno, los que evolucionaron mezclándose la aguantarían algo mejor que los que nunca se mezclaron.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
