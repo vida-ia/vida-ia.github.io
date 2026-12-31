@@ -1015,6 +1015,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las tres cosas. De cada mil intentos, entrarían 18,6 en los programas de hace 500 ticks y 5,8 en los de ahora, y pasa en 280 de 282 mundos. A unos parásitos que no matan les va igual o mejor contra los de ahora. Si los programas se mezclan, entraría 1.',
         learned: 'Los parásitos corren detrás de los programas y no los alcanzan. No es solo que el tiempo pase: los programas se alejan porque quedarse quieto mata. En biología a esto lo llaman la Reina Roja.',
       },
+      {
+        id: '128-resucitados', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Ganaría un programa resucitado del pasado?',
+        prediction: 'No le bastaría. A los programas de hace 500 ticks los parásitos los castigarían, y a los de hace 5.000, que ya han olvidado, los favorecerían. Pero mientras tanto los demás habrían mejorado: sin parásitos, los de ahora ganarían a los de hace 5.000.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
