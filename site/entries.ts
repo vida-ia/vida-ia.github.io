@@ -1127,6 +1127,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Sin el relleno, los que se mezclan pasan del 43 % de los vivos al 4 %, y les va peor en 286 de 299 mundos. Y aun sin él, les va mejor si evolucionaron mezclándose en 226 de 300.',
         learned: 'La costumbre de mezclarse protege de dos maneras: con relleno, que es lo que más pesa, y con una parte viva que también aguanta mejor. Ninguna hace que mezclarse compense sin parásitos. Solo hacen que duela menos.',
       },
+      {
+        id: '144-cada-vez-peores', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Se vuelven más dañinos los parásitos si pueden evolucionar?',
+        prediction: 'Sí. Si cada parásito hereda cuántas crías deja en su víctima, ese número subiría más que una marca que no hace nada, y quedarían menos víctimas vivas. Si solo pueden caer cerca de donde nacieron subiría algo menos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

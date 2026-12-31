@@ -1,0 +1,55 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { Spreading } from '../experiments/144-cada-vez-peores/spreading.ts';
+import type { Rules } from '../experiments/144-cada-vez-peores/spreading.ts';
+import { Rng } from '../src/sim/rng.ts';
+
+const host = Uint8Array.from([1, 2, 3, 4, 5, 6]);
+const other = Uint8Array.from([9, 9, 9, 8, 8, 8]);
+const rules: Rules = { fit: 0.5, death: 0, learn: 0, most: 1_000, change: 0, reach: null, width: 10, height: 10 };
+const one = (brood: number, cell = 0) => [{ key: host, brood, cell }];
+
+test('a parasite kills its host and leaves there as many young as it inherited', () => {
+  const parasites = new Spreading(rules, one(4), new Rng(1));
+  const dead = parasites.step(() => host);
+  assert.equal(dead.size, 1);
+  assert.deepEqual(parasites.all.map((p) => [p.brood, p.cell]), Array(4).fill([4, [...dead][0]]));
+});
+
+test('with a fixed number the inherited one does nothing, but it still passes on', () => {
+  const parasites = new Spreading({ ...rules, fixed: 2 }, one(7), new Rng(1));
+  parasites.step(() => host);
+  assert.deepEqual(parasites.all.map((p) => p.brood), [7, 7]);
+});
+
+test('the young inherit one more or one fewer, as often, and never under none', () => {
+  const parasites = new Spreading({ ...rules, change: 1, fixed: 1_000 }, one(3), new Rng(1));
+  parasites.step(() => host);
+  const more = parasites.all.filter((p) => p.brood === 4).length;
+  assert.equal(parasites.all.filter((p) => p.brood === 2).length + more, 1_000);
+  assert.ok(more > 430 && more < 570);
+  const none = new Spreading({ ...rules, change: 1, fixed: 50 }, one(0), new Rng(1));
+  none.step(() => host);
+  assert.ok(none.all.every((p) => p.brood === 0 || p.brood === 1));
+});
+
+test('with a reach it moves to a cell at most that far, round the edges', () => {
+  const near = new Set<number>();
+  const parasites = new Spreading({ ...rules, reach: 1 }, Array.from({ length: 500 }, () => one(1)[0]), new Rng(1));
+  parasites.step(() => null);
+  for (const p of parasites.all) near.add(p.cell);
+  assert.deepEqual([...near].sort((a, b) => a - b), [0, 1, 9, 10, 11, 19, 90, 91, 99]);
+  const far = new Spreading(rules, Array.from({ length: 5_000 }, () => one(1)[0]), new Rng(1));
+  far.step(() => null);
+  assert.equal(new Set(far.all.map((p) => p.cell)).size, 100);
+});
+
+test('the learned key is the program of the host, hosts too different are safe and there is a limit', () => {
+  const learns = new Spreading({ ...rules, learn: 1, fit: 0.999999, most: 5 }, [{ key: other, brood: 9, cell: 0 }], new Rng(1));
+  learns.step(() => host);
+  assert.equal(learns.all.length, 5);
+  assert.ok(learns.all.every((p) => p.key === host));
+  const strange = new Spreading({ ...rules, fit: 0 }, [{ key: other, brood: 9, cell: 0 }], new Rng(1));
+  assert.equal(strange.step(() => host).size, 0);
+  assert.equal(strange.all.length, 1);
+});
