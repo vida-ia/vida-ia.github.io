@@ -2438,6 +2438,21 @@
    "data": [
     "datos/141-results.json"
    ]
+  },
+  {
+   "number": "142",
+   "series": "Convivir con parásitos",
+   "question": "¿Compensa mezclarse si los programas son largos y ya tienen costumbre?",
+   "prediction": "Tampoco. Sin parásitos y con programas largos, a la mezcla le iría mejor en poblaciones que evolucionaron mezclándose, pero seguiría perdiendo contra tener un solo padre. Y esos programas acabarían con menos instrucciones que puedan llegar a ejecutarse.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/142/",
+   "report": "informes/142.md",
+   "data": []
   }
  ]
 }
