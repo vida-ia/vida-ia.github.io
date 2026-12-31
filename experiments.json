@@ -2489,6 +2489,21 @@
    "data": [
     "datos/144-results.json"
    ]
+  },
+  {
+   "number": "145",
+   "series": "Convivir con parásitos",
+   "question": "¿Dónde se paran los parásitos si ser agresivo tiene un precio?",
+   "prediction": "En un punto intermedio. Si dejar más crías les acorta la vida, los que empiezan dejando 3 subirían y los que empiezan dejando 12 bajarían. Y los primeros se pararían entre 5,1 y 7,1, cerca de las 6,1 que da una cuenta hecha de antemano.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/145/",
+   "report": "informes/145.md",
+   "data": []
   }
  ]
 }
