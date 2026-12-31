@@ -1034,6 +1034,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí, sin excepciones. Entre cientos de programas distintos y con parásitos intermedios, el programa gana terreno en 727 de 1.159 partidas siendo uno de cada veinte y en 11 de 1.154 siendo la mitad. Sin parásitos, en 608 y en 842.',
         learned: 'Es el mismo programa con los mismos vecinos, y solo cambia cuántas copias hay. Más que ayudar al raro, los parásitos destruyen al común. No sé a partir de cuántas copias empieza el peligro.',
       },
+      {
+        id: '131-poca-variedad', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Compensa más mezclarse cuando hay poca variedad?',
+        prediction: 'Sí, al revés de lo que pensaba antes del ensayo. Con parásitos, a los que se mezclan les iría mejor en un mundo que empieza con 10 programas que en uno que empieza con 40. Y la diferencia sería mayor que sin parásitos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
