@@ -2421,6 +2421,21 @@
    "data": [
     "datos/140-results.json"
    ]
+  },
+  {
+   "number": "141",
+   "series": "Convivir con parásitos",
+   "question": "¿Basta con ser largo para que la mezcla rompa menos?",
+   "prediction": "Sí. Sin parásitos, a los que se mezclan les iría mejor si a los mismos programas les añado 120 instrucciones que nunca se ejecutan. Aun así perderían contra los de un solo padre.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/141/",
+   "report": "informes/141.md",
+   "data": []
   }
  ]
 }
