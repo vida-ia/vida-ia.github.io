@@ -1063,6 +1063,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí, en parte. Con parásitos, a la familia le va mejor variada que igualada en 240 de 278 mundos: 500 ticks después tiene el 19 % del mundo en un caso y el 8 % en el otro. Sin parásitos es al revés, e igualarla le viene bien.',
         learned: 'El problema no es solo ser muchos, sino ser muchos e iguales. Una familia que crece despacio va cambiando por el camino, y eso la protege en parte. Al igualarla, además, todos quedan con el programa que seguramente mejor conocen los parásitos.',
       },
+      {
+        id: '135-parasitos-sin-memoria', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿La familia igualada cae por ser igual o porque ya la conocían?',
+        prediction: 'Por las dos cosas. Aunque los parásitos la olviden justo al igualarla, le iría peor que a la familia variada en la mayoría de los mundos. Y que la olviden también le ayudaría.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
