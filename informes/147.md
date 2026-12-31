@@ -94,4 +94,5 @@ Ejecutado la noche del 2026-12-31 en GitHub Actions. Datos en `results.json`.
 **Lo que no prueba:**
 
 - Que alargarse sea la razón de que la mezcla no se imponga. Quien se mezcla conserva el largo de su madre, así que las dos cosas van juntas en cualquier caso.
+- **Añadido después:** el 148 impidió que se alargaran, y la mezcla se impuso en 93 mundos en vez de en 84. No basta para saber si cambia algo, pero alargarse no es la razón principal.
 - Que el reparto sea definitivo. A los 24.000 ticks los parásitos seguían empeorando.

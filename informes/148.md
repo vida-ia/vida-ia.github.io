@@ -68,3 +68,37 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 148001 148300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/148-sin-alargarse/run.ts
 node experiments/148-sin-alargarse/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la noche del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 300 mundos; pedía 240. **Control positivo:** los libres acaban más largos que los fijos en 289 de 300, 27 instrucciones contra 19 en la mediana.
+
+1. **¿Cambia algo impedir que se alarguen? No se sabe.** Se mezclan más con los fijos en 167 de 300 mundos, un 56 %. No llega a mostrar que sean equivalentes (p = 0,071) ni que sean distintos (p = 0,057). **Mi predicción no se cumple.**
+2. **¿Empujan los parásitos también así? Sí.** Con programas fijos la mezcla se impone en 93 mundos con parásitos que evolucionan y en 5 con los que no. De los 90 donde se impone con uno solo, en 89 es con los que evolucionan, p = 2e-25. Predicción cumplida.
+
+**Secundarias, sin umbral:**
+
+- **La mezcla se impone en 93 mundos con los fijos y en 84 con los libres.** Entre los 81 que cambian, 45 lo hacen a favor de los fijos, p = 0,37.
+- **Donde los programas son más largos se mezclan menos, también con los fijos:** correlación de -0,61, y de -0,72 con los libres.
+
+**Mirado después de ver los datos:** con programas fijos, según lo que medían de media a los 2.000 ticks:
+
+| Instrucciones | Mundos | Se impone la mezcla |
+|---|---|---|
+| Menos de 14 | 26 | 20 |
+| De 14 a 17 | 53 | 28 |
+| De 17 a 20 | 103 | 39 |
+| De 20 a 25 | 72 | **5** |
+| 25 o más | 46 | **1** |
+
+## Conclusión
+
+**No sé si alargarse frena la mezcla.** Si lo hace, es poco: impedirlo pasa de 84 mundos a 93. En la mayoría sigue ganando un solo padre aunque los programas no puedan crecer, así que alargarse no es la razón principal de que la mezcla no se imponga.
+
+**Lo que sí se repite es que los parásitos que evolucionan empujan a mezclarse,** esta vez con otra regla para las crías: 93 mundos contra 5.
+
+**Y hay una pista mejor.** Lo que separa unos mundos de otros parece decidido casi desde el principio: con programas de menos de 20 instrucciones la mezcla se impone en 87 de 182 mundos, y con más, en 6 de 118.
+
+**Lo que no prueba:** que la longitud del principio sea la causa. No la elegí yo, y puede ir unida a otra cosa.
