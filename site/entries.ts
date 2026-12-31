@@ -890,7 +890,7 @@ export const SERIES: readonly Series[] = [
       'Mezclarse con otro padre es la otra defensa. Quien se mezcla casi no se alarga, y a quien ya va disfrazado no le compensa mezclarse. Si las dos pueden aparecer solas, la que llega antes tiene ventaja.',
       'Los parásitos van siempre un paso por detrás: entrarían mejor en los programas de hace un rato que en los de ahora. Huir no es todo, porque mientras tanto los programas también mejoran en otras cosas.',
       'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Con unos parásitos intermedios, el peligro empieza entre el 5 y el 10 % del mundo. El problema es ser muchos e iguales: una familia que crece y va cambiando aguanta mejor. Que los parásitos olviden a una familia de copias solo le da una tregua. Y mezclarse compensa más cuando hay poca variedad.',
-      'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta. Con parásitos conviene que sea con extraños: mezclar copias con copias no cambia nada.',
+      'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta. Con parásitos conviene que sea con extraños: mezclar copias con copias no cambia nada. Y elegir a la pareja más parecida, que en un mundo sano conviene, ahí deja de convenir.',
     ],
     entries: [
       {
@@ -1078,11 +1078,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Mezclar copias con copias no cambia nada. Los extraños traen trozos distintos que ya funcionan en alguien. Sin parásitos es al revés: ahí el trozo ajeno estorba más de lo que ayuda.',
       },
       {
-        id: '137-parecido-o-distinto', verdict: 'en-marcha', date: '2026-12-31',
+        id: '137-parecido-o-distinto', verdict: 'acierto', date: '2026-12-31',
         question: '¿Conviene elegir pareja parecida o distinta?',
         prediction: 'Con parásitos, ninguna de las dos. Elegir a la más parecida de diez, que en un mundo sano gana a no elegir, perdería con parásitos en la mayoría de los mundos. Elegir a la más distinta también perdería.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Con parásitos, ninguna de las dos. Elegir a la más parecida de diez gana a no elegir en 238 de 300 mundos sanos y en 93 de 300 con parásitos de 8 crías. Elegir a la más distinta gana solo en 21 y en 54.',
+        learned: 'Los parásitos dan la vuelta a la ventaja de elegir a quien se te parece, porque los hijos muy iguales salen caros. Irse al otro extremo tampoco sirve: el más raro de diez suele funcionar mal, supongo. Un término medio está sin probar.',
       },
     ],
   },

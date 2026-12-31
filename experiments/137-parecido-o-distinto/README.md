@@ -66,3 +66,32 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 137001 137300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/137-parecido-o-distinto/run.ts
 node experiments/137-parecido-o-distinto/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la mañana del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 300 mundos; pedía 240. **Control positivo:** se repite el 071. Sin parásitos, elegir al parecido gana a no elegir en 238 de 300, p = 2e-25.
+
+1. **Con 8 crías, parecido contra a ciegas:** elegir al parecido gana solo en 93 de 300 mundos, p = 4e-11. Predicción cumplida.
+2. **Con 8 crías, distinto contra a ciegas:** elegir al distinto gana solo en 54 de 300, p = 2e-30. Predicción cumplida.
+3. **¿Es por los parásitos? Sí.** A elegir al parecido le va peor con ellos que sin ellos en 269 de 300, p = 2e-48. Predicción cumplida.
+
+| Mundos en que gana el primero, a los 1.000 ticks | Sin parásitos | 8 crías | Agresivos |
+|---|---|---|---|
+| Parecido contra a ciegas | **238 de 300** | **93 de 300** | 51 de 297 |
+| Distinto contra a ciegas | 21 de 300 | **54 de 300** | 82 de 299 |
+| Distinto contra parecido | 14 de 300 | 144 de 300 | 186 de 300 |
+
+**Tarda un poco en notarse.** Con 8 crías, elegir al parecido todavía gana a los 250 ticks (176 de 300), y a los 500 ya pierde (106 de 300).
+
+## Conclusión
+
+**Los parásitos dan la vuelta a la ventaja de elegir a quien se te parece.** En un mundo sano conviene, en buena parte porque esquiva a los estériles. Con parásitos, esos hijos tan iguales salen caros.
+
+**Pero buscar al más distinto tampoco compensa.** El más raro de diez suele ser alguien que funciona mal. Con parásitos agresivos ya va mejor que elegir al parecido, y aun así pierde contra no elegir.
+
+**Lo que no prueba:**
+
+- Que lo mejor sea no elegir. Solo probé los dos extremos, y un término medio podría ganar.
+- Por qué pierde el más distinto. Que suela ser defectuoso es lo que supongo, no lo he medido.
