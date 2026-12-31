@@ -889,7 +889,7 @@ export const SERIES: readonly Series[] = [
       'El crecimiento llega de golpe y suele parar. Para entonces ya son largos y distintos unos de otros, y alargarse más no compensa.',
       'Mezclarse con otro padre es la otra defensa. Quien se mezcla casi no se alarga, y a quien ya va disfrazado no le compensa mezclarse. Si las dos pueden aparecer solas, la que llega antes tiene ventaja.',
       'Los parásitos van siempre un paso por detrás: entrarían mejor en los programas de hace un rato que en los de ahora. Huir no es todo, porque mientras tanto los programas también mejoran en otras cosas.',
-      'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Con unos parásitos intermedios, el peligro empieza entre el 5 y el 10 % del mundo. El problema es ser muchos e iguales: una familia que crece y va cambiando aguanta mejor. Y mezclarse compensa más cuando hay poca variedad.',
+      'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Con unos parásitos intermedios, el peligro empieza entre el 5 y el 10 % del mundo. El problema es ser muchos e iguales: una familia que crece y va cambiando aguanta mejor. Que los parásitos olviden a una familia de copias solo le da una tregua. Y mezclarse compensa más cuando hay poca variedad.',
       'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta.',
     ],
     entries: [
@@ -1064,11 +1064,11 @@ export const SERIES: readonly Series[] = [
         learned: 'El problema no es solo ser muchos, sino ser muchos e iguales. Una familia que crece despacio va cambiando por el camino, y eso la protege en parte. Al igualarla, además, todos quedan con el programa que seguramente mejor conocen los parásitos.',
       },
       {
-        id: '135-parasitos-sin-memoria', verdict: 'en-marcha', date: '2026-12-31',
+        id: '135-parasitos-sin-memoria', verdict: 'acierto', date: '2026-12-31',
         question: '¿La familia igualada cae por ser igual o porque ya la conocían?',
         prediction: 'Por las dos cosas. Aunque los parásitos la olviden justo al igualarla, le iría peor que a la familia variada en la mayoría de los mundos. Y que la olviden también le ayudaría.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Por las dos cosas. Aunque los parásitos la olviden, a la familia le va mejor variada que igualada en 222 de 278 mundos. Y a la igualada le ayuda que la olviden en 221 de 268.',
+        learned: 'El olvido solo da una tregua. A los 250 ticks todavía da igual ser copias, y a los 500 ya se paga: en cuanto un parásito aprende a entrar en un miembro, puede entrar en todos. Bastaba con que un 3 % de los parásitos conociera a la familia.',
       },
     ],
   },

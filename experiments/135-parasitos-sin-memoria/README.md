@@ -68,3 +68,40 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 135001 135300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/135-parasitos-sin-memoria/run.ts
 node experiments/135-parasitos-sin-memoria/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la mañana del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 285 mundos; pedía 240. **Control positivo:** se repite el 134. Con los parásitos recordándola, le va mejor variada en 246 de 278 mundos, p = 5e-42.
+
+1. **¿Pesa la falta de variedad? Sí.** Aunque la olviden, le va mejor variada que igualada en 222 de 278, p = 1e-24. Predicción cumplida.
+2. **¿Pesa que la conocieran? Sí.** A la familia igualada le va mejor si la olvidan en 221 de 268, p = 4e-28. Predicción cumplida.
+
+| Parte del mundo a los 500 ticks (mediana) | La recuerdan | La olvidan |
+|---|---|---|
+| Variada | 19 % | 26 % |
+| Igualada | **8 %** | **15 %** |
+
+**Reaprender lleva un rato.** Mundos en que le va mejor variada que igualada:
+
+| Ticks | La recuerdan | La olvidan |
+|---|---|---|
+| 250 | 209 de 283 | **145 de 283** |
+| 500 | 246 de 278 | 222 de 278 |
+| 1.000 | 240 de 271 | 234 de 273 |
+
+Si la han olvidado, a los 250 ticks da igual ser copias o no. A los 500 ya se paga.
+
+Al llegar al 20 %, solo un 3 % de los parásitos conocía a la familia.
+
+## Conclusión
+
+**Pesan las dos cosas.** A una familia de copias la hunde que los parásitos ya la conocieran, y también ser igual, porque en cuanto uno aprende a entrar en un miembro puede entrar en todos. El olvido solo le da una tregua corta.
+
+**Unos pocos parásitos bastan.** Que un 3 % la conozca ya cambia mucho su suerte.
+
+**Lo que no prueba:**
+
+- Cuál pesa más. A los 500 ticks no veo que ser variada ayude menos cuando la olvidan (144 de 273), pero no lo planteé como prueba de equivalencia.
+- Que todo el efecto del olvido sea por dejar de conocerla. Los parásitos que la olvidan pasan a conocer a sus vecinos, y eso también la favorece.
