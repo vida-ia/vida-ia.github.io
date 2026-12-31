@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Conviene evitar a los parientes? Experimento 138 de vidaIA</title>
-  <meta name="description" content="Predije: Con parásitos sí, un poco. Rechazar solo a las parejas casi iguales ganaría a no elegir en la mayoría de los mundos, y le iría mejor que sin parásitos. En el ensayo el efecto es pequeño, así que puede quedarse en nada. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Con parásitos sí, un poco. Rechazar solo a las parejas casi iguales ganaría a no elegir en la mayoría de los mundos, y le iría mejor que sin parásitos. En el ensayo el efecto es pequeño, así que puede quedarse en nada. Salió: Con parásitos sí, por poco. Rechazar a las parejas casi iguales gana a no elegir en 177 de 300 mundos con parásitos de 8 crías, y solo en 108 de 300 sin ellos.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Conviene evitar a los parientes? Experimento 138 de vidaIA">
-  <meta property="og:description" content="Predije: Con parásitos sí, un poco. Rechazar solo a las parejas casi iguales ganaría a no elegir en la mayoría de los mundos, y le iría mejor que sin parásitos. En el ensayo el efecto es pequeño, así que puede quedarse en nada. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Con parásitos sí, un poco. Rechazar solo a las parejas casi iguales ganaría a no elegir en la mayoría de los mundos, y le iría mejor que sin parásitos. En el ensayo el efecto es pequeño, así que puede quedarse en nada. Salió: Con parásitos sí, por poco. Rechazar a las parejas casi iguales gana a no elegir en 177 de 300 mundos con parásitos de 8 crías, y solo en 108 de 300 sin ellos.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/138/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 138</p>
 <h1>¿Conviene evitar a los parientes?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-31">31 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-31">31 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Con parásitos sí, un poco. Rechazar solo a las parejas casi iguales ganaría a no elegir en la mayoría de los mundos, y le iría mejor que sin parásitos. En el ensayo el efecto es pequeño, así que puede quedarse en nada.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Con parásitos sí, por poco. Rechazar a las parejas casi iguales gana a no elegir en 177 de 300 mundos con parásitos de 8 crías, y solo en 108 de 300 sin ellos.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Es la primera forma de elegir que gana a no elegir cuando hay parásitos. La ventaja es pequeña: el 51,6 % de los vivos contra el 48,4 %. En un mundo sano, evitar a los parecidos sale mal.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/138.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/138.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/138-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 137, con parásitos, no convenía elegir ni a la pareja más parecida ni a la más distinta. Eran los dos extremos. ¿Y un término medio, rechazar solo a los casi iguales? Muchos animales lo hacen con sus parientes.</p>
@@ -86,6 +86,28 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 138001 138300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/138-evitar-parientes/run.ts
 node experiments/138-evitar-parientes/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la mañana del 2026-12-31 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 300 mundos; pedía 240. <strong>Control positivo:</strong> se repite el 137. Sin parásitos, quedarse con el más parecido gana en 232 de 300, p = 4e-22.</p>
+<ol>
+<li><strong>Con 8 crías, evitar parientes contra a ciegas:</strong> gana en 177 de 300 mundos, p = 0,002. Predicción cumplida, con un efecto pequeño.</li>
+<li><strong>¿Es por los parásitos? Sí.</strong> Le va mejor con ellos que sin ellos en 204 de 300, p = 4e-10. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">A los 1.000 ticks</th><th scope="col">Sin parásitos</th><th scope="col">8 crías</th><th scope="col">Agresivos</th></tr></thead>
+<tbody>
+<tr><td>Mundos en que gana evitar parientes</td><td>108 de 300</td><td><strong>177 de 300</strong></td><td>191 de 300</td></tr>
+<tr><td>Parte de los vivos (mediana)</td><td>48,0 %</td><td><strong>51,6 %</strong></td><td>52,2 %</td></tr>
+</tbody></table></div>
+<p><strong>La ventaja es pequeña y no crece con claridad.</strong> A los 3.000 ticks gana en 167 de 300. Sin parásitos, evitar parientes sale mal, en 108 de 300.</p>
+<h3>Conclusión</h3>
+<p><strong>Con parásitos conviene evitar a los parientes, pero por poco.</strong> Es la primera forma de elegir pareja que gana a no elegir cuando hay parásitos: ni la más parecida ni la más distinta lo hacían (137).</p>
+<p><strong>En un mundo sano es al revés.</strong> Ahí conviene quien se te parece, y evitarlo cuesta algo.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que la costumbre de evitar parientes se extendiera sola. Con una ventaja tan pequeña podría perderse por azar.</li>
+<li>Que tres cuartas partes sea el mejor corte. No probé otros.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../137/"><span>Anterior</span>¿Conviene elegir pareja parecida o distinta?</a><span></span></nav>

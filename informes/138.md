@@ -64,3 +64,30 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 138001 138300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/138-evitar-parientes/run.ts
 node experiments/138-evitar-parientes/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la mañana del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 300 mundos; pedía 240. **Control positivo:** se repite el 137. Sin parásitos, quedarse con el más parecido gana en 232 de 300, p = 4e-22.
+
+1. **Con 8 crías, evitar parientes contra a ciegas:** gana en 177 de 300 mundos, p = 0,002. Predicción cumplida, con un efecto pequeño.
+2. **¿Es por los parásitos? Sí.** Le va mejor con ellos que sin ellos en 204 de 300, p = 4e-10. Predicción cumplida.
+
+| A los 1.000 ticks | Sin parásitos | 8 crías | Agresivos |
+|---|---|---|---|
+| Mundos en que gana evitar parientes | 108 de 300 | **177 de 300** | 191 de 300 |
+| Parte de los vivos (mediana) | 48,0 % | **51,6 %** | 52,2 % |
+
+**La ventaja es pequeña y no crece con claridad.** A los 3.000 ticks gana en 167 de 300. Sin parásitos, evitar parientes sale mal, en 108 de 300.
+
+## Conclusión
+
+**Con parásitos conviene evitar a los parientes, pero por poco.** Es la primera forma de elegir pareja que gana a no elegir cuando hay parásitos: ni la más parecida ni la más distinta lo hacían (137).
+
+**En un mundo sano es al revés.** Ahí conviene quien se te parece, y evitarlo cuesta algo.
+
+**Lo que no prueba:**
+
+- Que la costumbre de evitar parientes se extendiera sola. Con una ventaja tan pequeña podría perderse por azar.
+- Que tres cuartas partes sea el mejor corte. No probé otros.

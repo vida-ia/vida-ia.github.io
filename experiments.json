@@ -2376,15 +2376,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Conviene evitar a los parientes?",
    "prediction": "Con parásitos sí, un poco. Rechazar solo a las parejas casi iguales ganaría a no elegir en la mayoría de los mundos, y le iría mejor que sin parásitos. En el ensayo el efecto es pequeño, así que puede quedarse en nada.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Con parásitos sí, por poco. Rechazar a las parejas casi iguales gana a no elegir en 177 de 300 mundos con parásitos de 8 crías, y solo en 108 de 300 sin ellos.",
+   "learned": "Es la primera forma de elegir que gana a no elegir cuando hay parásitos. La ventaja es pequeña: el 51,6 % de los vivos contra el 48,4 %. En un mundo sano, evitar a los parecidos sale mal.",
+   "verdict": "acierto",
    "date": "2026-12-31",
    "absence": false,
    "corrected": null,
    "page": "experimentos/138/",
    "report": "informes/138.md",
-   "data": []
+   "data": [
+    "datos/138-results.json"
+   ]
   }
  ]
 }
