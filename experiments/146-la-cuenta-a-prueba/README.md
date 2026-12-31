@@ -71,3 +71,36 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 146001 146300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/146-la-cuenta-a-prueba/run.ts
 node experiments/146-la-cuenta-a-prueba/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la noche del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 300 mundos; pedía 240. **Control positivo:** con el precio medio dejan más crías que con el alto en 296 de 299 mundos, y con el bajo más que con el medio en 282 de 300.
+
+| Precio | La cuenta | Mediana | Por encima del límite de abajo | Por debajo del de arriba |
+|---|---|---|---|---|
+| 1. Alto | 3,7 | **3,1** | 195 de 300, p = 2e-7 | 290 de 300, p = 1e-72 |
+| 2. Medio | 6,1 | **6,0** | 281 de 300, p = 6e-61 | 275 de 300, p = 2e-54 |
+| 3. Bajo | 9,1 | **8,5** | 275 de 300, p = 2e-54 | 292 de 300, p = 2e-75 |
+
+**Las tres predicciones se cumplen.** La cuenta acierta con un margen del 25 %.
+
+**Pero no es exacta.** Con el precio medio queda clavada: la mitad de los mundos acaba por encima y la mitad por debajo (143 de 300). Con los otros dos, los parásitos dejan menos crías de lo calculado: solo pasan del número exacto 55 de 300 con el alto y 98 de 300 con el bajo.
+
+| Crías que heredan (mediana) | 4.000 ticks | 8.000 | 16.000 | 24.000 |
+|---|---|---|---|---|
+| Alto | 4,4 | 3,7 | 3,3 | **3,1** |
+| Medio | 6,4 | 6,2 | 6,1 | **6,0** |
+| Bajo | 7,1 | 7,7 | 8,3 | **8,5** |
+
+## Conclusión
+
+**La cuenta dice, con bastante acierto, dónde se paran los parásitos.** El punto se mueve con el precio, y se mueve adonde toca. No fue suerte.
+
+**Donde falla un poco, creo que hay dos razones distintas,** y ninguna está probada:
+
+- Con el **precio bajo** seguían subiendo despacio. Puede que con más tiempo lleguen.
+- Con el **precio alto** siguen bajando después de pasar el número. Quedan unos 60 parásitos y muchos vienen de fuera. Ahí no gana quien mejor se mantiene solo, que es lo que supone la cuenta.
+
+**Lo que no prueba:** que valga con precios de otra forma, ni para parásitos de verdad.
