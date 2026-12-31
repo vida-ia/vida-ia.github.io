@@ -2359,15 +2359,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Conviene elegir pareja parecida o distinta?",
    "prediction": "Con parásitos, ninguna de las dos. Elegir a la más parecida de diez, que en un mundo sano gana a no elegir, perdería con parásitos en la mayoría de los mundos. Elegir a la más distinta también perdería.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Con parásitos, ninguna de las dos. Elegir a la más parecida de diez gana a no elegir en 238 de 300 mundos sanos y en 93 de 300 con parásitos de 8 crías. Elegir a la más distinta gana solo en 21 y en 54.",
+   "learned": "Los parásitos dan la vuelta a la ventaja de elegir a quien se te parece, porque los hijos muy iguales salen caros. Irse al otro extremo tampoco sirve: el más raro de diez suele funcionar mal, supongo. Un término medio está sin probar.",
+   "verdict": "acierto",
    "date": "2026-12-31",
    "absence": false,
    "corrected": null,
    "page": "experimentos/137/",
    "report": "informes/137.md",
-   "data": []
+   "data": [
+    "datos/137-results.json"
+   ]
   }
  ]
 }

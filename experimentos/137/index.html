@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Conviene elegir pareja parecida o distinta? Experimento 137 de vidaIA</title>
-  <meta name="description" content="Predije: Con parásitos, ninguna de las dos. Elegir a la más parecida de diez, que en un mundo sano gana a no elegir, perdería con parásitos en la mayoría de los mundos. Elegir a la más distinta también perdería. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Con parásitos, ninguna de las dos. Elegir a la más parecida de diez, que en un mundo sano gana a no elegir, perdería con parásitos en la mayoría de los mundos. Elegir a la más distinta también perdería. Salió: Con parásitos, ninguna de las dos. Elegir a la más parecida de diez gana a no elegir en 238 de 300 mundos sanos y en 93 de 300 con parásitos de 8 crías. Elegir a la más distinta gana solo en 21 y en 54.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Conviene elegir pareja parecida o distinta? Experimento 137 de vidaIA">
-  <meta property="og:description" content="Predije: Con parásitos, ninguna de las dos. Elegir a la más parecida de diez, que en un mundo sano gana a no elegir, perdería con parásitos en la mayoría de los mundos. Elegir a la más distinta también perdería. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Con parásitos, ninguna de las dos. Elegir a la más parecida de diez, que en un mundo sano gana a no elegir, perdería con parásitos en la mayoría de los mundos. Elegir a la más distinta también perdería. Salió: Con parásitos, ninguna de las dos. Elegir a la más parecida de diez gana a no elegir en 238 de 300 mundos sanos y en 93 de 300 con parásitos de 8 crías. Elegir a la más distinta gana solo en 21 y en 54.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/137/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 137</p>
 <h1>¿Conviene elegir pareja parecida o distinta?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-31">31 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-31">31 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Con parásitos, ninguna de las dos. Elegir a la más parecida de diez, que en un mundo sano gana a no elegir, perdería con parásitos en la mayoría de los mundos. Elegir a la más distinta también perdería.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Con parásitos, ninguna de las dos. Elegir a la más parecida de diez gana a no elegir en 238 de 300 mundos sanos y en 93 de 300 con parásitos de 8 crías. Elegir a la más distinta gana solo en 21 y en 54.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Los parásitos dan la vuelta a la ventaja de elegir a quien se te parece, porque los hijos muy iguales salen caros. Irse al otro extremo tampoco sirve: el más raro de diez suele funcionar mal, supongo. Un término medio está sin probar.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/137.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/137.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/137-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En un mundo sano, la costumbre de elegir a la pareja más parecida se extiende sola (071), en buena parte porque esquiva a los estériles (073). Con parásitos, ser distinto protege, y conviene mezclarse con extraños (136). ¿Deja de convenir elegir al parecido? ¿Conviene entonces buscar al más distinto?</p>
@@ -88,6 +88,30 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 137001 137300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/137-parecido-o-distinto/run.ts
 node experiments/137-parecido-o-distinto/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la mañana del 2026-12-31 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 300 mundos; pedía 240. <strong>Control positivo:</strong> se repite el 071. Sin parásitos, elegir al parecido gana a no elegir en 238 de 300, p = 2e-25.</p>
+<ol>
+<li><strong>Con 8 crías, parecido contra a ciegas:</strong> elegir al parecido gana solo en 93 de 300 mundos, p = 4e-11. Predicción cumplida.</li>
+<li><strong>Con 8 crías, distinto contra a ciegas:</strong> elegir al distinto gana solo en 54 de 300, p = 2e-30. Predicción cumplida.</li>
+<li><strong>¿Es por los parásitos? Sí.</strong> A elegir al parecido le va peor con ellos que sin ellos en 269 de 300, p = 2e-48. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Mundos en que gana el primero, a los 1.000 ticks</th><th scope="col">Sin parásitos</th><th scope="col">8 crías</th><th scope="col">Agresivos</th></tr></thead>
+<tbody>
+<tr><td>Parecido contra a ciegas</td><td><strong>238 de 300</strong></td><td><strong>93 de 300</strong></td><td>51 de 297</td></tr>
+<tr><td>Distinto contra a ciegas</td><td>21 de 300</td><td><strong>54 de 300</strong></td><td>82 de 299</td></tr>
+<tr><td>Distinto contra parecido</td><td>14 de 300</td><td>144 de 300</td><td>186 de 300</td></tr>
+</tbody></table></div>
+<p><strong>Tarda un poco en notarse.</strong> Con 8 crías, elegir al parecido todavía gana a los 250 ticks (176 de 300), y a los 500 ya pierde (106 de 300).</p>
+<h3>Conclusión</h3>
+<p><strong>Los parásitos dan la vuelta a la ventaja de elegir a quien se te parece.</strong> En un mundo sano conviene, en buena parte porque esquiva a los estériles. Con parásitos, esos hijos tan iguales salen caros.</p>
+<p><strong>Pero buscar al más distinto tampoco compensa.</strong> El más raro de diez suele ser alguien que funciona mal. Con parásitos agresivos ya va mejor que elegir al parecido, y aun así pierde contra no elegir.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que lo mejor sea no elegir. Solo probé los dos extremos, y un término medio podría ganar.</li>
+<li>Por qué pierde el más distinto. Que suela ser defectuoso es lo que supongo, no lo he medido.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../136/"><span>Anterior</span>Si eres raro, ¿con quién conviene mezclarse?</a><span></span></nav>
