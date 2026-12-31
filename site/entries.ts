@@ -1077,6 +1077,13 @@ export const SERIES: readonly Series[] = [
         result: 'Con extraños. Con parásitos de 8 crías, a la familia le va mejor mezclándose con cualquiera que no haciéndolo en 241 de 290 mundos, y mejor que haciéndolo solo en familia en 250 de 289. A los 1.000 ticks tiene de media el 38 % del mundo, contra el 14 % y el 15 %.',
         learned: 'Mezclar copias con copias no cambia nada. Los extraños traen trozos distintos que ya funcionan en alguien. Sin parásitos es al revés: ahí el trozo ajeno estorba más de lo que ayuda.',
       },
+      {
+        id: '137-parecido-o-distinto', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Conviene elegir pareja parecida o distinta?',
+        prediction: 'Con parásitos, ninguna de las dos. Elegir a la más parecida de diez, que en un mundo sano gana a no elegir, perdería con parásitos en la mayoría de los mundos. Elegir a la más distinta también perdería.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

@@ -53,6 +53,8 @@ export interface SimConfig {
   amongRate?: number;
   /** The mother meets and pays as usual, but keeps the first one instead of the most alike. Only experiments set it; files cannot. */
   mixBlind?: true;
+  /** With `mixAmong`, whom the mothers whose founder number is even keep, and those whose number is odd: the most alike, the least alike or the first one; the most alike if missing. Only experiments set it; files cannot. */
+  mixKeeps?: [even: MixKeeps, odd: MixKeeps];
   /** Lines both programs up before copying the block, instead of copying it to the same place. Only experiments set it; files cannot. */
   mixAligned?: true;
   /** Children of parents whose founder number is odd get random instructions where mixing in place would have changed them. Only experiments set it; files cannot. */
@@ -66,11 +68,13 @@ export interface SimConfig {
   duplicateRate: number;
 }
 
+export type MixKeeps = 'like' | 'unlike' | 'first';
+
 export type MutationRates = Pick<SimConfig, 'byteMutationRate' | 'insertRate' | 'deleteRate' | 'duplicateRate'>;
 
 type Kind = 'positive' | 'natural' | 'rate';
 
-type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere' | 'mixOnly' | 'oddMixRate' | 'oddRates' | 'switchRate' | 'mixAmong' | 'mixCost' | 'amongRate' | 'mixBlind' | 'mixAligned' | 'oddNoise'>;
+type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere' | 'mixOnly' | 'oddMixRate' | 'oddRates' | 'switchRate' | 'mixAmong' | 'mixCost' | 'amongRate' | 'mixBlind' | 'mixAligned' | 'oddNoise' | 'mixKeeps'>;
 
 const KINDS: Record<FileKey, Kind> = {
   width: 'positive',

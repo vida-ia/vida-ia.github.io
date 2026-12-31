@@ -69,6 +69,7 @@ export class World {
     if (config.mixRate !== undefined && !(config.mixRate >= 0 && config.mixRate <= 1)) {
       throw new Error('mixRate must be between 0 and 1');
     }
+    if (config.mixKeeps && !config.mixAmong) throw new Error('mixKeeps needs mixAmong');
     if (config.oddNoise && config.mixAligned) throw new Error('oddNoise needs mixing in place, without mixAligned');
     if (config.mixAmong !== undefined && !(Number.isInteger(config.mixAmong) && config.mixAmong >= 1 && (config.mixAnywhere === true || config.mixAnywhere === 'breeders'))) {
       throw new Error('mixAmong must be an integer >= 1, with partners from the whole world or among the breeders');
@@ -277,7 +278,7 @@ export class World {
     if (mixAmong) {
       const among = parent.among ?? mixAmong;
       if (mixCost) this.#spend(parent, Math.min(parent.energy, Math.round(mixCost * Math.max(0, Math.ceil(among) - 1))));
-      return this.#mostAlike(parent, among);
+      return this.#chosen(parent, among);
     }
     if (mixAnywhere === 'breeders') {
       return this.#breeders.length ? this.#breeders[this.rng.below(this.#breeders.length)] : null;
@@ -309,19 +310,20 @@ export class World {
     return closest.length ? closest[this.rng.below(closest.length)] : null;
   }
 
-  /** Meets some of the living, or of the latest breeders, dead or alive, and keeps the most alike, the first one if tied; itself does not count. */
-  #mostAlike(parent: Organism, among: number): Organism | null {
+  /** Meets some of the living, or of the latest breeders, dead or alive, and keeps the most alike, or whom `mixKeeps` says, the first one if tied; itself does not count. */
+  #chosen(parent: Organism, among: number): Organism | null {
     const breeders = this.config.mixAnywhere === 'breeders';
     const group = breeders ? this.#breeders : this.#living;
     if (group.length === 0) return null;
     let best: Organism | null = null;
-    let highest = -1;
+    let highest = -Infinity;
+    const keeps = this.config.mixKeeps?.[parent.founder % 2] ?? 'like';
     for (let i = 0; i < among; i++) {
       const met = group[this.rng.below(group.length)];
       // Until the turn ends, the list of the living still holds those who just died.
       if (met === parent || (!breeders && !met.alive)) continue;
-      if (this.config.mixBlind) return met;
-      const value = likeness(parent.genome, met.genome);
+      if (this.config.mixBlind || keeps === 'first') return met;
+      const value = likeness(parent.genome, met.genome) * (keeps === 'unlike' ? -1 : 1);
       if (value > highest) [best, highest] = [met, value];
     }
     return best;
