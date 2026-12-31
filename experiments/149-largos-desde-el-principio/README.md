@@ -66,3 +66,39 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 149001 149300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/149-largos-desde-el-principio/run.ts
 node experiments/149-largos-desde-el-principio/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la noche del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 300 mundos; pedía 240. **Control positivo:** los programas con relleno siguen siendo más largos al final en los 300.
+
+1. **¿Frena la mezcla? Sí.** Se impone en 81 mundos con los programas tal cual y en **ninguno** con relleno, p = 8e-25. Predicción cumplida.
+2. **¿Se escapan de los parásitos? Sí.** Con relleno los parásitos matan menos en 299 de 300 mundos, p = 3e-88. Predicción cumplida.
+
+| Mediana a los 24.000 ticks | Tal cual | Con relleno |
+|---|---|---|
+| Instrucciones | 19 | 34 |
+| Parásitos vivos | 6.774 | **31** |
+| Víctimas que matan en total | 52.830 | **864** |
+| Crías que deja cada parásito por víctima | 14,8 | 5,1 |
+
+**Secundarias, sin umbral:**
+
+- **Se mezclan más sin relleno** en 193 de 300 mundos: 23 % contra 9 % en la mediana.
+- **Con relleno los parásitos se vuelven menos agresivos** en 299 de 300.
+- **Sin relleno se repite lo del 148:** se mezclan más donde los programas son cortos, correlación de -0,63.
+
+## Conclusión
+
+**La longitud del principio sí es una causa.** Con 16 instrucciones más, que nunca se ejecutan, la mezcla deja de imponerse en todos los mundos donde lo hacía.
+
+**La explicación que mejor encaja:** a un programa largo los parásitos no le siguen el paso. Sus crías acumulan más cambios sin perder nada, porque muchos caen en el relleno, y dejan de ser reconocibles. Sin parásitos que aprieten, mezclarse vuelve a salir caro.
+
+**Es distinto de lo que sospechaba en el 147.** No hace falta que los programas se alarguen durante la partida. Basta con que ya sean largos.
+
+**Lo que no prueba:**
+
+- Que la mezcla pierda **porque** faltan parásitos. Las dos cosas van juntas; no las he separado.
+- Que pase con parásitos que miren solo una parte del programa.
+- Dónde está el límite. Solo he probado un relleno.
