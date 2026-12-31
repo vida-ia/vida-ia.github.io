@@ -1070,6 +1070,13 @@ export const SERIES: readonly Series[] = [
         result: 'Por las dos cosas. Aunque los parásitos la olviden, a la familia le va mejor variada que igualada en 222 de 278 mundos. Y a la igualada le ayuda que la olviden en 221 de 268.',
         learned: 'El olvido solo da una tregua. A los 250 ticks todavía da igual ser copias, y a los 500 ya se paga: en cuanto un parásito aprende a entrar en un miembro, puede entrar en todos. Bastaba con que un 3 % de los parásitos conociera a la familia.',
       },
+      {
+        id: '136-con-quien-mezclarse', verdict: 'en-marcha', date: '2026-12-31',
+        question: 'Si eres raro, ¿con quién conviene mezclarse?',
+        prediction: 'Con extraños. Con parásitos, a la familia de un programa raro le iría mejor mezclando una de cada diez crías con cualquiera que no mezclándose nunca, y también mejor que mezclándose solo entre ella. Y eso último pesaría más que sin parásitos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
