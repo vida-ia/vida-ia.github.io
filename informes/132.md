@@ -67,3 +67,32 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 132001 132300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/132-distintos-al-azar/run.ts
 node experiments/132-distintos-al-azar/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 299 mundos; pedía 240. **Control positivo:** con parásitos agresivos, la mezcla gana a un solo padre en 274 de 294, p = 3e-58.
+
+1. **Mezcla contra azar:** con parásitos de 8 crías gana la mezcla en 288 de 299 mundos, p = 7e-71. Predicción cumplida.
+2. **Azar contra un solo padre:** el azar gana solo en 63 de 298, p = 2e-24. Predicción cumplida.
+3. **¿Sirve de algo salir distinto al azar? Sí.** Le va mejor con parásitos que sin ellos en 261 de 299, p = 4e-42. Predicción cumplida.
+
+| Mundos en que gana el primero, a los 1.000 ticks | Sin parásitos | 8 crías | Agresivos |
+|---|---|---|---|
+| Mezcla contra un solo padre | 71 de 299 | **253 de 299** | 274 de 294 |
+| Azar contra un solo padre | 1 de 299 | **63 de 298** | 152 de 297 |
+| Mezcla contra azar | 291 de 299 | **288 de 299** | 278 de 295 |
+
+**Cuanto más aprietan los parásitos, mejor le va al azar.** Con los agresivos ya no pierde: queda a la par de un solo padre a los 1.000 ticks, y a los 3.000 gana en 173 de 291.
+
+## Conclusión
+
+**Salir distinto ayuda contra los parásitos, pero no basta: importa qué se hereda.** Cambiar a ciegas rompe programas. La mezcla cambia las mismas instrucciones por otras que ya funcionan en alguien vivo, y así salir distinto cuesta mucho menos.
+
+Eso explica las dos caras de la mezcla en este mundo. Sin parásitos también rompe algo, y pierde. Con ellos, lo que gana por ser distinta compensa lo que rompe. Al azar solo le compensa cuando los parásitos aprietan mucho.
+
+**Lo que no prueba:**
+
+- Que heredar trozos buenos defienda por sí mismo. La mezcla gana al azar también sin parásitos.
+- Que ninguna dosis de azar compense. Solo probé una de cada diez crías, y cambiando trozos enteros.

@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Basta con que los hijos salgan distintos? Experimento 132 de vidaIA</title>
-  <meta name="description" content="Predije: No. Comparo mezclarse con cambiar las mismas instrucciones por otras al azar. Con parásitos, la mezcla ganaría al azar, y el azar perdería contra un solo padre. Aun así, al azar le iría mejor con parásitos que sin ellos. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: No. Comparo mezclarse con cambiar las mismas instrucciones por otras al azar. Con parásitos, la mezcla ganaría al azar, y el azar perdería contra un solo padre. Aun así, al azar le iría mejor con parásitos que sin ellos. Salió: No. Con parásitos de 8 crías, la mezcla gana al azar en 288 de 299 mundos, y el azar gana a un solo padre solo en 63 de 298. Aun así, al azar le va mejor con parásitos que sin ellos en 261 de 299.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Basta con que los hijos salgan distintos? Experimento 132 de vidaIA">
-  <meta property="og:description" content="Predije: No. Comparo mezclarse con cambiar las mismas instrucciones por otras al azar. Con parásitos, la mezcla ganaría al azar, y el azar perdería contra un solo padre. Aun así, al azar le iría mejor con parásitos que sin ellos. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: No. Comparo mezclarse con cambiar las mismas instrucciones por otras al azar. Con parásitos, la mezcla ganaría al azar, y el azar perdería contra un solo padre. Aun así, al azar le iría mejor con parásitos que sin ellos. Salió: No. Con parásitos de 8 crías, la mezcla gana al azar en 288 de 299 mundos, y el azar gana a un solo padre solo en 63 de 298. Aun así, al azar le va mejor con parásitos que sin ellos en 261 de 299.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/132/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 132</p>
 <h1>¿Basta con que los hijos salgan distintos?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-31">31 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-31">31 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>No. Comparo mezclarse con cambiar las mismas instrucciones por otras al azar. Con parásitos, la mezcla ganaría al azar, y el azar perdería contra un solo padre. Aun así, al azar le iría mejor con parásitos que sin ellos.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>No. Con parásitos de 8 crías, la mezcla gana al azar en 288 de 299 mundos, y el azar gana a un solo padre solo en 63 de 298. Aun así, al azar le va mejor con parásitos que sin ellos en 261 de 299.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Salir distinto ayuda, pero cambiar a ciegas rompe programas. La mezcla usa trozos que ya funcionan en otro, y así sale distinto por mucho menos. Con parásitos muy agresivos, el azar llega a empatar con un solo padre.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/132.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/132.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/132-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Mezclarse protege de los parásitos porque da hijos distintos (100 a 102), y ser distinto protege (129 a 131). Pero un hijo mezclado no es distinto de cualquier manera: lleva trozos de otro que está vivo y se reproduce. ¿Basta con salir distinto, o importa heredar algo que ya funcionaba?</p>
@@ -88,6 +88,30 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 132001 132300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/132-distintos-al-azar/run.ts
 node experiments/132-distintos-al-azar/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la madrugada del 2026-12-31 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 299 mundos; pedía 240. <strong>Control positivo:</strong> con parásitos agresivos, la mezcla gana a un solo padre en 274 de 294, p = 3e-58.</p>
+<ol>
+<li><strong>Mezcla contra azar:</strong> con parásitos de 8 crías gana la mezcla en 288 de 299 mundos, p = 7e-71. Predicción cumplida.</li>
+<li><strong>Azar contra un solo padre:</strong> el azar gana solo en 63 de 298, p = 2e-24. Predicción cumplida.</li>
+<li><strong>¿Sirve de algo salir distinto al azar? Sí.</strong> Le va mejor con parásitos que sin ellos en 261 de 299, p = 4e-42. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Mundos en que gana el primero, a los 1.000 ticks</th><th scope="col">Sin parásitos</th><th scope="col">8 crías</th><th scope="col">Agresivos</th></tr></thead>
+<tbody>
+<tr><td>Mezcla contra un solo padre</td><td>71 de 299</td><td><strong>253 de 299</strong></td><td>274 de 294</td></tr>
+<tr><td>Azar contra un solo padre</td><td>1 de 299</td><td><strong>63 de 298</strong></td><td>152 de 297</td></tr>
+<tr><td>Mezcla contra azar</td><td>291 de 299</td><td><strong>288 de 299</strong></td><td>278 de 295</td></tr>
+</tbody></table></div>
+<p><strong>Cuanto más aprietan los parásitos, mejor le va al azar.</strong> Con los agresivos ya no pierde: queda a la par de un solo padre a los 1.000 ticks, y a los 3.000 gana en 173 de 291.</p>
+<h3>Conclusión</h3>
+<p><strong>Salir distinto ayuda contra los parásitos, pero no basta: importa qué se hereda.</strong> Cambiar a ciegas rompe programas. La mezcla cambia las mismas instrucciones por otras que ya funcionan en alguien vivo, y así salir distinto cuesta mucho menos.</p>
+<p>Eso explica las dos caras de la mezcla en este mundo. Sin parásitos también rompe algo, y pierde. Con ellos, lo que gana por ser distinta compensa lo que rompe. Al azar solo le compensa cuando los parásitos aprietan mucho.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que heredar trozos buenos defienda por sí mismo. La mezcla gana al azar también sin parásitos.</li>
+<li>Que ninguna dosis de azar compense. Solo probé una de cada diez crías, y cambiando trozos enteros.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../131/"><span>Anterior</span>¿Compensa más mezclarse cuando hay poca variedad?</a><span></span></nav>
