@@ -1041,6 +1041,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí. Con parásitos de 8 crías, a los que se mezclan les va mejor empezando con 10 programas que con 40 en 267 de 299 mundos. A los 500 ticks son el 77 % de los vivos en un caso y el 40 % en el otro.',
         learned: 'Con pocos programas distintos todos son comunes, y ser común es lo que mata. Mezclarse sería una forma rápida de dejar de serlo, aunque no lo he probado aparte. La diferencia se reduce con el tiempo.',
       },
+      {
+        id: '132-distintos-al-azar', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Basta con que los hijos salgan distintos?',
+        prediction: 'No. Comparo mezclarse con cambiar las mismas instrucciones por otras al azar. Con parásitos, la mezcla ganaría al azar, y el azar perdería contra un solo padre. Aun así, al azar le iría mejor con parásitos que sin ellos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

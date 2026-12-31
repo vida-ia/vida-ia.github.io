@@ -20,6 +20,17 @@ export function mix(parent: Genome, partner: Genome, rng: Rng): Genome {
   return child;
 }
 
+/** A copy of the parent with a random instruction, never its own, wherever the mixed child differs from it: as different from the parent, with nothing taken from the partner. Both must be as long. */
+export function noise(parent: Genome, mixed: Genome, rng: Rng): Genome {
+  const child: Genome = parent.slice();
+  const own = (genome: Genome, i: number) => genome[i] === parent[i] && genome[i + 1] === parent[i + 1] && genome[i + 2] === parent[i + 2];
+  for (let i = 0; i < parent.length; i += 3) {
+    if (own(mixed, i)) continue;
+    do child.set([rng.below(256), rng.below(256), rng.below(256)], i); while (own(child, i));
+  }
+  return child;
+}
+
 const GAP = -1;
 
 /** How well an instruction of each matches: same operation and first register, same operation, or neither. */

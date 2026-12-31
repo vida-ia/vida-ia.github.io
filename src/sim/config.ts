@@ -55,6 +55,8 @@ export interface SimConfig {
   mixBlind?: true;
   /** Lines both programs up before copying the block, instead of copying it to the same place. Only experiments set it; files cannot. */
   mixAligned?: true;
+  /** Children of parents whose founder number is odd get random instructions where mixing in place would have changed them. Only experiments set it; files cannot. */
+  oddNoise?: true;
   maxEat: number;
   bite: number;
   instructionsPerTurn: number;
@@ -68,7 +70,7 @@ export type MutationRates = Pick<SimConfig, 'byteMutationRate' | 'insertRate' | 
 
 type Kind = 'positive' | 'natural' | 'rate';
 
-type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere' | 'mixOnly' | 'oddMixRate' | 'oddRates' | 'switchRate' | 'mixAmong' | 'mixCost' | 'amongRate' | 'mixBlind' | 'mixAligned'>;
+type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere' | 'mixOnly' | 'oddMixRate' | 'oddRates' | 'switchRate' | 'mixAmong' | 'mixCost' | 'amongRate' | 'mixBlind' | 'mixAligned' | 'oddNoise'>;
 
 const KINDS: Record<FileKey, Kind> = {
   width: 'positive',

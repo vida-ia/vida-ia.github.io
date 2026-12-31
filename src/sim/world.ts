@@ -3,7 +3,7 @@ import { OP } from './genome.ts';
 import type { Genome } from './genome.ts';
 import { runTurn } from './interpreter.ts';
 import type { Action, Cpu, Senses } from './interpreter.ts';
-import { likeness, mix, mixAligned } from './mixing.ts';
+import { likeness, mix, mixAligned, noise } from './mixing.ts';
 import { mutate } from './mutation.ts';
 import { Rng } from './rng.ts';
 
@@ -69,6 +69,7 @@ export class World {
     if (config.mixRate !== undefined && !(config.mixRate >= 0 && config.mixRate <= 1)) {
       throw new Error('mixRate must be between 0 and 1');
     }
+    if (config.oddNoise && config.mixAligned) throw new Error('oddNoise needs mixing in place, without mixAligned');
     if (config.mixAmong !== undefined && !(Number.isInteger(config.mixAmong) && config.mixAmong >= 1 && (config.mixAnywhere === true || config.mixAnywhere === 'breeders'))) {
       throw new Error('mixAmong must be an integer >= 1, with partners from the whole world or among the breeders');
     }
@@ -334,7 +335,8 @@ export class World {
     const partner = this.#partner(parent);
     if (!partner || partner === parent) return parent;
     this.observer?.mixed?.(parent, partner);
-    const genome = (this.config.mixAligned ? mixAligned : mix)(parent.genome, partner.genome, this.rng);
+    const mixed = (this.config.mixAligned ? mixAligned : mix)(parent.genome, partner.genome, this.rng);
+    const genome = this.config.oddNoise && odd ? noise(parent.genome, mixed, this.rng) : mixed;
     return { genome, among: parent.among !== undefined && this.rng.chance(1 / 2) ? partner.among : parent.among };
   }
 
