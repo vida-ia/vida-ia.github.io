@@ -2302,6 +2302,21 @@
    "data": [
     "datos/133-results.json"
    ]
+  },
+  {
+   "number": "134",
+   "series": "Convivir con parásitos",
+   "question": "¿Se salva una familia grande si es variada?",
+   "prediction": "Sí. Cuando los descendientes de un programa llegan a ser uno de cada cinco, los convierto de golpe en copias idénticas y comparo con dejarlos como están. Con parásitos les iría peor igualados en la mayoría de los mundos, y la diferencia sería mayor que sin parásitos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/134/",
+   "report": "informes/134.md",
+   "data": []
   }
  ]
 }
