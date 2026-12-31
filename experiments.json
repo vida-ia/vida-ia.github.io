@@ -2523,6 +2523,21 @@
    "data": [
     "datos/146-results.json"
    ]
+  },
+  {
+   "number": "147",
+   "series": "Convivir con parásitos",
+   "question": "¿Los parásitos que evolucionan hacen rentable mezclarse?",
+   "prediction": "En algunos mundos. Con parásitos que empiezan flojos y pueden volverse más agresivos, la costumbre de mezclarse se impondría en más mundos que si no evolucionan. Pero no sería lo normal: en la mayoría seguiría ganando tener un solo padre.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/147/",
+   "report": "informes/147.md",
+   "data": []
   }
  ]
 }
