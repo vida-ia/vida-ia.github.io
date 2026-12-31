@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Basta con ser largo para que la mezcla rompa menos? Experimento 141 de vidaIA</title>
-  <meta name="description" content="Predije: Sí. Sin parásitos, a los que se mezclan les iría mejor si a los mismos programas les añado 120 instrucciones que nunca se ejecutan. Aun así perderían contra los de un solo padre. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Sí. Sin parásitos, a los que se mezclan les iría mejor si a los mismos programas les añado 120 instrucciones que nunca se ejecutan. Aun así perderían contra los de un solo padre. Salió: Las dos cosas. Con relleno, a la mezcla le va mejor en 294 de 299 mundos: el 41 % de los vivos en vez del 8 %. Pero sigue perdiendo en 237.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Basta con ser largo para que la mezcla rompa menos? Experimento 141 de vidaIA">
-  <meta property="og:description" content="Predije: Sí. Sin parásitos, a los que se mezclan les iría mejor si a los mismos programas les añado 120 instrucciones que nunca se ejecutan. Aun así perderían contra los de un solo padre. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Sí. Sin parásitos, a los que se mezclan les iría mejor si a los mismos programas les añado 120 instrucciones que nunca se ejecutan. Aun así perderían contra los de un solo padre. Salió: Las dos cosas. Con relleno, a la mezcla le va mejor en 294 de 299 mundos: el 41 % de los vivos en vez del 8 %. Pero sigue perdiendo en 237.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/141/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 141</p>
 <h1>¿Basta con ser largo para que la mezcla rompa menos?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-31">31 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-31">31 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Sí. Sin parásitos, a los que se mezclan les iría mejor si a los mismos programas les añado 120 instrucciones que nunca se ejecutan. Aun así perderían contra los de un solo padre.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Con relleno, a la mezcla le va mejor en 294 de 299 mundos: el 41 % de los vivos en vez del 8 %. Pero sigue perdiendo en 237.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Ser largo basta para que la mezcla rompa menos. No es que funcione mejor, es que hace menos: si el trozo ajeno cae donde no se usa, no cambia nada. Los programas que crecieron solos aguantan peor que los rellenados, y no sé por qué.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/141.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/141.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/141-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 140 la mezcla rompía menos los programas que habían crecido sin pagar por la longitud. Pero eran otra evolución, y podían aguantar mejor por otra cosa. Aquí alargo <strong>los mismos programas</strong>, con instrucciones que no hacen nada.</p>
@@ -88,6 +88,34 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 141001 141300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/141-relleno-contra-la-mezcla/run.ts
 node experiments/141-relleno-contra-la-mezcla/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la tarde del 2026-12-31 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 299 mundos; pedía 240. <strong>Control positivo:</strong> con programas cortos, mezclarse siempre pierde en 292 de 299.</p>
+<ol>
+<li><strong>¿A la mezcla le va mejor con relleno? Sí.</strong> En 294 de 299 mundos, p = 4e-80. Predicción cumplida.</li>
+<li><strong>¿Pierde también con relleno? Sí.</strong> No mezclarse gana en 237 de 299, p = 3e-25. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Mezclando siempre, a los 1.000 ticks</th><th scope="col">Cortos</th><th scope="col">Con relleno</th><th scope="col">Largos</th></tr></thead>
+<tbody>
+<tr><td>Longitud (mediana)</td><td>18</td><td>139</td><td>191</td></tr>
+<tr><td>Parte de los vivos que se mezcla (mediana)</td><td>7,6 %</td><td><strong>40,7 %</strong></td><td>20,4 %</td></tr>
+<tr><td>Mundos en que mezclarse gana</td><td>7 de 299</td><td>62 de 299</td><td>23 de 299</td></tr>
+</tbody></table></div>
+<p><strong>Secundarias, sin umbral:</strong></p>
+<ul>
+<li><strong>El relleno protege más que haber crecido.</strong> A la mezcla le va mejor con relleno que con los programas largos en 232 de 299 mundos, aunque los largos tienen más instrucciones.</li>
+<li><strong>Con el tiempo pierde más.</strong> A los 3.000 ticks los que se mezclan son el 28,3 % con relleno, y en la mediana ya no queda ninguno con los cortos.</li>
+<li><strong>El 140 se repite:</strong> a la mezcla le va mejor con los largos que con los cortos en 175 de 293.</li>
+</ul>
+<h3>Conclusión</h3>
+<p><strong>Ser largo basta para que la mezcla rompa menos, y no para que compense.</strong> Los mismos programas, con instrucciones muertas detrás, aguantan mucho mejor un trozo ajeno.</p>
+<p><strong>No es que la mezcla funcione mejor: es que hace menos.</strong> Si el trozo cae en el relleno, no cambia nada. Mezclarse deja de hacer daño, y nada de aquí dice que aporte algo.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Por qué los programas que crecieron solos aguantan peor que los rellenados. Quizá porque lo que sí usan está más repartido, pero no lo he medido.</li>
+<li>Que en la naturaleza las partes del genoma que no se usan estén para eso.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../140/"><span>Anterior</span>¿Mezclarse rompe menos los programas largos?</a><span></span></nav>

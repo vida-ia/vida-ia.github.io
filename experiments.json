@@ -2427,15 +2427,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Basta con ser largo para que la mezcla rompa menos?",
    "prediction": "Sí. Sin parásitos, a los que se mezclan les iría mejor si a los mismos programas les añado 120 instrucciones que nunca se ejecutan. Aun así perderían contra los de un solo padre.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Con relleno, a la mezcla le va mejor en 294 de 299 mundos: el 41 % de los vivos en vez del 8 %. Pero sigue perdiendo en 237.",
+   "learned": "Ser largo basta para que la mezcla rompa menos. No es que funcione mejor, es que hace menos: si el trozo ajeno cae donde no se usa, no cambia nada. Los programas que crecieron solos aguantan peor que los rellenados, y no sé por qué.",
+   "verdict": "acierto",
    "date": "2026-12-31",
    "absence": false,
    "corrected": null,
    "page": "experimentos/141/",
    "report": "informes/141.md",
-   "data": []
+   "data": [
+    "datos/141-results.json"
+   ]
   }
  ]
 }

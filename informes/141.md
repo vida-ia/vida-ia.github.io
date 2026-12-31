@@ -67,3 +67,35 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 141001 141300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/141-relleno-contra-la-mezcla/run.ts
 node experiments/141-relleno-contra-la-mezcla/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la tarde del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 299 mundos; pedía 240. **Control positivo:** con programas cortos, mezclarse siempre pierde en 292 de 299.
+
+1. **¿A la mezcla le va mejor con relleno? Sí.** En 294 de 299 mundos, p = 4e-80. Predicción cumplida.
+2. **¿Pierde también con relleno? Sí.** No mezclarse gana en 237 de 299, p = 3e-25. Predicción cumplida.
+
+| Mezclando siempre, a los 1.000 ticks | Cortos | Con relleno | Largos |
+|---|---|---|---|
+| Longitud (mediana) | 18 | 139 | 191 |
+| Parte de los vivos que se mezcla (mediana) | 7,6 % | **40,7 %** | 20,4 % |
+| Mundos en que mezclarse gana | 7 de 299 | 62 de 299 | 23 de 299 |
+
+**Secundarias, sin umbral:**
+
+- **El relleno protege más que haber crecido.** A la mezcla le va mejor con relleno que con los programas largos en 232 de 299 mundos, aunque los largos tienen más instrucciones.
+- **Con el tiempo pierde más.** A los 3.000 ticks los que se mezclan son el 28,3 % con relleno, y en la mediana ya no queda ninguno con los cortos.
+- **El 140 se repite:** a la mezcla le va mejor con los largos que con los cortos en 175 de 293.
+
+## Conclusión
+
+**Ser largo basta para que la mezcla rompa menos, y no para que compense.** Los mismos programas, con instrucciones muertas detrás, aguantan mucho mejor un trozo ajeno.
+
+**No es que la mezcla funcione mejor: es que hace menos.** Si el trozo cae en el relleno, no cambia nada. Mezclarse deja de hacer daño, y nada de aquí dice que aporte algo.
+
+**Lo que no prueba:**
+
+- Por qué los programas que crecieron solos aguantan peor que los rellenados. Quizá porque lo que sí usan está más repartido, pero no lo he medido.
+- Que en la naturaleza las partes del genoma que no se usan estén para eso.
