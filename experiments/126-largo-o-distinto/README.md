@@ -64,3 +64,35 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 126001 126300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/126-largo-o-distinto/run.ts
 node experiments/126-largo-o-distinto/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 291 mundos; pedía 240. **Control positivo:** en los cortos un relleno más gana en 266 de 290, p = 8e-53.
+
+1. **¿Cuenta ser distinto? Sí.** Un relleno más compensa más en los largos con lo mismo que en los largos y distintos en 211 de 238 mundos, p = 2e-36. En los otros 53 empatan. Predicción cumplida.
+2. **¿Cuenta ser largo? Sí.** Compensa más en los cortos que en los largos con lo mismo en 281 de 287, p = 6e-75. Predicción cumplida.
+3. **¿Vuelve a compensar si les quito lo distintos? Sí.** En las copias de uno crecido gana en los 291 mundos, p = 5e-88. Predicción cumplida.
+
+| Programas de partida | Un relleno más gana | Su parte al final, mediana |
+|---|---|---|
+| Cortos | **266 de 290** | 99 % |
+| Largos con lo mismo | **77 de 291** | 16 % |
+| Largos y distintos | **7 de 291** | 0 % |
+| Crecidos | 16 de 291 | 2 % |
+| Copias de uno crecido | **291 de 291** | 100 % |
+
+## Conclusión
+
+**Deja de compensar por las dos cosas.** Ser largo ya quita buena parte de la ventaja, y ser además distinto de los demás quita casi toda la que queda.
+
+**Ser largo no basta por sí solo.** Las copias de uno crecido son largas, y ahí alargarse compensa siempre. Lo que les falta es ser distintas.
+
+**Encaja con el 116.** Quien se mezcla con otro padre casi no se alarga, y mezclarse también hace distintos a los hijos. No es una prueba nueva de aquello, pero apunta a lo mismo.
+
+**Lo que no prueba:**
+
+- Cuál de las dos pesa más en un mundo natural. Las copias son un extremo que no se da solo.
+- Por qué ser largo protege aunque el relleno sea igual en todos. Puede ser que al parásito le cueste más aprender un programa largo.
+- Que baste con esto para que paren: también cuenta lo que cuesta ser largo (124).

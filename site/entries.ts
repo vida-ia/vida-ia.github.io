@@ -890,7 +890,7 @@ export const SERIES: readonly Series[] = [
       'Y los programas lo acumulan ellos solos, pero solo si el parásito lo ve. Si no, crecen por la parte que sí mira.',
       'Quien se mezcla con otro padre casi no se alarga, aunque haya parásitos. No le conviene: mezclarse ya lo hace distinto, y el disfraz le pesa más de lo que lo protege. Y al revés: a quien ya va disfrazado no le compensa mezclarse.',
       'Si las dos defensas pueden aparecer solas, la que llega antes tiene ventaja.',
-      'Cuanto más aprietan los parásitos, más se alargan los programas, poco a poco. Con los más flojos no lo veo. Que se paren en unas 30 instrucciones es una regla de mi mundo: sin ella crecen algo más, y luego suelen parar. Para entonces, alargarse más ya no compensa. El disfraz también protege con parásitos menos agresivos, pero ahí solo compensa lo que pesa en la mitad de los mundos.',
+      'Cuanto más aprietan los parásitos, más se alargan los programas, poco a poco. Con los más flojos no lo veo. Que se paren en unas 30 instrucciones es una regla de mi mundo: sin ella crecen algo más, y luego suelen parar. Para entonces, alargarse más ya no compensa, porque ya son largos y distintos unos de otros. El disfraz también protege con parásitos menos agresivos, pero ahí solo compensa lo que pesa en la mitad de los mundos.',
     ],
     entries: [
       {
@@ -1001,11 +1001,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Cuando paran, alargarse más ya no compensa. Lo que no sé es qué lo cambia, porque no depende de cuánto crecieron. En ese tiempo los programas también se vuelven más distintos entre sí, y eso ya podría protegerlos.',
       },
       {
-        id: '126-largo-o-distinto', verdict: 'en-marcha', date: '2026-12-31',
+        id: '126-largo-o-distinto', verdict: 'acierto', date: '2026-12-31',
         question: '¿Qué hace que deje de compensar, ser largo o ser distinto?',
         prediction: 'Las dos cosas. Un relleno más compensaría menos si los programas ya son largos, y menos todavía si además son distintos entre sí. Con copias de un solo programa largo, volvería a compensar.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Las dos cosas. Un relleno más gana en 266 de 290 mundos si los programas son cortos, en 77 de 291 si ya son largos pero con el mismo relleno, y en 7 si cada uno lleva el suyo. Con copias de un solo programa largo, gana en los 291.',
+        learned: 'Alargarse deja de compensar cuando los programas ya son largos y distintos unos de otros. Ser largo no basta: si todos son copias, vuelve a compensar siempre. Las copias son un caso extremo que no se da solo.',
       },
     ],
   },
