@@ -1142,6 +1142,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las tres cosas. Los que empiezan en 3 suben en 274 de 300 mundos y se quedan en 5,9. Los que empiezan en 12 bajan en 291, hasta 7,4, y aún no habían parado.',
         learned: 'Con un precio, los parásitos van hacia un punto intermedio desde los dos lados. Y ese punto se podía calcular antes de verlo. Falta saber si la cuenta acierta también con otros precios.',
       },
+      {
+        id: '146-la-cuenta-a-prueba', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Acierta la cuenta con otros precios?',
+        prediction: 'Sí, con un margen del 25 %. Si ser agresivo sale caro, los parásitos se pararían cerca de 3,7 crías por víctima. Con el precio de antes, cerca de 6,1. Y si sale barato, cerca de 9,1.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
