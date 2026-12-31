@@ -2563,15 +2563,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Frena la mezcla empezar con programas largos?",
    "prediction": "Sí. Si a los mismos programas les añado un relleno que nunca se ejecuta, la mezcla se impondría en menos mundos. Y los parásitos matarían a menos víctimas.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. La mezcla se impone en 81 de 300 mundos con los programas tal cual y en ninguno con relleno. Y con relleno los parásitos matan a menos víctimas en 299 de 300.",
+   "learned": "Basta con ser largo desde el principio, aunque lo añadido no haga nada. Lo que mejor encaja es que los parásitos no siguen el paso a un programa largo, que cambia más en cada cría, y sin ellos mezclarse vuelve a salir caro. Falta separar las dos cosas.",
+   "verdict": "acierto",
    "date": "2026-12-31",
    "absence": false,
    "corrected": null,
    "page": "experimentos/149/",
    "report": "informes/149.md",
-   "data": []
+   "data": [
+    "datos/149-results.json"
+   ]
   }
  ]
 }

@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Frena la mezcla empezar con programas largos? Experimento 149 de vidaIA</title>
-  <meta name="description" content="Predije: Sí. Si a los mismos programas les añado un relleno que nunca se ejecuta, la mezcla se impondría en menos mundos. Y los parásitos matarían a menos víctimas. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Sí. Si a los mismos programas les añado un relleno que nunca se ejecuta, la mezcla se impondría en menos mundos. Y los parásitos matarían a menos víctimas. Salió: Las dos cosas. La mezcla se impone en 81 de 300 mundos con los programas tal cual y en ninguno con relleno. Y con relleno los parásitos matan a menos víctimas en 299 de 300.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Frena la mezcla empezar con programas largos? Experimento 149 de vidaIA">
-  <meta property="og:description" content="Predije: Sí. Si a los mismos programas les añado un relleno que nunca se ejecuta, la mezcla se impondría en menos mundos. Y los parásitos matarían a menos víctimas. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Sí. Si a los mismos programas les añado un relleno que nunca se ejecuta, la mezcla se impondría en menos mundos. Y los parásitos matarían a menos víctimas. Salió: Las dos cosas. La mezcla se impone en 81 de 300 mundos con los programas tal cual y en ninguno con relleno. Y con relleno los parásitos matan a menos víctimas en 299 de 300.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/149/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 149</p>
 <h1>¿Frena la mezcla empezar con programas largos?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-31">31 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-31">31 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Sí. Si a los mismos programas les añado un relleno que nunca se ejecuta, la mezcla se impondría en menos mundos. Y los parásitos matarían a menos víctimas.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. La mezcla se impone en 81 de 300 mundos con los programas tal cual y en ninguno con relleno. Y con relleno los parásitos matan a menos víctimas en 299 de 300.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Basta con ser largo desde el principio, aunque lo añadido no haga nada. Lo que mejor encaja es que los parásitos no siguen el paso a un programa largo, que cambia más en cada cría, y sin ellos mezclarse vuelve a salir caro. Falta separar las dos cosas.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/149.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/149.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/149-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 148, la mezcla se impuso en 87 de los 182 mundos con programas cortos y en 6 de los 118 con programas largos. Lo vi después y la longitud no la elegí yo, así que podía deberse a otra cosa. <strong>Ahora la elijo:</strong> los mismos programas, con y sin relleno.</p>
@@ -87,6 +87,37 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 149001 149300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/149-largos-desde-el-principio/run.ts
 node experiments/149-largos-desde-el-principio/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la noche del 2026-12-31 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 300 mundos; pedía 240. <strong>Control positivo:</strong> los programas con relleno siguen siendo más largos al final en los 300.</p>
+<ol>
+<li><strong>¿Frena la mezcla? Sí.</strong> Se impone en 81 mundos con los programas tal cual y en <strong>ninguno</strong> con relleno, p = 8e-25. Predicción cumplida.</li>
+<li><strong>¿Se escapan de los parásitos? Sí.</strong> Con relleno los parásitos matan menos en 299 de 300 mundos, p = 3e-88. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Mediana a los 24.000 ticks</th><th scope="col">Tal cual</th><th scope="col">Con relleno</th></tr></thead>
+<tbody>
+<tr><td>Instrucciones</td><td>19</td><td>34</td></tr>
+<tr><td>Parásitos vivos</td><td>6.774</td><td><strong>31</strong></td></tr>
+<tr><td>Víctimas que matan en total</td><td>52.830</td><td><strong>864</strong></td></tr>
+<tr><td>Crías que deja cada parásito por víctima</td><td>14,8</td><td>5,1</td></tr>
+</tbody></table></div>
+<p><strong>Secundarias, sin umbral:</strong></p>
+<ul>
+<li><strong>Se mezclan más sin relleno</strong> en 193 de 300 mundos: 23 % contra 9 % en la mediana.</li>
+<li><strong>Con relleno los parásitos se vuelven menos agresivos</strong> en 299 de 300.</li>
+<li><strong>Sin relleno se repite lo del 148:</strong> se mezclan más donde los programas son cortos, correlación de -0,63.</li>
+</ul>
+<h3>Conclusión</h3>
+<p><strong>La longitud del principio sí es una causa.</strong> Con 16 instrucciones más, que nunca se ejecutan, la mezcla deja de imponerse en todos los mundos donde lo hacía.</p>
+<p><strong>La explicación que mejor encaja:</strong> a un programa largo los parásitos no le siguen el paso. Sus crías acumulan más cambios sin perder nada, porque muchos caen en el relleno, y dejan de ser reconocibles. Sin parásitos que aprieten, mezclarse vuelve a salir caro.</p>
+<p><strong>Es distinto de lo que sospechaba en el 147.</strong> No hace falta que los programas se alarguen durante la partida. Basta con que ya sean largos.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que la mezcla pierda <strong>porque</strong> faltan parásitos. Las dos cosas van juntas; no las he separado.</li>
+<li>Que pase con parásitos que miren solo una parte del programa.</li>
+<li>Dónde está el límite. Solo he probado un relleno.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../148/"><span>Anterior</span>¿Es alargarse lo que frena la mezcla?</a><span></span></nav>
