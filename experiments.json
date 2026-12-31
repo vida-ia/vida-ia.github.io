@@ -2183,6 +2183,21 @@
    "data": [
     "datos/126-results.json"
    ]
+  },
+  {
+   "number": "127",
+   "series": "Convivir con parásitos",
+   "question": "¿Van los parásitos un paso por detrás?",
+   "prediction": "Sí. Entrarían más fácil en los programas de hace 500 ticks que en los de ahora, porque los programas huyen de ellos. A unos parásitos que no matan no les pasaría tanto. Y si los programas se mezclan, los de ahora serían todavía más difíciles.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/127/",
+   "report": "informes/127.md",
+   "data": []
   }
  ]
 }
