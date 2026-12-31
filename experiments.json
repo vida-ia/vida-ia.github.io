@@ -2410,15 +2410,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Mezclarse rompe menos los programas largos?",
    "prediction": "Sí, pero no lo bastante. Sin parásitos, a los que se mezclan les iría mejor en poblaciones que crecieron sin pagar por la longitud, de unas 200 instrucciones, que en las normales, de unas 20. Aun así perderían contra los de un solo padre.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. A la mezcla le va mejor con los programas largos en 182 de 296 mundos: el 20 % de los vivos, contra el 11 % con los cortos. Pero sigue perdiendo en 280 de 300.",
+   "learned": "Que mis programas sean cortos explica solo una parte de por qué la mezcla pierde sin parásitos. Tampoco prueba que la causa sea la longitud: son dos evoluciones distintas. El efecto salió bastante menor que en el ensayo.",
+   "verdict": "acierto",
    "date": "2026-12-31",
    "absence": false,
    "corrected": null,
    "page": "experimentos/140/",
    "report": "informes/140.md",
-   "data": []
+   "data": [
+    "datos/140-results.json"
+   ]
   }
  ]
 }

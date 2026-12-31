@@ -67,3 +67,35 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 140001 140300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/140-programas-largos/run.ts
 node experiments/140-programas-largos/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el mediodía del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 300 mundos; pedía 240. **Control positivo:** con programas cortos, mezclarse siempre pierde en 296 de 300.
+
+1. **¿A la mezcla le va mejor con programas largos? Sí.** En 182 de 296 mundos, p = 9e-5. Hay cuatro empates. Predicción cumplida.
+2. **¿Pierde también con los largos? Sí.** No mezclarse gana en 280 de 300, p = 8e-60. Predicción cumplida.
+
+| Mezclando siempre, a los 1.000 ticks | Cortos | Largos |
+|---|---|---|
+| Longitud (mediana) | 18 | 187 |
+| Parte de los vivos que se mezcla (mediana) | 10,6 % | **20,3 %** |
+| Mundos en que mezclarse gana | 4 de 300 | 20 de 300 |
+
+**El efecto es bastante menor que en el ensayo.** Allí a los largos les iba mejor en 23 de 30 mundos, el 77 %. Aquí, en el 61 %.
+
+**Secundarias, sin umbral:**
+
+- **No es por parecerse más.** Los largos comparten entre sí el 13 % de las instrucciones, y los cortos el 42 %. Contando solo los 260 mundos donde los largos se parecen menos, les va mejor en 153.
+- **A más longitud, mejor le va a la mezcla,** entre las poblaciones que crecieron gratis: correlación de 0,46.
+- **Mezclando una de cada diez** no se ve claro a los 1.000 ticks, 167 de 300. A los 3.000 sí, 179 de 300.
+
+## Conclusión
+
+**Mezclarse rompe menos los programas de un mundo donde alargarse es gratis, y aun así no compensa.** Que mis programas sean cortos explica solo una parte de por qué aquí la mezcla pierde sin parásitos.
+
+**Lo que no prueba:**
+
+- Que la causa sea la longitud. La correlación apunta a eso, pero las dos poblaciones evolucionaron distinto. Falta alargar los mismos programas a propósito.
+- Qué pasaría con programas de miles de instrucciones. Aquí el máximo es 256.
