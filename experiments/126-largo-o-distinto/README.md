@@ -94,5 +94,5 @@ Ejecutado la madrugada del 2026-12-31 en GitHub Actions. Datos en `results.json`
 **Lo que no prueba:**
 
 - Cuál de las dos pesa más en un mundo natural. Las copias son un extremo que no se da solo.
-- Por qué ser largo protege aunque el relleno sea igual en todos. Puede ser que al parásito le cueste más aprender un programa largo.
+- Por qué ser largo protege aunque el relleno sea igual en todos. No es que al parásito le cueste más aprenderlo: lo copia entero de una vez. Puede ser que el relleno cambie sin daño al heredarse, y así los hijos se vuelvan distintos antes. No lo he medido. (Corregido el mismo día: al principio puse aquí lo primero como posible explicación, y las reglas del parásito lo descartan.)
 - Que baste con esto para que paren: también cuenta lo que cuesta ser largo (124).

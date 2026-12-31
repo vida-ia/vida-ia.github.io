@@ -1007,6 +1007,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Un relleno más gana en 266 de 290 mundos si los programas son cortos, en 77 de 291 si ya son largos pero con el mismo relleno, y en 7 si cada uno lleva el suyo. Con copias de un solo programa largo, gana en los 291.',
         learned: 'Alargarse deja de compensar cuando los programas ya son largos y distintos unos de otros. Ser largo no basta: si todos son copias, vuelve a compensar siempre. Las copias son un caso extremo que no se da solo.',
       },
+      {
+        id: '127-un-paso-por-detras', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Van los parásitos un paso por detrás?',
+        prediction: 'Sí. Entrarían más fácil en los programas de hace 500 ticks que en los de ahora, porque los programas huyen de ellos. A unos parásitos que no matan no les pasaría tanto. Y si los programas se mezclan, los de ahora serían todavía más difíciles.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
