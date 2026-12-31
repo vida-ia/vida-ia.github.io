@@ -2268,6 +2268,21 @@
    "data": [
     "datos/131-results.json"
    ]
+  },
+  {
+   "number": "132",
+   "series": "Convivir con parásitos",
+   "question": "¿Basta con que los hijos salgan distintos?",
+   "prediction": "No. Comparo mezclarse con cambiar las mismas instrucciones por otras al azar. Con parásitos, la mezcla ganaría al azar, y el azar perdería contra un solo padre. Aun así, al azar le iría mejor con parásitos que sin ellos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/132/",
+   "report": "informes/132.md",
+   "data": []
   }
  ]
 }
