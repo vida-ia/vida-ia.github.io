@@ -2472,6 +2472,21 @@
    "data": [
     "datos/143-results.json"
    ]
+  },
+  {
+   "number": "144",
+   "series": "Convivir con parásitos",
+   "question": "¿Se vuelven más dañinos los parásitos si pueden evolucionar?",
+   "prediction": "Sí. Si cada parásito hereda cuántas crías deja en su víctima, ese número subiría más que una marca que no hace nada, y quedarían menos víctimas vivas. Si solo pueden caer cerca de donde nacieron subiría algo menos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/144/",
+   "report": "informes/144.md",
+   "data": []
   }
  ]
 }
