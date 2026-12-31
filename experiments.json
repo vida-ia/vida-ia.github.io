@@ -2404,6 +2404,21 @@
    "data": [
     "datos/139-results.json"
    ]
+  },
+  {
+   "number": "140",
+   "series": "Convivir con parásitos",
+   "question": "¿Mezclarse rompe menos los programas largos?",
+   "prediction": "Sí, pero no lo bastante. Sin parásitos, a los que se mezclan les iría mejor en poblaciones que crecieron sin pagar por la longitud, de unas 200 instrucciones, que en las normales, de unas 20. Aun así perderían contra los de un solo padre.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/140/",
+   "report": "informes/140.md",
+   "data": []
   }
  ]
 }
