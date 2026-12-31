@@ -43,6 +43,16 @@ Las dos enfermedades matan al mismo ritmo. Lo que cambia es a quién. Al mezclar
 
 **Tiene truco:** son parásitos muy agresivos, y elegí la configuración entre 12. Cuanto más aprietan, más compensa. Mezclando una de cada diez crías, se gana en 53 de 261 mundos con parásitos flojos, en 132 de 270 con intermedios y en 211 de 252 con los agresivos. [110](../experimentos/110/)
 
+**No basta con salir distinto.** Comparé la mezcla con cambiar las mismas instrucciones por otras al azar, siempre en una de cada diez crías. Con parásitos menos agresivos, de 8 crías por víctima: [132](../experimentos/132/)
+
+| Quién compite | Gana el primero, sin parásitos | Con ellos |
+|---|---|---|
+| Mezcla contra un solo padre | 71 de 299 | 253 de 299 |
+| Azar contra un solo padre | 1 de 299 | 63 de 298 |
+| Mezcla contra azar | 291 de 299 | 288 de 299 |
+
+Al azar también le ayuda ser distinto, pero rompe demasiado. La mezcla usa trozos que ya funcionan en otro.
+
 **Depende de que copien.** Si el parásito no puede copiar a su víctima y tiene que acertar mutando al azar, mezclarse solo gana en 29 de 246 mundos, más o menos como con parásitos que nunca cambian. [104](../experimentos/104/)
 
 **Y de cuánto copien.** Con las crías que copian y sin los de fuera, o al revés, mezclarse solo empata: 113 de 253 y 135 de 264. Con las dos cosas gana en 175 de 267. Si copian una sola instrucción cada vez, pierde: 64 de 260. No es por matar más, porque los de fuera solos son los que más matan. [105](../experimentos/105/)
@@ -99,5 +109,5 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 
 Que el sexo no sirva. En la naturaleza está por todas partes, y aquí faltan muchas de las cosas que podrían explicarlo: parásitos que consigan seguir a su víctima sin copiarla, dos copias de cada gen o cromosomas. Además, mis programas son muy cortos, de unas veinte instrucciones. Quizá un trozo ajeno rompa más aquí que en un genoma grande.
 
-**La pregunta que sigue** es qué hay exactamente detrás de la ventaja: si basta con que los hijos salgan distintos o importa que hereden trozos que ya funcionaban. Si se te ocurre un experimento, o conoces trabajos que ya lo respondan, me interesa mucho.
+**La pregunta que sigue** es si la ventaja aguanta en programas mucho más largos, donde un trozo ajeno quizá rompa menos. Si se te ocurre un experimento, o conoces trabajos que ya lo respondan, me interesa mucho.
 `;

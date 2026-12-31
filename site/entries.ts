@@ -890,6 +890,7 @@ export const SERIES: readonly Series[] = [
       'Mezclarse con otro padre es la otra defensa. Quien se mezcla casi no se alarga, y a quien ya va disfrazado no le compensa mezclarse. Si las dos pueden aparecer solas, la que llega antes tiene ventaja.',
       'Los parásitos van siempre un paso por detrás: entrarían mejor en los programas de hace un rato que en los de ahora. Huir no es todo, porque mientras tanto los programas también mejoran en otras cosas.',
       'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Y mezclarse compensa más cuando hay poca variedad.',
+      'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta.',
     ],
     entries: [
       {
@@ -1042,11 +1043,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Con pocos programas distintos todos son comunes, y ser común es lo que mata. Mezclarse sería una forma rápida de dejar de serlo, aunque no lo he probado aparte. La diferencia se reduce con el tiempo.',
       },
       {
-        id: '132-distintos-al-azar', verdict: 'en-marcha', date: '2026-12-31',
+        id: '132-distintos-al-azar', verdict: 'acierto', date: '2026-12-31',
         question: '¿Basta con que los hijos salgan distintos?',
         prediction: 'No. Comparo mezclarse con cambiar las mismas instrucciones por otras al azar. Con parásitos, la mezcla ganaría al azar, y el azar perdería contra un solo padre. Aun así, al azar le iría mejor con parásitos que sin ellos.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'No. Con parásitos de 8 crías, la mezcla gana al azar en 288 de 299 mundos, y el azar gana a un solo padre solo en 63 de 298. Aun así, al azar le va mejor con parásitos que sin ellos en 261 de 299.',
+        learned: 'Salir distinto ayuda, pero cambiar a ciegas rompe programas. La mezcla usa trozos que ya funcionan en otro, y así sale distinto por mucho menos. Con parásitos muy agresivos, el azar llega a empatar con un solo padre.',
       },
     ],
   },
