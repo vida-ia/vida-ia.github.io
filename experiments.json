@@ -2319,6 +2319,21 @@
    "data": [
     "datos/134-results.json"
    ]
+  },
+  {
+   "number": "135",
+   "series": "Convivir con parásitos",
+   "question": "¿La familia igualada cae por ser igual o porque ya la conocían?",
+   "prediction": "Por las dos cosas. Aunque los parásitos la olviden justo al igualarla, le iría peor que a la familia variada en la mayoría de los mundos. Y que la olviden también le ayudaría.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/135/",
+   "report": "informes/135.md",
+   "data": []
   }
  ]
 }
