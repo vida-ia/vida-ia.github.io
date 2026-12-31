@@ -2234,6 +2234,21 @@
    "data": [
     "datos/129-results.json"
    ]
+  },
+  {
+   "number": "130",
+   "series": "Convivir con parásitos",
+   "question": "¿Protege ser raro en una población variada?",
+   "prediction": "Sí. Entre cientos de programas distintos, al mismo programa le iría mejor siendo uno de cada veinte que siendo la mitad, con parásitos intermedios y con agresivos. Y ser raro ayudaría más que si no hubiera parásitos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/130/",
+   "report": "informes/130.md",
+   "data": []
   }
  ]
 }
