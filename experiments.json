@@ -2189,15 +2189,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Van los parásitos un paso por detrás?",
    "prediction": "Sí. Entrarían más fácil en los programas de hace 500 ticks que en los de ahora, porque los programas huyen de ellos. A unos parásitos que no matan no les pasaría tanto. Y si los programas se mezclan, los de ahora serían todavía más difíciles.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las tres cosas. De cada mil intentos, entrarían 18,6 en los programas de hace 500 ticks y 5,8 en los de ahora, y pasa en 280 de 282 mundos. A unos parásitos que no matan les va igual o mejor contra los de ahora. Si los programas se mezclan, entraría 1.",
+   "learned": "Los parásitos corren detrás de los programas y no los alcanzan. No es solo que el tiempo pase: los programas se alejan porque quedarse quieto mata. En biología a esto lo llaman la Reina Roja.",
+   "verdict": "acierto",
    "date": "2026-12-31",
    "absence": false,
    "corrected": null,
    "page": "experimentos/127/",
    "report": "informes/127.md",
-   "data": []
+   "data": [
+    "datos/127-results.json"
+   ]
   }
  ]
 }
