@@ -1030,6 +1030,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí, en los 297 mundos. Con parásitos, el programa que empieza siendo uno de cada diez ya es mayoría a los 1.000 ticks en 2.291 de 2.337 partidas. Sin parásitos, en 95 de 2.376.',
         learned: 'El mismo programa se extingue cuando es común y se queda con el mundo cuando es raro, sin ser mejor en nada. Los parásitos aprenden de los que abundan. Es un caso extremo, porque el común son copias idénticas.',
       },
+      {
+        id: '130-raro-entre-muchos', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Protege ser raro en una población variada?',
+        prediction: 'Sí. Entre cientos de programas distintos, al mismo programa le iría mejor siendo uno de cada veinte que siendo la mitad, con parásitos intermedios y con agresivos. Y ser raro ayudaría más que si no hubiera parásitos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
