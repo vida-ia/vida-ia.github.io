@@ -69,3 +69,34 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 131001 131300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/131-poca-variedad/run.ts
 node experiments/131-poca-variedad/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 299 mundos; pedía 240. **Control positivo:** con la población entera y parásitos agresivos, los que se mezclan son más de la mitad de los vivos en 201 de 298, p = 2e-9.
+
+1. **¿Compensa más con poca variedad? Sí.** Con parásitos de 8 crías, a los que se mezclan les va mejor con 10 programas que con 40 en 267 de 299 mundos, p = 3e-47. Predicción cumplida.
+2. **¿Es por los parásitos? Sí.** La diferencia es mayor que sin ellos en 265 de 299, p = 2e-45. Predicción cumplida.
+
+| A los 500 ticks | Sin parásitos | 8 crías | Agresivos |
+|---|---|---|---|
+| Parte de los vivos que se mezcla, con 10 programas (mediana) | 18 % | **77 %** | 94 % |
+| Con 40 programas | 19 % | **40 %** | 72 % |
+| Mundos en que les va mejor con 10 que con 40 | 178 de 299 | **267 de 299** | 241 de 286 |
+
+**Se nota sobre todo al principio.** Con 8 crías, los que se mezclan son mayoría con 10 programas en 219 de 299 mundos a los 500 ticks, y con 40 en 98. A los 3.000 ticks son 205 y 181.
+
+Sin parásitos también les va algo mejor con 10 programas, en 178 de 299, pero pierden igual: son mayoría en 7.
+
+Con los agresivos y 10 programas, 182 de las 1.196 partidas ya estaban vacías a los 500 ticks. Con 40, 10.
+
+## Conclusión
+
+**Con parásitos, mezclarse compensa más cuando hay poca variedad.** Al revés de lo que pensaba al empezar. Encaja con el 130: con pocos programas distintos, todos son comunes, y ser común es lo que mata. Mezclarse es una forma rápida de dejar de serlo.
+
+**Lo que no prueba:**
+
+- Que la causa sea esa. Con 10 programas hay menos variedad y también más copias de cada uno, y aquí van juntas.
+- Que cuanta menos variedad, mejor. Con copias de un solo programa casi todas las partidas del ensayo acabaron vacías.
+- Que dure. La diferencia se reduce con el tiempo.

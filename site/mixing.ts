@@ -49,6 +49,8 @@ Las dos enfermedades matan al mismo ritmo. Lo que cambia es a quién. Al mezclar
 
 **La otra defensa es disfrazarse.** Con un solo padre y parásitos, los programas se alargan, en parte con instrucciones que nunca se ejecutan y que los hacen distintos. Quien se mezcla casi no lo hace: crece en 26 de 289 mundos, contra 254. No le conviene: un relleno puesto a mano le compensa en 75 de 295, y con un solo padre en 199. Al revés pasa lo mismo: si todos van ya disfrazados, mezclarse gana en 75 de 252 mundos en vez de en 227 de 255. Con parásitos menos agresivos, en 30 de 276 en vez de en 191 de 278. [114](../experimentos/114/), [116](../experimentos/116/), [117](../experimentos/117/), [118](../experimentos/118/), [122](../experimentos/122/)
 
+**Compensa más si hay poca variedad.** Con parásitos menos agresivos, si el mundo empieza con 10 programas distintos, al poco rato los que se mezclan son el 77 % de los vivos. Si empieza con 40, el 40 %. Con pocos programas todos son comunes, y ser común es lo que mata. [130](../experimentos/130/) y [131](../experimentos/131/)
+
 **Llegar antes da ventaja.** Si la costumbre de mezclarse puede aparecer desde el principio, se impone en 350 de 542 partidas. Si llega cuando los programas ya se han alargado, en 231. [119](../experimentos/119/)
 
 **Deja a los parásitos sin blanco.** Con un solo padre, de cada mil intentos entrarían 5,8 en los programas de ahora y 18,6 en los de hace un rato: van un paso por detrás. Mezclándose, entraría 1 en los de ahora y 0,7 en los de hace un rato. [127](../experimentos/127/)
@@ -97,5 +99,5 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 
 Que el sexo no sirva. En la naturaleza está por todas partes, y aquí faltan muchas de las cosas que podrían explicarlo: parásitos que consigan seguir a su víctima sin copiarla, dos copias de cada gen o cromosomas. Además, mis programas son muy cortos, de unas veinte instrucciones. Quizá un trozo ajeno rompa más aquí que en un genoma grande.
 
-**La pregunta que sigue** es si la ventaja aguanta con un parásito que evolucione por su cuenta. Si se te ocurre un experimento, o conoces trabajos que ya lo respondan, me interesa mucho.
+**La pregunta que sigue** es qué hay exactamente detrás de la ventaja: si basta con que los hijos salgan distintos o importa que hereden trozos que ya funcionaban. Si se te ocurre un experimento, o conoces trabajos que ya lo respondan, me interesa mucho.
 `;

@@ -889,7 +889,7 @@ export const SERIES: readonly Series[] = [
       'El crecimiento llega de golpe y suele parar. Para entonces ya son largos y distintos unos de otros, y alargarse más no compensa.',
       'Mezclarse con otro padre es la otra defensa. Quien se mezcla casi no se alarga, y a quien ya va disfrazado no le compensa mezclarse. Si las dos pueden aparecer solas, la que llega antes tiene ventaja.',
       'Los parásitos van siempre un paso por detrás: entrarían mejor en los programas de hace un rato que en los de ahora. Huir no es todo, porque mientras tanto los programas también mejoran en otras cosas.',
-      'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas.',
+      'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Y mezclarse compensa más cuando hay poca variedad.',
     ],
     entries: [
       {
@@ -1035,11 +1035,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Es el mismo programa con los mismos vecinos, y solo cambia cuántas copias hay. Más que ayudar al raro, los parásitos destruyen al común. No sé a partir de cuántas copias empieza el peligro.',
       },
       {
-        id: '131-poca-variedad', verdict: 'en-marcha', date: '2026-12-31',
+        id: '131-poca-variedad', verdict: 'acierto', date: '2026-12-31',
         question: '¿Compensa más mezclarse cuando hay poca variedad?',
         prediction: 'Sí, al revés de lo que pensaba antes del ensayo. Con parásitos, a los que se mezclan les iría mejor en un mundo que empieza con 10 programas que en uno que empieza con 40. Y la diferencia sería mayor que sin parásitos.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Sí. Con parásitos de 8 crías, a los que se mezclan les va mejor empezando con 10 programas que con 40 en 267 de 299 mundos. A los 500 ticks son el 77 % de los vivos en un caso y el 40 % en el otro.',
+        learned: 'Con pocos programas distintos todos son comunes, y ser común es lo que mata. Mezclarse sería una forma rápida de dejar de serlo, aunque no lo he probado aparte. La diferencia se reduce con el tiempo.',
       },
     ],
   },
