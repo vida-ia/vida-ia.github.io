@@ -1149,6 +1149,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí, con ese margen. Se quedan en 3,1, en 6,0 y en 8,5 crías. Con el precio de antes queda clavada; con los otros dos, los parásitos dejan algo menos de lo calculado.',
         learned: 'El punto se mueve con el precio, y se mueve adonde dice la cuenta. No fue suerte. Donde más se desvía es con el precio alto: quedan muy pocos parásitos, muchos llegados de fuera, y la cuenta supone que se mantienen solos.',
       },
+      {
+        id: '147-parasitos-que-empujan', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Los parásitos que evolucionan hacen rentable mezclarse?',
+        prediction: 'En algunos mundos. Con parásitos que empiezan flojos y pueden volverse más agresivos, la costumbre de mezclarse se impondría en más mundos que si no evolucionan. Pero no sería lo normal: en la mayoría seguiría ganando tener un solo padre.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
