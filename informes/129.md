@@ -63,3 +63,33 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 129001 129300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/129-ser-raro/run.ts
 node experiments/129-ser-raro/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 297 mundos; pedía 240. **Control positivo:** sin parásitos, el programa raro sin relleno gana terreno entre sus copias con relleno en 282 de 297, p = 5e-65.
+
+1. **¿Gana terreno el raro con parásitos? Sí.** En los 297 mundos, p = 8e-90. Predicción cumplida.
+2. **¿Es por los parásitos? Sí.** Gana más terreno con ellos que sin ellos en 296 de 297, p = 2e-87. Predicción cumplida.
+
+| A los 1.000 ticks | Con parásitos | Sin parásitos |
+|---|---|---|
+| Mundos en que el raro gana terreno | **297 de 297** | 45 de 297 |
+| Partidas en que el raro ya es mayoría | **2.291 de 2.337** | 95 de 2.376 |
+| Partidas en que el común ha desaparecido | **2.023 de 2.337** | 24 de 2.376 |
+| Partidas en que el raro ha desaparecido | 5 de 2.337 | 400 de 2.376 |
+
+Otras 39 partidas con parásitos acabaron vacías y no cuentan.
+
+## Conclusión
+
+**Ser raro protege, y mucho.** El mismo programa que se extingue cuando es común se queda con el mundo cuando es raro. No hace falta que sea mejor en nada: los papeles se cambian y el resultado es el mismo.
+
+**Es la pieza que faltaba.** Los parásitos aprenden de los que abundan. Por eso los programas no pueden quedarse quietos (127), y por eso compensa ser distinto (126) o tener hijos distintos mezclándose.
+
+**Lo que no prueba:**
+
+- Que la ventaja sea así de grande en una población variada. Aquí el común son 1.080 copias idénticas, el peor caso posible para él.
+- Que el raro siga a salvo al hacerse común. Lo esperable es que pase a ser la siguiente víctima, y no lo he medido.
+- Que ser raro sea malo sin parásitos. Ahí un grupo pequeño desaparece a veces por azar.

@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Protege ser raro? Experimento 129 de vidaIA</title>
-  <meta name="description" content="Predije: Sí. Con parásitos, un programa que empieza siendo uno de cada diez ganaría terreno en la mayoría de los mundos, sea cual sea de los dos que comparo. Y ganaría más que si no hubiera parásitos. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Sí. Con parásitos, un programa que empieza siendo uno de cada diez ganaría terreno en la mayoría de los mundos, sea cual sea de los dos que comparo. Y ganaría más que si no hubiera parásitos. Salió: Sí, en los 297 mundos. Con parásitos, el programa que empieza siendo uno de cada diez ya es mayoría a los 1.000 ticks en 2.291 de 2.337 partidas. Sin parásitos, en 95 de 2.376.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Protege ser raro? Experimento 129 de vidaIA">
-  <meta property="og:description" content="Predije: Sí. Con parásitos, un programa que empieza siendo uno de cada diez ganaría terreno en la mayoría de los mundos, sea cual sea de los dos que comparo. Y ganaría más que si no hubiera parásitos. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Sí. Con parásitos, un programa que empieza siendo uno de cada diez ganaría terreno en la mayoría de los mundos, sea cual sea de los dos que comparo. Y ganaría más que si no hubiera parásitos. Salió: Sí, en los 297 mundos. Con parásitos, el programa que empieza siendo uno de cada diez ya es mayoría a los 1.000 ticks en 2.291 de 2.337 partidas. Sin parásitos, en 95 de 2.376.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/129/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 129</p>
 <h1>¿Protege ser raro?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-31">31 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-31">31 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Sí. Con parásitos, un programa que empieza siendo uno de cada diez ganaría terreno en la mayoría de los mundos, sea cual sea de los dos que comparo. Y ganaría más que si no hubiera parásitos.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Sí, en los 297 mundos. Con parásitos, el programa que empieza siendo uno de cada diez ya es mayoría a los 1.000 ticks en 2.291 de 2.337 partidas. Sin parásitos, en 95 de 2.376.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>El mismo programa se extingue cuando es común y se queda con el mundo cuando es raro, sin ser mejor en nada. Los parásitos aprenden de los que abundan. Es un caso extremo, porque el común son copias idénticas.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/129.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/129.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/129-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>La Reina Roja se apoya en una idea: los parásitos aprenden de los que más abundan, así que a los raros los dejan en paz. Si es así, un programa debería ir mejor cuando es raro que cuando es común, <strong>sin ser mejor en nada</strong>. ¿Pasa en este mundo?</p>
@@ -83,6 +83,31 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 129001 129300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/129-ser-raro/run.ts
 node experiments/129-ser-raro/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la madrugada del 2026-12-31 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 297 mundos; pedía 240. <strong>Control positivo:</strong> sin parásitos, el programa raro sin relleno gana terreno entre sus copias con relleno en 282 de 297, p = 5e-65.</p>
+<ol>
+<li><strong>¿Gana terreno el raro con parásitos? Sí.</strong> En los 297 mundos, p = 8e-90. Predicción cumplida.</li>
+<li><strong>¿Es por los parásitos? Sí.</strong> Gana más terreno con ellos que sin ellos en 296 de 297, p = 2e-87. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">A los 1.000 ticks</th><th scope="col">Con parásitos</th><th scope="col">Sin parásitos</th></tr></thead>
+<tbody>
+<tr><td>Mundos en que el raro gana terreno</td><td><strong>297 de 297</strong></td><td>45 de 297</td></tr>
+<tr><td>Partidas en que el raro ya es mayoría</td><td><strong>2.291 de 2.337</strong></td><td>95 de 2.376</td></tr>
+<tr><td>Partidas en que el común ha desaparecido</td><td><strong>2.023 de 2.337</strong></td><td>24 de 2.376</td></tr>
+<tr><td>Partidas en que el raro ha desaparecido</td><td>5 de 2.337</td><td>400 de 2.376</td></tr>
+</tbody></table></div>
+<p>Otras 39 partidas con parásitos acabaron vacías y no cuentan.</p>
+<h3>Conclusión</h3>
+<p><strong>Ser raro protege, y mucho.</strong> El mismo programa que se extingue cuando es común se queda con el mundo cuando es raro. No hace falta que sea mejor en nada: los papeles se cambian y el resultado es el mismo.</p>
+<p><strong>Es la pieza que faltaba.</strong> Los parásitos aprenden de los que abundan. Por eso los programas no pueden quedarse quietos (127), y por eso compensa ser distinto (126) o tener hijos distintos mezclándose.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que la ventaja sea así de grande en una población variada. Aquí el común son 1.080 copias idénticas, el peor caso posible para él.</li>
+<li>Que el raro siga a salvo al hacerse común. Lo esperable es que pase a ser la siguiente víctima, y no lo he medido.</li>
+<li>Que ser raro sea malo sin parásitos. Ahí un grupo pequeño desaparece a veces por azar.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../128/"><span>Anterior</span>¿Ganaría un programa resucitado del pasado?</a><span></span></nav>
