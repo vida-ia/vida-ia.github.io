@@ -883,16 +883,13 @@ export const SERIES: readonly Series[] = [
   {
     id: 'parasitos', name: 'Convivir con parásitos',
     story: [
-      'Los parásitos nacieron para saber si tener dos padres compensa. Ahora quiero saber qué les hacen a los programas: si los vuelven más largos, mejores o solo distintos.',
-      'De momento, los especializan. Los programas se alargan casi a la mitad más y viven mejor entre parásitos, pero en un mundo sano pierden contra los que nunca los tuvieron.',
-      'Cuando los parásitos se van, se recuperan solo en parte. Siguen siendo largos, y aquí la longitud se paga.',
-      'Un relleno que no hace nada puede servir de disfraz: protege de los parásitos, sobre todo si es distinto en cada programa.',
-      'Y los programas lo acumulan ellos solos, pero solo si el parásito lo ve. Si no, crecen por la parte que sí mira.',
-      'Quien se mezcla con otro padre casi no se alarga, aunque haya parásitos. No le conviene: mezclarse ya lo hace distinto, y el disfraz le pesa más de lo que lo protege. Y al revés: a quien ya va disfrazado no le compensa mezclarse.',
-      'Si las dos defensas pueden aparecer solas, la que llega antes tiene ventaja.',
-      'Cuanto más aprietan los parásitos, más se alargan los programas, poco a poco. Con los más flojos no lo veo. Que se paren en unas 30 instrucciones es una regla de mi mundo: sin ella crecen algo más, y luego suelen parar. Para entonces, alargarse más ya no compensa, porque ya son largos y distintos unos de otros.',
-      'Los parásitos van siempre un paso por detrás: entrarían mejor en los programas de hace un rato que en los de ahora. Si los programas se mezclan, casi no entran en ninguno. Un programa resucitado, que ya han olvidado, sale ganando con eso, pero no le basta: los demás han mejorado mientras tanto.',
-      'Ser raro protege. Los parásitos aprenden de los que abundan, así que el mismo programa se extingue cuando es común y sale adelante cuando es raro. El disfraz también protege con parásitos menos agresivos, pero ahí solo compensa lo que pesa en la mitad de los mundos.',
+      'Los parásitos nacieron para saber si tener dos padres compensa. Aquí miro qué les hacen a los programas.',
+      'Los alargan. En parte es disfraz: instrucciones que nunca se ejecutan, pero que los hacen distintos de los demás. Cuanto más aprietan los parásitos, más crecen, y con los más flojos no lo veo.',
+      'También los especializan. Viven mejor entre parásitos y pierden en un mundo sano. Cuando los parásitos se van, se recuperan solo en parte.',
+      'El crecimiento llega de golpe y suele parar. Para entonces ya son largos y distintos unos de otros, y alargarse más no compensa.',
+      'Mezclarse con otro padre es la otra defensa. Quien se mezcla casi no se alarga, y a quien ya va disfrazado no le compensa mezclarse. Si las dos pueden aparecer solas, la que llega antes tiene ventaja.',
+      'Los parásitos van siempre un paso por detrás: entrarían mejor en los programas de hace un rato que en los de ahora. Huir no es todo, porque mientras tanto los programas también mejoran en otras cosas.',
+      'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas.',
     ],
     entries: [
       {
@@ -1031,11 +1028,11 @@ export const SERIES: readonly Series[] = [
         learned: 'El mismo programa se extingue cuando es común y se queda con el mundo cuando es raro, sin ser mejor en nada. Los parásitos aprenden de los que abundan. Es un caso extremo, porque el común son copias idénticas.',
       },
       {
-        id: '130-raro-entre-muchos', verdict: 'en-marcha', date: '2026-12-31',
+        id: '130-raro-entre-muchos', verdict: 'acierto', date: '2026-12-31',
         question: '¿Protege ser raro en una población variada?',
         prediction: 'Sí. Entre cientos de programas distintos, al mismo programa le iría mejor siendo uno de cada veinte que siendo la mitad, con parásitos intermedios y con agresivos. Y ser raro ayudaría más que si no hubiera parásitos.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Sí, sin excepciones. Entre cientos de programas distintos y con parásitos intermedios, el programa gana terreno en 727 de 1.159 partidas siendo uno de cada veinte y en 11 de 1.154 siendo la mitad. Sin parásitos, en 608 y en 842.',
+        learned: 'Es el mismo programa con los mismos vecinos, y solo cambia cuántas copias hay. Más que ayudar al raro, los parásitos destruyen al común. No sé a partir de cuántas copias empieza el peligro.',
       },
     ],
   },
