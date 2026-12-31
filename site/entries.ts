@@ -1056,6 +1056,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las tres pruebas se cumplieron, pero el peligro empieza antes de lo que dije. Siendo uno de cada veinte, los parásitos le ayudan en 125 de 209 mundos. Siendo uno de cada diez ya le perjudican en 159 de 223, y uno de cada cinco, en 264 de 268.',
         learned: 'Los parásitos dan la vuelta a lo que conviene: ser pocos ayuda y ser muchos hunde. Con estos, el cambio está entre el 5 y el 10 % del mundo. La cifra no tiene por qué valer con otros.',
       },
+      {
+        id: '134-familia-variada', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Se salva una familia grande si es variada?',
+        prediction: 'Sí. Cuando los descendientes de un programa llegan a ser uno de cada cinco, los convierto de golpe en copias idénticas y comparo con dejarlos como están. Con parásitos les iría peor igualados en la mayoría de los mundos, y la diferencia sería mayor que sin parásitos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
