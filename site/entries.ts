@@ -891,7 +891,8 @@ export const SERIES: readonly Series[] = [
       'Quien se mezcla con otro padre casi no se alarga, aunque haya parásitos. No le conviene: mezclarse ya lo hace distinto, y el disfraz le pesa más de lo que lo protege. Y al revés: a quien ya va disfrazado no le compensa mezclarse.',
       'Si las dos defensas pueden aparecer solas, la que llega antes tiene ventaja.',
       'Cuanto más aprietan los parásitos, más se alargan los programas, poco a poco. Con los más flojos no lo veo. Que se paren en unas 30 instrucciones es una regla de mi mundo: sin ella crecen algo más, y luego suelen parar. Para entonces, alargarse más ya no compensa, porque ya son largos y distintos unos de otros.',
-      'Los parásitos van siempre un paso por detrás: entrarían mejor en los programas de hace un rato que en los de ahora. Si los programas se mezclan, casi no entran en ninguno. Un programa resucitado, que ya han olvidado, sale ganando con eso, pero no le basta: los demás han mejorado mientras tanto. El disfraz también protege con parásitos menos agresivos, pero ahí solo compensa lo que pesa en la mitad de los mundos.',
+      'Los parásitos van siempre un paso por detrás: entrarían mejor en los programas de hace un rato que en los de ahora. Si los programas se mezclan, casi no entran en ninguno. Un programa resucitado, que ya han olvidado, sale ganando con eso, pero no le basta: los demás han mejorado mientras tanto.',
+      'Ser raro protege. Los parásitos aprenden de los que abundan, así que el mismo programa se extingue cuando es común y sale adelante cuando es raro. El disfraz también protege con parásitos menos agresivos, pero ahí solo compensa lo que pesa en la mitad de los mundos.',
     ],
     entries: [
       {
@@ -1023,11 +1024,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Que los parásitos te hayan olvidado ayuda, pero mientras huían los programas también mejoraban en otras cosas. No sé en cuáles: parte puede ser que se adaptaran a un cambio mío en el coste de vivir.',
       },
       {
-        id: '129-ser-raro', verdict: 'en-marcha', date: '2026-12-31',
+        id: '129-ser-raro', verdict: 'acierto', date: '2026-12-31',
         question: '¿Protege ser raro?',
         prediction: 'Sí. Con parásitos, un programa que empieza siendo uno de cada diez ganaría terreno en la mayoría de los mundos, sea cual sea de los dos que comparo. Y ganaría más que si no hubiera parásitos.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Sí, en los 297 mundos. Con parásitos, el programa que empieza siendo uno de cada diez ya es mayoría a los 1.000 ticks en 2.291 de 2.337 partidas. Sin parásitos, en 95 de 2.376.',
+        learned: 'El mismo programa se extingue cuando es común y se queda con el mundo cuando es raro, sin ser mejor en nada. Los parásitos aprenden de los que abundan. Es un caso extremo, porque el común son copias idénticas.',
       },
     ],
   },
