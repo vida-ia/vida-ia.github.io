@@ -14,6 +14,14 @@ function insertAt(genome: Genome, instruction: number, block: Uint8Array): Genom
   return out;
 }
 
+function without(genome: Genome, instruction: number): Genome {
+  const at = instruction * 3;
+  const out = new Uint8Array(genome.length - 3);
+  out.set(genome.subarray(0, at));
+  out.set(genome.subarray(at + 3), at);
+  return out;
+}
+
 /** Returns a mutated copy; the parent is never modified. */
 export function mutate(parent: Genome, config: MutationRates, rng: Rng): Genome {
   let genome: Genome = parent.slice();
@@ -25,11 +33,7 @@ export function mutate(parent: Genome, config: MutationRates, rng: Rng): Genome 
     genome = insertAt(genome, position, Uint8Array.of(rng.below(256), rng.below(256), rng.below(256)));
   }
   if (rng.chance(config.deleteRate) && genome.length > 3) {
-    const at = rng.below(genome.length / 3) * 3;
-    const out = new Uint8Array(genome.length - 3);
-    out.set(genome.subarray(0, at));
-    out.set(genome.subarray(at + 3), at);
-    genome = out;
+    genome = without(genome, rng.below(genome.length / 3));
   }
   if (rng.chance(config.duplicateRate)) {
     const count = genome.length / 3;
@@ -37,6 +41,12 @@ export function mutate(parent: Genome, config: MutationRates, rng: Rng): Genome 
     const size = 1 + rng.below(Math.min(MAX_BLOCK, count - start));
     if (count + size <= MAX_INSTRUCTIONS) {
       genome = insertAt(genome, start + size, genome.slice(start * 3, (start + size) * 3));
+    }
+  }
+  if (config.keepLength) {
+    while (genome.length > parent.length) genome = without(genome, rng.below(genome.length / 3));
+    while (genome.length < parent.length) {
+      genome = insertAt(genome, rng.below(genome.length / 3 + 1), Uint8Array.of(rng.below(256), rng.below(256), rng.below(256)));
     }
   }
   return genome;

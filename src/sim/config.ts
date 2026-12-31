@@ -66,17 +66,19 @@ export interface SimConfig {
   insertRate: number;
   deleteRate: number;
   duplicateRate: number;
+  /** Children that mutation makes longer or shorter than their parent lose instructions at random, or gain random ones, until they are as long. Only experiments set it; files cannot. */
+  keepLength?: true;
 }
 
 /** A stranger is the first one met with fewer than `KIN` of its instructions alike, or the first of all if there is none. */
 export type MixKeeps = 'like' | 'unlike' | 'first' | 'stranger';
 export const KIN = 3 / 4;
 
-export type MutationRates = Pick<SimConfig, 'byteMutationRate' | 'insertRate' | 'deleteRate' | 'duplicateRate'>;
+export type MutationRates = Pick<SimConfig, 'byteMutationRate' | 'insertRate' | 'deleteRate' | 'duplicateRate' | 'keepLength'>;
 
 type Kind = 'positive' | 'natural' | 'rate';
 
-type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere' | 'mixOnly' | 'oddMixRate' | 'oddRates' | 'switchRate' | 'mixAmong' | 'mixCost' | 'amongRate' | 'mixBlind' | 'mixAligned' | 'oddNoise' | 'mixKeeps'>;
+type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere' | 'mixOnly' | 'oddMixRate' | 'oddRates' | 'switchRate' | 'mixAmong' | 'mixCost' | 'amongRate' | 'mixBlind' | 'mixAligned' | 'oddNoise' | 'mixKeeps' | 'keepLength'>;
 
 const KINDS: Record<FileKey, Kind> = {
   width: 'positive',

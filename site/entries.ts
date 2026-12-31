@@ -1156,6 +1156,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí, en uno de cada cuatro. La mezcla se impone en 74 de 300 mundos con parásitos que evolucionan y en 4 con los que no. En los otros 226 sigue ganando tener un solo padre.',
         learned: 'Nadie eligió la agresividad: los parásitos se volvieron peores solos, y con eso cambió lo que les convenía a sus víctimas. Donde la mezcla no se impone, los programas son más largos: 29 instrucciones contra 18. Encaja con que alargarse sea la otra defensa, pero no lo prueba.',
       },
+      {
+        id: '148-sin-alargarse', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Es alargarse lo que frena la mezcla?',
+        prediction: 'No, aunque era lo que sospechaba. Si los programas no pueden alargarse, se mezclarían más o menos los mismos. Y los parásitos que evolucionan seguirían haciendo que la mezcla se imponga en más mundos que los que no evolucionan.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

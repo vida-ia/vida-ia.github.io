@@ -88,3 +88,23 @@ test('byte mutation can reach any other value', () => {
   const deltas = new Set(Array.from(child, (byte, i) => (byte - parent[i] + 256) % 256));
   assert.ok(deltas.size > 200, String(deltas.size));
 });
+
+test('with keepLength children change as much but stay as long as the parent', () => {
+  const rates = { ...none, insertRate: 0.3, deleteRate: 0.3, duplicateRate: 0.3 };
+  const [free, kept] = [new Rng(5), new Rng(5)];
+  const parent = numbered(20);
+  let [longer, shorter] = [0, 0];
+  for (let i = 0; i < 2_000; i++) {
+    const other = instructionCount(mutate(parent, rates, free));
+    const child = mutate(parent, { ...rates, keepLength: true }, kept);
+    assert.equal(instructionCount(child), 20);
+    if (other > 20) longer++;
+    if (other < 20) shorter++;
+  }
+  assert.ok(longer > 200 && shorter > 200);
+  assert.deepEqual(mutate(parent, { ...none, keepLength: true }, new Rng(1)), parent);
+  // What only lost one gets a random one, and what only won one loses any of them.
+  const lost = mutate(parent, { ...none, deleteRate: 1, keepLength: true }, new Rng(1));
+  assert.equal(instructionCount(lost), 20);
+  assert.notDeepEqual(lost, parent);
+});
