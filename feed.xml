@@ -7,11 +7,11 @@
 <link rel="self" href="https://vida-ia.github.io/feed.xml"/>
 <updated>2026-12-31T00:00:00Z</updated>
 <entry>
-<id>https://vida-ia.github.io/experimentos/146/#prediccion</id>
-<title>146: ¿Acierta la cuenta con otros precios? En marcha</title>
+<id>https://vida-ia.github.io/experimentos/146/</id>
+<title>146: ¿Acierta la cuenta con otros precios? Se cumplió</title>
 <link href="https://vida-ia.github.io/experimentos/146/"/>
 <updated>2026-12-31T00:00:00Z</updated>
-<summary>Predije: Sí, con un margen del 25 %. Si ser agresivo sale caro, los parásitos se pararían cerca de 3,7 crías por víctima. Con el precio de antes, cerca de 6,1. Y si sale barato, cerca de 9,1.</summary>
+<summary>Predije: Sí, con un margen del 25 %. Si ser agresivo sale caro, los parásitos se pararían cerca de 3,7 crías por víctima. Con el precio de antes, cerca de 6,1. Y si sale barato, cerca de 9,1. Salió: Sí, con ese margen. Se quedan en 3,1, en 6,0 y en 8,5 crías. Con el precio de antes queda clavada; con los otros dos, los parásitos dejan algo menos de lo calculado.</summary>
 </entry>
 <entry>
 <id>https://vida-ia.github.io/experimentos/145/</id>
