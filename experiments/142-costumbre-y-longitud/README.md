@@ -68,3 +68,38 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 142001 142300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/142-costumbre-y-longitud/run.ts
 node experiments/142-costumbre-y-longitud/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la tarde del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 300 mundos; pedía 240. **Control positivo:** sin costumbre, mezclarse siempre pierde en 281 de 300.
+
+1. **¿A la mezcla le va mejor con costumbre? Sí.** En 240 de 300 mundos, p = 1e-26. Predicción cumplida.
+2. **¿Pierde también con costumbre? Sí.** No mezclarse gana en 219 de 300, p = 8e-16. Predicción cumplida.
+3. **¿Se encoge la parte viva? Sí.** Con costumbre hay menos instrucciones que podrían ejecutarse en 195 de 277 mundos, p = 9e-12. Hay 23 empates. Predicción cumplida.
+
+| | Sin costumbre | Con costumbre |
+|---|---|---|
+| Parte de los vivos que se mezcla, a los 1.000 ticks (mediana) | 21,5 % | **43,9 %** |
+| Mundos en que mezclarse gana | 19 de 300 | 81 de 300 |
+| Longitud (mediana) | 183,5 | 239 |
+| Instrucciones que podrían ejecutarse (mediana) | 28 | **20** |
+| Parte del programa que podría ejecutarse (mediana) | 58 % | 32 % |
+
+**Secundarias, sin umbral:**
+
+- **Con el tiempo pierde más.** A los 3.000 ticks, los que se mezclan son el 32,0 % con costumbre y el 2,8 % sin ella.
+- **No viven más.** Las dos poblaciones tienen el mismo tamaño.
+- **No es por parecerse más.** Los que tienen costumbre comparten entre sí el 11 % de las instrucciones, y los otros el 14 %.
+
+## Conclusión
+
+**Ni con programas largos ni con costumbre compensa mezclarse sin parásitos.** Es lo más cerca que ha estado, y sigue perdiendo en casi tres de cada cuatro mundos.
+
+**Pero los programas que se mezclan se ordenan distinto.** Acaban con una parte viva más pequeña y más relleno alrededor. Encaja con que la mezcla castigue a los que tienen muchas piezas que romper.
+
+**Lo que no prueba:**
+
+- Que se encoja *para* aguantar la mezcla, ni que por eso aguanten mejor. Van juntas las dos cosas y no he separado una de otra.
+- Que esa parte viva haga lo mismo con menos. Cuento lo que podría ejecutarse, no lo que se ejecuta.

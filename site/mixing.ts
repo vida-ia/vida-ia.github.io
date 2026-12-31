@@ -111,6 +111,7 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 - **Evitar solo a los parientes.** Con parásitos gana a no elegir, por poco: en 177 de 300 mundos. Sin ellos, en 108. [138](../experimentos/138/)
 - **Programas mucho más largos.** Sin parásitos, la mezcla rompe menos en poblaciones que crecieron sin pagar por la longitud, de unas 190 instrucciones: le va mejor en 182 de 296 mundos. Aun así pierde en 280 de 300. [140](../experimentos/140/)
 - **Los mismos programas, con relleno que no se ejecuta.** A la mezcla le va mejor en 294 de 299 mundos y pierde en 237. Rompe menos porque hace menos: muchos trozos caen donde no importa. [141](../experimentos/141/)
+- **Largos y con costumbre de mezclarse.** Es lo más cerca que ha estado de compensar sin parásitos, y aun así pierde en 219 de 300 mundos. Esos programas acaban con menos instrucciones vivas: 20 en vez de 28. [142](../experimentos/142/)
 - **Que todos puedan morir por accidente.** Casi acaba con los estériles, que sin eso se acumulan. [060](../experimentos/060/)
 
 ## Lo que no encaja
