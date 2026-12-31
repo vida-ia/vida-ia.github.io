@@ -891,7 +891,7 @@ export const SERIES: readonly Series[] = [
       'Los parásitos van siempre un paso por detrás: entrarían mejor en los programas de hace un rato que en los de ahora. Huir no es todo, porque mientras tanto los programas también mejoran en otras cosas.',
       'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Con unos parásitos intermedios, el peligro empieza entre el 5 y el 10 % del mundo. El problema es ser muchos e iguales: una familia que crece y va cambiando aguanta mejor. Que los parásitos olviden a una familia de copias solo le da una tregua. Y mezclarse compensa más cuando hay poca variedad.',
       'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta. Con parásitos conviene que sea con extraños: mezclar copias con copias no cambia nada. Y elegir a la pareja más parecida, que en un mundo sano conviene, ahí deja de convenir. Evitar solo a los casi iguales sí ayuda, por poco.',
-      'También cambian quién convive con quién. Unos pocos parásitos castigan a la familia que más abunda, y así duran más familias distintas en el mismo mundo. Demasiados las destruyen a todas.',
+      'También cambian quién convive con quién. Unos pocos parásitos castigan a la familia que más abunda, y así duran más familias distintas en el mismo mundo. Demasiados acaban con más de la mitad.',
     ],
     entries: [
       {
@@ -1098,6 +1098,13 @@ export const SERIES: readonly Series[] = [
         prediction: 'Unos pocos, sí. De seis familias, quedarían más con parásitos intermedios que en un mundo sano, y más que con las mismas muertes repartidas al azar. Con parásitos más fuertes quedarían menos que en el mundo sano.',
         result: 'Unos pocos, sí. A los 2.000 ticks quedan de media 4,7 familias de seis con parásitos intermedios, 4,2 en un mundo sano y 4,0 con las mismas muertes al azar. Con parásitos más fuertes quedan 2,6.',
         learned: 'No ayuda matar, sino matar al que abunda. Encaja con una explicación de por qué hay tantas especies de árboles en las selvas. Aquí es un retraso y no un equilibrio: las familias se siguen perdiendo, solo que más despacio.',
+      },
+      {
+        id: '140-programas-largos', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Mezclarse rompe menos los programas largos?',
+        prediction: 'Sí, pero no lo bastante. Sin parásitos, a los que se mezclan les iría mejor en poblaciones que crecieron sin pagar por la longitud, de unas 200 instrucciones, que en las normales, de unas 20. Aun así perderían contra los de un solo padre.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
       },
     ],
   },
