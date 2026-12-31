@@ -1163,6 +1163,13 @@ export const SERIES: readonly Series[] = [
         result: 'Lo primero no se sabe: se mezclan más si no pueden alargarse en 167 de 300 mundos, que no basta para decir que cambia ni que no cambia. Lo segundo sí: la mezcla se impone en 93 mundos con parásitos que evolucionan y en 5 con los que no.',
         learned: 'Alargarse no es la razón principal de que la mezcla no se imponga. Hay una pista mejor: con programas que ya son cortos al principio se impone en 87 de 182 mundos, y con los largos, en 6 de 118. Falta saber si la longitud es la causa.',
       },
+      {
+        id: '149-largos-desde-el-principio', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Frena la mezcla empezar con programas largos?',
+        prediction: 'Sí. Si a los mismos programas les añado un relleno que nunca se ejecuta, la mezcla se impondría en menos mundos. Y los parásitos matarían a menos víctimas.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
