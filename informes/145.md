@@ -70,3 +70,33 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 145001 145300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/145-el-precio-de-ser-danino/run.ts
 node experiments/145-el-precio-de-ser-danino/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la tarde del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 300 mundos; pedía 240.
+
+1. **¿Suben los mansos? Sí.** Acaban por encima de su marca en 274 de 300 mundos, p = 2e-53. Predicción cumplida.
+2. **¿Bajan los agresivos? Sí.** Acaban por debajo de la suya en 291 de 300, p = 5e-74. Predicción cumplida.
+3. **¿Se paran donde dice la cuenta? Sí.** Los mansos acaban por encima de 5,1 en 230 de 300 (p = 5e-21) y por debajo de 7,1 en 274 de 300 (p = 2e-53). Su mediana es 5,85 y la cuenta decía 6,1. Predicción cumplida.
+
+| Crías que heredan (mediana) | 2.000 ticks | 4.000 | 8.000 | 16.000 |
+|---|---|---|---|---|
+| Mansos (empiezan en 3) | 3,9 | 4,8 | 5,5 | **5,9** |
+| Agresivos (empiezan en 12) | 11,2 | 10,3 | 9,1 | **7,4** |
+| Marca desde 3 | 3,0 | 3,0 | 3,0 | 3,3 |
+| Marca desde 12 | 12,0 | 12,0 | 12,0 | 12,2 |
+
+**Secundarias, sin umbral:** como creía, los agresivos no han llegado. A los 16.000 ticks siguen por encima de los mansos en 255 de 300 mundos, y solo en 119 han bajado de 7,1. Los mansos ya casi no se mueven: de 5,5 a 5,9 en la segunda mitad.
+
+## Conclusión
+
+**Con un precio, los parásitos van hacia un punto intermedio desde los dos lados.** Ni mansos ni cada vez peores. Sin precio, en el 144, no paraban de subir.
+
+**Y ese punto se podía calcular antes.** Una cuenta de una línea, que supone un equilibrio que aquí no existe, acertó por un cuarto de cría.
+
+**Lo que no prueba:**
+
+- Que los agresivos acaben en el mismo sitio. Van hacia allí y no los he visto llegar.
+- Que la cuenta sirva con otros precios. Probé uno, y acertar una vez puede ser suerte.

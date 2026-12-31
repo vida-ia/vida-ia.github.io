@@ -2495,15 +2495,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Dónde se paran los parásitos si ser agresivo tiene un precio?",
    "prediction": "En un punto intermedio. Si dejar más crías les acorta la vida, los que empiezan dejando 3 subirían y los que empiezan dejando 12 bajarían. Y los primeros se pararían entre 5,1 y 7,1, cerca de las 6,1 que da una cuenta hecha de antemano.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las tres cosas. Los que empiezan en 3 suben en 274 de 300 mundos y se quedan en 5,9. Los que empiezan en 12 bajan en 291, hasta 7,4, y aún no habían parado.",
+   "learned": "Con un precio, los parásitos van hacia un punto intermedio desde los dos lados. Y ese punto se podía calcular antes de verlo. Falta saber si la cuenta acierta también con otros precios.",
+   "verdict": "acierto",
    "date": "2026-12-31",
    "absence": false,
    "corrected": null,
    "page": "experimentos/145/",
    "report": "informes/145.md",
-   "data": []
+   "data": [
+    "datos/145-results.json"
+   ]
   }
  ]
 }
