@@ -113,7 +113,7 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 - **Los mismos programas, con relleno que no se ejecuta.** A la mezcla le va mejor en 294 de 299 mundos y pierde en 237. Rompe menos porque hace menos: muchos trozos caen donde no importa. [141](../experimentos/141/)
 - **Largos y con costumbre de mezclarse.** Es lo más cerca que ha estado de compensar sin parásitos, y aun así pierde en 219 de 300 mundos. Esos programas acaban con menos instrucciones vivas: 20 en vez de 28. [142](../experimentos/142/)
 - **Quitarles lo que no usan.** Hacen lo mismo que antes, pero casi no aguantan la mezcla: los que se mezclan pasan del 43 % de los vivos al 4 %. [143](../experimentos/143/)
-- **Parásitos que evolucionan.** Empiezan flojos y se vuelven agresivos solos, y entonces la costumbre de mezclarse se impone en 74 de 300 mundos. Si no evolucionan, en 4. [147](../experimentos/147/)
+- **Parásitos que evolucionan.** Empiezan flojos y se vuelven agresivos solos, y entonces la costumbre de mezclarse se impone en 74 de 300 mundos. Si no evolucionan, en 4. [147](../experimentos/147/) Con programas que no pueden cambiar de largo pasa lo mismo: 93 mundos contra 5. [148](../experimentos/148/)
 - **Que todos puedan morir por accidente.** Casi acaba con los estériles, que sin eso se acumulan. [060](../experimentos/060/)
 
 ## Lo que no encaja
