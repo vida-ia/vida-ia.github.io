@@ -2557,6 +2557,21 @@
    "data": [
     "datos/148-results.json"
    ]
+  },
+  {
+   "number": "149",
+   "series": "Convivir con parásitos",
+   "question": "¿Frena la mezcla empezar con programas largos?",
+   "prediction": "Sí. Si a los mismos programas les añado un relleno que nunca se ejecuta, la mezcla se impondría en menos mundos. Y los parásitos matarían a menos víctimas.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/149/",
+   "report": "informes/149.md",
+   "data": []
   }
  ]
 }
