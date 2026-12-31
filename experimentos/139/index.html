@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Los parásitos hacen que convivan más familias? Experimento 139 de vidaIA</title>
-  <meta name="description" content="Predije: Unos pocos, sí. De seis familias, quedarían más con parásitos intermedios que en un mundo sano, y más que con las mismas muertes repartidas al azar. Con parásitos más fuertes quedarían menos que en el mundo sano. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Unos pocos, sí. De seis familias, quedarían más con parásitos intermedios que en un mundo sano, y más que con las mismas muertes repartidas al azar. Con parásitos más fuertes quedarían menos que en el mundo sano. Salió: Unos pocos, sí. A los 2.000 ticks quedan de media 4,7 familias de seis con parásitos intermedios, 4,2 en un mundo sano y 4,0 con las mismas muertes al azar. Con parásitos más fuertes quedan 2,6.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Los parásitos hacen que convivan más familias? Experimento 139 de vidaIA">
-  <meta property="og:description" content="Predije: Unos pocos, sí. De seis familias, quedarían más con parásitos intermedios que en un mundo sano, y más que con las mismas muertes repartidas al azar. Con parásitos más fuertes quedarían menos que en el mundo sano. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Unos pocos, sí. De seis familias, quedarían más con parásitos intermedios que en un mundo sano, y más que con las mismas muertes repartidas al azar. Con parásitos más fuertes quedarían menos que en el mundo sano. Salió: Unos pocos, sí. A los 2.000 ticks quedan de media 4,7 familias de seis con parásitos intermedios, 4,2 en un mundo sano y 4,0 con las mismas muertes al azar. Con parásitos más fuertes quedan 2,6.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/139/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 139</p>
 <h1>¿Los parásitos hacen que convivan más familias?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-31">31 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-31">31 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Unos pocos, sí. De seis familias, quedarían más con parásitos intermedios que en un mundo sano, y más que con las mismas muertes repartidas al azar. Con parásitos más fuertes quedarían menos que en el mundo sano.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Unos pocos, sí. A los 2.000 ticks quedan de media 4,7 familias de seis con parásitos intermedios, 4,2 en un mundo sano y 4,0 con las mismas muertes al azar. Con parásitos más fuertes quedan 2,6.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>No ayuda matar, sino matar al que abunda. Encaja con una explicación de por qué hay tantas especies de árboles en las selvas. Aquí es un retraso y no un equilibrio: las familias se siguen perdiendo, solo que más despacio.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/139.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/139.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/139-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Los parásitos ayudan algo al que es raro y hunden al que es común (133). Entonces ninguna familia debería poder quedarse con todo el mundo, y convivirían más. En ecología es una de las explicaciones de por qué hay tantas especies de árboles en una selva: los enemigos de cada una se acumulan donde abunda. Se conoce como hipótesis de Janzen y Connell. ¿Pasa aquí?</p>
@@ -91,6 +91,34 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 139001 139300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/139-varias-familias/run.ts
 node experiments/139-varias-familias/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la mañana del 2026-12-31 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. En 232 mundos encontré seis programas válidos; pedía 150. <strong>Control positivo:</strong> con las muertes de los de 8 crías repartidas al azar quedan menos familias que en el mundo sano en 231 de 231.</p>
+<ol>
+<li><strong>Intermedios contra sano:</strong> quedan más familias con los parásitos en 158 de 193 mundos, p = 7e-20. Predicción cumplida.</li>
+<li><strong>Intermedios contra sus mismas muertes al azar:</strong> quedan más con los parásitos en 185 de 206, p = 6e-34. Predicción cumplida.</li>
+<li><strong>De 8 crías contra sano:</strong> quedan menos con los parásitos en 201 de 219, p = 3e-40. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Familias que quedan, de seis (media)</th><th scope="col">500 ticks</th><th scope="col">1.000</th><th scope="col">2.000</th><th scope="col">4.000</th></tr></thead>
+<tbody>
+<tr><td>Sano</td><td>5,6</td><td>5,1</td><td>4,2</td><td>3,0</td></tr>
+<tr><td>Intermedios</td><td>5,7</td><td>5,4</td><td><strong>4,7</strong></td><td>3,4</td></tr>
+<tr><td>Sus mismas muertes, al azar</td><td>5,5</td><td>4,9</td><td>4,0</td><td>2,9</td></tr>
+<tr><td>De 8 crías</td><td>3,1</td><td>3,0</td><td><strong>2,6</strong></td><td>2,1</td></tr>
+<tr><td>Sus mismas muertes, al azar</td><td>1,4</td><td>0,7</td><td>0,6</td><td>0,4</td></tr>
+</tbody></table></div>
+<p>En esa última fila, 778 de las 928 partidas ya estaban vacías a los 1.000 ticks. Con los parásitos de 8 crías, 29.</p>
+<p>La otra medida, la que mira también lo repartidas que están, dice lo mismo: a los 2.000 ticks hay más reparto con los intermedios que en el mundo sano en 179 de 231 mundos.</p>
+<h3>Conclusión</h3>
+<p><strong>Unos pocos parásitos hacen que convivan más familias, y demasiados las destruyen.</strong> No es por matar, porque las mismas muertes al azar no conservan nada. Es por matar al que abunda. Encaja con la hipótesis de Janzen y Connell sobre las selvas.</p>
+<p><strong>Es una ventaja modesta y un retraso, no un equilibrio.</strong> Es media familia más de seis, y con los intermedios también se van perdiendo: de 5,7 a los 500 ticks a 3,4 a los 4.000.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que la convivencia dure. Haría falta que llegaran familias nuevas, o mundos más grandes.</li>
+<li>Dónde está el punto bueno. Solo probé dos fuerzas.</li>
+<li>Que en la selva pase por lo mismo. Aquí los parásitos caen en cualquier sitio, y allí importa la distancia.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../138/"><span>Anterior</span>¿Conviene evitar a los parientes?</a><span></span></nav>

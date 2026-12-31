@@ -68,3 +68,37 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 139001 139300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/139-varias-familias/run.ts
 node experiments/139-varias-familias/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la mañana del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. En 232 mundos encontré seis programas válidos; pedía 150. **Control positivo:** con las muertes de los de 8 crías repartidas al azar quedan menos familias que en el mundo sano en 231 de 231.
+
+1. **Intermedios contra sano:** quedan más familias con los parásitos en 158 de 193 mundos, p = 7e-20. Predicción cumplida.
+2. **Intermedios contra sus mismas muertes al azar:** quedan más con los parásitos en 185 de 206, p = 6e-34. Predicción cumplida.
+3. **De 8 crías contra sano:** quedan menos con los parásitos en 201 de 219, p = 3e-40. Predicción cumplida.
+
+| Familias que quedan, de seis (media) | 500 ticks | 1.000 | 2.000 | 4.000 |
+|---|---|---|---|---|
+| Sano | 5,6 | 5,1 | 4,2 | 3,0 |
+| Intermedios | 5,7 | 5,4 | **4,7** | 3,4 |
+| Sus mismas muertes, al azar | 5,5 | 4,9 | 4,0 | 2,9 |
+| De 8 crías | 3,1 | 3,0 | **2,6** | 2,1 |
+| Sus mismas muertes, al azar | 1,4 | 0,7 | 0,6 | 0,4 |
+
+En esa última fila, 778 de las 928 partidas ya estaban vacías a los 1.000 ticks. Con los parásitos de 8 crías, 29.
+
+La otra medida, la que mira también lo repartidas que están, dice lo mismo: a los 2.000 ticks hay más reparto con los intermedios que en el mundo sano en 179 de 231 mundos.
+
+## Conclusión
+
+**Unos pocos parásitos hacen que convivan más familias, y demasiados las destruyen.** No es por matar, porque las mismas muertes al azar no conservan nada. Es por matar al que abunda. Encaja con la hipótesis de Janzen y Connell sobre las selvas.
+
+**Es una ventaja modesta y un retraso, no un equilibrio.** Es media familia más de seis, y con los intermedios también se van perdiendo: de 5,7 a los 500 ticks a 3,4 a los 4.000.
+
+**Lo que no prueba:**
+
+- Que la convivencia dure. Haría falta que llegaran familias nuevas, o mundos más grandes.
+- Dónde está el punto bueno. Solo probé dos fuerzas.
+- Que en la selva pase por lo mismo. Aquí los parásitos caen en cualquier sitio, y allí importa la distancia.

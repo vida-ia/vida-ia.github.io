@@ -2393,15 +2393,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Los parásitos hacen que convivan más familias?",
    "prediction": "Unos pocos, sí. De seis familias, quedarían más con parásitos intermedios que en un mundo sano, y más que con las mismas muertes repartidas al azar. Con parásitos más fuertes quedarían menos que en el mundo sano.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Unos pocos, sí. A los 2.000 ticks quedan de media 4,7 familias de seis con parásitos intermedios, 4,2 en un mundo sano y 4,0 con las mismas muertes al azar. Con parásitos más fuertes quedan 2,6.",
+   "learned": "No ayuda matar, sino matar al que abunda. Encaja con una explicación de por qué hay tantas especies de árboles en las selvas. Aquí es un retraso y no un equilibrio: las familias se siguen perdiendo, solo que más despacio.",
+   "verdict": "acierto",
    "date": "2026-12-31",
    "absence": false,
    "corrected": null,
    "page": "experimentos/139/",
    "report": "informes/139.md",
-   "data": []
+   "data": [
+    "datos/139-results.json"
+   ]
   }
  ]
 }
