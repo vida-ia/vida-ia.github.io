@@ -2455,6 +2455,21 @@
    "data": [
     "datos/142-results.json"
    ]
+  },
+  {
+   "number": "143",
+   "series": "Convivir con parásitos",
+   "question": "¿Y si a los programas les quito lo que no usan?",
+   "prediction": "Harían lo mismo que antes, pero aguantarían mucho peor la mezcla. Y aun sin ese relleno, los que evolucionaron mezclándose la aguantarían algo mejor que los que nunca se mezclaron.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/143/",
+   "report": "informes/143.md",
+   "data": []
   }
  ]
 }
