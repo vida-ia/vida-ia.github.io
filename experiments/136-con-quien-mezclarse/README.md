@@ -66,3 +66,34 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 136001 136300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/136-con-quien-mezclarse/run.ts
 node experiments/136-con-quien-mezclarse/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la mañana del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 299 mundos; pedía 240. **Control positivo:** con parásitos agresivos, mezclarse con cualquiera gana a no mezclarse en 258 de 281 mundos, p = 2e-51.
+
+1. **Con cualquiera contra sola,** con parásitos de 8 crías: gana con cualquiera en 241 de 290 mundos, p = 1e-31. Predicción cumplida.
+2. **Con cualquiera contra en familia:** gana con cualquiera en 250 de 289, p = 8e-39. Predicción cumplida.
+3. **¿Es por los parásitos? Sí.** Esa ventaja es mayor con ellos que sin ellos en 269 de 295, p = 5e-52. Predicción cumplida.
+
+| Parte del mundo a los 1.000 ticks (media) | Sin parásitos | 8 crías | Agresivos |
+|---|---|---|---|
+| Sola | 13 % | 14 % | 12 % |
+| En familia | 13 % | 15 % | 16 % |
+| Con cualquiera | 10 % | **38 %** | **43 %** |
+
+**Sin parásitos es al revés:** mezclarse con cualquiera gana a no mezclarse solo en 92 de 291 mundos, y a hacerlo en familia en 100 de 292.
+
+**En familia acaba sirviendo de algo, pero tarde.** Con 8 crías gana a no mezclarse en 146 de 290 mundos a los 1.000 ticks, y en 175 de 287 a los 2.000. Puede ser que la familia necesite tiempo para tener diferencias que mezclar. Es una secundaria, sin umbral fijado.
+
+## Conclusión
+
+**Con parásitos, a un programa raro que crece le conviene mezclarse, y con extraños.** Mezclar copias con copias no cambia nada. Los extraños traen trozos distintos que además ya funcionan en alguien (132).
+
+**Sin parásitos, los extraños estorban.** El mismo trozo ajeno que hace distinto a un hijo a veces lo estropea.
+
+**Lo que no prueba:**
+
+- Que lo que ayuda sea solo la variedad. Los extraños también traen trozos buenos.
+- Que siga siendo «la familia» del principio. Se cuenta por la línea materna, y tras muchas mezclas puede quedar poco del programa original.

@@ -890,7 +890,7 @@ export const SERIES: readonly Series[] = [
       'Mezclarse con otro padre es la otra defensa. Quien se mezcla casi no se alarga, y a quien ya va disfrazado no le compensa mezclarse. Si las dos pueden aparecer solas, la que llega antes tiene ventaja.',
       'Los parásitos van siempre un paso por detrás: entrarían mejor en los programas de hace un rato que en los de ahora. Huir no es todo, porque mientras tanto los programas también mejoran en otras cosas.',
       'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Con unos parásitos intermedios, el peligro empieza entre el 5 y el 10 % del mundo. El problema es ser muchos e iguales: una familia que crece y va cambiando aguanta mejor. Que los parásitos olviden a una familia de copias solo le da una tregua. Y mezclarse compensa más cuando hay poca variedad.',
-      'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta.',
+      'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta. Con parásitos conviene que sea con extraños: mezclar copias con copias no cambia nada.',
     ],
     entries: [
       {
@@ -1071,11 +1071,11 @@ export const SERIES: readonly Series[] = [
         learned: 'El olvido solo da una tregua. A los 250 ticks todavía da igual ser copias, y a los 500 ya se paga: en cuanto un parásito aprende a entrar en un miembro, puede entrar en todos. Bastaba con que un 3 % de los parásitos conociera a la familia.',
       },
       {
-        id: '136-con-quien-mezclarse', verdict: 'en-marcha', date: '2026-12-31',
+        id: '136-con-quien-mezclarse', verdict: 'acierto', date: '2026-12-31',
         question: 'Si eres raro, ¿con quién conviene mezclarse?',
         prediction: 'Con extraños. Con parásitos, a la familia de un programa raro le iría mejor mezclando una de cada diez crías con cualquiera que no mezclándose nunca, y también mejor que mezclándose solo entre ella. Y eso último pesaría más que sin parásitos.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Con extraños. Con parásitos de 8 crías, a la familia le va mejor mezclándose con cualquiera que no haciéndolo en 241 de 290 mundos, y mejor que haciéndolo solo en familia en 250 de 289. A los 1.000 ticks tiene de media el 38 % del mundo, contra el 14 % y el 15 %.',
+        learned: 'Mezclar copias con copias no cambia nada. Los extraños traen trozos distintos que ya funcionan en alguien. Sin parásitos es al revés: ahí el trozo ajeno estorba más de lo que ayuda.',
       },
     ],
   },

@@ -61,6 +61,16 @@ Al azar también le ayuda ser distinto, pero rompe demasiado. La mezcla usa troz
 
 **Compensa más si hay poca variedad.** Con parásitos menos agresivos, si el mundo empieza con 10 programas distintos, al poco rato los que se mezclan son el 77 % de los vivos. Si empieza con 40, el 40 %. Con pocos programas todos son comunes, y ser común es lo que mata. [130](../experimentos/130/) y [131](../experimentos/131/)
 
+**Conviene hacerlo con extraños.** Un programa raro empieza siendo uno de cada veinte, y una de cada diez crías de su familia se mezcla. Esto tiene de media la familia a los 1.000 ticks: [136](../experimentos/136/)
+
+| La familia se mezcla | Sin parásitos | Con parásitos de 8 crías |
+|---|---|---|
+| Nunca | 13 % del mundo | 14 % |
+| Solo entre ella | 13 % | 15 % |
+| Con cualquiera | 10 % | 38 % |
+
+Mezclar copias con copias no cambia nada.
+
 **Llegar antes da ventaja.** Si la costumbre de mezclarse puede aparecer desde el principio, se impone en 350 de 542 partidas. Si llega cuando los programas ya se han alargado, en 231. [119](../experimentos/119/)
 
 **Deja a los parásitos sin blanco.** Con un solo padre, de cada mil intentos entrarían 5,8 en los programas de ahora y 18,6 en los de hace un rato: van un paso por detrás. Mezclándose, entraría 1 en los de ahora y 0,7 en los de hace un rato. [127](../experimentos/127/)
