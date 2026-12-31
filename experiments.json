@@ -2217,6 +2217,21 @@
    "data": [
     "datos/128-results.json"
    ]
+  },
+  {
+   "number": "129",
+   "series": "Convivir con parásitos",
+   "question": "¿Protege ser raro?",
+   "prediction": "Sí. Con parásitos, un programa que empieza siendo uno de cada diez ganaría terreno en la mayoría de los mundos, sea cual sea de los dos que comparo. Y ganaría más que si no hubiera parásitos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/129/",
+   "report": "informes/129.md",
+   "data": []
   }
  ]
 }
