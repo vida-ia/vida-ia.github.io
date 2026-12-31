@@ -2353,6 +2353,21 @@
    "data": [
     "datos/136-results.json"
    ]
+  },
+  {
+   "number": "137",
+   "series": "Convivir con parásitos",
+   "question": "¿Conviene elegir pareja parecida o distinta?",
+   "prediction": "Con parásitos, ninguna de las dos. Elegir a la más parecida de diez, que en un mundo sano gana a no elegir, perdería con parásitos en la mayoría de los mundos. Elegir a la más distinta también perdería.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/137/",
+   "report": "informes/137.md",
+   "data": []
   }
  ]
 }
