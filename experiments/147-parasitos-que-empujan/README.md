@@ -63,3 +63,35 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 147001 147300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/147-parasitos-que-empujan/run.ts
 node experiments/147-parasitos-que-empujan/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la noche del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 300 mundos; pedía 240. **Control positivo:** el número de los que evolucionan acaba por encima del que no hace nada en 298 de 300.
+
+1. **¿Empujan a mezclarse? Sí.** La mezcla se impone en 74 mundos con parásitos que evolucionan y en 4 con los que no. En los 70 donde se impone con uno solo, siempre es con los que evolucionan, p = 2e-21. Predicción cumplida.
+2. **¿Es lo normal? No.** Con los que evolucionan, los que se mezclan son menos de la mitad en 226 de 300, p = 5e-19. Predicción cumplida.
+
+**Los mundos se parten en dos.** Cuántos hay según la parte que se mezcla:
+
+| Parte que se mezcla | Hasta 10 % | 10 a 30 % | 30 a 50 % | 50 a 70 % | Más del 70 % |
+|---|---|---|---|---|---|
+| Con parásitos que evolucionan | 131 | 44 | 51 | 41 | 33 |
+| Con los que no | 139 | 135 | 22 | 3 | 1 |
+
+**Secundarias, sin umbral:**
+
+- **De media también suben,** pero poco: 14 % contra 12 % en la mediana, y más con los que evolucionan en 203 de 300 mundos. En el ensayo no se veía.
+- **La longitud encaja con mi sospecha.** Donde la mezcla se impone, los programas miden 18 instrucciones, y donde no, 29. Con parásitos que no evolucionan, 19. Entre mundos, cuanto más largos menos se mezclan: correlación de -0,71.
+
+## Conclusión
+
+**Los parásitos que evolucionan hacen que la mezcla se imponga en uno de cada cuatro mundos.** Nadie eligió la agresividad: empezaron flojos, se volvieron peores solos y con eso cambió lo que les convenía a sus víctimas.
+
+**En los demás mundos gana un solo padre, y lo acompañan programas más largos.** Encaja con lo de antes: hay dos defensas contra lo mismo, y la que se instala estorba a la otra.
+
+**Lo que no prueba:**
+
+- Que alargarse sea la razón de que la mezcla no se imponga. Quien se mezcla conserva el largo de su madre, así que las dos cosas van juntas en cualquier caso.
+- Que el reparto sea definitivo. A los 24.000 ticks los parásitos seguían empeorando.

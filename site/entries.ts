@@ -892,7 +892,7 @@ export const SERIES: readonly Series[] = [
       'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Con unos parásitos intermedios, el peligro empieza entre el 5 y el 10 % del mundo. El problema es ser muchos e iguales: una familia que crece y va cambiando aguanta mejor. Que los parásitos olviden a una familia de copias solo le da una tregua. Y mezclarse compensa más cuando hay poca variedad.',
       'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta. Con parásitos conviene que sea con extraños: mezclar copias con copias no cambia nada. Y elegir a la pareja más parecida, que en un mundo sano conviene, ahí deja de convenir. Evitar solo a los casi iguales sí ayuda, por poco.',
       'También cambian quién convive con quién. Unos pocos parásitos castigan a la familia que más abunda, y así duran más familias distintas en el mismo mundo. Demasiados acaban con más de la mitad.',
-      'La agresividad la elegía yo hasta el 144. Cuando la heredan, los parásitos se vuelven cada vez más dañinos. Si serlo les acorta la vida, se quedan en un punto intermedio que se puede calcular.',
+      'La agresividad la elegía yo hasta el 144. Cuando la heredan, los parásitos se vuelven cada vez más dañinos. Si serlo les acorta la vida, se quedan en un punto intermedio que se puede calcular. Y al volverse peores empujan a sus víctimas a mezclarse en uno de cada cuatro mundos.',
     ],
     entries: [
       {
@@ -1150,11 +1150,11 @@ export const SERIES: readonly Series[] = [
         learned: 'El punto se mueve con el precio, y se mueve adonde dice la cuenta. No fue suerte. Donde más se desvía es con el precio alto: quedan muy pocos parásitos, muchos llegados de fuera, y la cuenta supone que se mantienen solos.',
       },
       {
-        id: '147-parasitos-que-empujan', verdict: 'en-marcha', date: '2026-12-31',
+        id: '147-parasitos-que-empujan', verdict: 'acierto', date: '2026-12-31',
         question: '¿Los parásitos que evolucionan hacen rentable mezclarse?',
         prediction: 'En algunos mundos. Con parásitos que empiezan flojos y pueden volverse más agresivos, la costumbre de mezclarse se impondría en más mundos que si no evolucionan. Pero no sería lo normal: en la mayoría seguiría ganando tener un solo padre.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Sí, en uno de cada cuatro. La mezcla se impone en 74 de 300 mundos con parásitos que evolucionan y en 4 con los que no. En los otros 226 sigue ganando tener un solo padre.',
+        learned: 'Nadie eligió la agresividad: los parásitos se volvieron peores solos, y con eso cambió lo que les convenía a sus víctimas. Donde la mezcla no se impone, los programas son más largos: 29 instrucciones contra 18. Encaja con que alargarse sea la otra defensa, pero no lo prueba.',
       },
     ],
   },
