@@ -1106,6 +1106,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. A la mezcla le va mejor con los programas largos en 182 de 296 mundos: el 20 % de los vivos, contra el 11 % con los cortos. Pero sigue perdiendo en 280 de 300.',
         learned: 'Que mis programas sean cortos explica solo una parte de por qué la mezcla pierde sin parásitos. Tampoco prueba que la causa sea la longitud: son dos evoluciones distintas. El efecto salió bastante menor que en el ensayo.',
       },
+      {
+        id: '141-relleno-contra-la-mezcla', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Basta con ser largo para que la mezcla rompa menos?',
+        prediction: 'Sí. Sin parásitos, a los que se mezclan les iría mejor si a los mismos programas les añado 120 instrucciones que nunca se ejecutan. Aun así perderían contra los de un solo padre.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
