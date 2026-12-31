@@ -2172,15 +2172,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Qué hace que deje de compensar, ser largo o ser distinto?",
    "prediction": "Las dos cosas. Un relleno más compensaría menos si los programas ya son largos, y menos todavía si además son distintos entre sí. Con copias de un solo programa largo, volvería a compensar.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Un relleno más gana en 266 de 290 mundos si los programas son cortos, en 77 de 291 si ya son largos pero con el mismo relleno, y en 7 si cada uno lleva el suyo. Con copias de un solo programa largo, gana en los 291.",
+   "learned": "Alargarse deja de compensar cuando los programas ya son largos y distintos unos de otros. Ser largo no basta: si todos son copias, vuelve a compensar siempre. Las copias son un caso extremo que no se da solo.",
+   "verdict": "acierto",
    "date": "2026-12-31",
    "absence": false,
    "corrected": null,
    "page": "experimentos/126/",
    "report": "informes/126.md",
-   "data": []
+   "data": [
+    "datos/126-results.json"
+   ]
   }
  ]
 }

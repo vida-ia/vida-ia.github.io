@@ -7,11 +7,11 @@
 <link rel="self" href="https://vida-ia.github.io/feed.xml"/>
 <updated>2026-12-31T00:00:00Z</updated>
 <entry>
-<id>https://vida-ia.github.io/experimentos/126/#prediccion</id>
-<title>126: ¿Qué hace que deje de compensar, ser largo o ser distinto? En marcha</title>
+<id>https://vida-ia.github.io/experimentos/126/</id>
+<title>126: ¿Qué hace que deje de compensar, ser largo o ser distinto? Se cumplió</title>
 <link href="https://vida-ia.github.io/experimentos/126/"/>
 <updated>2026-12-31T00:00:00Z</updated>
-<summary>Predije: Las dos cosas. Un relleno más compensaría menos si los programas ya son largos, y menos todavía si además son distintos entre sí. Con copias de un solo programa largo, volvería a compensar.</summary>
+<summary>Predije: Las dos cosas. Un relleno más compensaría menos si los programas ya son largos, y menos todavía si además son distintos entre sí. Con copias de un solo programa largo, volvería a compensar. Salió: Las dos cosas. Un relleno más gana en 266 de 290 mundos si los programas son cortos, en 77 de 291 si ya son largos pero con el mismo relleno, y en 7 si cada uno lleva el suyo. Con copias de un solo programa largo, gana en los 291.</summary>
 </entry>
 <entry>
 <id>https://vida-ia.github.io/experimentos/125/</id>

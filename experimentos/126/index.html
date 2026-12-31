@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Qué hace que deje de compensar, ser largo o ser distinto? Experimento 126 de vidaIA</title>
-  <meta name="description" content="Predije: Las dos cosas. Un relleno más compensaría menos si los programas ya son largos, y menos todavía si además son distintos entre sí. Con copias de un solo programa largo, volvería a compensar. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Las dos cosas. Un relleno más compensaría menos si los programas ya son largos, y menos todavía si además son distintos entre sí. Con copias de un solo programa largo, volvería a compensar. Salió: Las dos cosas. Un relleno más gana en 266 de 290 mundos si los programas son cortos, en 77 de 291 si ya son largos pero con el mismo relleno, y en 7 si cada uno lleva el suyo. Con copias de un solo programa largo, gana en los 291.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Qué hace que deje de compensar, ser largo o ser distinto? Experimento 126 de vidaIA">
-  <meta property="og:description" content="Predije: Las dos cosas. Un relleno más compensaría menos si los programas ya son largos, y menos todavía si además son distintos entre sí. Con copias de un solo programa largo, volvería a compensar. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Las dos cosas. Un relleno más compensaría menos si los programas ya son largos, y menos todavía si además son distintos entre sí. Con copias de un solo programa largo, volvería a compensar. Salió: Las dos cosas. Un relleno más gana en 266 de 290 mundos si los programas son cortos, en 77 de 291 si ya son largos pero con el mismo relleno, y en 7 si cada uno lleva el suyo. Con copias de un solo programa largo, gana en los 291.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/126/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 126</p>
 <h1>¿Qué hace que deje de compensar, ser largo o ser distinto?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-31">31 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-31">31 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Las dos cosas. Un relleno más compensaría menos si los programas ya son largos, y menos todavía si además son distintos entre sí. Con copias de un solo programa largo, volvería a compensar.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Un relleno más gana en 266 de 290 mundos si los programas son cortos, en 77 de 291 si ya son largos pero con el mismo relleno, y en 7 si cada uno lleva el suyo. Con copias de un solo programa largo, gana en los 291.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Alargarse deja de compensar cuando los programas ya son largos y distintos unos de otros. Ser largo no basta: si todos son copias, vuelve a compensar siempre. Las copias son un caso extremo que no se da solo.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/126.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/126.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/126-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Tras convivir con parásitos, alargarse más ya no compensa (125). En ese tiempo los programas se vuelven dos cosas a la vez: más largos y más distintos entre sí. ¿Cuál de las dos quita las ganas de seguir?</p>
@@ -89,6 +89,33 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 126001 126300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/126-largo-o-distinto/run.ts
 node experiments/126-largo-o-distinto/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la madrugada del 2026-12-31 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 291 mundos; pedía 240. <strong>Control positivo:</strong> en los cortos un relleno más gana en 266 de 290, p = 8e-53.</p>
+<ol>
+<li><strong>¿Cuenta ser distinto? Sí.</strong> Un relleno más compensa más en los largos con lo mismo que en los largos y distintos en 211 de 238 mundos, p = 2e-36. En los otros 53 empatan. Predicción cumplida.</li>
+<li><strong>¿Cuenta ser largo? Sí.</strong> Compensa más en los cortos que en los largos con lo mismo en 281 de 287, p = 6e-75. Predicción cumplida.</li>
+<li><strong>¿Vuelve a compensar si les quito lo distintos? Sí.</strong> En las copias de uno crecido gana en los 291 mundos, p = 5e-88. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Programas de partida</th><th scope="col">Un relleno más gana</th><th scope="col">Su parte al final, mediana</th></tr></thead>
+<tbody>
+<tr><td>Cortos</td><td><strong>266 de 290</strong></td><td>99 %</td></tr>
+<tr><td>Largos con lo mismo</td><td><strong>77 de 291</strong></td><td>16 %</td></tr>
+<tr><td>Largos y distintos</td><td><strong>7 de 291</strong></td><td>0 %</td></tr>
+<tr><td>Crecidos</td><td>16 de 291</td><td>2 %</td></tr>
+<tr><td>Copias de uno crecido</td><td><strong>291 de 291</strong></td><td>100 %</td></tr>
+</tbody></table></div>
+<h3>Conclusión</h3>
+<p><strong>Deja de compensar por las dos cosas.</strong> Ser largo ya quita buena parte de la ventaja, y ser además distinto de los demás quita casi toda la que queda.</p>
+<p><strong>Ser largo no basta por sí solo.</strong> Las copias de uno crecido son largas, y ahí alargarse compensa siempre. Lo que les falta es ser distintas.</p>
+<p><strong>Encaja con el 116.</strong> Quien se mezcla con otro padre casi no se alarga, y mezclarse también hace distintos a los hijos. No es una prueba nueva de aquello, pero apunta a lo mismo.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Cuál de las dos pesa más en un mundo natural. Las copias son un extremo que no se da solo.</li>
+<li>Por qué ser largo protege aunque el relleno sea igual en todos. Puede ser que al parásito le cueste más aprender un programa largo.</li>
+<li>Que baste con esto para que paren: también cuenta lo que cuesta ser largo (124).</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../125/"><span>Anterior</span>¿Paran porque alargarse más ya no compensa?</a><span></span></nav>
