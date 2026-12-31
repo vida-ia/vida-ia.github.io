@@ -2370,6 +2370,21 @@
    "data": [
     "datos/137-results.json"
    ]
+  },
+  {
+   "number": "138",
+   "series": "Convivir con parásitos",
+   "question": "¿Conviene evitar a los parientes?",
+   "prediction": "Con parásitos sí, un poco. Rechazar solo a las parejas casi iguales ganaría a no elegir en la mayoría de los mundos, y le iría mejor que sin parásitos. En el ensayo el efecto es pequeño, así que puede quedarse en nada.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/138/",
+   "report": "informes/138.md",
+   "data": []
   }
  ]
 }

@@ -1,3 +1,4 @@
+import { KIN } from './config.js';
                                              
 import { OP } from './genome.js';
                                           
@@ -323,7 +324,13 @@ export class World {
       // Until the turn ends, the list of the living still holds those who just died.
       if (met === parent || (!breeders && !met.alive)) continue;
       if (this.config.mixBlind || keeps === 'first') return met;
-      const value = likeness(parent.genome, met.genome) * (keeps === 'unlike' ? -1 : 1);
+      const alike = likeness(parent.genome, met.genome);
+      if (keeps === 'stranger') {
+        if (alike < KIN) return met;
+        best ??= met;
+        continue;
+      }
+      const value = keeps === 'unlike' ? -alike : alike;
       if (value > highest) [best, highest] = [met, value];
     }
     return best;
