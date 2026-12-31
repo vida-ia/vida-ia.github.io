@@ -53,3 +53,18 @@ test('the learned key is the program of the host, hosts too different are safe a
   assert.equal(strange.step(() => host).size, 0);
   assert.equal(strange.all.length, 1);
 });
+
+test('with a price, the more young it leaves the sooner it dies, and those that leave none die too', () => {
+  const lost = (brood: number, more: Partial<Rules>) => {
+    const parasites = new Spreading({ ...rules, most: 20_000, death: 0.1, ...more }, Array.from({ length: 10_000 }, () => one(brood)[0]), new Rng(1));
+    parasites.step(() => null);
+    return 1 - parasites.all.length / 10_000;
+  };
+  const near = (got: number, wanted: number) => assert.ok(Math.abs(got - wanted) < 0.02, `${got} is not ${wanted}`);
+  near(lost(10, {}), 0.1);
+  near(lost(5, { price: 5 }), 0.1);
+  near(lost(10, { price: 5 }), 0.25);
+  near(lost(0, { price: 5 }), 0.05);
+  // A number that does nothing costs nothing.
+  near(lost(10, { price: 5, fixed: 5 }), 0.1);
+});

@@ -27,6 +27,8 @@ export interface Rules {
   height: number;
   /** If given, all leave so many young, and the number that they inherit does nothing. */
   fixed?: number;
+  /** If given, leaving more young shortens life. Half of `death` is for all; the other half grows with the square of the young, and is whole for those that leave so many. */
+  price?: number;
 }
 
 /** Like the parasites of experiment 102, but how many young each one leaves is inherited, and they can stay near where they were born. */
@@ -56,12 +58,12 @@ export class Spreading {
 
   /** One tick; returns the cells of the hosts that die. */
   step(hostAt: (cell: number) => Genome | null): Set<number> {
-    const { fit, death, learn, most, fixed } = this.#rules;
+    const { fit, death, learn, most, fixed, price } = this.#rules;
     const rng = this.#rng;
     const next: Parasite[] = [];
     const dead = new Set<number>();
     for (const { key, brood, cell: from } of this.all) {
-      if (rng.chance(death)) continue;
+      if (rng.chance(price ? (death * (1 + ((fixed ?? brood) / price) ** 2)) / 2 : death)) continue;
       const cell = this.#move(from);
       const host = dead.has(cell) ? null : hostAt(cell);
       // Differences that it gets over this time: at least d with a chance of fit to the power of d.

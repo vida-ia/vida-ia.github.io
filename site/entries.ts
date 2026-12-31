@@ -1135,6 +1135,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las tres cosas. De 5 crías por víctima pasan a 9,6, por encima de la marca en 297 de 299 mundos, y quedan menos víctimas vivas en 251. Si solo caen cerca suben algo menos, hasta 9,0.',
         learned: 'A cada parásito le conviene dejar más crías, aunque así queden menos víctimas para todos. Vivir en vecindad los contiene poco. Aquí ser más dañino no cuesta nada, y en la naturaleza ese precio es lo que suele frenarlos.',
       },
+      {
+        id: '145-el-precio-de-ser-danino', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Dónde se paran los parásitos si ser agresivo tiene un precio?',
+        prediction: 'En un punto intermedio. Si dejar más crías les acorta la vida, los que empiezan dejando 3 subirían y los que empiezan dejando 12 bajarían. Y los primeros se pararían entre 5,1 y 7,1, cerca de las 6,1 que da una cuenta hecha de antemano.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
