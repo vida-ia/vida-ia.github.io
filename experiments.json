@@ -2461,15 +2461,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Y si a los programas les quito lo que no usan?",
    "prediction": "Harían lo mismo que antes, pero aguantarían mucho peor la mezcla. Y aun sin ese relleno, los que evolucionaron mezclándose la aguantarían algo mejor que los que nunca se mezclaron.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Sin el relleno, los que se mezclan pasan del 43 % de los vivos al 4 %, y les va peor en 286 de 299 mundos. Y aun sin él, les va mejor si evolucionaron mezclándose en 226 de 300.",
+   "learned": "La costumbre de mezclarse protege de dos maneras: con relleno, que es lo que más pesa, y con una parte viva que también aguanta mejor. Ninguna hace que mezclarse compense sin parásitos. Solo hacen que duela menos.",
+   "verdict": "acierto",
    "date": "2026-12-31",
    "absence": false,
    "corrected": null,
    "page": "experimentos/143/",
    "report": "informes/143.md",
-   "data": []
+   "data": [
+    "datos/143-results.json"
+   ]
   }
  ]
 }

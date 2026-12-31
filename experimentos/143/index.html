@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Y si a los programas les quito lo que no usan? Experimento 143 de vidaIA</title>
-  <meta name="description" content="Predije: Harían lo mismo que antes, pero aguantarían mucho peor la mezcla. Y aun sin ese relleno, los que evolucionaron mezclándose la aguantarían algo mejor que los que nunca se mezclaron. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Harían lo mismo que antes, pero aguantarían mucho peor la mezcla. Y aun sin ese relleno, los que evolucionaron mezclándose la aguantarían algo mejor que los que nunca se mezclaron. Salió: Las dos cosas. Sin el relleno, los que se mezclan pasan del 43 % de los vivos al 4 %, y les va peor en 286 de 299 mundos. Y aun sin él, les va mejor si evolucionaron mezclándose en 226 de 300.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Y si a los programas les quito lo que no usan? Experimento 143 de vidaIA">
-  <meta property="og:description" content="Predije: Harían lo mismo que antes, pero aguantarían mucho peor la mezcla. Y aun sin ese relleno, los que evolucionaron mezclándose la aguantarían algo mejor que los que nunca se mezclaron. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Harían lo mismo que antes, pero aguantarían mucho peor la mezcla. Y aun sin ese relleno, los que evolucionaron mezclándose la aguantarían algo mejor que los que nunca se mezclaron. Salió: Las dos cosas. Sin el relleno, los que se mezclan pasan del 43 % de los vivos al 4 %, y les va peor en 286 de 299 mundos. Y aun sin él, les va mejor si evolucionaron mezclándose en 226 de 300.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/143/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 143</p>
 <h1>¿Y si a los programas les quito lo que no usan?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-31">31 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-31">31 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Harían lo mismo que antes, pero aguantarían mucho peor la mezcla. Y aun sin ese relleno, los que evolucionaron mezclándose la aguantarían algo mejor que los que nunca se mezclaron.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Sin el relleno, los que se mezclan pasan del 43 % de los vivos al 4 %, y les va peor en 286 de 299 mundos. Y aun sin él, les va mejor si evolucionaron mezclándose en 226 de 300.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>La costumbre de mezclarse protege de dos maneras: con relleno, que es lo que más pesa, y con una parte viva que también aguanta mejor. Ninguna hace que mezclarse compense sin parásitos. Solo hacen que duela menos.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/143.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/143.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/143-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 142, los programas que evolucionaron mezclándose aguantaban mejor la mezcla, y tenían menos instrucciones vivas y más relleno. ¿Aguantan <strong>por</strong> ese relleno? Se lo quito a todos y miro si la ventaja sigue.</p>
@@ -91,6 +91,31 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 143001 143300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/143-sin-relleno/run.ts
 node experiments/143-sin-relleno/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la tarde del 2026-12-31 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 300 mundos; pedía 240. <strong>Control positivo:</strong> se repite el 142. Con los programas enteros, a la mezcla le va mejor con costumbre en 244 de 299.</p>
+<ol>
+<li><strong>¿Aguantan por el relleno? Sí.</strong> Con costumbre, a la mezcla le va mejor con los enteros que sin relleno en 286 de 299 mundos, p = 4e-68. Predicción cumplida.</li>
+<li><strong>¿Queda algo de la costumbre sin él? Sí.</strong> Sin relleno, a los 250 ticks, le va mejor con costumbre en 226 de 300, p = 5e-19. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Parte de los vivos que se mezcla (mediana)</th><th scope="col">Longitud</th><th scope="col">A los 250 ticks</th><th scope="col">A los 1.000</th></tr></thead>
+<tbody>
+<tr><td>Con costumbre, enteros</td><td>251</td><td>48,0 %</td><td><strong>42,9 %</strong></td></tr>
+<tr><td>Con costumbre, sin relleno</td><td>22</td><td><strong>35,9 %</strong></td><td><strong>4,3 %</strong></td></tr>
+<tr><td>Sin costumbre, enteros</td><td>164,5</td><td>40,0 %</td><td>19,4 %</td></tr>
+<tr><td>Sin costumbre, sin relleno</td><td>29</td><td><strong>19,6 %</strong></td><td>0,3 %</td></tr>
+</tbody></table></div>
+<p><strong>Secundarias, sin umbral:</strong> quitar el relleno también hunde a la mezcla en la población sin costumbre, en 257 de 271 mundos a los 1.000 ticks. Y sin relleno, la costumbre sigue ayudando a los 1.000 ticks, en 205 de 277.</p>
+<p><strong>El ensayo se quedaba corto en la segunda:</strong> allí la costumbre ayudaba en 12 de 20.</p>
+<h3>Conclusión</h3>
+<p><strong>La costumbre de mezclarse protege de dos maneras.</strong> La que más pesa es el relleno: los mismos programas, haciendo lo mismo, casi no aguantan la mezcla si se lo quito. La otra está en la parte viva, que también aguanta mejor.</p>
+<p><strong>Ninguna de las dos hace que mezclarse compense.</strong> Solo hacen que duela menos.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Qué tiene esa parte viva. Es más corta (22 instrucciones contra 29), y puede que también esté mejor colocada o que se parezca más a la de los demás.</li>
+<li>Que el relleno haya aparecido *para* proteger. Pudo acumularse porque alargarse es gratis.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../142/"><span>Anterior</span>¿Compensa mezclarse si los programas son largos y ya tienen costumbre?</a><span></span></nav>

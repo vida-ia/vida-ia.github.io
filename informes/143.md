@@ -68,3 +68,34 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 143001 143300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/143-sin-relleno/run.ts
 node experiments/143-sin-relleno/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la tarde del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 300 mundos; pedía 240. **Control positivo:** se repite el 142. Con los programas enteros, a la mezcla le va mejor con costumbre en 244 de 299.
+
+1. **¿Aguantan por el relleno? Sí.** Con costumbre, a la mezcla le va mejor con los enteros que sin relleno en 286 de 299 mundos, p = 4e-68. Predicción cumplida.
+2. **¿Queda algo de la costumbre sin él? Sí.** Sin relleno, a los 250 ticks, le va mejor con costumbre en 226 de 300, p = 5e-19. Predicción cumplida.
+
+| Parte de los vivos que se mezcla (mediana) | Longitud | A los 250 ticks | A los 1.000 |
+|---|---|---|---|
+| Con costumbre, enteros | 251 | 48,0 % | **42,9 %** |
+| Con costumbre, sin relleno | 22 | **35,9 %** | **4,3 %** |
+| Sin costumbre, enteros | 164,5 | 40,0 % | 19,4 % |
+| Sin costumbre, sin relleno | 29 | **19,6 %** | 0,3 % |
+
+**Secundarias, sin umbral:** quitar el relleno también hunde a la mezcla en la población sin costumbre, en 257 de 271 mundos a los 1.000 ticks. Y sin relleno, la costumbre sigue ayudando a los 1.000 ticks, en 205 de 277.
+
+**El ensayo se quedaba corto en la segunda:** allí la costumbre ayudaba en 12 de 20.
+
+## Conclusión
+
+**La costumbre de mezclarse protege de dos maneras.** La que más pesa es el relleno: los mismos programas, haciendo lo mismo, casi no aguantan la mezcla si se lo quito. La otra está en la parte viva, que también aguanta mejor.
+
+**Ninguna de las dos hace que mezclarse compense.** Solo hacen que duela menos.
+
+**Lo que no prueba:**
+
+- Qué tiene esa parte viva. Es más corta (22 instrucciones contra 29), y puede que también esté mejor colocada o que se parezca más a la de los demás.
+- Que el relleno haya aparecido *para* proteger. Pudo acumularse porque alargarse es gratis.
