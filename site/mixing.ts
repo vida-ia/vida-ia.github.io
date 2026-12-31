@@ -51,6 +51,8 @@ Las dos enfermedades matan al mismo ritmo. Lo que cambia es a quién. Al mezclar
 
 **Llegar antes da ventaja.** Si la costumbre de mezclarse puede aparecer desde el principio, se impone en 350 de 542 partidas. Si llega cuando los programas ya se han alargado, en 231. [119](../experimentos/119/)
 
+**Deja a los parásitos sin blanco.** Con un solo padre, de cada mil intentos entrarían 5,8 en los programas de ahora y 18,6 en los de hace un rato: van un paso por detrás. Mezclándose, entraría 1 en los de ahora y 0,7 en los de hace un rato. [127](../experimentos/127/)
+
 ## Cómo empieza y cómo se queda
 
 **Puede extenderse desde pocos.** Con los parásitos que copian, si empieza mezclándose uno de cada veinte, acaban siendo mayoría en 157 de 590 partidas. Un grupo igual que solo lleva una marca lo consigue en 26 de 583. Lo más probable sigue siendo que desaparezcan. [103](../experimentos/103/)

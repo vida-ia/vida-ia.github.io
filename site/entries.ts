@@ -890,7 +890,8 @@ export const SERIES: readonly Series[] = [
       'Y los programas lo acumulan ellos solos, pero solo si el parásito lo ve. Si no, crecen por la parte que sí mira.',
       'Quien se mezcla con otro padre casi no se alarga, aunque haya parásitos. No le conviene: mezclarse ya lo hace distinto, y el disfraz le pesa más de lo que lo protege. Y al revés: a quien ya va disfrazado no le compensa mezclarse.',
       'Si las dos defensas pueden aparecer solas, la que llega antes tiene ventaja.',
-      'Cuanto más aprietan los parásitos, más se alargan los programas, poco a poco. Con los más flojos no lo veo. Que se paren en unas 30 instrucciones es una regla de mi mundo: sin ella crecen algo más, y luego suelen parar. Para entonces, alargarse más ya no compensa, porque ya son largos y distintos unos de otros. El disfraz también protege con parásitos menos agresivos, pero ahí solo compensa lo que pesa en la mitad de los mundos.',
+      'Cuanto más aprietan los parásitos, más se alargan los programas, poco a poco. Con los más flojos no lo veo. Que se paren en unas 30 instrucciones es una regla de mi mundo: sin ella crecen algo más, y luego suelen parar. Para entonces, alargarse más ya no compensa, porque ya son largos y distintos unos de otros.',
+      'Los parásitos van siempre un paso por detrás: entrarían mejor en los programas de hace un rato que en los de ahora. Si los programas se mezclan, casi no entran en ninguno. El disfraz también protege con parásitos menos agresivos, pero ahí solo compensa lo que pesa en la mitad de los mundos.',
     ],
     entries: [
       {
@@ -1008,11 +1009,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Alargarse deja de compensar cuando los programas ya son largos y distintos unos de otros. Ser largo no basta: si todos son copias, vuelve a compensar siempre. Las copias son un caso extremo que no se da solo.',
       },
       {
-        id: '127-un-paso-por-detras', verdict: 'en-marcha', date: '2026-12-31',
+        id: '127-un-paso-por-detras', verdict: 'acierto', date: '2026-12-31',
         question: '¿Van los parásitos un paso por detrás?',
         prediction: 'Sí. Entrarían más fácil en los programas de hace 500 ticks que en los de ahora, porque los programas huyen de ellos. A unos parásitos que no matan no les pasaría tanto. Y si los programas se mezclan, los de ahora serían todavía más difíciles.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Las tres cosas. De cada mil intentos, entrarían 18,6 en los programas de hace 500 ticks y 5,8 en los de ahora, y pasa en 280 de 282 mundos. A unos parásitos que no matan les va igual o mejor contra los de ahora. Si los programas se mezclan, entraría 1.',
+        learned: 'Los parásitos corren detrás de los programas y no los alcanzan. No es solo que el tiempo pase: los programas se alejan porque quedarse quieto mata. En biología a esto lo llaman la Reina Roja.',
       },
     ],
   },

@@ -69,3 +69,36 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 127001 127300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/127-un-paso-por-detras/run.ts
 node experiments/127-un-paso-por-detras/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 282 mundos; pedía 240. **Control positivo:** a los que no matan les va mejor contra los de ahora que contra los de hace 5.000 ticks en los 282, p = 3e-85.
+
+1. **¿Van por detrás? Sí.** Con un padre, entrarían más fácil en los programas de hace 500 ticks que en los de ahora en 280 de 282 mundos, p = 1e-80. Predicción cumplida.
+2. **¿Es porque los programas huyen? Sí.** Contra los de ahora, a los que matan les queda un 30 % de lo que tenían contra los de hace 500 ticks. A los que no matan, un 110 %. Les queda más a los que no matan en 280 de 282, p = 1e-80. Predicción cumplida.
+3. **¿Mezclarse los deja más lejos? Sí.** Entrarían más fácil en los de ahora con un padre que mezclándose en los 282, p = 3e-85. Predicción cumplida.
+
+| De cada mil intentos, entrarían (mediana) | Un padre | Mezclándose | No matan |
+|---|---|---|---|
+| Contra los de hace 5.000 ticks | 0,0 | 0,1 | 7,5 |
+| Contra los de hace 500 | **18,6** | 0,7 | 101,6 |
+| Contra los de ahora | **5,8** | 1,0 | 112,8 |
+| Contra los de dentro de 500 | 0,6 | 0,5 | 88,9 |
+
+Van por detrás en 84 de 282 mundos mezclándose y en 14 de 282 si no matan.
+
+## Conclusión
+
+**Los parásitos corren detrás de los programas y no los alcanzan.** Sirven sobre todo contra lo que había hace un rato. Y lo que valía hace 5.000 ticks ya no vale para nada: los programas no vuelven a donde estaban, al menos en ese tiempo.
+
+**No es solo que el tiempo pase.** Cuando no matan, los parásitos aprenden igual y no se quedan atrás. Los programas se alejan porque quedarse quieto mata.
+
+**Mezclarse cambia la carrera.** Los parásitos apenas pueden entrar en nadie, ni de ahora ni de antes, y ya no se ve ese paso por detrás en la mayoría de los mundos.
+
+**Lo que no prueba:**
+
+- Que los que no matan se diferencien solo en eso. También llegan al máximo de 20.000, y con ellos los programas no se alargan.
+- Que pase igual con parásitos más flojos.
+- Que los programas no puedan volver a usar algo muy antiguo: solo miro 5.000 ticks atrás.
