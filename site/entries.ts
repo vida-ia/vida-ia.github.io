@@ -889,7 +889,7 @@ export const SERIES: readonly Series[] = [
       'El crecimiento llega de golpe y suele parar. Para entonces ya son largos y distintos unos de otros, y alargarse más no compensa.',
       'Mezclarse con otro padre es la otra defensa. Quien se mezcla casi no se alarga, y a quien ya va disfrazado no le compensa mezclarse. Si las dos pueden aparecer solas, la que llega antes tiene ventaja.',
       'Los parásitos van siempre un paso por detrás: entrarían mejor en los programas de hace un rato que en los de ahora. Huir no es todo, porque mientras tanto los programas también mejoran en otras cosas.',
-      'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Con unos parásitos intermedios, el peligro empieza entre el 5 y el 10 % del mundo. Y mezclarse compensa más cuando hay poca variedad.',
+      'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Con unos parásitos intermedios, el peligro empieza entre el 5 y el 10 % del mundo. El problema es ser muchos e iguales: una familia que crece y va cambiando aguanta mejor. Y mezclarse compensa más cuando hay poca variedad.',
       'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta.',
     ],
     entries: [
@@ -1057,11 +1057,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Los parásitos dan la vuelta a lo que conviene: ser pocos ayuda y ser muchos hunde. Con estos, el cambio está entre el 5 y el 10 % del mundo. La cifra no tiene por qué valer con otros.',
       },
       {
-        id: '134-familia-variada', verdict: 'en-marcha', date: '2026-12-31',
+        id: '134-familia-variada', verdict: 'acierto', date: '2026-12-31',
         question: '¿Se salva una familia grande si es variada?',
         prediction: 'Sí. Cuando los descendientes de un programa llegan a ser uno de cada cinco, los convierto de golpe en copias idénticas y comparo con dejarlos como están. Con parásitos les iría peor igualados en la mayoría de los mundos, y la diferencia sería mayor que sin parásitos.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Sí, en parte. Con parásitos, a la familia le va mejor variada que igualada en 240 de 278 mundos: 500 ticks después tiene el 19 % del mundo en un caso y el 8 % en el otro. Sin parásitos es al revés, e igualarla le viene bien.',
+        learned: 'El problema no es solo ser muchos, sino ser muchos e iguales. Una familia que crece despacio va cambiando por el camino, y eso la protege en parte. Al igualarla, además, todos quedan con el programa que seguramente mejor conocen los parásitos.',
       },
     ],
   },

@@ -67,3 +67,35 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 134001 134300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/134-familia-variada/run.ts
 node experiments/134-familia-variada/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Hay 284 mundos con alguna partida así con parásitos, y 239 también sin ellos; pedía 240 y 200. **Control positivo:** con parásitos, la familia igualada pierde terreno en más de la mitad de sus partidas en 238 de 270 mundos, p = 4e-40.
+
+1. **Con parásitos le va mejor variada que igualada** en 240 de 278 mundos, p = 5e-37. Predicción cumplida.
+2. **¿Es por los parásitos? Sí.** Ser variada le ayuda más con ellos que sin ellos en 190 de 235, p = 2e-22. Predicción cumplida.
+
+| A los 500 ticks | Sin parásitos | Con parásitos |
+|---|---|---|
+| Parte del mundo si es variada (mediana) | 28 % | **19 %** |
+| Si es igualada | 30 % | **8 %** |
+| Partidas en que sigue creciendo, variada | 539 de 816 | **499 de 1.289** |
+| Igualada | 603 de 816 | **238 de 1.291** |
+| Mundos en que le va mejor variada | 87 de 244 | **240 de 278** |
+
+**Sin parásitos, igualarla le viene bien,** en 157 de 244 mundos. El programa más repetido suele ser de los buenos, y al copiarlo en todos se limpian los defectuosos. Con parásitos, ese mismo cambio la hunde.
+
+A los 1.000 ticks ha desaparecido en 268 de 1.291 partidas si se igualó, y en 52 de 1.289 si no.
+
+## Conclusión
+
+**El problema no es solo ser muchos, sino ser muchos e iguales.** Una familia que crece despacio va cambiando por el camino: al llegar al 20 % del mundo tiene unos 31 programas distintos. Eso la protege en parte. Si se la convierte en copias, cae.
+
+**Variada tampoco está a salvo.** Con parásitos crece en 499 de 1.289 partidas, y sin ellos en 539 de 816.
+
+**Lo que no prueba:**
+
+- Que lo que salva sea la variedad en sí. Igualar la familia la deja además en el programa que seguramente mejor conocen los parásitos.
+- Que valga para cualquier familia. Solo cuentan las que lograron llegar al 20 %.
