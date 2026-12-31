@@ -2291,15 +2291,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Cuántas copias son demasiadas?",
    "prediction": "Con parásitos, a un programa le iría bastante mejor siendo uno de cada diez que uno de cada cinco, y ahí empezaría el peligro. Siendo uno de cada veinte, los parásitos incluso le ayudarían, porque castigan a los demás.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las tres pruebas se cumplieron, pero el peligro empieza antes de lo que dije. Siendo uno de cada veinte, los parásitos le ayudan en 125 de 209 mundos. Siendo uno de cada diez ya le perjudican en 159 de 223, y uno de cada cinco, en 264 de 268.",
+   "learned": "Los parásitos dan la vuelta a lo que conviene: ser pocos ayuda y ser muchos hunde. Con estos, el cambio está entre el 5 y el 10 % del mundo. La cifra no tiene por qué valer con otros.",
+   "verdict": "a-medias",
    "date": "2026-12-31",
    "absence": false,
    "corrected": null,
    "page": "experimentos/133/",
    "report": "informes/133.md",
-   "data": []
+   "data": [
+    "datos/133-results.json"
+   ]
   }
  ]
 }
