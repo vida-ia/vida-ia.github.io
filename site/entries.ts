@@ -1113,6 +1113,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Con relleno, a la mezcla le va mejor en 294 de 299 mundos: el 41 % de los vivos en vez del 8 %. Pero sigue perdiendo en 237.',
         learned: 'Ser largo basta para que la mezcla rompa menos. No es que funcione mejor, es que hace menos: si el trozo ajeno cae donde no se usa, no cambia nada. Los programas que crecieron solos aguantan peor que los rellenados, y no sé por qué.',
       },
+      {
+        id: '142-costumbre-y-longitud', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Compensa mezclarse si los programas son largos y ya tienen costumbre?',
+        prediction: 'Tampoco. Sin parásitos y con programas largos, a la mezcla le iría mejor en poblaciones que evolucionaron mezclándose, pero seguiría perdiendo contra tener un solo padre. Y esos programas acabarían con menos instrucciones que puedan llegar a ejecutarse.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
