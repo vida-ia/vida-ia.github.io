@@ -2387,6 +2387,21 @@
    "data": [
     "datos/138-results.json"
    ]
+  },
+  {
+   "number": "139",
+   "series": "Convivir con parásitos",
+   "question": "¿Los parásitos hacen que convivan más familias?",
+   "prediction": "Unos pocos, sí. De seis familias, quedarían más con parásitos intermedios que en un mundo sano, y más que con las mismas muertes repartidas al azar. Con parásitos más fuertes quedarían menos que en el mundo sano.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/139/",
+   "report": "informes/139.md",
+   "data": []
   }
  ]
 }
