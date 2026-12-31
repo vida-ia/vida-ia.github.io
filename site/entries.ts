@@ -890,7 +890,7 @@ export const SERIES: readonly Series[] = [
       'Mezclarse con otro padre es la otra defensa. Quien se mezcla casi no se alarga, y a quien ya va disfrazado no le compensa mezclarse. Si las dos pueden aparecer solas, la que llega antes tiene ventaja.',
       'Los parásitos van siempre un paso por detrás: entrarían mejor en los programas de hace un rato que en los de ahora. Huir no es todo, porque mientras tanto los programas también mejoran en otras cosas.',
       'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Con unos parásitos intermedios, el peligro empieza entre el 5 y el 10 % del mundo. El problema es ser muchos e iguales: una familia que crece y va cambiando aguanta mejor. Que los parásitos olviden a una familia de copias solo le da una tregua. Y mezclarse compensa más cuando hay poca variedad.',
-      'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta. Con parásitos conviene que sea con extraños: mezclar copias con copias no cambia nada. Y elegir a la pareja más parecida, que en un mundo sano conviene, ahí deja de convenir.',
+      'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta. Con parásitos conviene que sea con extraños: mezclar copias con copias no cambia nada. Y elegir a la pareja más parecida, que en un mundo sano conviene, ahí deja de convenir. Evitar solo a los casi iguales sí ayuda, por poco.',
     ],
     entries: [
       {
@@ -1085,11 +1085,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Los parásitos dan la vuelta a la ventaja de elegir a quien se te parece, porque los hijos muy iguales salen caros. Irse al otro extremo tampoco sirve: el más raro de diez suele funcionar mal, supongo. Un término medio está sin probar.',
       },
       {
-        id: '138-evitar-parientes', verdict: 'en-marcha', date: '2026-12-31',
+        id: '138-evitar-parientes', verdict: 'acierto', date: '2026-12-31',
         question: '¿Conviene evitar a los parientes?',
         prediction: 'Con parásitos sí, un poco. Rechazar solo a las parejas casi iguales ganaría a no elegir en la mayoría de los mundos, y le iría mejor que sin parásitos. En el ensayo el efecto es pequeño, así que puede quedarse en nada.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Con parásitos sí, por poco. Rechazar a las parejas casi iguales gana a no elegir en 177 de 300 mundos con parásitos de 8 crías, y solo en 108 de 300 sin ellos.',
+        learned: 'Es la primera forma de elegir que gana a no elegir cuando hay parásitos. La ventaja es pequeña: el 51,6 % de los vivos contra el 48,4 %. En un mundo sano, evitar a los parecidos sale mal.',
       },
     ],
   },

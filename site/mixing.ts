@@ -108,6 +108,7 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 - **Mezclarse poco.** Con una cría de cada diez empeoran claramente 2 de 240 poblaciones; con todas, 56. [099](../experimentos/099/)
 - **Mezclarse en familia,** con quien está más cerca. Protege las mejoras ya hechas. [093](../experimentos/093/)
 - **Elegir a quien se te parece.** También las protege, pero castiga lo nuevo por ser raro, y a la larga sale peor que elegir a ciegas. [087](../experimentos/087/), [088](../experimentos/088/) y [089](../experimentos/089/) En un rato corto, en un mundo sano, sí gana: en 238 de 300 mundos. Con parásitos, solo en 93. Elegir al más distinto pierde en los dos casos. [137](../experimentos/137/)
+- **Evitar solo a los parientes.** Con parásitos gana a no elegir, por poco: en 177 de 300 mundos. Sin ellos, en 108. [138](../experimentos/138/)
 - **Que todos puedan morir por accidente.** Casi acaba con los estériles, que sin eso se acumulan. [060](../experimentos/060/)
 
 ## Lo que no encaja
