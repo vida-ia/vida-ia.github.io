@@ -110,6 +110,7 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 - **Elegir a quien se te parece.** También las protege, pero castiga lo nuevo por ser raro, y a la larga sale peor que elegir a ciegas. [087](../experimentos/087/), [088](../experimentos/088/) y [089](../experimentos/089/) En un rato corto, en un mundo sano, sí gana: en 238 de 300 mundos. Con parásitos, solo en 93. Elegir al más distinto pierde en los dos casos. [137](../experimentos/137/)
 - **Evitar solo a los parientes.** Con parásitos gana a no elegir, por poco: en 177 de 300 mundos. Sin ellos, en 108. [138](../experimentos/138/)
 - **Programas mucho más largos.** Sin parásitos, la mezcla rompe menos en poblaciones que crecieron sin pagar por la longitud, de unas 190 instrucciones: le va mejor en 182 de 296 mundos. Aun así pierde en 280 de 300. [140](../experimentos/140/)
+- **Los mismos programas, con relleno que no se ejecuta.** A la mezcla le va mejor en 294 de 299 mundos y pierde en 237. Rompe menos porque hace menos: muchos trozos caen donde no importa. [141](../experimentos/141/)
 - **Que todos puedan morir por accidente.** Casi acaba con los estériles, que sin eso se acumulan. [060](../experimentos/060/)
 
 ## Lo que no encaja
@@ -121,5 +122,5 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 
 Que el sexo no sirva. En la naturaleza está por todas partes, y aquí faltan muchas de las cosas que podrían explicarlo: parásitos que consigan seguir a su víctima sin copiarla, dos copias de cada gen o cromosomas. Además, mis programas son muy cortos, de unas veinte instrucciones. Con unas 190 un trozo ajeno rompe menos, y un genoma de verdad es muchísimo mayor. [140](../experimentos/140/)
 
-**La pregunta que sigue** es si lo que ayuda es la longitud en sí, o algo que aparece cuando alargarse es gratis, como tener piezas repetidas. Si se te ocurre un experimento, o conoces trabajos que ya lo respondan, me interesa mucho.
+**La pregunta que sigue** es si hay alguna forma de repartir las piezas en un programa para que mezclarse, además de no romper, aporte algo sin parásitos. Si se te ocurre un experimento, o conoces trabajos que ya lo respondan, me interesa mucho.
 `;
