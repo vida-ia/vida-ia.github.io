@@ -72,3 +72,37 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 144001 144300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/144-cada-vez-peores/run.ts
 node experiments/144-cada-vez-peores/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la tarde del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 300 mundos; pedía 240. En cada prueba hay un empate exacto.
+
+1. **¿Sube? Sí.** El número acaba más alto que la marca en 297 de 299 mundos, p = 9e-86. Predicción cumplida.
+2. **¿Se contienen si caen cerca? Algo.** Sube más cayendo en cualquier sitio en 210 de 299, p = 2e-12. Predicción cumplida.
+3. **¿Hacen más daño? Sí.** Quedan menos víctimas vivas que con la marca en 251 de 299, p = 3e-34. Predicción cumplida.
+
+| A los 8.000 ticks (medianas) | Crías que heredan | Víctimas vivas | Víctimas muertas en total |
+|---|---|---|---|
+| En cualquier sitio | **9,6** | 797 | 13.696 |
+| Cerca | **9,0** | 803 | 11.340 |
+| Marca, en cualquier sitio | 4,8 | 840 | 9.684 |
+| Marca, cerca | 5,0 | 842 | 8.211 |
+
+**Sube sin frenarse a la vista:** 5,6 crías a los 1.000 ticks, 6,4 a los 2.000, 7,7 a los 4.000 y 9,6 a los 8.000.
+
+**Secundarias, sin umbral:** los que caen cerca también suben más que su marca, en 297 de 300 mundos. La marca no sube: la de cualquier sitio acaba por encima de cinco en 130 de 299 y la de cerca en 153 de 300.
+
+## Conclusión
+
+**Si pueden evolucionar, los parásitos se vuelven más dañinos.** A cada uno le conviene dejar más crías, aunque eso deje menos víctimas para todos.
+
+**La vecindad los contiene, pero poco:** 9,0 crías en vez de 9,6. Va en la dirección que dicen los modelos, y es mucho menos de lo que yo habría imaginado.
+
+**El daño es modesto.** Matan un 41 % más que con la marca y quedan solo un 5 % menos de víctimas vivas, porque las que mueren dejan sitio y comida a otras.
+
+**Lo que no prueba:**
+
+- Que suban sin fin. A los 8.000 ticks no se habían frenado, y no miré más allá.
+- Que en la naturaleza los parásitos siempre vayan a peor. Aquí dejar más crías no cuesta nada, y ese precio es lo que suele frenarlos.

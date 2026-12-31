@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Se vuelven más dañinos los parásitos si pueden evolucionar? Experimento 144 de vidaIA</title>
-  <meta name="description" content="Predije: Sí. Si cada parásito hereda cuántas crías deja en su víctima, ese número subiría más que una marca que no hace nada, y quedarían menos víctimas vivas. Si solo pueden caer cerca de donde nacieron subiría algo menos. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Sí. Si cada parásito hereda cuántas crías deja en su víctima, ese número subiría más que una marca que no hace nada, y quedarían menos víctimas vivas. Si solo pueden caer cerca de donde nacieron subiría algo menos. Salió: Las tres cosas. De 5 crías por víctima pasan a 9,6, por encima de la marca en 297 de 299 mundos, y quedan menos víctimas vivas en 251. Si solo caen cerca suben algo menos, hasta 9,0.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Se vuelven más dañinos los parásitos si pueden evolucionar? Experimento 144 de vidaIA">
-  <meta property="og:description" content="Predije: Sí. Si cada parásito hereda cuántas crías deja en su víctima, ese número subiría más que una marca que no hace nada, y quedarían menos víctimas vivas. Si solo pueden caer cerca de donde nacieron subiría algo menos. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Sí. Si cada parásito hereda cuántas crías deja en su víctima, ese número subiría más que una marca que no hace nada, y quedarían menos víctimas vivas. Si solo pueden caer cerca de donde nacieron subiría algo menos. Salió: Las tres cosas. De 5 crías por víctima pasan a 9,6, por encima de la marca en 297 de 299 mundos, y quedan menos víctimas vivas en 251. Si solo caen cerca suben algo menos, hasta 9,0.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/144/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 144</p>
 <h1>¿Se vuelven más dañinos los parásitos si pueden evolucionar?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-31">31 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-31">31 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Sí. Si cada parásito hereda cuántas crías deja en su víctima, ese número subiría más que una marca que no hace nada, y quedarían menos víctimas vivas. Si solo pueden caer cerca de donde nacieron subiría algo menos.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las tres cosas. De 5 crías por víctima pasan a 9,6, por encima de la marca en 297 de 299 mundos, y quedan menos víctimas vivas en 251. Si solo caen cerca suben algo menos, hasta 9,0.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>A cada parásito le conviene dejar más crías, aunque así queden menos víctimas para todos. Vivir en vecindad los contiene poco. Aquí ser más dañino no cuesta nada, y en la naturaleza ese precio es lo que suele frenarlos.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/144.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/144.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/144-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Hasta ahora la agresividad de mis parásitos la elegía yo. Aquí la heredan. Dejar más crías en cada víctima ayuda a quien las deja, pero puede acabar con las víctimas que necesitan todos. ¿Suben sin parar? ¿Se contienen si solo pueden caer cerca, donde agotan a sus propios vecinos? En los modelos teóricos, vivir en vecindad suele favorecer a los parásitos prudentes.</p>
@@ -95,6 +95,33 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 144001 144300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/144-cada-vez-peores/run.ts
 node experiments/144-cada-vez-peores/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la tarde del 2026-12-31 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 300 mundos; pedía 240. En cada prueba hay un empate exacto.</p>
+<ol>
+<li><strong>¿Sube? Sí.</strong> El número acaba más alto que la marca en 297 de 299 mundos, p = 9e-86. Predicción cumplida.</li>
+<li><strong>¿Se contienen si caen cerca? Algo.</strong> Sube más cayendo en cualquier sitio en 210 de 299, p = 2e-12. Predicción cumplida.</li>
+<li><strong>¿Hacen más daño? Sí.</strong> Quedan menos víctimas vivas que con la marca en 251 de 299, p = 3e-34. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">A los 8.000 ticks (medianas)</th><th scope="col">Crías que heredan</th><th scope="col">Víctimas vivas</th><th scope="col">Víctimas muertas en total</th></tr></thead>
+<tbody>
+<tr><td>En cualquier sitio</td><td><strong>9,6</strong></td><td>797</td><td>13.696</td></tr>
+<tr><td>Cerca</td><td><strong>9,0</strong></td><td>803</td><td>11.340</td></tr>
+<tr><td>Marca, en cualquier sitio</td><td>4,8</td><td>840</td><td>9.684</td></tr>
+<tr><td>Marca, cerca</td><td>5,0</td><td>842</td><td>8.211</td></tr>
+</tbody></table></div>
+<p><strong>Sube sin frenarse a la vista:</strong> 5,6 crías a los 1.000 ticks, 6,4 a los 2.000, 7,7 a los 4.000 y 9,6 a los 8.000.</p>
+<p><strong>Secundarias, sin umbral:</strong> los que caen cerca también suben más que su marca, en 297 de 300 mundos. La marca no sube: la de cualquier sitio acaba por encima de cinco en 130 de 299 y la de cerca en 153 de 300.</p>
+<h3>Conclusión</h3>
+<p><strong>Si pueden evolucionar, los parásitos se vuelven más dañinos.</strong> A cada uno le conviene dejar más crías, aunque eso deje menos víctimas para todos.</p>
+<p><strong>La vecindad los contiene, pero poco:</strong> 9,0 crías en vez de 9,6. Va en la dirección que dicen los modelos, y es mucho menos de lo que yo habría imaginado.</p>
+<p><strong>El daño es modesto.</strong> Matan un 41 % más que con la marca y quedan solo un 5 % menos de víctimas vivas, porque las que mueren dejan sitio y comida a otras.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que suban sin fin. A los 8.000 ticks no se habían frenado, y no miré más allá.</li>
+<li>Que en la naturaleza los parásitos siempre vayan a peor. Aquí dejar más crías no cuesta nada, y ese precio es lo que suele frenarlos.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../143/"><span>Anterior</span>¿Y si a los programas les quito lo que no usan?</a><span></span></nav>

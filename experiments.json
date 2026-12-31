@@ -2478,15 +2478,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Se vuelven más dañinos los parásitos si pueden evolucionar?",
    "prediction": "Sí. Si cada parásito hereda cuántas crías deja en su víctima, ese número subiría más que una marca que no hace nada, y quedarían menos víctimas vivas. Si solo pueden caer cerca de donde nacieron subiría algo menos.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las tres cosas. De 5 crías por víctima pasan a 9,6, por encima de la marca en 297 de 299 mundos, y quedan menos víctimas vivas en 251. Si solo caen cerca suben algo menos, hasta 9,0.",
+   "learned": "A cada parásito le conviene dejar más crías, aunque así queden menos víctimas para todos. Vivir en vecindad los contiene poco. Aquí ser más dañino no cuesta nada, y en la naturaleza ese precio es lo que suele frenarlos.",
+   "verdict": "acierto",
    "date": "2026-12-31",
    "absence": false,
    "corrected": null,
    "page": "experimentos/144/",
    "report": "informes/144.md",
-   "data": []
+   "data": [
+    "datos/144-results.json"
+   ]
   }
  ]
 }
