@@ -1022,6 +1022,13 @@ export const SERIES: readonly Series[] = [
         result: 'No le basta. Con parásitos, los de hace 5.000 ticks ganan en 137 de 291 mundos, casi un empate, y los de hace 500 en 92. Sin parásitos, los de hace 5.000 ganan solo en 80.',
         learned: 'Que los parásitos te hayan olvidado ayuda, pero mientras huían los programas también mejoraban en otras cosas. No sé en cuáles: parte puede ser que se adaptaran a un cambio mío en el coste de vivir.',
       },
+      {
+        id: '129-ser-raro', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Protege ser raro?',
+        prediction: 'Sí. Con parásitos, un programa que empieza siendo uno de cada diez ganaría terreno en la mayoría de los mundos, sea cual sea de los dos que comparo. Y ganaría más que si no hubiera parásitos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
