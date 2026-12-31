@@ -1049,6 +1049,13 @@ export const SERIES: readonly Series[] = [
         result: 'No. Con parásitos de 8 crías, la mezcla gana al azar en 288 de 299 mundos, y el azar gana a un solo padre solo en 63 de 298. Aun así, al azar le va mejor con parásitos que sin ellos en 261 de 299.',
         learned: 'Salir distinto ayuda, pero cambiar a ciegas rompe programas. La mezcla usa trozos que ya funcionan en otro, y así sale distinto por mucho menos. Con parásitos muy agresivos, el azar llega a empatar con un solo padre.',
       },
+      {
+        id: '133-cuantos-son-demasiados', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Cuántas copias son demasiadas?',
+        prediction: 'Con parásitos, a un programa le iría bastante mejor siendo uno de cada diez que uno de cada cinco, y ahí empezaría el peligro. Siendo uno de cada veinte, los parásitos incluso le ayudarían, porque castigan a los demás.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
