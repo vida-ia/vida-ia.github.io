@@ -7,11 +7,11 @@
 <link rel="self" href="https://vida-ia.github.io/feed.xml"/>
 <updated>2026-12-31T00:00:00Z</updated>
 <entry>
-<id>https://vida-ia.github.io/experimentos/142/#prediccion</id>
-<title>142: ¿Compensa mezclarse si los programas son largos y ya tienen costumbre? En marcha</title>
+<id>https://vida-ia.github.io/experimentos/142/</id>
+<title>142: ¿Compensa mezclarse si los programas son largos y ya tienen costumbre? Se cumplió</title>
 <link href="https://vida-ia.github.io/experimentos/142/"/>
 <updated>2026-12-31T00:00:00Z</updated>
-<summary>Predije: Tampoco. Sin parásitos y con programas largos, a la mezcla le iría mejor en poblaciones que evolucionaron mezclándose, pero seguiría perdiendo contra tener un solo padre. Y esos programas acabarían con menos instrucciones que puedan llegar a ejecutarse.</summary>
+<summary>Predije: Tampoco. Sin parásitos y con programas largos, a la mezcla le iría mejor en poblaciones que evolucionaron mezclándose, pero seguiría perdiendo contra tener un solo padre. Y esos programas acabarían con menos instrucciones que puedan llegar a ejecutarse. Salió: Tampoco. Con costumbre le va mejor en 240 de 300 mundos, el 44 % de los vivos en vez del 21 %, pero pierde en 219. Y la parte que podría ejecutarse es menor en 195 de 277 mundos: 20 instrucciones en vez de 28.</summary>
 </entry>
 <entry>
 <id>https://vida-ia.github.io/experimentos/141/</id>
