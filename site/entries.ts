@@ -1091,6 +1091,13 @@ export const SERIES: readonly Series[] = [
         result: 'Con parásitos sí, por poco. Rechazar a las parejas casi iguales gana a no elegir en 177 de 300 mundos con parásitos de 8 crías, y solo en 108 de 300 sin ellos.',
         learned: 'Es la primera forma de elegir que gana a no elegir cuando hay parásitos. La ventaja es pequeña: el 51,6 % de los vivos contra el 48,4 %. En un mundo sano, evitar a los parecidos sale mal.',
       },
+      {
+        id: '139-varias-familias', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Los parásitos hacen que convivan más familias?',
+        prediction: 'Unos pocos, sí. De seis familias, quedarían más con parásitos intermedios que en un mundo sano, y más que con las mismas muertes repartidas al azar. Con parásitos más fuertes quedarían menos que en el mundo sano.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
