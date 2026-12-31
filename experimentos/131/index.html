@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Compensa más mezclarse cuando hay poca variedad? Experimento 131 de vidaIA</title>
-  <meta name="description" content="Predije: Sí, al revés de lo que pensaba antes del ensayo. Con parásitos, a los que se mezclan les iría mejor en un mundo que empieza con 10 programas que en uno que empieza con 40. Y la diferencia sería mayor que sin parásitos. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Sí, al revés de lo que pensaba antes del ensayo. Con parásitos, a los que se mezclan les iría mejor en un mundo que empieza con 10 programas que en uno que empieza con 40. Y la diferencia sería mayor que sin parásitos. Salió: Sí. Con parásitos de 8 crías, a los que se mezclan les va mejor empezando con 10 programas que con 40 en 267 de 299 mundos. A los 500 ticks son el 77 % de los vivos en un caso y el 40 % en el otro.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Compensa más mezclarse cuando hay poca variedad? Experimento 131 de vidaIA">
-  <meta property="og:description" content="Predije: Sí, al revés de lo que pensaba antes del ensayo. Con parásitos, a los que se mezclan les iría mejor en un mundo que empieza con 10 programas que en uno que empieza con 40. Y la diferencia sería mayor que sin parásitos. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Sí, al revés de lo que pensaba antes del ensayo. Con parásitos, a los que se mezclan les iría mejor en un mundo que empieza con 10 programas que en uno que empieza con 40. Y la diferencia sería mayor que sin parásitos. Salió: Sí. Con parásitos de 8 crías, a los que se mezclan les va mejor empezando con 10 programas que con 40 en 267 de 299 mundos. A los 500 ticks son el 77 % de los vivos en un caso y el 40 % en el otro.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/131/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 131</p>
 <h1>¿Compensa más mezclarse cuando hay poca variedad?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-31">31 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-31">31 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Sí, al revés de lo que pensaba antes del ensayo. Con parásitos, a los que se mezclan les iría mejor en un mundo que empieza con 10 programas que en uno que empieza con 40. Y la diferencia sería mayor que sin parásitos.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Sí. Con parásitos de 8 crías, a los que se mezclan les va mejor empezando con 10 programas que con 40 en 267 de 299 mundos. A los 500 ticks son el 77 % de los vivos en un caso y el 40 % en el otro.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Con pocos programas distintos todos son comunes, y ser común es lo que mata. Mezclarse sería una forma rápida de dejar de serlo, aunque no lo he probado aparte. La diferencia se reduce con el tiempo.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/131.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/131.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/131-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Mezclarse con otro padre protege de los parásitos porque da hijos distintos. Y ser raro protege (129 y 130). De ahí salen dos ideas contrarias:</p>
@@ -89,6 +89,31 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 131001 131300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/131-poca-variedad/run.ts
 node experiments/131-poca-variedad/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la madrugada del 2026-12-31 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 299 mundos; pedía 240. <strong>Control positivo:</strong> con la población entera y parásitos agresivos, los que se mezclan son más de la mitad de los vivos en 201 de 298, p = 2e-9.</p>
+<ol>
+<li><strong>¿Compensa más con poca variedad? Sí.</strong> Con parásitos de 8 crías, a los que se mezclan les va mejor con 10 programas que con 40 en 267 de 299 mundos, p = 3e-47. Predicción cumplida.</li>
+<li><strong>¿Es por los parásitos? Sí.</strong> La diferencia es mayor que sin ellos en 265 de 299, p = 2e-45. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">A los 500 ticks</th><th scope="col">Sin parásitos</th><th scope="col">8 crías</th><th scope="col">Agresivos</th></tr></thead>
+<tbody>
+<tr><td>Parte de los vivos que se mezcla, con 10 programas (mediana)</td><td>18 %</td><td><strong>77 %</strong></td><td>94 %</td></tr>
+<tr><td>Con 40 programas</td><td>19 %</td><td><strong>40 %</strong></td><td>72 %</td></tr>
+<tr><td>Mundos en que les va mejor con 10 que con 40</td><td>178 de 299</td><td><strong>267 de 299</strong></td><td>241 de 286</td></tr>
+</tbody></table></div>
+<p><strong>Se nota sobre todo al principio.</strong> Con 8 crías, los que se mezclan son mayoría con 10 programas en 219 de 299 mundos a los 500 ticks, y con 40 en 98. A los 3.000 ticks son 205 y 181.</p>
+<p>Sin parásitos también les va algo mejor con 10 programas, en 178 de 299, pero pierden igual: son mayoría en 7.</p>
+<p>Con los agresivos y 10 programas, 182 de las 1.196 partidas ya estaban vacías a los 500 ticks. Con 40, 10.</p>
+<h3>Conclusión</h3>
+<p><strong>Con parásitos, mezclarse compensa más cuando hay poca variedad.</strong> Al revés de lo que pensaba al empezar. Encaja con el 130: con pocos programas distintos, todos son comunes, y ser común es lo que mata. Mezclarse es una forma rápida de dejar de serlo.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que la causa sea esa. Con 10 programas hay menos variedad y también más copias de cada uno, y aquí van juntas.</li>
+<li>Que cuanta menos variedad, mejor. Con copias de un solo programa casi todas las partidas del ensayo acabaron vacías.</li>
+<li>Que dure. La diferencia se reduce con el tiempo.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../130/"><span>Anterior</span>¿Protege ser raro en una población variada?</a><span></span></nav>

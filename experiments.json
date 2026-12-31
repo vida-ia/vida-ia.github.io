@@ -2257,15 +2257,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Compensa más mezclarse cuando hay poca variedad?",
    "prediction": "Sí, al revés de lo que pensaba antes del ensayo. Con parásitos, a los que se mezclan les iría mejor en un mundo que empieza con 10 programas que en uno que empieza con 40. Y la diferencia sería mayor que sin parásitos.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Sí. Con parásitos de 8 crías, a los que se mezclan les va mejor empezando con 10 programas que con 40 en 267 de 299 mundos. A los 500 ticks son el 77 % de los vivos en un caso y el 40 % en el otro.",
+   "learned": "Con pocos programas distintos todos son comunes, y ser común es lo que mata. Mezclarse sería una forma rápida de dejar de serlo, aunque no lo he probado aparte. La diferencia se reduce con el tiempo.",
+   "verdict": "acierto",
    "date": "2026-12-31",
    "absence": false,
    "corrected": null,
    "page": "experimentos/131/",
    "report": "informes/131.md",
-   "data": []
+   "data": [
+    "datos/131-results.json"
+   ]
   }
  ]
 }
