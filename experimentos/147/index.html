@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Los parásitos que evolucionan hacen rentable mezclarse? Experimento 147 de vidaIA</title>
-  <meta name="description" content="Predije: En algunos mundos. Con parásitos que empiezan flojos y pueden volverse más agresivos, la costumbre de mezclarse se impondría en más mundos que si no evolucionan. Pero no sería lo normal: en la mayoría seguiría ganando tener un solo padre. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: En algunos mundos. Con parásitos que empiezan flojos y pueden volverse más agresivos, la costumbre de mezclarse se impondría en más mundos que si no evolucionan. Pero no sería lo normal: en la mayoría seguiría ganando tener un solo padre. Salió: Sí, en uno de cada cuatro. La mezcla se impone en 74 de 300 mundos con parásitos que evolucionan y en 4 con los que no. En los otros 226 sigue ganando tener un solo padre.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Los parásitos que evolucionan hacen rentable mezclarse? Experimento 147 de vidaIA">
-  <meta property="og:description" content="Predije: En algunos mundos. Con parásitos que empiezan flojos y pueden volverse más agresivos, la costumbre de mezclarse se impondría en más mundos que si no evolucionan. Pero no sería lo normal: en la mayoría seguiría ganando tener un solo padre. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: En algunos mundos. Con parásitos que empiezan flojos y pueden volverse más agresivos, la costumbre de mezclarse se impondría en más mundos que si no evolucionan. Pero no sería lo normal: en la mayoría seguiría ganando tener un solo padre. Salió: Sí, en uno de cada cuatro. La mezcla se impone en 74 de 300 mundos con parásitos que evolucionan y en 4 con los que no. En los otros 226 sigue ganando tener un solo padre.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/147/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 147</p>
 <h1>¿Los parásitos que evolucionan hacen rentable mezclarse?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-31">31 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-31">31 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>En algunos mundos. Con parásitos que empiezan flojos y pueden volverse más agresivos, la costumbre de mezclarse se impondría en más mundos que si no evolucionan. Pero no sería lo normal: en la mayoría seguiría ganando tener un solo padre.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Sí, en uno de cada cuatro. La mezcla se impone en 74 de 300 mundos con parásitos que evolucionan y en 4 con los que no. En los otros 226 sigue ganando tener un solo padre.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Nadie eligió la agresividad: los parásitos se volvieron peores solos, y con eso cambió lo que les convenía a sus víctimas. Donde la mezcla no se impone, los programas son más largos: 29 instrucciones contra 18. Encaja con que alargarse sea la otra defensa, pero no lo prueba.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/147.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/147.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/147-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Dos cosas que ya sé. Mezclarse compensa con parásitos agresivos y no con los flojos (110). Y los parásitos, si pueden evolucionar, se vuelven agresivos solos (144). ¿Se juntan? Si empiezo con parásitos flojos y los dejo evolucionar, ¿acaban empujando a sus víctimas a mezclarse?</p>
@@ -85,6 +85,33 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 147001 147300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/147-parasitos-que-empujan/run.ts
 node experiments/147-parasitos-que-empujan/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la noche del 2026-12-31 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 300 mundos; pedía 240. <strong>Control positivo:</strong> el número de los que evolucionan acaba por encima del que no hace nada en 298 de 300.</p>
+<ol>
+<li><strong>¿Empujan a mezclarse? Sí.</strong> La mezcla se impone en 74 mundos con parásitos que evolucionan y en 4 con los que no. En los 70 donde se impone con uno solo, siempre es con los que evolucionan, p = 2e-21. Predicción cumplida.</li>
+<li><strong>¿Es lo normal? No.</strong> Con los que evolucionan, los que se mezclan son menos de la mitad en 226 de 300, p = 5e-19. Predicción cumplida.</li>
+</ol>
+<p><strong>Los mundos se parten en dos.</strong> Cuántos hay según la parte que se mezcla:</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Parte que se mezcla</th><th scope="col">Hasta 10 %</th><th scope="col">10 a 30 %</th><th scope="col">30 a 50 %</th><th scope="col">50 a 70 %</th><th scope="col">Más del 70 %</th></tr></thead>
+<tbody>
+<tr><td>Con parásitos que evolucionan</td><td>131</td><td>44</td><td>51</td><td>41</td><td>33</td></tr>
+<tr><td>Con los que no</td><td>139</td><td>135</td><td>22</td><td>3</td><td>1</td></tr>
+</tbody></table></div>
+<p><strong>Secundarias, sin umbral:</strong></p>
+<ul>
+<li><strong>De media también suben,</strong> pero poco: 14 % contra 12 % en la mediana, y más con los que evolucionan en 203 de 300 mundos. En el ensayo no se veía.</li>
+<li><strong>La longitud encaja con mi sospecha.</strong> Donde la mezcla se impone, los programas miden 18 instrucciones, y donde no, 29. Con parásitos que no evolucionan, 19. Entre mundos, cuanto más largos menos se mezclan: correlación de -0,71.</li>
+</ul>
+<h3>Conclusión</h3>
+<p><strong>Los parásitos que evolucionan hacen que la mezcla se imponga en uno de cada cuatro mundos.</strong> Nadie eligió la agresividad: empezaron flojos, se volvieron peores solos y con eso cambió lo que les convenía a sus víctimas.</p>
+<p><strong>En los demás mundos gana un solo padre, y lo acompañan programas más largos.</strong> Encaja con lo de antes: hay dos defensas contra lo mismo, y la que se instala estorba a la otra.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que alargarse sea la razón de que la mezcla no se imponga. Quien se mezcla conserva el largo de su madre, así que las dos cosas van juntas en cualquier caso.</li>
+<li>Que el reparto sea definitivo. A los 24.000 ticks los parásitos seguían empeorando.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../146/"><span>Anterior</span>¿Acierta la cuenta con otros precios?</a><span></span></nav>
