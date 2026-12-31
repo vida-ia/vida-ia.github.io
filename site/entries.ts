@@ -892,7 +892,7 @@ export const SERIES: readonly Series[] = [
       'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Con unos parásitos intermedios, el peligro empieza entre el 5 y el 10 % del mundo. El problema es ser muchos e iguales: una familia que crece y va cambiando aguanta mejor. Que los parásitos olviden a una familia de copias solo le da una tregua. Y mezclarse compensa más cuando hay poca variedad.',
       'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta. Con parásitos conviene que sea con extraños: mezclar copias con copias no cambia nada. Y elegir a la pareja más parecida, que en un mundo sano conviene, ahí deja de convenir. Evitar solo a los casi iguales sí ayuda, por poco.',
       'También cambian quién convive con quién. Unos pocos parásitos castigan a la familia que más abunda, y así duran más familias distintas en el mismo mundo. Demasiados acaban con más de la mitad.',
-      'La agresividad la elegía yo hasta el 144. Cuando la heredan, los parásitos se vuelven cada vez más dañinos.',
+      'La agresividad la elegía yo hasta el 144. Cuando la heredan, los parásitos se vuelven cada vez más dañinos. Si serlo les acorta la vida, se quedan en un punto intermedio que se puede calcular.',
     ],
     entries: [
       {
@@ -1136,11 +1136,11 @@ export const SERIES: readonly Series[] = [
         learned: 'A cada parásito le conviene dejar más crías, aunque así queden menos víctimas para todos. Vivir en vecindad los contiene poco. Aquí ser más dañino no cuesta nada, y en la naturaleza ese precio es lo que suele frenarlos.',
       },
       {
-        id: '145-el-precio-de-ser-danino', verdict: 'en-marcha', date: '2026-12-31',
+        id: '145-el-precio-de-ser-danino', verdict: 'acierto', date: '2026-12-31',
         question: '¿Dónde se paran los parásitos si ser agresivo tiene un precio?',
         prediction: 'En un punto intermedio. Si dejar más crías les acorta la vida, los que empiezan dejando 3 subirían y los que empiezan dejando 12 bajarían. Y los primeros se pararían entre 5,1 y 7,1, cerca de las 6,1 que da una cuenta hecha de antemano.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Las tres cosas. Los que empiezan en 3 suben en 274 de 300 mundos y se quedan en 5,9. Los que empiezan en 12 bajan en 291, hasta 7,4, y aún no habían parado.',
+        learned: 'Con un precio, los parásitos van hacia un punto intermedio desde los dos lados. Y ese punto se podía calcular antes de verlo. Falta saber si la cuenta acierta también con otros precios.',
       },
     ],
   },
