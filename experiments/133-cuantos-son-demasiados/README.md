@@ -64,3 +64,34 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 133001 133300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/133-cuantos-son-demasiados/run.ts
 node experiments/133-cuantos-son-demasiados/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 298 mundos; pedía 240. **Control positivo:** el raro sin relleno gana terreno entre sus copias con relleno en 227 de 250 mundos, p = 2e-43.
+
+1. **Con parásitos le va mejor siendo uno de cada diez que uno de cada cinco** en 240 de 247 mundos, p = 9e-62. Predicción cumplida.
+2. **Siendo uno de cada cinco, los parásitos le perjudican** en 264 de 268, p = 9e-73. Predicción cumplida.
+3. **Siendo uno de cada veinte, le ayudan** en 125 de 209, p = 0,0055. Predicción cumplida, con un efecto pequeño.
+
+| Al empezar es | Gana terreno sin parásitos | Con parásitos | Mundos en que los parásitos le ayudan o le perjudican |
+|---|---|---|---|
+| Uno de cada 40 | 548 de 1.192 | **677 de 1.192** | 146 y 70 |
+| Uno de cada 20 | 654 de 1.192 | **754 de 1.192** | 125 y 84 |
+| Uno de cada 10 | 742 de 1.192 | 555 de 1.192 | 64 y 159 |
+| Uno de cada 5 | 792 de 1.192 | 107 de 1.192 | 4 y 264 |
+| La mitad | 888 de 1.192 | 16 de 1.191 | 0 y 285 |
+
+**El peligro empieza antes de lo que dije.** En la entrada escribí que sería entre uno de cada diez y uno de cada cinco. Ahí está el salto más grande, pero **siendo uno de cada diez los parásitos ya le perjudican**. El cambio de signo está entre uno de cada veinte y uno de cada diez. En el ensayo, uno de cada diez salía empatado. Esa parte es una secundaria, sin umbral fijado, aunque la diferencia es grande (p = 2e-10).
+
+## Conclusión
+
+**Los parásitos dan la vuelta a lo que conviene.** Sin ellos, cuantas más copias, más a menudo crece un programa. Con ellos, ser pocos ayuda y ser muchos hunde. Con estos parásitos, el punto en que se pasa de un lado al otro está entre el 5 y el 10 % del mundo.
+
+**Al raro no solo lo dejan en paz: le ayudan un poco,** quizá porque castigan a los demás. No he comprobado esa causa.
+
+**Lo que no prueba:**
+
+- Que la cifra valga en otros mundos o con otros parásitos.
+- Que un raro que crece se detenga solo al llegar a ese punto. Es lo que se esperaría, y habría que seguirlo en el tiempo.

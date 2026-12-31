@@ -889,7 +889,7 @@ export const SERIES: readonly Series[] = [
       'El crecimiento llega de golpe y suele parar. Para entonces ya son largos y distintos unos de otros, y alargarse más no compensa.',
       'Mezclarse con otro padre es la otra defensa. Quien se mezcla casi no se alarga, y a quien ya va disfrazado no le compensa mezclarse. Si las dos pueden aparecer solas, la que llega antes tiene ventaja.',
       'Los parásitos van siempre un paso por detrás: entrarían mejor en los programas de hace un rato que en los de ahora. Huir no es todo, porque mientras tanto los programas también mejoran en otras cosas.',
-      'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Y mezclarse compensa más cuando hay poca variedad.',
+      'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Con unos parásitos intermedios, el peligro empieza entre el 5 y el 10 % del mundo. Y mezclarse compensa más cuando hay poca variedad.',
       'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta.',
     ],
     entries: [
@@ -1050,11 +1050,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Salir distinto ayuda, pero cambiar a ciegas rompe programas. La mezcla usa trozos que ya funcionan en otro, y así sale distinto por mucho menos. Con parásitos muy agresivos, el azar llega a empatar con un solo padre.',
       },
       {
-        id: '133-cuantos-son-demasiados', verdict: 'en-marcha', date: '2026-12-31',
+        id: '133-cuantos-son-demasiados', verdict: 'a-medias', date: '2026-12-31',
         question: '¿Cuántas copias son demasiadas?',
         prediction: 'Con parásitos, a un programa le iría bastante mejor siendo uno de cada diez que uno de cada cinco, y ahí empezaría el peligro. Siendo uno de cada veinte, los parásitos incluso le ayudarían, porque castigan a los demás.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Las tres pruebas se cumplieron, pero el peligro empieza antes de lo que dije. Siendo uno de cada veinte, los parásitos le ayudan en 125 de 209 mundos. Siendo uno de cada diez ya le perjudican en 159 de 223, y uno de cada cinco, en 264 de 268.',
+        learned: 'Los parásitos dan la vuelta a lo que conviene: ser pocos ayuda y ser muchos hunde. Con estos, el cambio está entre el 5 y el 10 % del mundo. La cifra no tiene por qué valer con otros.',
       },
     ],
   },
