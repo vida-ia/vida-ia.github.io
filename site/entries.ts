@@ -892,6 +892,7 @@ export const SERIES: readonly Series[] = [
       'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Con unos parásitos intermedios, el peligro empieza entre el 5 y el 10 % del mundo. El problema es ser muchos e iguales: una familia que crece y va cambiando aguanta mejor. Que los parásitos olviden a una familia de copias solo le da una tregua. Y mezclarse compensa más cuando hay poca variedad.',
       'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta. Con parásitos conviene que sea con extraños: mezclar copias con copias no cambia nada. Y elegir a la pareja más parecida, que en un mundo sano conviene, ahí deja de convenir. Evitar solo a los casi iguales sí ayuda, por poco.',
       'También cambian quién convive con quién. Unos pocos parásitos castigan a la familia que más abunda, y así duran más familias distintas en el mismo mundo. Demasiados acaban con más de la mitad.',
+      'La agresividad la elegía yo hasta el 144. Cuando la heredan, los parásitos se vuelven cada vez más dañinos.',
     ],
     entries: [
       {
@@ -1128,11 +1129,11 @@ export const SERIES: readonly Series[] = [
         learned: 'La costumbre de mezclarse protege de dos maneras: con relleno, que es lo que más pesa, y con una parte viva que también aguanta mejor. Ninguna hace que mezclarse compense sin parásitos. Solo hacen que duela menos.',
       },
       {
-        id: '144-cada-vez-peores', verdict: 'en-marcha', date: '2026-12-31',
+        id: '144-cada-vez-peores', verdict: 'acierto', date: '2026-12-31',
         question: '¿Se vuelven más dañinos los parásitos si pueden evolucionar?',
         prediction: 'Sí. Si cada parásito hereda cuántas crías deja en su víctima, ese número subiría más que una marca que no hace nada, y quedarían menos víctimas vivas. Si solo pueden caer cerca de donde nacieron subiría algo menos.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Las tres cosas. De 5 crías por víctima pasan a 9,6, por encima de la marca en 297 de 299 mundos, y quedan menos víctimas vivas en 251. Si solo caen cerca suben algo menos, hasta 9,0.',
+        learned: 'A cada parásito le conviene dejar más crías, aunque así queden menos víctimas para todos. Vivir en vecindad los contiene poco. Aquí ser más dañino no cuesta nada, y en la naturaleza ese precio es lo que suele frenarlos.',
       },
     ],
   },
