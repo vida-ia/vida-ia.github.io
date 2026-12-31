@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿La familia igualada cae por ser igual o porque ya la conocían? Experimento 135 de vidaIA</title>
-  <meta name="description" content="Predije: Por las dos cosas. Aunque los parásitos la olviden justo al igualarla, le iría peor que a la familia variada en la mayoría de los mundos. Y que la olviden también le ayudaría. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Por las dos cosas. Aunque los parásitos la olviden justo al igualarla, le iría peor que a la familia variada en la mayoría de los mundos. Y que la olviden también le ayudaría. Salió: Por las dos cosas. Aunque los parásitos la olviden, a la familia le va mejor variada que igualada en 222 de 278 mundos. Y a la igualada le ayuda que la olviden en 221 de 268.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿La familia igualada cae por ser igual o porque ya la conocían? Experimento 135 de vidaIA">
-  <meta property="og:description" content="Predije: Por las dos cosas. Aunque los parásitos la olviden justo al igualarla, le iría peor que a la familia variada en la mayoría de los mundos. Y que la olviden también le ayudaría. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Por las dos cosas. Aunque los parásitos la olviden justo al igualarla, le iría peor que a la familia variada en la mayoría de los mundos. Y que la olviden también le ayudaría. Salió: Por las dos cosas. Aunque los parásitos la olviden, a la familia le va mejor variada que igualada en 222 de 278 mundos. Y a la igualada le ayuda que la olviden en 221 de 268.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/135/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 135</p>
 <h1>¿La familia igualada cae por ser igual o porque ya la conocían?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-31">31 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-31">31 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Por las dos cosas. Aunque los parásitos la olviden justo al igualarla, le iría peor que a la familia variada en la mayoría de los mundos. Y que la olviden también le ayudaría.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Por las dos cosas. Aunque los parásitos la olviden, a la familia le va mejor variada que igualada en 222 de 278 mundos. Y a la igualada le ayuda que la olviden en 221 de 268.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>El olvido solo da una tregua. A los 250 ticks todavía da igual ser copias, y a los 500 ya se paga: en cuanto un parásito aprende a entrar en un miembro, puede entrar en todos. Bastaba con que un 3 % de los parásitos conociera a la familia.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/135.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/135.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/135-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 134, convertir a una familia grande en copias idénticas la hundía cuando había parásitos. Pero ese cambio hacía dos cosas a la vez: le quitaba variedad y la dejaba en su programa más repetido, que los parásitos quizá ya conocían. ¿Cuál de las dos pesa?</p>
@@ -89,6 +89,37 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 135001 135300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/135-parasitos-sin-memoria/run.ts
 node experiments/135-parasitos-sin-memoria/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la mañana del 2026-12-31 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 285 mundos; pedía 240. <strong>Control positivo:</strong> se repite el 134. Con los parásitos recordándola, le va mejor variada en 246 de 278 mundos, p = 5e-42.</p>
+<ol>
+<li><strong>¿Pesa la falta de variedad? Sí.</strong> Aunque la olviden, le va mejor variada que igualada en 222 de 278, p = 1e-24. Predicción cumplida.</li>
+<li><strong>¿Pesa que la conocieran? Sí.</strong> A la familia igualada le va mejor si la olvidan en 221 de 268, p = 4e-28. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Parte del mundo a los 500 ticks (mediana)</th><th scope="col">La recuerdan</th><th scope="col">La olvidan</th></tr></thead>
+<tbody>
+<tr><td>Variada</td><td>19 %</td><td>26 %</td></tr>
+<tr><td>Igualada</td><td><strong>8 %</strong></td><td><strong>15 %</strong></td></tr>
+</tbody></table></div>
+<p><strong>Reaprender lleva un rato.</strong> Mundos en que le va mejor variada que igualada:</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Ticks</th><th scope="col">La recuerdan</th><th scope="col">La olvidan</th></tr></thead>
+<tbody>
+<tr><td>250</td><td>209 de 283</td><td><strong>145 de 283</strong></td></tr>
+<tr><td>500</td><td>246 de 278</td><td>222 de 278</td></tr>
+<tr><td>1.000</td><td>240 de 271</td><td>234 de 273</td></tr>
+</tbody></table></div>
+<p>Si la han olvidado, a los 250 ticks da igual ser copias o no. A los 500 ya se paga.</p>
+<p>Al llegar al 20 %, solo un 3 % de los parásitos conocía a la familia.</p>
+<h3>Conclusión</h3>
+<p><strong>Pesan las dos cosas.</strong> A una familia de copias la hunde que los parásitos ya la conocieran, y también ser igual, porque en cuanto uno aprende a entrar en un miembro puede entrar en todos. El olvido solo le da una tregua corta.</p>
+<p><strong>Unos pocos parásitos bastan.</strong> Que un 3 % la conozca ya cambia mucho su suerte.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Cuál pesa más. A los 500 ticks no veo que ser variada ayude menos cuando la olvidan (144 de 273), pero no lo planteé como prueba de equivalencia.</li>
+<li>Que todo el efecto del olvido sea por dejar de conocerla. Los parásitos que la olvidan pasan a conocer a sus vecinos, y eso también la favorece.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../134/"><span>Anterior</span>¿Se salva una familia grande si es variada?</a><span></span></nav>

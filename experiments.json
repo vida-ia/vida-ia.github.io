@@ -2325,15 +2325,17 @@
    "series": "Convivir con parásitos",
    "question": "¿La familia igualada cae por ser igual o porque ya la conocían?",
    "prediction": "Por las dos cosas. Aunque los parásitos la olviden justo al igualarla, le iría peor que a la familia variada en la mayoría de los mundos. Y que la olviden también le ayudaría.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Por las dos cosas. Aunque los parásitos la olviden, a la familia le va mejor variada que igualada en 222 de 278 mundos. Y a la igualada le ayuda que la olviden en 221 de 268.",
+   "learned": "El olvido solo da una tregua. A los 250 ticks todavía da igual ser copias, y a los 500 ya se paga: en cuanto un parásito aprende a entrar en un miembro, puede entrar en todos. Bastaba con que un 3 % de los parásitos conociera a la familia.",
+   "verdict": "acierto",
    "date": "2026-12-31",
    "absence": false,
    "corrected": null,
    "page": "experimentos/135/",
    "report": "informes/135.md",
-   "data": []
+   "data": [
+    "datos/135-results.json"
+   ]
   }
  ]
 }
