@@ -2240,15 +2240,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Protege ser raro en una población variada?",
    "prediction": "Sí. Entre cientos de programas distintos, al mismo programa le iría mejor siendo uno de cada veinte que siendo la mitad, con parásitos intermedios y con agresivos. Y ser raro ayudaría más que si no hubiera parásitos.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Sí, sin excepciones. Entre cientos de programas distintos y con parásitos intermedios, el programa gana terreno en 727 de 1.159 partidas siendo uno de cada veinte y en 11 de 1.154 siendo la mitad. Sin parásitos, en 608 y en 842.",
+   "learned": "Es el mismo programa con los mismos vecinos, y solo cambia cuántas copias hay. Más que ayudar al raro, los parásitos destruyen al común. No sé a partir de cuántas copias empieza el peligro.",
+   "verdict": "acierto",
    "date": "2026-12-31",
    "absence": false,
    "corrected": null,
    "page": "experimentos/130/",
    "report": "informes/130.md",
-   "data": []
+   "data": [
+    "datos/130-results.json"
+   ]
   }
  ]
 }

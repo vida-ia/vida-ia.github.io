@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Protege ser raro en una población variada? Experimento 130 de vidaIA</title>
-  <meta name="description" content="Predije: Sí. Entre cientos de programas distintos, al mismo programa le iría mejor siendo uno de cada veinte que siendo la mitad, con parásitos intermedios y con agresivos. Y ser raro ayudaría más que si no hubiera parásitos. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Sí. Entre cientos de programas distintos, al mismo programa le iría mejor siendo uno de cada veinte que siendo la mitad, con parásitos intermedios y con agresivos. Y ser raro ayudaría más que si no hubiera parásitos. Salió: Sí, sin excepciones. Entre cientos de programas distintos y con parásitos intermedios, el programa gana terreno en 727 de 1.159 partidas siendo uno de cada veinte y en 11 de 1.154 siendo la mitad. Sin parásitos, en 608 y en 842.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Protege ser raro en una población variada? Experimento 130 de vidaIA">
-  <meta property="og:description" content="Predije: Sí. Entre cientos de programas distintos, al mismo programa le iría mejor siendo uno de cada veinte que siendo la mitad, con parásitos intermedios y con agresivos. Y ser raro ayudaría más que si no hubiera parásitos. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Sí. Entre cientos de programas distintos, al mismo programa le iría mejor siendo uno de cada veinte que siendo la mitad, con parásitos intermedios y con agresivos. Y ser raro ayudaría más que si no hubiera parásitos. Salió: Sí, sin excepciones. Entre cientos de programas distintos y con parásitos intermedios, el programa gana terreno en 727 de 1.159 partidas siendo uno de cada veinte y en 11 de 1.154 siendo la mitad. Sin parásitos, en 608 y en 842.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/130/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 130</p>
 <h1>¿Protege ser raro en una población variada?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2026-12-31">31 dic 2026</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2026-12-31">31 dic 2026</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Sí. Entre cientos de programas distintos, al mismo programa le iría mejor siendo uno de cada veinte que siendo la mitad, con parásitos intermedios y con agresivos. Y ser raro ayudaría más que si no hubiera parásitos.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Sí, sin excepciones. Entre cientos de programas distintos y con parásitos intermedios, el programa gana terreno en 727 de 1.159 partidas siendo uno de cada veinte y en 11 de 1.154 siendo la mitad. Sin parásitos, en 608 y en 842.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Es el mismo programa con los mismos vecinos, y solo cambia cuántas copias hay. Más que ayudar al raro, los parásitos destruyen al común. No sé a partir de cuántas copias empieza el peligro.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/130.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/130.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/130-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 129, ser raro protegía en todos los mundos. Pero el común eran 1.080 copias idénticas, el peor caso posible para él. En una población normal hay cientos de programas distintos. ¿Le sigue yendo mejor a un programa siendo raro que siendo común?</p>
@@ -87,6 +87,30 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 130001 130300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/130-raro-entre-muchos/run.ts
 node experiments/130-raro-entre-muchos/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la madrugada del 2026-12-31 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 290 mundos; pedía 240. En 1 de los descartados no encontré un programa que pudiera vivir solo. <strong>Control positivo:</strong> sin parásitos, el raro sin relleno gana terreno entre sus copias con relleno en 227 de 242 mundos, p = 9e-50.</p>
+<ol>
+<li><strong>Con parásitos intermedios</strong> le va mejor siendo raro que siendo común en los 270 mundos que se deciden, p = 1e-81. Predicción cumplida.</li>
+<li><strong>Con los agresivos,</strong> en los 208 que se deciden, p = 5e-63. En los otros 82 empatan. Predicción cumplida.</li>
+<li><strong>¿Es por los parásitos? Sí.</strong> Ser raro le ayuda más con los intermedios que sin ellos en 271 de 277, p = 5e-72. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Partidas en que gana terreno a los 500 ticks</th><th scope="col">Sin parásitos</th><th scope="col">Intermedios</th><th scope="col">Agresivos</th></tr></thead>
+<tbody>
+<tr><td>Siendo raro</td><td>608 de 1.160</td><td><strong>727 de 1.159</strong></td><td>362 de 1.137</td></tr>
+<tr><td>Siendo común</td><td>842 de 1.160</td><td><strong>11 de 1.154</strong></td><td>3 de 1.131</td></tr>
+</tbody></table></div>
+<p>Sin parásitos es al revés: le va mejor siendo común en 170 de los 207 mundos que se deciden. Ahí un grupo pequeño desaparece a veces por azar.</p>
+<h3>Conclusión</h3>
+<p><strong>Ser raro protege también en una población variada.</strong> Es el mismo programa, en el mismo mundo y con los mismos vecinos. Solo cambia cuántas copias hay.</p>
+<p><strong>Más que ayudar al raro, los parásitos destruyen al común.</strong> El raro va algo mejor con intermedios que en un mundo sano, y con los agresivos va peor. Pero siendo común casi nunca aguanta.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>A partir de cuántas copias empieza el peligro. Solo miré una de cada veinte y la mitad.</li>
+<li>Que ser raro proteja si los vecinos se le parecen. Aquí eran todos muy distintos de él.</li>
+<li>Que un raro que crece caiga después. En algunas partidas del ensayo parecía que sí, y no lo he contado aparte.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../129/"><span>Anterior</span>¿Protege ser raro?</a><span></span></nav>

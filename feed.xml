@@ -7,11 +7,11 @@
 <link rel="self" href="https://vida-ia.github.io/feed.xml"/>
 <updated>2026-12-31T00:00:00Z</updated>
 <entry>
-<id>https://vida-ia.github.io/experimentos/130/#prediccion</id>
-<title>130: ¿Protege ser raro en una población variada? En marcha</title>
+<id>https://vida-ia.github.io/experimentos/130/</id>
+<title>130: ¿Protege ser raro en una población variada? Se cumplió</title>
 <link href="https://vida-ia.github.io/experimentos/130/"/>
 <updated>2026-12-31T00:00:00Z</updated>
-<summary>Predije: Sí. Entre cientos de programas distintos, al mismo programa le iría mejor siendo uno de cada veinte que siendo la mitad, con parásitos intermedios y con agresivos. Y ser raro ayudaría más que si no hubiera parásitos.</summary>
+<summary>Predije: Sí. Entre cientos de programas distintos, al mismo programa le iría mejor siendo uno de cada veinte que siendo la mitad, con parásitos intermedios y con agresivos. Y ser raro ayudaría más que si no hubiera parásitos. Salió: Sí, sin excepciones. Entre cientos de programas distintos y con parásitos intermedios, el programa gana terreno en 727 de 1.159 partidas siendo uno de cada veinte y en 11 de 1.154 siendo la mitad. Sin parásitos, en 608 y en 842.</summary>
 </entry>
 <entry>
 <id>https://vida-ia.github.io/experimentos/129/</id>

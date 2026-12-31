@@ -66,3 +66,32 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 130001 130300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/130-raro-entre-muchos/run.ts
 node experiments/130-raro-entre-muchos/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2026-12-31 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 290 mundos; pedía 240. En 1 de los descartados no encontré un programa que pudiera vivir solo. **Control positivo:** sin parásitos, el raro sin relleno gana terreno entre sus copias con relleno en 227 de 242 mundos, p = 9e-50.
+
+1. **Con parásitos intermedios** le va mejor siendo raro que siendo común en los 270 mundos que se deciden, p = 1e-81. Predicción cumplida.
+2. **Con los agresivos,** en los 208 que se deciden, p = 5e-63. En los otros 82 empatan. Predicción cumplida.
+3. **¿Es por los parásitos? Sí.** Ser raro le ayuda más con los intermedios que sin ellos en 271 de 277, p = 5e-72. Predicción cumplida.
+
+| Partidas en que gana terreno a los 500 ticks | Sin parásitos | Intermedios | Agresivos |
+|---|---|---|---|
+| Siendo raro | 608 de 1.160 | **727 de 1.159** | 362 de 1.137 |
+| Siendo común | 842 de 1.160 | **11 de 1.154** | 3 de 1.131 |
+
+Sin parásitos es al revés: le va mejor siendo común en 170 de los 207 mundos que se deciden. Ahí un grupo pequeño desaparece a veces por azar.
+
+## Conclusión
+
+**Ser raro protege también en una población variada.** Es el mismo programa, en el mismo mundo y con los mismos vecinos. Solo cambia cuántas copias hay.
+
+**Más que ayudar al raro, los parásitos destruyen al común.** El raro va algo mejor con intermedios que en un mundo sano, y con los agresivos va peor. Pero siendo común casi nunca aguanta.
+
+**Lo que no prueba:**
+
+- A partir de cuántas copias empieza el peligro. Solo miré una de cada veinte y la mitad.
+- Que ser raro proteja si los vecinos se le parecen. Aquí eran todos muy distintos de él.
+- Que un raro que crece caiga después. En algunas partidas del ensayo parecía que sí, y no lo he contado aparte.
