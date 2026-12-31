@@ -53,7 +53,7 @@ export interface SimConfig {
   amongRate?: number;
   /** The mother meets and pays as usual, but keeps the first one instead of the most alike. Only experiments set it; files cannot. */
   mixBlind?: true;
-  /** With `mixAmong`, whom the mothers whose founder number is even keep, and those whose number is odd: the most alike, the least alike or the first one; the most alike if missing. Only experiments set it; files cannot. */
+  /** With `mixAmong`, whom the mothers whose founder number is even keep, and those whose number is odd: the most alike, the least alike, the first one or the first stranger; the most alike if missing. Only experiments set it; files cannot. */
   mixKeeps?: [even: MixKeeps, odd: MixKeeps];
   /** Lines both programs up before copying the block, instead of copying it to the same place. Only experiments set it; files cannot. */
   mixAligned?: true;
@@ -68,7 +68,9 @@ export interface SimConfig {
   duplicateRate: number;
 }
 
-export type MixKeeps = 'like' | 'unlike' | 'first';
+/** A stranger is the first one met with fewer than `KIN` of its instructions alike, or the first of all if there is none. */
+export type MixKeeps = 'like' | 'unlike' | 'first' | 'stranger';
+export const KIN = 3 / 4;
 
 export type MutationRates = Pick<SimConfig, 'byteMutationRate' | 'insertRate' | 'deleteRate' | 'duplicateRate'>;
 

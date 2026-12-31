@@ -1084,6 +1084,13 @@ export const SERIES: readonly Series[] = [
         result: 'Con parásitos, ninguna de las dos. Elegir a la más parecida de diez gana a no elegir en 238 de 300 mundos sanos y en 93 de 300 con parásitos de 8 crías. Elegir a la más distinta gana solo en 21 y en 54.',
         learned: 'Los parásitos dan la vuelta a la ventaja de elegir a quien se te parece, porque los hijos muy iguales salen caros. Irse al otro extremo tampoco sirve: el más raro de diez suele funcionar mal, supongo. Un término medio está sin probar.',
       },
+      {
+        id: '138-evitar-parientes', verdict: 'en-marcha', date: '2026-12-31',
+        question: '¿Conviene evitar a los parientes?',
+        prediction: 'Con parásitos sí, un poco. Rechazar solo a las parejas casi iguales ganaría a no elegir en la mayoría de los mundos, y le iría mejor que sin parásitos. En el ensayo el efecto es pequeño, así que puede quedarse en nada.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
