@@ -66,17 +66,19 @@
                      
                      
                         
+                                                                                                                                                                                          
+                    
  
 
 /** A stranger is the first one met with fewer than `KIN` of its instructions alike, or the first of all if there is none. */
                                                                 
 export const KIN = 3 / 4;
 
-                                                                                                                
+                                                                                                                               
 
                                             
 
-                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                           
 
 const KINDS                        = {
   width: 'positive',

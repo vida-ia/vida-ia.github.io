@@ -2540,6 +2540,21 @@
    "data": [
     "datos/147-results.json"
    ]
+  },
+  {
+   "number": "148",
+   "series": "Convivir con parásitos",
+   "question": "¿Es alargarse lo que frena la mezcla?",
+   "prediction": "No, aunque era lo que sospechaba. Si los programas no pueden alargarse, se mezclarían más o menos los mismos. Y los parásitos que evolucionan seguirían haciendo que la mezcla se imponga en más mundos que los que no evolucionan.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2026-12-31",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/148/",
+   "report": "informes/148.md",
+   "data": []
   }
  ]
 }
