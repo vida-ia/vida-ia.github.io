@@ -62,3 +62,31 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 164001 164150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/164-cuanto-aprietan/run.ts
 node experiments/164-cuanto-aprietan/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 147 de los 150 mundos; pedía 120. **Control positivo:** con 20 crías la dosis es mayor que sin parásitos en 134 de 147 mundos, p = 2e-26.
+
+1. **¿De 3 a 8 crías? Sí.** Se mezclan 5 puntos más, con un intervalo del 95 % de 3 a 8, p = 0,00005. Predicción cumplida.
+2. **¿De 8 a 20 crías? Sí.** Se mezclan otros 5 puntos más, de 3 a 8, p = 0,00005. Predicción cumplida.
+
+| Crías que deja cada parásito | Ninguno | 3 | 8 | 20 |
+|---|---|---|---|---|
+| Dosis media al final | 12 % | 16 % | 22 % | **27 %** |
+| Dosis en la mediana de los mundos | 9 % | 10 % | 14 % | 21 % |
+| Más que en la columna anterior | – | 82 de 147 | 99 de 147 | 109 de 147 |
+
+**Lo que miraba sin predicción:** con 3 crías también se mezclan más que sin parásitos, 4 puntos, con un intervalo de 2 a 7, p = 0,002. Pero es cosa de algunos mundos: pasa en 82 de 147, y la mediana casi no se mueve.
+
+## Conclusión
+
+**Es una escalera, no un interruptor.** Cuanto más aprietan los parásitos, más se mezclan las víctimas, y cada escalón añade unos 5 puntos.
+
+**Ni con los más agresivos llegan a la mitad.** Una dosis moderada ya quita casi todas las muertes (160), y mezclarse más solo añade coste.
+
+**Lo que no prueba:**
+
+- Si responden a que haya más parásitos o a que cada uno deje más crías. Van juntas.
+- Qué pasaría con parásitos todavía más agresivos.

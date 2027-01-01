@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Se mezclan más cuanto más aprietan los parásitos? Experimento 164 de vidaIA</title>
-  <meta name="description" content="Predije: Sí, poco a poco. Si cada programa hereda cuánto se mezcla, lo harían más con parásitos que dejan 8 crías por víctima que con los que dejan 3, y todavía más con los que dejan 20. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Sí, poco a poco. Si cada programa hereda cuánto se mezcla, lo harían más con parásitos que dejan 8 crías por víctima que con los que dejan 3, y todavía más con los que dejan 20. Salió: Sí, escalón a escalón. Sin parásitos se mezclan en el 12 % de las crías. Con parásitos que dejan 3, 8 y 20 crías por víctima, en el 16, el 22 y el 27 %.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Se mezclan más cuanto más aprietan los parásitos? Experimento 164 de vidaIA">
-  <meta property="og:description" content="Predije: Sí, poco a poco. Si cada programa hereda cuánto se mezcla, lo harían más con parásitos que dejan 8 crías por víctima que con los que dejan 3, y todavía más con los que dejan 20. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Sí, poco a poco. Si cada programa hereda cuánto se mezcla, lo harían más con parásitos que dejan 8 crías por víctima que con los que dejan 3, y todavía más con los que dejan 20. Salió: Sí, escalón a escalón. Sin parásitos se mezclan en el 12 % de las crías. Con parásitos que dejan 3, 8 y 20 crías por víctima, en el 16, el 22 y el 27 %.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/164/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 164</p>
 <h1>¿Se mezclan más cuanto más aprietan los parásitos?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-01">1 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-01">1 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Sí, poco a poco. Si cada programa hereda cuánto se mezcla, lo harían más con parásitos que dejan 8 crías por víctima que con los que dejan 3, y todavía más con los que dejan 20.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Sí, escalón a escalón. Sin parásitos se mezclan en el 12 % de las crías. Con parásitos que dejan 3, 8 y 20 crías por víctima, en el 16, el 22 y el 27 %.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>La costumbre de mezclarse sigue a la presión de los parásitos poco a poco, no de golpe. Ni con los más agresivos llega a la mitad de las crías.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/164.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/164.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/164-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 158 cada programa heredaba cuánto se mezclaba. Con parásitos muy agresivos se quedaron en el 28 % de las crías, y sin ellos en el 12 %. <strong>Entre esos dos extremos, ¿responden poco a poco?</strong> Podría ser una escalera, o un interruptor que solo salta con los más agresivos.</p>
@@ -85,6 +85,29 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 164001 164150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/164-cuanto-aprietan/run.ts
 node experiments/164-cuanto-aprietan/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-01 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 147 de los 150 mundos; pedía 120. <strong>Control positivo:</strong> con 20 crías la dosis es mayor que sin parásitos en 134 de 147 mundos, p = 2e-26.</p>
+<ol>
+<li><strong>¿De 3 a 8 crías? Sí.</strong> Se mezclan 5 puntos más, con un intervalo del 95 % de 3 a 8, p = 0,00005. Predicción cumplida.</li>
+<li><strong>¿De 8 a 20 crías? Sí.</strong> Se mezclan otros 5 puntos más, de 3 a 8, p = 0,00005. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Crías que deja cada parásito</th><th scope="col">Ninguno</th><th scope="col">3</th><th scope="col">8</th><th scope="col">20</th></tr></thead>
+<tbody>
+<tr><td>Dosis media al final</td><td>12 %</td><td>16 %</td><td>22 %</td><td><strong>27 %</strong></td></tr>
+<tr><td>Dosis en la mediana de los mundos</td><td>9 %</td><td>10 %</td><td>14 %</td><td>21 %</td></tr>
+<tr><td>Más que en la columna anterior</td><td>–</td><td>82 de 147</td><td>99 de 147</td><td>109 de 147</td></tr>
+</tbody></table></div>
+<p><strong>Lo que miraba sin predicción:</strong> con 3 crías también se mezclan más que sin parásitos, 4 puntos, con un intervalo de 2 a 7, p = 0,002. Pero es cosa de algunos mundos: pasa en 82 de 147, y la mediana casi no se mueve.</p>
+<h3>Conclusión</h3>
+<p><strong>Es una escalera, no un interruptor.</strong> Cuanto más aprietan los parásitos, más se mezclan las víctimas, y cada escalón añade unos 5 puntos.</p>
+<p><strong>Ni con los más agresivos llegan a la mitad.</strong> Una dosis moderada ya quita casi todas las muertes (160), y mezclarse más solo añade coste.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Si responden a que haya más parásitos o a que cada uno deje más crías. Van juntas.</li>
+<li>Qué pasaría con parásitos todavía más agresivos.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../163/"><span>Anterior</span>¿Y si se mezclan los parásitos?</a><span></span></nav>
