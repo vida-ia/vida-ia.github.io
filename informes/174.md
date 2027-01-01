@@ -69,3 +69,33 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 174001 174300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/174-crias-que-se-van-lejos/run.ts
 node experiments/174-crias-que-se-van-lejos/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 300 mundos; pedía 270. **Control positivo:** con las crías junto a la madre se extinguen 158 poblaciones con parásitos y ninguna sin ellos, p = 5e-48.
+
+| | Extinguidas, de 300 | Muertes si sobreviven, mediana |
+|---|---|---|
+| Junto a la madre, con parásitos | **158** | 34.178 |
+| Lejos, con parásitos | **0** | 53.488 |
+| Junto a la madre, sin parásitos | 0 | 0 |
+| Lejos, sin parásitos | 0 | 0 |
+
+1. **¿Evita el final nacer lejos? Sí, siempre.** En 158 mundos se extingue solo la población cuyas crías nacen junto a la madre, y en ninguno solo la otra, p = 5e-48. Predicción cumplida.
+2. **¿Ahorra muertes? No, cuesta más.** En los 142 mundos donde aguantan las dos mueren 1,25 veces más naciendo lejos, con un intervalo del 95 % de 1,09 a 1,43, p = 0,002. Pasa en 83 de 142. Predicción cumplida.
+
+**El ensayo exageraba la segunda:** daba 1,6 veces.
+
+**Lo que miraba sin predicción:** sin parásitos no se extingue ninguna población, nazcan donde nazcan.
+
+## Conclusión
+
+**Separar a la familia evita el final.** Los parásitos siguen ahí y matan incluso algo más, pero repartidos: ya no acaban con todos.
+
+**Encaja con el 173.** Basta con romper el encuentro por un lado, que nazcan lejos los parásitos o que nazcan lejos las víctimas, para que casi ninguna población se extinga.
+
+**Lo que no prueba:**
+
+- Que a una madre le convenga mandar lejos a sus crías. Aquí lo hacían todas, y en esta serie lo bueno para todos no siempre ha convenido a quien lo hace (168 y 170).

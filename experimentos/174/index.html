@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Se salvan las víctimas si sus crías nacen lejos? Experimento 174 de vidaIA</title>
-  <meta name="description" content="Predije: Sí, pero no gratis. Con parásitos de barrio se extinguirían menos poblaciones si las crías nacen lejos de su madre. Y en los mundos donde aguantan las dos, morirían más víctimas naciendo lejos. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Sí, pero no gratis. Con parásitos de barrio se extinguirían menos poblaciones si las crías nacen lejos de su madre. Y en los mundos donde aguantan las dos, morirían más víctimas naciendo lejos. Salió: Sí. De 300 poblaciones se extinguen 158 si las crías nacen junto a su madre y ninguna si nacen lejos. Pero donde aguantan las dos, mueren 1,25 veces más naciendo lejos.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Se salvan las víctimas si sus crías nacen lejos? Experimento 174 de vidaIA">
-  <meta property="og:description" content="Predije: Sí, pero no gratis. Con parásitos de barrio se extinguirían menos poblaciones si las crías nacen lejos de su madre. Y en los mundos donde aguantan las dos, morirían más víctimas naciendo lejos. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Sí, pero no gratis. Con parásitos de barrio se extinguirían menos poblaciones si las crías nacen lejos de su madre. Y en los mundos donde aguantan las dos, morirían más víctimas naciendo lejos. Salió: Sí. De 300 poblaciones se extinguen 158 si las crías nacen junto a su madre y ninguna si nacen lejos. Pero donde aguantan las dos, mueren 1,25 veces más naciendo lejos.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/174/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 174</p>
 <h1>¿Se salvan las víctimas si sus crías nacen lejos?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-01">1 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-01">1 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Sí, pero no gratis. Con parásitos de barrio se extinguirían menos poblaciones si las crías nacen lejos de su madre. Y en los mundos donde aguantan las dos, morirían más víctimas naciendo lejos.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Sí. De 300 poblaciones se extinguen 158 si las crías nacen junto a su madre y ninguna si nacen lejos. Pero donde aguantan las dos, mueren 1,25 veces más naciendo lejos.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Separar a la familia no quita muertes, las reparte, y eso evita el final. Falta saber si además le conviene a la madre que lo hace.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/174.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/174.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/174-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Los parásitos de barrio son peligrosos porque sus crías nacen donde murió la víctima (173), que es donde suele estar su familia. Esta es la pregunta espejo: <strong>¿y si son las crías de las víctimas las que nacen lejos?</strong></p>
@@ -89,6 +89,30 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 174001 174300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/174-crias-que-se-van-lejos/run.ts
 node experiments/174-crias-que-se-van-lejos/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-01 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 300 mundos; pedía 270. <strong>Control positivo:</strong> con las crías junto a la madre se extinguen 158 poblaciones con parásitos y ninguna sin ellos, p = 5e-48.</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Extinguidas, de 300</th><th scope="col">Muertes si sobreviven, mediana</th></tr></thead>
+<tbody>
+<tr><td>Junto a la madre, con parásitos</td><td><strong>158</strong></td><td>34.178</td></tr>
+<tr><td>Lejos, con parásitos</td><td><strong>0</strong></td><td>53.488</td></tr>
+<tr><td>Junto a la madre, sin parásitos</td><td>0</td><td>0</td></tr>
+<tr><td>Lejos, sin parásitos</td><td>0</td><td>0</td></tr>
+</tbody></table></div>
+<ol>
+<li><strong>¿Evita el final nacer lejos? Sí, siempre.</strong> En 158 mundos se extingue solo la población cuyas crías nacen junto a la madre, y en ninguno solo la otra, p = 5e-48. Predicción cumplida.</li>
+<li><strong>¿Ahorra muertes? No, cuesta más.</strong> En los 142 mundos donde aguantan las dos mueren 1,25 veces más naciendo lejos, con un intervalo del 95 % de 1,09 a 1,43, p = 0,002. Pasa en 83 de 142. Predicción cumplida.</li>
+</ol>
+<p><strong>El ensayo exageraba la segunda:</strong> daba 1,6 veces.</p>
+<p><strong>Lo que miraba sin predicción:</strong> sin parásitos no se extingue ninguna población, nazcan donde nazcan.</p>
+<h3>Conclusión</h3>
+<p><strong>Separar a la familia evita el final.</strong> Los parásitos siguen ahí y matan incluso algo más, pero repartidos: ya no acaban con todos.</p>
+<p><strong>Encaja con el 173.</strong> Basta con romper el encuentro por un lado, que nazcan lejos los parásitos o que nazcan lejos las víctimas, para que casi ninguna población se extinga.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que a una madre le convenga mandar lejos a sus crías. Aquí lo hacían todas, y en esta serie lo bueno para todos no siempre ha convenido a quien lo hace (168 y 170).</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../173/"><span>Anterior</span>¿Son peligrosos los parásitos de barrio porque nacen junto a la familia?</a><span></span></nav>

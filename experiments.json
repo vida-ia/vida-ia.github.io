@@ -2988,15 +2988,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Se salvan las víctimas si sus crías nacen lejos?",
    "prediction": "Sí, pero no gratis. Con parásitos de barrio se extinguirían menos poblaciones si las crías nacen lejos de su madre. Y en los mundos donde aguantan las dos, morirían más víctimas naciendo lejos.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Sí. De 300 poblaciones se extinguen 158 si las crías nacen junto a su madre y ninguna si nacen lejos. Pero donde aguantan las dos, mueren 1,25 veces más naciendo lejos.",
+   "learned": "Separar a la familia no quita muertes, las reparte, y eso evita el final. Falta saber si además le conviene a la madre que lo hace.",
+   "verdict": "acierto",
    "date": "2027-01-01",
    "absence": false,
    "corrected": null,
    "page": "experimentos/174/",
    "report": "informes/174.md",
-   "data": []
+   "data": [
+    "datos/174-results.json"
+   ]
   }
  ]
 }
