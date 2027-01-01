@@ -1177,6 +1177,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Con programas largos, la mezcla se impone en 52 de 240 mundos con los parásitos tolerantes y en ninguno con los de siempre. Y se mezclan más en 178 de 240.',
         learned: 'Ser largo no estaba reñido con mezclarse: faltaban parásitos capaces de seguir a programas que cambian tanto. Con ellos la mezcla se impone casi en tantos mundos como con programas cortos, que son 56. Aun así pierde en cuatro de cada cinco, y no sé por qué en unos sí y en otros no.',
       },
+      {
+        id: '151-se-puede-saber-antes', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Se puede saber antes dónde va a ganar la mezcla?',
+        prediction: 'Sí, mirando los programas antes de soltar los parásitos. Ganaría más donde son cortos y donde aguantan bien la mezcla, y cada cosa contaría por sí sola. En los mundos que mi regla da por perdidos, se impondría en menos del 15 %.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
