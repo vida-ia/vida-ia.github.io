@@ -2761,6 +2761,21 @@
    "data": [
     "datos/160-results.json"
    ]
+  },
+  {
+   "number": "161",
+   "series": "Convivir con parásitos",
+   "question": "¿Se cuelan los que no se mezclan nunca?",
+   "prediction": "No. Con parásitos, los que no se mezclan nunca perderían más que por suerte cuando son pocos, y los que se mezclan de vez en cuando ganarían más de la mitad de los mundos aun empezando siendo uno de cada diez. Sin parásitos, los primeros ganarían más mundos que con ellos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/161/",
+   "report": "informes/161.md",
+   "data": []
   }
  ]
 }
