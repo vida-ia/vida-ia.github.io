@@ -1240,6 +1240,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí, y más de lo que predije. Gana a siempre en 131 de 143 mundos, con un 73 % de los vivos. Contra nunca yo esperaba que perdiera, y acaba con un 57 %. Donde la otra mitad se mezcla siempre, los parásitos matan a doce veces menos.',
         learned: 'La dosis adonde llegaron solos compite mejor que los dos extremos. Y mezclarse protege también a los demás: quien lo hace siempre paga entera una protección que aprovechan todos. Me equivoqué por fiarme de un ensayo de 20 mundos.',
       },
+      {
+        id: '160-cuanto-protege', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Cuánto hay que mezclarse para librarse de los parásitos?',
+        prediction: 'Si toda la población se mezcla en una de cada diez crías, los parásitos ya matarían mucho menos que si no se mezcla nadie. Ese primer paso evitaría más muertes que todos los demás juntos, aunque mezclarse siempre protegería aún más que hacerlo en tres de cada diez.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
