@@ -68,3 +68,41 @@ test('with a price, the more young it leaves the sooner it dies, and those that 
   // A number that does nothing costs nothing.
   near(lost(10, { price: 5, fixed: 5 }), 0.1);
 });
+
+test('with mixing, that share of the young takes a block of the key of any other parasite, and the learned keys do not mix', () => {
+  const keys = (more: Partial<Rules>) => {
+    const pair = [{ key: host, brood: 0, cell: 0 }, { key: other, brood: 0, cell: 0 }];
+    const parasites = new Spreading({ ...rules, fit: 1e-9, fixed: 2_000, most: 20_000, ...more }, pair, new Rng(1));
+    // Only one kills: the other, too different, stays.
+    parasites.step(() => host);
+    return parasites.all.filter((p) => p.key !== other).map((p) => p.key.join(' '));
+  };
+  const plain = host.join(' ');
+  assert.deepEqual(new Set(keys({})), new Set([plain]));
+  assert.deepEqual(new Set(keys({ mix: 0 })), new Set([plain]));
+  const mixed = keys({ mix: 1 });
+  // Blocks of two instructions from either key, always of the same length.
+  assert.deepEqual(new Set(mixed), new Set([plain, other.join(' '), '9 9 9 4 5 6', '1 2 3 8 8 8']));
+  // Half of the times it meets one with its own key.
+  const own = mixed.filter((key) => key === plain).length / mixed.length;
+  assert.ok(Math.abs(own - 1 / 2) < 0.05, String(own));
+  const some = keys({ mix: 0.5 });
+  assert.ok(Math.abs(some.filter((key) => key === plain).length / some.length - 3 / 4) < 0.05);
+  assert.deepEqual(new Set(keys({ mix: 1, learn: 1 })), new Set([plain]));
+});
+
+test('with a habit of its own, only the parasites that mix do, and the young inherit it or now and then the other', () => {
+  const young = (mixes: boolean, switches: number) => {
+    const pair = [{ key: host, brood: 0, cell: 0, mixes }, { key: other, brood: 0, cell: 0, mixes: !mixes }];
+    const parasites = new Spreading({ ...rules, fit: 1e-9, fixed: 2_000, most: 20_000, mix: 1, switches }, pair, new Rng(1));
+    parasites.step(() => host);
+    return parasites.all.filter((p) => p.key !== other);
+  };
+  const changed = (all: { key: Uint8Array }[]) => all.filter((p) => p.key.join(' ') !== host.join(' ')).length;
+  assert.equal(changed(young(false, 0)), 0);
+  assert.ok(changed(young(true, 0)) > 800);
+  assert.ok(young(true, 0).every((p) => p.mixes === true));
+  assert.ok(young(false, 1).every((p) => p.mixes === true));
+  const some = young(true, 0.1).filter((p) => !p.mixes).length / 2_000;
+  assert.ok(Math.abs(some - 0.1) < 0.03, String(some));
+});

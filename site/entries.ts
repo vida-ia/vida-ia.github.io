@@ -1261,6 +1261,13 @@ export const SERIES: readonly Series[] = [
         result: 'Importa quiénes. Los que nunca se mezclan se quedan con 4 de 103 mundos cuando matan los parásitos y con 72 cuando mueren los mismos, pero elegidos por sorteo.',
         learned: 'Mezclarse compensa porque los parásitos solo entran donde su programa encaja, no porque haya muchas muertes. Repartidas al azar, es como si no estuvieran.',
       },
+      {
+        id: '163-parasitos-que-se-mezclan', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Y si se mezclan los parásitos?',
+        prediction: 'Si sus víctimas no se mezclan, a los parásitos les perjudicaría hacerlo: los que se mezclan serían menos de la mitad. Si las víctimas se mezclan, habría más parásitos que también lo hacen.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
