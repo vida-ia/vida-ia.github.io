@@ -2608,6 +2608,21 @@
    "data": [
     "datos/151-results.json"
    ]
+  },
+  {
+   "number": "152",
+   "series": "Convivir con parásitos",
+   "question": "¿Sirve de algo que los antepasados ya se mezclaran?",
+   "prediction": "No. Los programas aguantarían mejor la mezcla, pero no se impondría en más mundos: la diferencia quedaría por debajo de 10 puntos. Y sería menor de lo que promete la regla que acertó en el 151.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/152/",
+   "report": "informes/152.md",
+   "data": []
   }
  ]
 }
