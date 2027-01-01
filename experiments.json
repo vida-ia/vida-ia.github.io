@@ -2744,6 +2744,21 @@
    "data": [
     "datos/159-results.json"
    ]
+  },
+  {
+   "number": "160",
+   "series": "Convivir con parásitos",
+   "question": "¿Cuánto hay que mezclarse para librarse de los parásitos?",
+   "prediction": "Si toda la población se mezcla en una de cada diez crías, los parásitos ya matarían mucho menos que si no se mezcla nadie. Ese primer paso evitaría más muertes que todos los demás juntos, aunque mezclarse siempre protegería aún más que hacerlo en tres de cada diez.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/160/",
+   "report": "informes/160.md",
+   "data": []
   }
  ]
 }
