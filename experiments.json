@@ -2716,15 +2716,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Cuánto se mezclan si pueden elegir?",
    "prediction": "Si cada programa hereda en cuántas crías se mezcla, con parásitos se mezclarían más que sin ellos, pero en menos de la mitad de las crías. Y cuanto más largos sean los programas, menos.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "De vez en cuando. Con parásitos acaban mezclándose en el 28 % de las crías, y sin ellos en el 12 %. Los programas más cortos se mezclan en el 44 % y los más largos en el 16 %.",
+   "learned": "Si pueden elegir cuánto, no van ni a siempre ni a nunca. Los extremos que veía antes venían en parte de mis reglas, que solo dejaban mezclarse del todo o nada.",
+   "verdict": "acierto",
    "date": "2027-01-01",
    "absence": false,
    "corrected": null,
    "page": "experimentos/158/",
    "report": "informes/158.md",
-   "data": []
+   "data": [
+    "datos/158-results.json"
+   ]
   }
  ]
 }

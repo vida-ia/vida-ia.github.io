@@ -69,3 +69,40 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 158001 158150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/158-cuanto-mezclarse/run.ts
 node experiments/158-cuanto-mezclarse/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 148 de los 150 mundos; pedía 120. **Control positivo:** sin parásitos la dosis acaba por debajo de la mitad en 145 de 148 mundos, p = 3e-39.
+
+1. **¿Se mezclan más con parásitos? Sí.** La dosis final es mayor con ellos en 132 de 148 mundos, p = 7e-24. Predicción cumplida.
+2. **¿Se quedan en poco? Sí.** Con parásitos la dosis acaba por debajo de la mitad en 133 de 148 mundos, p = 8e-25. Predicción cumplida.
+3. **¿Va con la longitud? Sí.** Cuanto más largos son los programas, menos se mezclan: una correlación de -0,58, p = 0,00005. Predicción cumplida.
+
+| Parte de las crías en que se mezclan | 8.000 ticks | 24.000 | 40.000 | 56.000 | 72.000 |
+|---|---|---|---|---|---|
+| Con parásitos | 38 % | 27 % | 28 % | 27 % | **28 %** |
+| Sin parásitos | 19 % | 12 % | 12 % | 12 % | **12 %** |
+
+**Lo que miraba sin predicción:**
+
+- **Hay mundos de dosis altas, pero pocos:** en 9 de 148 acaban mezclándose en más del 60 % de las crías. La mitad central de los mundos queda entre el 14 y el 35 %.
+- **Dentro de cada mundo casi todos eligen parecido.** Las dosis se separan de la media del mundo unos 15 puntos, en la mediana. No son unos que se mezclan siempre y otros nunca.
+
+Por longitud, con los mundos en cinco grupos:
+
+| Instrucciones (mediana del grupo) | 16 | 18 | 21 | 23 | 30 |
+|---|---|---|---|---|---|
+| Dosis con parásitos | **44 %** | 32 % | 23 % | 22 % | **16 %** |
+| Dosis sin parásitos | 13 % | 14 % | 10 % | 11 % | 12 % |
+
+## Conclusión
+
+**Con parásitos, mezclarse de vez en cuando es lo que sale.** Si pueden elegir cuánto, no van ni a siempre ni a nunca: se quedan en algo más de una de cada cuatro crías, más del doble que sin parásitos.
+
+**Los extremos de los experimentos anteriores venían en parte de mis reglas.** Allí solo se podía mezclar todo o nada.
+
+**La longitud cuenta también aquí,** pero solo cuando hay parásitos. Sin ellos la dosis es la misma con programas cortos y largos.
+
+**Lo que no prueba:** que esa dosis sea la mejor. La evolución podría quedarse ahí por otros motivos. Para saberlo hay que enfrentarla a «siempre» y a «nunca».
