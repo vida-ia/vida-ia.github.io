@@ -1191,6 +1191,13 @@ export const SERIES: readonly Series[] = [
         result: 'Lo primero no se sabe: la mezcla se impone en 85 de 300 mundos, contra 70 con antepasados solos, y 5 puntos no bastan para decir que cambia ni que no. Lo segundo sí: la regla prometía 22.',
         learned: 'La regla del 151 anuncia bien y explica mal. Acertaba mientras nadie tocaba nada; al subir yo el aguante, dejó de valer. La ventaja de venir de padres mezclados se nota al principio y se va gastando, y de paso los parásitos matan menos.',
       },
+      {
+        id: '153-con-mas-tiempo', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Gana la mezcla más mundos con más tiempo?',
+        prediction: 'Sí, despacio. Con partidas el triple de largas, la mezcla conservaría la mayoría de los mundos que ya tenía y ganaría más de los que pierde. Pero al final seguiría sin tener la mayoría de los mundos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
