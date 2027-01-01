@@ -36,6 +36,8 @@ export interface Rules {
   mix?: number;
   /** Chance that a young one has the other habit of mixing, if its mother has one; 0 if missing. */
   switches?: number;
+  /** The young are born anywhere instead of where their host died. */
+  scatter?: true;
 }
 
 /** Like the parasites of experiment 102, but how many young each one leaves is inherited, and they can stay near where they were born. */
@@ -65,7 +67,7 @@ export class Spreading {
 
   /** One tick; returns the cells of the hosts that die. */
   step(hostAt: (cell: number) => Genome | null): Set<number> {
-    const { fit, death, learn, most, fixed, price, mix, switches } = this.#rules;
+    const { fit, death, learn, most, fixed, price, mix, switches, scatter, width, height } = this.#rules;
     const rng = this.#rng;
     const next: Parasite[] = [];
     const dead = new Set<number>();
@@ -82,7 +84,7 @@ export class Spreading {
       }
       dead.add(cell);
       for (let i = 0; i < (fixed ?? brood); i++) {
-        const young: Parasite = { key: rng.chance(learn) ? host : mix && mixes !== false && rng.chance(mix) ? mixed(key, this.all[rng.below(this.all.length)].key, rng) : key, brood: this.#inherited(brood), cell };
+        const young: Parasite = { key: rng.chance(learn) ? host : mix && mixes !== false && rng.chance(mix) ? mixed(key, this.all[rng.below(this.all.length)].key, rng) : key, brood: this.#inherited(brood), cell: scatter ? rng.below(width * height) : cell };
         if (mixes !== undefined) young.mixes = switches && rng.chance(switches) ? !mixes : mixes;
         next.push(young);
       }

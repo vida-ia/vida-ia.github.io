@@ -106,3 +106,19 @@ test('with a habit of its own, only the parasites that mix do, and the young inh
   const some = young(true, 0.1).filter((p) => !p.mixes).length / 2_000;
   assert.ok(Math.abs(some - 0.1) < 0.03, String(some));
 });
+
+test('with scatter, the young are born anywhere, and then move like the rest', () => {
+  const cells = (scatter?: true) => {
+    const parasites = new Spreading({ ...rules, reach: 1, width: 100, height: 100, fit: 1e-9, fixed: 1_000, most: 20_000, scatter }, [{ key: host, brood: 0, cell: 5_050 }], new Rng(1));
+    const [dead] = parasites.step(() => host);
+    return { dead, born: new Set(parasites.all.map((p) => p.cell)), parasites };
+  };
+  const plain = cells();
+  assert.deepEqual(plain.born, new Set([plain.dead]));
+  const { born, parasites } = cells(true);
+  assert.ok(born.size > 900);
+  const before = parasites.all.map((p) => p.cell);
+  parasites.step(() => null);
+  const away = (a: number, b: number) => Math.min(Math.abs(a - b), 100 - Math.abs(a - b));
+  assert.ok(parasites.all.every((p, i) => away(p.cell % 100, before[i] % 100) <= 1 && away(Math.floor(p.cell / 100), Math.floor(before[i] / 100)) <= 1));
+});

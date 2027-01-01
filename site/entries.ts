@@ -1331,6 +1331,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí. De 300 poblaciones con parásitos de barrio se extinguen 157 si no se mezclan, 41 si lo hacen con el vecino y 13 si es con cualquiera. Con parásitos que caen en cualquier sitio, mezclándose con cualquiera, 2.',
         learned: 'Una mezcla que protege menos no solo cuesta muertes: a veces cuesta la población entera. Y se confirma lo que en el 171 vi de casualidad.',
       },
+      {
+        id: '173-nacer-junto-a-la-familia', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Son peligrosos los parásitos de barrio porque nacen junto a la familia?',
+        prediction: 'Sí. Si sus crías nacieran lejos, aunque se movieran igual de poco, extinguirían muchas menos poblaciones. Tantas, más o menos, como los que caen en cualquier sitio.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
