@@ -2931,6 +2931,21 @@
    "data": [
     "datos/170-results.json"
    ]
+  },
+  {
+   "number": "171",
+   "series": "Convivir con parásitos",
+   "question": "¿Y si los parásitos son de barrio?",
+   "prediction": "Mezclarse con el vecino seguiría protegiendo menos que con cualquiera, aunque los parásitos solo se muevan una casilla por tick. Y en una medida parecida a cuando caen en cualquier sitio.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/171/",
+   "report": "informes/171.md",
+   "data": []
   }
  ]
 }
