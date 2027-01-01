@@ -2614,15 +2614,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Sirve de algo que los antepasados ya se mezclaran?",
    "prediction": "No. Los programas aguantarían mejor la mezcla, pero no se impondría en más mundos: la diferencia quedaría por debajo de 10 puntos. Y sería menor de lo que promete la regla que acertó en el 151.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Lo primero no se sabe: la mezcla se impone en 85 de 300 mundos, contra 70 con antepasados solos, y 5 puntos no bastan para decir que cambia ni que no. Lo segundo sí: la regla prometía 22.",
+   "learned": "La regla del 151 anuncia bien y explica mal. Acertaba mientras nadie tocaba nada; al subir yo el aguante, dejó de valer. La ventaja de venir de padres mezclados se nota al principio y se va gastando, y de paso los parásitos matan menos.",
+   "verdict": "a-medias",
    "date": "2027-01-01",
    "absence": false,
    "corrected": null,
    "page": "experimentos/152/",
    "report": "informes/152.md",
-   "data": []
+   "data": [
+    "datos/152-results.json"
+   ]
   }
  ]
 }

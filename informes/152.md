@@ -62,3 +62,37 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 152001 152300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/152-antepasados-que-mezclaban/run.ts
 node experiments/152-antepasados-que-mezclaban/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 300 mundos; pedía 240. **Control positivo:** el aguante es mayor con antepasados que se mezclaban en 243 de 300, p = 2e-28.
+
+1. **¿Cambia en cuántos mundos se impone? No se sabe.** La mezcla se impone en 85 mundos con antepasados que se mezclaban y en 70 con los otros: 5 puntos más, con un intervalo de -1,3 a +11,3. Se sale del margen de 10 por poco. **Mi predicción no se cumple.**
+2. **¿Se queda corta la mejora? Sí.** La regla prometía 22 puntos más y son 5. La diferencia es de -17 puntos, con un intervalo de -23 a -11. Predicción cumplida.
+
+| Mediana | Antepasados solos | Antepasados que se mezclaban |
+|---|---|---|
+| Aguante | 0,10 | 0,27 |
+| Parte que se mezcla al final | 12 % | 27 % |
+| Parásitos a los 2.000 ticks | 586 | **85** |
+| Víctimas que matan en total | 49.773 | **33.066** |
+
+**Secundarias, sin umbral:**
+
+- **De media sí se mezclan algo más al final,** en 170 de 300 mundos, p = 0,024.
+- **La ventaja se va gastando.** Se mezclan más con antepasados que se mezclaban en 214 mundos a los 2.000 ticks, 182 a los 8.000, 174 a los 16.000 y 168 a los 24.000.
+- **Los parásitos matan menos** con antepasados que se mezclaban en 188 de 300 mundos. Encaja con mi sospecha de que los programas son más distintos entre sí, pero no he medido esa variedad.
+- **La longitud no cambia:** más largos en 158 de 300.
+
+## Conclusión
+
+**Subir el aguante así ayuda poco o nada a que la mezcla se imponga.** Si ayuda, es mucho menos de lo que decía la regla.
+
+**La regla del 151 anuncia bien y explica mal.** Acertaba en mundos donde nadie había tocado nada. Al cambiar yo uno de sus dos rasgos, dejó de valer. Lo que anunciaba el aguante debía de ir unido a otra cosa, o mezclarse durante 40.000 ticks trae algo que lo compensa.
+
+**Lo que no prueba:**
+
+- Que el aguante no importe. Este modo de subirlo cambia más cosas a la vez, y una de ellas frena a los parásitos.
+- Que no haya una mejora pequeña. Con 5 puntos de diferencia harían falta muchos más mundos.
