@@ -2727,6 +2727,21 @@
    "data": [
     "datos/158-results.json"
    ]
+  },
+  {
+   "number": "159",
+   "series": "Convivir con parásitos",
+   "question": "¿Gana mezclarse de vez en cuando?",
+   "prediction": "Mezclarse en tres de cada diez crías ganaría a hacerlo siempre, pero no a no hacerlo nunca: ahí se quedaría por debajo de la mitad. Y los parásitos matarían mucho menos donde la otra mitad se mezcla siempre.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/159/",
+   "report": "informes/159.md",
+   "data": []
   }
  ]
 }
