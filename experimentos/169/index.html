@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Crían menos los hijos de padres muy distintos? Experimento 169 de vidaIA</title>
-  <meta name="description" content="Predije: Sí. Sin parásitos, menos crías mezcladas llegarían a criar si la pareja es la menos parecida de tres que si es la primera, y más si es la más parecida. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Sí. Sin parásitos, menos crías mezcladas llegarían a criar si la pareja es la menos parecida de tres que si es la primera, y más si es la más parecida. Salió: Sí. De las crías mezcladas con la pareja menos parecida de tres cría el 39,9 %, frente al 42,9 % si la madre no elige. Con la más parecida, el 45,1 % frente al 42,5 %.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Crían menos los hijos de padres muy distintos? Experimento 169 de vidaIA">
-  <meta property="og:description" content="Predije: Sí. Sin parásitos, menos crías mezcladas llegarían a criar si la pareja es la menos parecida de tres que si es la primera, y más si es la más parecida. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Sí. Sin parásitos, menos crías mezcladas llegarían a criar si la pareja es la menos parecida de tres que si es la primera, y más si es la más parecida. Salió: Sí. De las crías mezcladas con la pareja menos parecida de tres cría el 39,9 %, frente al 42,9 % si la madre no elige. Con la más parecida, el 45,1 % frente al 42,5 %.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/169/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 169</p>
 <h1>¿Crían menos los hijos de padres muy distintos?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-01">1 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-01">1 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Sí. Sin parásitos, menos crías mezcladas llegarían a criar si la pareja es la menos parecida de tres que si es la primera, y más si es la más parecida.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Sí. De las crías mezcladas con la pareja menos parecida de tres cría el 39,9 %, frente al 42,9 % si la madre no elige. Con la más parecida, el 45,1 % frente al 42,5 %.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Lo que despista al parásito también estropea a veces al hijo. Es un precio pequeño por cría, pero se paga en cada generación.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/169.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/169.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/169-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Mezclarse con el menos parecido protege a todos de los parásitos (167), pero quien lo hace pierde el sitio (168). Desde el 137 supongo por qué: un trozo de alguien muy distinto encaja peor y el hijo sale defectuoso. Nunca lo he medido. <strong>¿Crían menos los hijos de parejas distintas, y más los de parejas parecidas?</strong></p>
@@ -86,6 +86,30 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 169001 169100 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/169-el-precio-de-ser-distinto/run.ts
 node experiments/169-el-precio-de-ser-distinto/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-01 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 100 mundos; pedía 80. <strong>Control positivo:</strong> entre los que se quedan con el primero, las crías mezcladas crían menos que las demás en los 100 mundos, p = 2e-30.</p>
+<ol>
+<li><strong>¿Con el menos parecido? Crían menos.</strong> Son 3,0 puntos menos, con un intervalo del 95 % de 2,5 a 3,4, p = 0,00005. Pasa en 96 de 100 mundos. Predicción cumplida.</li>
+<li><strong>¿Con el más parecido? Crían más.</strong> Son 2,5 puntos más, de 2,1 a 3,0, p = 0,00005. Pasa en 88 de 100 mundos. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">La madre se queda con…</th><th scope="col">Crías mezcladas que crían</th><th scope="col">Crías sin mezclar que crían</th></tr></thead>
+<tbody>
+<tr><td>el menos parecido</td><td><strong>39,9 %</strong></td><td>47,0 %</td></tr>
+<tr><td>el primero, en esas partidas</td><td>42,9 %</td><td>47,4 %</td></tr>
+<tr><td>el más parecido</td><td><strong>45,1 %</strong></td><td>46,9 %</td></tr>
+<tr><td>el primero, en esas partidas</td><td>42,5 %</td><td>46,8 %</td></tr>
+</tbody></table></div>
+<p><strong>Lo que miraba sin predicción:</strong> en las crías sin mezclar casi no hay diferencia. Con el menos parecido son 0,4 puntos menos, de 0,2 a 0,6. Con el más parecido, 0,1 más, y no la distingo de cero.</p>
+<h3>Conclusión</h3>
+<p><strong>Cuanto más distinta la pareja, peor le va al hijo.</strong> Ese es un precio de la protección: lo que despista al parásito también estropea a veces el programa.</p>
+<p><strong>Es un precio pequeño por cría, pero se paga en cada generación.</strong> Podría bastar para explicar que los que buscan al distinto pierdan el sitio en el 168, pero no lo he calculado.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Qué se rompe en los hijos que no crían.</li>
+<li>Que sea la única razón de lo que pasa en el 168.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../168/"><span>Anterior</span>¿Le sale a cuenta elegir al distinto?</a><span></span></nav>

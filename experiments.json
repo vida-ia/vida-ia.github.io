@@ -2903,15 +2903,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Crían menos los hijos de padres muy distintos?",
    "prediction": "Sí. Sin parásitos, menos crías mezcladas llegarían a criar si la pareja es la menos parecida de tres que si es la primera, y más si es la más parecida.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Sí. De las crías mezcladas con la pareja menos parecida de tres cría el 39,9 %, frente al 42,9 % si la madre no elige. Con la más parecida, el 45,1 % frente al 42,5 %.",
+   "learned": "Lo que despista al parásito también estropea a veces al hijo. Es un precio pequeño por cría, pero se paga en cada generación.",
+   "verdict": "acierto",
    "date": "2027-01-01",
    "absence": false,
    "corrected": null,
    "page": "experimentos/169/",
    "report": "informes/169.md",
-   "data": []
+   "data": [
+    "datos/169-results.json"
+   ]
   }
  ]
 }
