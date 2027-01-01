@@ -67,3 +67,33 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 171001 171170 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/171-parasitos-de-barrio/run.ts
 node experiments/171-parasitos-de-barrio/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple por poco. Cuentan 132 de los 170 mundos; pedía 125. **Control positivo:** con parásitos que caen en cualquier sitio mueren 2,1 veces más con el más cercano, p = 0,00005.
+
+1. **Con parásitos de barrio, ¿protege menos el vecino? Sí.** Mueren 2,2 veces más, con un intervalo del 95 % de 1,8 a 2,5, p = 0,00005. Pasa en 108 de 132 mundos. Predicción cumplida.
+2. **¿Lo mismo que antes? La prueba sale, pero no me fío de ella.** El efecto cambia 1,03 veces, con un intervalo de 0,86 a 1,24, dentro del margen. Pero solo mira los mundos donde sobrevivieron las cuatro poblaciones, y lo importante estaba en los otros.
+
+**Se extinguieron muchas más poblaciones con parásitos de barrio.** No lo había previsto ni tenía una prueba para ello:
+
+| Poblaciones extinguidas, de 170 | La pareja es cualquiera | La pareja es el más cercano |
+|---|---|---|
+| Parásitos en cualquier sitio | 4 | 4 |
+| Parásitos de barrio | **16** | **37** |
+
+Con parásitos de barrio, en 22 mundos se extingue solo la población que se mezcla con el vecino, y en 1 solo la otra, p = 6e-6. En los 12 mundos donde se extingue solo una de las dos poblaciones que se mezclan con cualquiera, es siempre la de los parásitos de barrio, p = 0,0005. Casi todas desaparecen en los primeros 8.000 ticks.
+
+**En el ensayo lo tenía delante:** se extinguieron dos poblaciones de veinte, las dos con parásitos de barrio y mezclándose con el vecino. Anoté que no contaban y no miré cuáles eran.
+
+## Conclusión
+
+**El vecino también protege menos con parásitos de barrio.** Eso queda claro.
+
+**No digo que dé igual hasta dónde lleguen los parásitos.** Entre los supervivientes las muertes cambian en la misma proporción, pero los parásitos de barrio acaban con más poblaciones, sobre todo con las que se mezclan entre vecinos. Por eso pongo el resultado a medias, aunque las dos pruebas salieran como dije.
+
+**Lo que no prueba:**
+
+- Lo de las extinciones lo encontré después de mirar. Hay que repetirlo con mundos nuevos y una predicción escrita antes.
