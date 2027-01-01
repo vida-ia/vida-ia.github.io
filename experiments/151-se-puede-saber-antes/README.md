@@ -71,3 +71,36 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 151001 151300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/151-se-puede-saber-antes/run.ts
 node experiments/151-se-puede-saber-antes/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 300 mundos; pedía 240. **Control positivo:** las dos partidas de cada mundo se parecen, correlación de 0,56, p = 0,0001.
+
+1. **¿Cuenta el aguante por sí solo? Sí.** Entre mundos de longitud parecida, se mezclan más al final donde había más aguante: correlación de 0,52, p = 0,0001. Predicción cumplida.
+2. **¿Cuenta la longitud por sí sola? Sí.** Entre mundos de aguante parecido, se mezclan más donde los programas son más cortos: correlación de -0,50, p = 0,0001. Predicción cumplida.
+3. **¿Acierta la regla? Sí.** De los 122 mundos a los que daba menos de un 10 %, la mezcla se impone en 3, un 2,5 %, p = 5e-6. Predicción cumplida.
+
+**Secundarias, sin umbral.** La regla completa, en mundos que no había visto:
+
+| Lo que dice la regla | Mundos | Prometía de media | Se impone la mezcla |
+|---|---|---|---|
+| Menos del 10 % | 122 | 4 % | **3** (2 %) |
+| Del 10 al 30 % | 90 | 19 % | 23 (26 %) |
+| Del 30 al 50 % | 45 | 39 % | 22 (49 %) |
+| Más del 50 % | 43 | 68 % | **32** (74 %) |
+
+- **Entre un mundo donde la mezcla se impone y otro donde no,** la regla daba más posibilidad al primero el 87 % de las veces. En los mundos con los que la hice, el 88 %.
+- **Los dos rasgos casi no van juntos:** correlación de -0,10 entre longitud y aguante.
+
+## Conclusión
+
+**Dónde va a ganar la mezcla se puede saber, en buena parte, antes de que haya un solo parásito.** Bastan dos cosas de los programas: que sean cortos y que aguanten bien mezclarse.
+
+**Encaja con lo que ya sabía.** Un programa corto no se escapa solo de los parásitos (149 y 150), así que necesita otra defensa. Y mezclarse solo sirve de defensa si los hijos salen vivos.
+
+**Lo que no prueba:**
+
+- Que el aguante sea la causa. La longitud la cambié yo en el 149; el aguante solo lo he mirado.
+- De dónde sale ese aguante. Todos los programas vienen de mundos donde nadie se mezclaba.
