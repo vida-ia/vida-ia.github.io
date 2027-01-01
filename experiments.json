@@ -2676,6 +2676,21 @@
    "data": [
     "datos/155-results.json"
    ]
+  },
+  {
+   "number": "156",
+   "series": "Convivir con parásitos",
+   "question": "¿Ayuda a la mezcla que los parásitos sigan empeorando?",
+   "prediction": "Si todos los parásitos empiezan igual de agresivos, a la mezcla le irá mejor con el tiempo cuando puedan ir a más que cuando se queden como están. Y al final se mezclarán más.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/156/",
+   "report": "informes/156.md",
+   "data": []
   }
  ]
 }
