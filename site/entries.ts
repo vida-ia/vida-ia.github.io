@@ -1303,6 +1303,13 @@ export const SERIES: readonly Series[] = [
         result: 'No. Empezando a la mitad, a los 3.000 ticks quienes buscan al distinto son el 26 % con parásitos y el 18 % sin ellos. A los 24.000 casi no quedan.',
         learned: 'Lo que protege a todos lo paga quien lo hace. Los parásitos hacen que salga menos caro, pero no que compense.',
       },
+      {
+        id: '169-el-precio-de-ser-distinto', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Crían menos los hijos de padres muy distintos?',
+        prediction: 'Sí. Sin parásitos, menos crías mezcladas llegarían a criar si la pareja es la menos parecida de tres que si es la primera, y más si es la más parecida.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
