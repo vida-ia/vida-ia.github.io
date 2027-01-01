@@ -2778,6 +2778,21 @@
    "data": [
     "datos/161-results.json"
    ]
+  },
+  {
+   "number": "162",
+   "series": "Convivir con parásitos",
+   "question": "¿Importa cuántos mueren, o quiénes?",
+   "prediction": "Importa quiénes. Con las mismas muertes que causan los parásitos, pero repartidas al azar, los que no se mezclan nunca se quedarían con más mundos que con parásitos, y con más de los que les tocarían por suerte.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/162/",
+   "report": "informes/162.md",
+   "data": []
   }
  ]
 }
