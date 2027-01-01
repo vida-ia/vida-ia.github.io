@@ -3016,6 +3016,21 @@
    "data": [
     "datos/175-results.json"
    ]
+  },
+  {
+   "number": "176",
+   "series": "Convivir con parásitos",
+   "question": "¿Sigue compensando mezclarse si las crías nacen lejos?",
+   "prediction": "Sí, pero menos. Con parásitos de barrio, la mitad que se mezcla acabaría siendo más de la mitad de los vivos aunque todas las crías nazcan lejos de su madre. Y ganaría más si nacen a su lado.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-02",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/176/",
+   "report": "informes/176.md",
+   "data": []
   }
  ]
 }
