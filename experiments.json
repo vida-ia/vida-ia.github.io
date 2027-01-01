@@ -2914,6 +2914,21 @@
    "data": [
     "datos/169-results.json"
    ]
+  },
+  {
+   "number": "170",
+   "series": "Convivir con parásitos",
+   "question": "¿Y si solo se evita a los casi iguales?",
+   "prediction": "Haría las dos cosas. Si todos rechazan a las parejas casi iguales, los parásitos matarían menos. Y si solo lo hace la mitad, a los 1.000 ticks serían más de la mitad de los vivos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/170/",
+   "report": "informes/170.md",
+   "data": []
   }
  ]
 }
