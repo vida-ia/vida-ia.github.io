@@ -2846,6 +2846,21 @@
    "data": [
     "datos/165-results.json"
    ]
+  },
+  {
+   "number": "166",
+   "series": "Convivir con parásitos",
+   "question": "¿Protege menos mezclarse con el vecino?",
+   "prediction": "Sí. Si todos se mezclan lo mismo y solo cambia la pareja, los parásitos matarían más cuando es el vivo más cercano que cuando es cualquiera, tanto si se mezclan en tres de cada diez crías como si lo hacen en todas.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/166/",
+   "report": "informes/166.md",
+   "data": []
   }
  ]
 }
