@@ -1352,6 +1352,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí. Empezando a la mitad, a los 250 ticks son el 73 % de los vivos con parásitos de barrio y el 68 % sin ellos. Los parásitos añaden 4,7 puntos.',
         learned: 'Es la primera costumbre de esta serie que protege a todos y además conviene claramente a quien la tiene. Pero conviene sobre todo por otra razón, que también está sin parásitos.',
       },
+      {
+        id: '176-separarse-y-mezclarse', verdict: 'en-marcha', date: '2027-01-02',
+        question: '¿Sigue compensando mezclarse si las crías nacen lejos?',
+        prediction: 'Sí, pero menos. Con parásitos de barrio, la mitad que se mezcla acabaría siendo más de la mitad de los vivos aunque todas las crías nazcan lejos de su madre. Y ganaría más si nacen a su lado.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
