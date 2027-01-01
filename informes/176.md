@@ -66,3 +66,30 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 176001 176150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/176-separarse-y-mezclarse/run.ts
 node experiments/176-separarse-y-mezclarse/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-02 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 147 de los 150 mundos; pedía 120. Se extinguieron 12 de las 300 partidas en que nacen al lado y 1 de las 300 en que nacen lejos. **Control positivo:** naciendo al lado, los que se mezclan acaban siendo el 91,6 % de los vivos, p = 0,00005.
+
+1. **Naciendo lejos, ¿sigue compensando mezclarse? Sí.** Acaban siendo el 89,1 %, con un intervalo del 95 % de 85,0 a 92,9, p = 0,00005. Predicción cumplida.
+2. **¿Compensa menos que naciendo al lado? No lo veo.** La diferencia es de 2,5 puntos, con un intervalo de -2,3 a 7,4, p = 0,31. Predicción no cumplida.
+
+| Ticks | 500 | 1.000 | 3.000 | 8.000 |
+|---|---|---|---|---|
+| Al lado | 64 % | 80 % | 91 % | **91,6 %** |
+| Lejos | 60 % | 80 % | 88 % | **89,1 %** |
+
+**El ensayo engañaba en la segunda:** naciendo al lado, los que se mezclan ganaban en los 30 mundos, y aquí pierden en algunos.
+
+## Conclusión
+
+**Una defensa no hace innecesaria la otra.** Aunque la familia ya esté separada y casi ninguna población se extinga, quien se mezcla sigue quedándose con casi todo.
+
+**Tiene sentido con el 174:** separar a la familia reparte las muertes, no las quita. Ser distinto sí las evita, y eso sigue valiendo.
+
+**Lo que no prueba:**
+
+- Que compense exactamente igual en los dos casos. No lo he probado, solo que no veo la diferencia.
+- Que la ventaja sea por los parásitos en los dos casos. No había partidas sin ellos.
