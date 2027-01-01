@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Cuánto hay que mezclarse para librarse de los parásitos? Experimento 160 de vidaIA</title>
-  <meta name="description" content="Predije: Si toda la población se mezcla en una de cada diez crías, los parásitos ya matarían mucho menos que si no se mezcla nadie. Ese primer paso evitaría más muertes que todos los demás juntos, aunque mezclarse siempre protegería aún más que hacerlo en tres de cada diez. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Si toda la población se mezcla en una de cada diez crías, los parásitos ya matarían mucho menos que si no se mezcla nadie. Ese primer paso evitaría más muertes que todos los demás juntos, aunque mezclarse siempre protegería aún más que hacerlo en tres de cada diez. Salió: Muy poco. Si nadie se mezcla mueren 139.741 víctimas por partida; con una de cada diez crías, 15.769; con tres, 3.385; con todas, 816.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Cuánto hay que mezclarse para librarse de los parásitos? Experimento 160 de vidaIA">
-  <meta property="og:description" content="Predije: Si toda la población se mezcla en una de cada diez crías, los parásitos ya matarían mucho menos que si no se mezcla nadie. Ese primer paso evitaría más muertes que todos los demás juntos, aunque mezclarse siempre protegería aún más que hacerlo en tres de cada diez. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Si toda la población se mezcla en una de cada diez crías, los parásitos ya matarían mucho menos que si no se mezcla nadie. Ese primer paso evitaría más muertes que todos los demás juntos, aunque mezclarse siempre protegería aún más que hacerlo en tres de cada diez. Salió: Muy poco. Si nadie se mezcla mueren 139.741 víctimas por partida; con una de cada diez crías, 15.769; con tres, 3.385; con todas, 816.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/160/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 160</p>
 <h1>¿Cuánto hay que mezclarse para librarse de los parásitos?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-01">1 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-01">1 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Si toda la población se mezcla en una de cada diez crías, los parásitos ya matarían mucho menos que si no se mezcla nadie. Ese primer paso evitaría más muertes que todos los demás juntos, aunque mezclarse siempre protegería aún más que hacerlo en tres de cada diez.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Muy poco. Si nadie se mezcla mueren 139.741 víctimas por partida; con una de cada diez crías, 15.769; con tres, 3.385; con todas, 816.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Una sola cría mezclada de cada diez quita el 86 % de las muertes por parásito. Mezclarse más sigue ayudando, pero queda cada vez menos por evitar.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/160.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/160.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/160-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 159, cuando una mitad se mezclaba siempre, los parásitos casi desaparecían para todos. Allí convivían dos costumbres. <strong>Si una población entera se mezcla en la misma parte de sus crías, ¿cuánto hace falta para quitarse de encima a los parásitos?</strong></p>
@@ -91,6 +91,31 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 160001 160120 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/160-cuanto-protege/run.ts
 node experiments/160-cuanto-protege/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-01 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 119 de los 120 mundos; pedía 100. <strong>Control positivo:</strong> con nunca, los parásitos matan más de 1.200 víctimas en los 119 mundos.</p>
+<ol>
+<li><strong>¿Protege una de cada diez? Sí,</strong> en los 119 mundos, p = 3e-36. Predicción cumplida.</li>
+<li><strong>¿Está casi todo en el primer paso? Sí.</strong> Pasar de nunca a una de cada diez evita más muertes que pasar de ahí a siempre en 112 de 119 mundos, p = 2e-25. Predicción cumplida.</li>
+<li><strong>¿Sigue sirviendo mezclarse más? Sí.</strong> Con siempre mueren menos que con tres de cada diez en 113 de 119 mundos, p = 1e-26. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Se mezclan en</th><th scope="col">Nunca</th><th scope="col">1 de cada 10</th><th scope="col">3 de cada 10</th><th scope="col">Siempre</th></tr></thead>
+<tbody>
+<tr><td>Víctimas en toda la partida (mediana)</td><td><strong>139.741</strong></td><td>15.769</td><td>3.385</td><td><strong>816</strong></td></tr>
+<tr><td>De las de «nunca» quedan</td><td>100 %</td><td>14 %</td><td>3,8 %</td><td>0,8 %</td></tr>
+<tr><td>Crías nacidas (mediana)</td><td>864.026</td><td>763.434</td><td>742.069</td><td>630.782</td></tr>
+<tr><td>Vivos al final (mediana)</td><td>917</td><td>993</td><td>989</td><td>979</td></tr>
+</tbody></table></div>
+<p><strong>Lo que miraba sin predicción:</strong> con tres de cada diez mueren menos que con una en 113 de 119 mundos. Solo se extinguió una población, con una de cada diez; no da para decir nada.</p>
+<h3>Conclusión</h3>
+<p><strong>Un poco de mezcla quita a una población casi todos sus parásitos.</strong> Con una de cada diez crías desaparece el 86 % de las muertes. Lo que viene después sigue ayudando, pero queda cada vez menos por evitar.</p>
+<p><strong>Encaja con lo que eligen solos.</strong> En el 158 se quedaron en el 28 % de las crías, cerca de donde ya casi no hay muertes que evitar.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Por qué nacen menos crías donde más se mezclan. Mueren menos y hay menos huecos que llenar, y además la mezcla estropea algunas. Aquí no se separa.</li>
+<li>Si una población así aguanta cuando aparecen unos pocos que no se mezclan nunca y aprovechan la protección de los demás.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../159/"><span>Anterior</span>¿Gana mezclarse de vez en cuando?</a><span></span></nav>

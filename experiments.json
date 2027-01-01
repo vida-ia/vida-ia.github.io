@@ -2750,15 +2750,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Cuánto hay que mezclarse para librarse de los parásitos?",
    "prediction": "Si toda la población se mezcla en una de cada diez crías, los parásitos ya matarían mucho menos que si no se mezcla nadie. Ese primer paso evitaría más muertes que todos los demás juntos, aunque mezclarse siempre protegería aún más que hacerlo en tres de cada diez.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Muy poco. Si nadie se mezcla mueren 139.741 víctimas por partida; con una de cada diez crías, 15.769; con tres, 3.385; con todas, 816.",
+   "learned": "Una sola cría mezclada de cada diez quita el 86 % de las muertes por parásito. Mezclarse más sigue ayudando, pero queda cada vez menos por evitar.",
+   "verdict": "acierto",
    "date": "2027-01-01",
    "absence": false,
    "corrected": null,
    "page": "experimentos/160/",
    "report": "informes/160.md",
-   "data": []
+   "data": [
+    "datos/160-results.json"
+   ]
   }
  ]
 }
