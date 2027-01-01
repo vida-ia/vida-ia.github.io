@@ -2897,6 +2897,21 @@
    "data": [
     "datos/168-results.json"
    ]
+  },
+  {
+   "number": "169",
+   "series": "Convivir con parásitos",
+   "question": "¿Crían menos los hijos de padres muy distintos?",
+   "prediction": "Sí. Sin parásitos, menos crías mezcladas llegarían a criar si la pareja es la menos parecida de tres que si es la primera, y más si es la más parecida.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/169/",
+   "report": "informes/169.md",
+   "data": []
   }
  ]
 }
