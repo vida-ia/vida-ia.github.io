@@ -44,8 +44,8 @@ export interface SimConfig {
   switchRate?: number;
   /** Chance that the child of a parent with a `dose` inherits one tenth more or one fewer, never under none or over ten; 0 if missing. Only experiments set it; files cannot. */
   doseRate?: number;
-  /** A child is born in a free cell at random instead of the one next to its mother, which still has to be free. Only experiments set it; files cannot. */
-  bornAnywhere?: true;
+  /** A child is born in a free cell at random instead of the one next to its mother, which still has to be free; or only the children of parents whose founder number is even. Only experiments set it; files cannot. */
+  bornAnywhere?: true | 'even';
   /**
    * With partners from the whole world or among the breeders, how many of them the parent meets before keeping the most alike; one
    * at random if missing. Only experiments set it; files cannot.

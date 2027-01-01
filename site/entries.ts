@@ -1345,6 +1345,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí. De 300 poblaciones se extinguen 158 si las crías nacen junto a su madre y ninguna si nacen lejos. Pero donde aguantan las dos, mueren 1,25 veces más naciendo lejos.',
         learned: 'Separar a la familia no quita muertes, las reparte, y eso evita el final. Falta saber si además le conviene a la madre que lo hace.',
       },
+      {
+        id: '175-le-conviene-separarse', verdict: 'en-marcha', date: '2027-01-02',
+        question: '¿Le conviene a una madre mandar lejos a sus crías?',
+        prediction: 'Sí. En un mundo compartido, la mitad que manda lejos a sus crías ganaría sitio con parásitos de barrio y también sin ellos. Los parásitos solo añadirían un poco.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

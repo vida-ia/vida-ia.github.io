@@ -457,3 +457,17 @@ test('with bornAnywhere the young appear in any free cell, only if there was roo
   assert.equal(born([]), 1);
   assert.equal(born([31, 39, 41, 49]), 0);
 });
+
+test('with bornAnywhere for the even ones, only the young of parents whose founder number is even are born far away', () => {
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 90, height: 90, packetsPerTick: 0, bornAnywhere: 'even' as const };
+  const program: Genome = Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(0)]);
+  const beside = (founder: number) => seeds.filter((seed) => {
+    const world = new World(quiet, seed, []);
+    const parent = world.place(program, 4_000, 200, founder);
+    world.act(parent);
+    const child = world.organisms().find((o) => o.parentId === parent.id)!;
+    return [1, 2, 3, 4].some((dir) => world.neighbour(parent.cell, dir) === child.cell);
+  }).length;
+  assert.equal(beside(1), seeds.length);
+  assert.ok(beside(0) < 5);
+});
