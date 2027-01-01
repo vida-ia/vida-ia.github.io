@@ -1310,6 +1310,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí. De las crías mezcladas con la pareja menos parecida de tres cría el 39,9 %, frente al 42,9 % si la madre no elige. Con la más parecida, el 45,1 % frente al 42,5 %.',
         learned: 'Lo que despista al parásito también estropea a veces al hijo. Es un precio pequeño por cría, pero se paga en cada generación.',
       },
+      {
+        id: '170-solo-evitar-parientes', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Y si solo se evita a los casi iguales?',
+        prediction: 'Haría las dos cosas. Si todos rechazan a las parejas casi iguales, los parásitos matarían menos. Y si solo lo hace la mitad, a los 1.000 ticks serían más de la mitad de los vivos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
