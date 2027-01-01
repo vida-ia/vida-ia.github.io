@@ -2597,15 +2597,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Se puede saber antes dónde va a ganar la mezcla?",
    "prediction": "Sí, mirando los programas antes de soltar los parásitos. Ganaría más donde son cortos y donde aguantan bien la mezcla, y cada cosa contaría por sí sola. En los mundos que mi regla da por perdidos, se impondría en menos del 15 %.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Sí, las tres cosas. En los mundos que la regla daba por perdidos, la mezcla se impuso en 3 de 122. Y en los que veía más probables, en 32 de 43.",
+   "learned": "Dónde gana la mezcla se decide en buena parte antes de que haya un solo parásito. Un programa corto no se escapa solo, así que necesita otra defensa, y mezclarse solo lo es si los hijos salen vivos. El aguante lo he mirado, no cambiado: falta probar que sea la causa.",
+   "verdict": "acierto",
    "date": "2027-01-01",
    "absence": false,
    "corrected": null,
    "page": "experimentos/151/",
    "report": "informes/151.md",
-   "data": []
+   "data": [
+    "datos/151-results.json"
+   ]
   }
  ]
 }

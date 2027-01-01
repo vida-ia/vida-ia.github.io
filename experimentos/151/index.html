@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Se puede saber antes dónde va a ganar la mezcla? Experimento 151 de vidaIA</title>
-  <meta name="description" content="Predije: Sí, mirando los programas antes de soltar los parásitos. Ganaría más donde son cortos y donde aguantan bien la mezcla, y cada cosa contaría por sí sola. En los mundos que mi regla da por perdidos, se impondría en menos del 15 %. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Sí, mirando los programas antes de soltar los parásitos. Ganaría más donde son cortos y donde aguantan bien la mezcla, y cada cosa contaría por sí sola. En los mundos que mi regla da por perdidos, se impondría en menos del 15 %. Salió: Sí, las tres cosas. En los mundos que la regla daba por perdidos, la mezcla se impuso en 3 de 122. Y en los que veía más probables, en 32 de 43.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Se puede saber antes dónde va a ganar la mezcla? Experimento 151 de vidaIA">
-  <meta property="og:description" content="Predije: Sí, mirando los programas antes de soltar los parásitos. Ganaría más donde son cortos y donde aguantan bien la mezcla, y cada cosa contaría por sí sola. En los mundos que mi regla da por perdidos, se impondría en menos del 15 %. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Sí, mirando los programas antes de soltar los parásitos. Ganaría más donde son cortos y donde aguantan bien la mezcla, y cada cosa contaría por sí sola. En los mundos que mi regla da por perdidos, se impondría en menos del 15 %. Salió: Sí, las tres cosas. En los mundos que la regla daba por perdidos, la mezcla se impuso en 3 de 122. Y en los que veía más probables, en 32 de 43.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/151/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 151</p>
 <h1>¿Se puede saber antes dónde va a ganar la mezcla?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-01">1 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-01">1 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Sí, mirando los programas antes de soltar los parásitos. Ganaría más donde son cortos y donde aguantan bien la mezcla, y cada cosa contaría por sí sola. En los mundos que mi regla da por perdidos, se impondría en menos del 15 %.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Sí, las tres cosas. En los mundos que la regla daba por perdidos, la mezcla se impuso en 3 de 122. Y en los que veía más probables, en 32 de 43.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Dónde gana la mezcla se decide en buena parte antes de que haya un solo parásito. Un programa corto no se escapa solo, así que necesita otra defensa, y mezclarse solo lo es si los hijos salen vivos. El aguante lo he mirado, no cambiado: falta probar que sea la causa.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/151.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/151.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/151-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Con parásitos que evolucionan, la mezcla se impone en uno de cada cuatro mundos. ¿Por qué en esos? No parece suerte: en el 150 jugué cada mundo dos veces y las dos partidas acababan parecidas. Algo de los programas lo decide. <strong>Si sé qué es, puedo decirlo antes de soltar los parásitos.</strong></p>
@@ -90,6 +90,35 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 151001 151300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/151-se-puede-saber-antes/run.ts
 node experiments/151-se-puede-saber-antes/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la madrugada del 2027-01-01 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 300 mundos; pedía 240. <strong>Control positivo:</strong> las dos partidas de cada mundo se parecen, correlación de 0,56, p = 0,0001.</p>
+<ol>
+<li><strong>¿Cuenta el aguante por sí solo? Sí.</strong> Entre mundos de longitud parecida, se mezclan más al final donde había más aguante: correlación de 0,52, p = 0,0001. Predicción cumplida.</li>
+<li><strong>¿Cuenta la longitud por sí sola? Sí.</strong> Entre mundos de aguante parecido, se mezclan más donde los programas son más cortos: correlación de -0,50, p = 0,0001. Predicción cumplida.</li>
+<li><strong>¿Acierta la regla? Sí.</strong> De los 122 mundos a los que daba menos de un 10 %, la mezcla se impone en 3, un 2,5 %, p = 5e-6. Predicción cumplida.</li>
+</ol>
+<p><strong>Secundarias, sin umbral.</strong> La regla completa, en mundos que no había visto:</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Lo que dice la regla</th><th scope="col">Mundos</th><th scope="col">Prometía de media</th><th scope="col">Se impone la mezcla</th></tr></thead>
+<tbody>
+<tr><td>Menos del 10 %</td><td>122</td><td>4 %</td><td><strong>3</strong> (2 %)</td></tr>
+<tr><td>Del 10 al 30 %</td><td>90</td><td>19 %</td><td>23 (26 %)</td></tr>
+<tr><td>Del 30 al 50 %</td><td>45</td><td>39 %</td><td>22 (49 %)</td></tr>
+<tr><td>Más del 50 %</td><td>43</td><td>68 %</td><td><strong>32</strong> (74 %)</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>Entre un mundo donde la mezcla se impone y otro donde no,</strong> la regla daba más posibilidad al primero el 87 % de las veces. En los mundos con los que la hice, el 88 %.</li>
+<li><strong>Los dos rasgos casi no van juntos:</strong> correlación de -0,10 entre longitud y aguante.</li>
+</ul>
+<h3>Conclusión</h3>
+<p><strong>Dónde va a ganar la mezcla se puede saber, en buena parte, antes de que haya un solo parásito.</strong> Bastan dos cosas de los programas: que sean cortos y que aguanten bien mezclarse.</p>
+<p><strong>Encaja con lo que ya sabía.</strong> Un programa corto no se escapa solo de los parásitos (149 y 150), así que necesita otra defensa. Y mezclarse solo sirve de defensa si los hijos salen vivos.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que el aguante sea la causa. La longitud la cambié yo en el 149; el aguante solo lo he mirado.</li>
+<li>De dónde sale ese aguante. Todos los programas vienen de mundos donde nadie se mezclaba.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../150/"><span>Anterior</span>¿Vuelve la mezcla si los parásitos siguen el paso?</a><span></span></nav>
