@@ -1317,6 +1317,13 @@ export const SERIES: readonly Series[] = [
         result: 'Protege un poco a todos: mueren 0,87 veces lo que sin elegir. Pero no veo que le compense a quien lo hace: son el 50,7 % de los vivos, y empezaban en la mitad.',
         learned: 'Es la primera de estas costumbres que protege sin un precio claro para quien la tiene. Si además le da ventaja, es demasiado pequeña para verla aquí.',
       },
+      {
+        id: '171-parasitos-de-barrio', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Y si los parásitos son de barrio?',
+        prediction: 'Mezclarse con el vecino seguiría protegiendo menos que con cualquiera, aunque los parásitos solo se muevan una casilla por tick. Y en una medida parecida a cuando caen en cualquier sitio.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
