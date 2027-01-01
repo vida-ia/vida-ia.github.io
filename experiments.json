@@ -2574,6 +2574,21 @@
    "data": [
     "datos/149-results.json"
    ]
+  },
+  {
+   "number": "150",
+   "series": "Convivir con parásitos",
+   "question": "¿Vuelve la mezcla si los parásitos siguen el paso?",
+   "prediction": "Sí. Con programas largos, si a los parásitos les importa menos cada diferencia, la mezcla se impondría en más mundos que con los parásitos de siempre, y se mezclarían más.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/150/",
+   "report": "informes/150.md",
+   "data": []
   }
  ]
 }
