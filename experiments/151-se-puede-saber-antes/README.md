@@ -102,5 +102,5 @@ Ejecutado la madrugada del 2027-01-01 en GitHub Actions. Datos en `results.json`
 
 **Lo que no prueba:**
 
-- Que el aguante sea la causa. La longitud la cambié yo en el 149; el aguante solo lo he mirado.
+- Que el aguante sea la causa. La longitud la cambié yo en el 149; el aguante solo lo he mirado. **Añadido después:** el 152 lo subió, y la mezcla ganó 5 puntos de los 22 que prometía la regla.
 - De dónde sale ese aguante. Todos los programas vienen de mundos donde nadie se mezclaba.
