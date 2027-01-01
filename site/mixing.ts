@@ -101,6 +101,8 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 
 **Cuanto más distinta la pareja, menos mueren.** Con parejas de cualquier sitio, si todos se quedan con el más parecido de tres, los parásitos matan 5,4 veces más. Si se quedan con el menos parecido, casi la mitad. [167](../experimentos/167/)
 
+**Pero lo paga quien lo hace.** Si compiten con otros que no eligen, los que buscan al distinto bajan de la mitad al 26 % en 3.000 ticks con parásitos, y al 18 % sin ellos. [168](../experimentos/168/)
+
 **Esa dosis compite mejor que los extremos.** Mezclarse en tres de cada diez crías acaba con el 73 % de los vivos contra quienes lo hacen siempre, y con el 57 % contra quienes no lo hacen nunca. [159](../experimentos/159/)
 
 **Un poco ya protege a casi todos.** Si toda la población se mezcla igual, los parásitos matan así: [160](../experimentos/160/)
