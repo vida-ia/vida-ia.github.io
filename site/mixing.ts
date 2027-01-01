@@ -93,6 +93,28 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 
 **Y basta con hacerlo de vez en cuando.** Con esos parásitos, mezclar una de cada diez crías gana a no mezclarse nunca en 217 de 260 mundos, y queda a la par de mezclarse siempre: siempre gana en 108 de 231. [109](../experimentos/109/)
 
+## Cuánto conviene mezclarse
+
+**Siempre o nunca era una regla mía.** Dejé que cada programa heredara en cuántas crías se mezcla y que eso pudiera cambiar. Con parásitos agresivos se quedan en el 28 % de las crías; sin ellos bajan al 12 %, que es más o menos lo que dejan los cambios al azar. Los programas cortos se mezclan más, y los largos menos. [158](../experimentos/158/)
+
+**Esa dosis compite mejor que los extremos.** Mezclarse en tres de cada diez crías acaba con el 73 % de los vivos contra quienes lo hacen siempre, y con el 57 % contra quienes no lo hacen nunca. [159](../experimentos/159/)
+
+**Un poco ya protege a casi todos.** Si toda la población se mezcla igual, los parásitos matan así: [160](../experimentos/160/)
+
+| Se mezclan en | Nunca | 1 de cada 10 | 3 de cada 10 | Siempre |
+|---|---|---|---|---|
+| Víctimas por partida | 139.741 | 15.769 | 3.385 | 816 |
+
+**Nadie se aprovecha de eso.** Si los demás mantienen a raya a los parásitos, no mezclarse parece un buen negocio. Pero los que nunca lo hacen, empezando siendo uno de cada diez, se quedan con 2 de 113 mundos. Sin parásitos se quedan con 78. [161](../experimentos/161/)
+
+**No es porque mueran muchos.** Con las mismas muertes, en los mismos momentos, pero de víctimas elegidas por sorteo, los que nunca se mezclan se quedan con 72 de 103 mundos. Con parásitos, con 4. Cuenta a quién matan. [162](../experimentos/162/)
+
+## Qué decide en cada mundo
+
+- **El tiempo ayuda, si los parásitos no paran de empeorar.** Con partidas el triple de largas, la mezcla pasa de 85 a 135 mundos de 299. [153](../experimentos/153/) Si ser agresivos les cuesta, acaba con 12 de 240, contra 124 si les sale gratis. [154](../experimentos/154/)
+- **Si son muy agresivos desde el principio,** gana enseguida 138 de 235 mundos y luego baja a 102. [155](../experimentos/155/) Si además pueden ir a más, cae menos. [156](../experimentos/156/)
+- **Casi da igual quién empiece ganando.** Empiece mezclándose uno de cada diez o nueve de cada diez, cada mundo tira hacia su propio final. [157](../experimentos/157/)
+
 ## Por qué cuesta
 
 - **Rompe las mejoras cuando empiezan.** Toda mejora nace siendo rara, y quien la lleva cría casi siempre con alguien que no la tiene. Si empieza en uno de cada veinte, la mezcla la deshace en 49 de 102 mundos. Si empieza en la mitad de la población, en 5. [086](../experimentos/086/)
@@ -116,7 +138,6 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 - **Parásitos que evolucionan.** Empiezan flojos y se vuelven agresivos solos, y entonces la costumbre de mezclarse se impone en 74 de 300 mundos. Si no evolucionan, en 4. [147](../experimentos/147/) Con programas que no pueden cambiar de largo pasa lo mismo: 93 mundos contra 5. [148](../experimentos/148/)
 - **Programas largos de entrada, con parásitos que evolucionan.** Con un relleno que nunca se ejecuta, los parásitos casi desaparecen y la mezcla no se impone en ningún mundo. Sin él, en 81 de 300. [149](../experimentos/149/) Si a los parásitos les importa menos cada diferencia, vuelven a seguirles el paso y la mezcla vuelve: se impone en 52 de 240 mundos, contra ninguno. [150](../experimentos/150/)
 - **Dónde gana, sabido antes.** Mirando los programas cuando aún no hay parásitos, una regla fijada de antemano da por perdidos 122 mundos, y en ellos la mezcla se impone en 3. Gana donde los programas son cortos y aguantan bien mezclarse. [151](../experimentos/151/) Pero subir ese aguante, con antepasados que ya se mezclaban, no da lo que la regla prometía: 85 mundos contra 70, cuando deberían haber sido muchos más. [152](../experimentos/152/)
-- **Con más tiempo.** Las partidas de arriba acababan a los 24.000 ticks. Con el triple, la mezcla pasa de 85 a 135 mundos de 299: gana 55 y pierde 5. Aún no sé dónde se para. [153](../experimentos/153/) Pero si a los parásitos les cuesta ser agresivos, no avanza: acaba con 12 mundos de 240, contra 124 si les sale gratis. [154](../experimentos/154/) Y si son muy agresivos desde el principio, gana enseguida 138 de 235, pero baja a 102. [155](../experimentos/155/) Si además pueden ir a más, cae menos: acaba mezclándose un 42 % de los vivos, contra un 33 %. [156](../experimentos/156/) Y casi da igual empezar siendo uno de cada diez que nueve de cada diez: cada mundo tiene su propio final. [157](../experimentos/157/) Si cada uno hereda cuánto se mezcla, no van a los extremos: con parásitos se quedan en el 28 % de las crías, y sin ellos en el 12 %. [158](../experimentos/158/) Cara a cara, mezclarse en tres de cada diez crías se queda con el 73 % de los vivos contra siempre y con el 57 % contra nunca. [159](../experimentos/159/) Y si toda la población se mezcla en una sola de cada diez crías, los parásitos ya matan un 86 % menos. [160](../experimentos/160/) Los que no se mezclan nunca no logran aprovecharse de eso: empezando siendo uno de cada diez se quedan con 2 de 113 mundos, y sin parásitos con 78. [161](../experimentos/161/)
 - **Que todos puedan morir por accidente.** Casi acaba con los estériles, que sin eso se acumulan. [060](../experimentos/060/)
 
 ## Lo que no encaja

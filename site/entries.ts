@@ -892,7 +892,7 @@ export const SERIES: readonly Series[] = [
       'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Con unos parásitos intermedios, el peligro empieza entre el 5 y el 10 % del mundo. El problema es ser muchos e iguales: una familia que crece y va cambiando aguanta mejor. Que los parásitos olviden a una familia de copias solo le da una tregua. Y mezclarse compensa más cuando hay poca variedad.',
       'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta. Con parásitos conviene que sea con extraños: mezclar copias con copias no cambia nada. Y elegir a la pareja más parecida, que en un mundo sano conviene, ahí deja de convenir. Evitar solo a los casi iguales sí ayuda, por poco.',
       'También cambian quién convive con quién. Unos pocos parásitos castigan a la familia que más abunda, y así duran más familias distintas en el mismo mundo. Demasiados acaban con más de la mitad.',
-      'La agresividad la elegía yo hasta el 144. Cuando la heredan, los parásitos se vuelven cada vez más dañinos. Si serlo les acorta la vida, se quedan en un punto intermedio que se puede calcular. Y al volverse peores empujan a sus víctimas a mezclarse: en uno de cada cuatro mundos al principio, y en cerca de la mitad con el triple de tiempo. Si ser agresivo les cuesta, eso no pasa. Y si son muy agresivos desde el principio, gana antes pero luego va perdiendo mundos, menos si pueden ir a más. Quién empieza siendo mayoría apenas importa: cada mundo tira hacia su propio final. Y si cada uno hereda cuánto se mezcla, se quedan en algo más de una de cada cuatro crías. Esa dosis gana a mezclarse siempre y, por menos, a no hacerlo nunca. Y si toda la población se mezcla en una de cada diez crías, ya se libra del 86 % de las muertes. Los que no se mezclan nunca no consiguen aprovecharse de los demás: desaparecen deprisa.',
+      'La agresividad la elegía yo hasta el 144. Cuando la heredan, los parásitos se vuelven cada vez más dañinos. Si serlo les acorta la vida, se quedan en un punto intermedio que se puede calcular. Y al volverse peores empujan a sus víctimas a mezclarse: en uno de cada cuatro mundos al principio, y en cerca de la mitad con el triple de tiempo. Si ser agresivo les cuesta, eso no pasa. Y si son muy agresivos desde el principio, gana antes pero luego va perdiendo mundos, menos si pueden ir a más. Quién empieza siendo mayoría apenas importa: cada mundo tira hacia su propio final. Y si cada uno hereda cuánto se mezcla, se quedan en algo más de una de cada cuatro crías. Esa dosis gana a mezclarse siempre y, por menos, a no hacerlo nunca. Y si toda la población se mezcla en una de cada diez crías, ya se libra del 86 % de las muertes. Los que no se mezclan nunca no consiguen aprovecharse de los demás: desaparecen deprisa. Lo que cuenta es a quién matan los parásitos: las mismas muertes, al azar, no favorecen a la mezcla.',
     ],
     entries: [
       {
@@ -1255,11 +1255,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Mezclarse cuesta, y sin parásitos gana quien se lo ahorra. Con ellos nadie se aprovecha por mucho tiempo, ni siquiera cuando los demás ya los mantienen a raya.',
       },
       {
-        id: '162-a-quien-matan', verdict: 'en-marcha', date: '2027-01-01',
+        id: '162-a-quien-matan', verdict: 'acierto', date: '2027-01-01',
         question: '¿Importa cuántos mueren, o quiénes?',
         prediction: 'Importa quiénes. Con las mismas muertes que causan los parásitos, pero repartidas al azar, los que no se mezclan nunca se quedarían con más mundos que con parásitos, y con más de los que les tocarían por suerte.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Importa quiénes. Los que nunca se mezclan se quedan con 4 de 103 mundos cuando matan los parásitos y con 72 cuando mueren los mismos, pero elegidos por sorteo.',
+        learned: 'Mezclarse compensa porque los parásitos solo entran donde su programa encaja, no porque haya muchas muertes. Repartidas al azar, es como si no estuvieran.',
       },
     ],
   },
