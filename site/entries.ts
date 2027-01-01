@@ -892,7 +892,7 @@ export const SERIES: readonly Series[] = [
       'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Con unos parásitos intermedios, el peligro empieza entre el 5 y el 10 % del mundo. El problema es ser muchos e iguales: una familia que crece y va cambiando aguanta mejor. Que los parásitos olviden a una familia de copias solo le da una tregua. Y mezclarse compensa más cuando hay poca variedad.',
       'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta. Con parásitos conviene que sea con extraños: mezclar copias con copias no cambia nada. Y elegir a la pareja más parecida, que en un mundo sano conviene, ahí deja de convenir. Evitar solo a los casi iguales sí ayuda, por poco.',
       'También cambian quién convive con quién. Unos pocos parásitos castigan a la familia que más abunda, y así duran más familias distintas en el mismo mundo. Demasiados acaban con más de la mitad.',
-      'La agresividad la elegía yo hasta el 144. Cuando la heredan, los parásitos se vuelven cada vez más dañinos. Si serlo les acorta la vida, se quedan en un punto intermedio que se puede calcular. Y al volverse peores empujan a sus víctimas a mezclarse: en uno de cada cuatro mundos al principio, y en cerca de la mitad con el triple de tiempo. Si ser agresivo les cuesta, eso no pasa.',
+      'La agresividad la elegía yo hasta el 144. Cuando la heredan, los parásitos se vuelven cada vez más dañinos. Si serlo les acorta la vida, se quedan en un punto intermedio que se puede calcular. Y al volverse peores empujan a sus víctimas a mezclarse: en uno de cada cuatro mundos al principio, y en cerca de la mitad con el triple de tiempo. Si ser agresivo les cuesta, eso no pasa. Y si son muy agresivos desde el principio, gana antes pero luego va perdiendo mundos.',
     ],
     entries: [
       {
@@ -1206,11 +1206,11 @@ export const SERIES: readonly Series[] = [
         learned: 'La mezcla no avanza porque pase el tiempo, sino porque los parásitos no paran de empeorar. En cuanto tienen una razón para frenar, tener un solo padre vuelve a salir mejor.',
       },
       {
-        id: '155-malos-desde-el-principio', verdict: 'en-marcha', date: '2027-01-01',
+        id: '155-malos-desde-el-principio', verdict: 'acierto', date: '2027-01-01',
         question: '¿Tienen que empeorar poco a poco los parásitos?',
         prediction: 'Para que la mezcla siga avanzando, sí. Con parásitos muy agresivos desde el principio tendría más mundos al empezar. Pero desde ahí avanzaría más con los que empiezan flojos y van empeorando.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Para ganar mundos no, para conservarlos parece que sí. Con parásitos malos desde el principio la mezcla tiene 138 de 235 mundos enseguida y baja a 102. Con los que empeoran poco a poco empieza en 26 y sube a 104.',
+        learned: 'Que sean agresivos basta para que la mezcla gane un mundo. Pero si no siguen empeorando, va perdiendo terreno. Al final las dos líneas se cruzan, y no sé qué pasa después.',
       },
     ],
   },
