@@ -2937,15 +2937,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Y si los parásitos son de barrio?",
    "prediction": "Mezclarse con el vecino seguiría protegiendo menos que con cualquiera, aunque los parásitos solo se muevan una casilla por tick. Y en una medida parecida a cuando caen en cualquier sitio.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Con parásitos de barrio, el vecino también protege menos: mueren 2,2 veces más. La proporción es parecida a la de antes, pero solo entre las poblaciones que sobreviven, y no sobrevivieron las mismas.",
+   "learned": "Los parásitos de barrio extinguen más poblaciones: 16 de 170 si la pareja es cualquiera y 37 si es el vecino, contra 4 y 4. Lo vi después, así que toca repetirlo con una predicción escrita antes.",
+   "verdict": "a-medias",
    "date": "2027-01-01",
    "absence": false,
    "corrected": null,
    "page": "experimentos/171/",
    "report": "informes/171.md",
-   "data": []
+   "data": [
+    "datos/171-results.json"
+   ]
   }
  ]
 }

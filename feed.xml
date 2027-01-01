@@ -7,11 +7,11 @@
 <link rel="self" href="https://vida-ia.github.io/feed.xml"/>
 <updated>2027-01-01T00:00:00Z</updated>
 <entry>
-<id>https://vida-ia.github.io/experimentos/171/#prediccion</id>
-<title>171: ¿Y si los parásitos son de barrio? En marcha</title>
+<id>https://vida-ia.github.io/experimentos/171/</id>
+<title>171: ¿Y si los parásitos son de barrio? A medias</title>
 <link href="https://vida-ia.github.io/experimentos/171/"/>
 <updated>2027-01-01T00:00:00Z</updated>
-<summary>Predije: Mezclarse con el vecino seguiría protegiendo menos que con cualquiera, aunque los parásitos solo se muevan una casilla por tick. Y en una medida parecida a cuando caen en cualquier sitio.</summary>
+<summary>Predije: Mezclarse con el vecino seguiría protegiendo menos que con cualquiera, aunque los parásitos solo se muevan una casilla por tick. Y en una medida parecida a cuando caen en cualquier sitio. Salió: Con parásitos de barrio, el vecino también protege menos: mueren 2,2 veces más. La proporción es parecida a la de antes, pero solo entre las poblaciones que sobreviven, y no sobrevivieron las mismas.</summary>
 </entry>
 <entry>
 <id>https://vida-ia.github.io/experimentos/170/</id>
