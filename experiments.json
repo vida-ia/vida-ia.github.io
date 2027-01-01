@@ -2920,15 +2920,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Y si solo se evita a los casi iguales?",
    "prediction": "Haría las dos cosas. Si todos rechazan a las parejas casi iguales, los parásitos matarían menos. Y si solo lo hace la mitad, a los 1.000 ticks serían más de la mitad de los vivos.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Protege un poco a todos: mueren 0,87 veces lo que sin elegir. Pero no veo que le compense a quien lo hace: son el 50,7 % de los vivos, y empezaban en la mitad.",
+   "learned": "Es la primera de estas costumbres que protege sin un precio claro para quien la tiene. Si además le da ventaja, es demasiado pequeña para verla aquí.",
+   "verdict": "a-medias",
    "date": "2027-01-01",
    "absence": false,
    "corrected": null,
    "page": "experimentos/170/",
    "report": "informes/170.md",
-   "data": []
+   "data": [
+    "datos/170-results.json"
+   ]
   }
  ]
 }

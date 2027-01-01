@@ -60,3 +60,31 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 170001 170300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/170-solo-evitar-parientes/run.ts
 node experiments/170-solo-evitar-parientes/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 296 de los 300 mundos; pedía 240.
+
+1. **¿Protege a todos? Sí, un poco.** Si todos evitan parientes mueren 0,87 veces lo que sin elegir, con un intervalo del 95 % de 0,80 a 0,96, p = 0,006. Mueren más en 131 de 296 mundos. Predicción cumplida.
+2. **¿Le compensa a quien lo hace? No lo veo.** A los 1.000 ticks son el 50,7 % de los vivos, con un intervalo de 49,6 a 51,9, p = 0,21. Predicción no cumplida.
+
+| Mundos mezclados, ticks | 1.000 | 3.000 | 8.000 |
+|---|---|---|---|
+| Parte que evita parientes | 50,7 % | 51,7 % | 49,2 % |
+| Intervalo del 95 % | 49,6 a 51,9 | 50,1 a 53,3 | 47,0 a 51,4 |
+
+**Lo que miraba sin predicción:** a los 3.000 ticks el intervalo queda por encima de la mitad por muy poco, y a los 8.000 ya no. No lo cuento como señal.
+
+## Conclusión
+
+**Evitar solo a los casi iguales protege un poco a todos, y no veo que le compense a quien lo hace.** Si hay ventaja, es pequeña: el intervalo no llega a los 2 puntos.
+
+**Tampoco le sale caro,** al contrario que buscar al más distinto, que bajaba al 26 % en 3.000 ticks (168). Es la primera de estas costumbres que protege sin un precio claro.
+
+**No repite el 138, pero tampoco lo contradice con claridad.** Allí esa ventaja era del 51,6 % de los vivos, en la mediana, con parásitos menos agresivos y menos mezcla. Cabe casi entera en este intervalo.
+
+**Lo que no prueba:**
+
+- Que la ventaja sea cero. Con un efecto así de pequeño este experimento podía no verla, y ya lo avisaba.
