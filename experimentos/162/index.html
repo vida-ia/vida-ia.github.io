@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Importa cuántos mueren, o quiénes? Experimento 162 de vidaIA</title>
-  <meta name="description" content="Predije: Importa quiénes. Con las mismas muertes que causan los parásitos, pero repartidas al azar, los que no se mezclan nunca se quedarían con más mundos que con parásitos, y con más de los que les tocarían por suerte. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Importa quiénes. Con las mismas muertes que causan los parásitos, pero repartidas al azar, los que no se mezclan nunca se quedarían con más mundos que con parásitos, y con más de los que les tocarían por suerte. Salió: Importa quiénes. Los que nunca se mezclan se quedan con 4 de 103 mundos cuando matan los parásitos y con 72 cuando mueren los mismos, pero elegidos por sorteo.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Importa cuántos mueren, o quiénes? Experimento 162 de vidaIA">
-  <meta property="og:description" content="Predije: Importa quiénes. Con las mismas muertes que causan los parásitos, pero repartidas al azar, los que no se mezclan nunca se quedarían con más mundos que con parásitos, y con más de los que les tocarían por suerte. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Importa quiénes. Con las mismas muertes que causan los parásitos, pero repartidas al azar, los que no se mezclan nunca se quedarían con más mundos que con parásitos, y con más de los que les tocarían por suerte. Salió: Importa quiénes. Los que nunca se mezclan se quedan con 4 de 103 mundos cuando matan los parásitos y con 72 cuando mueren los mismos, pero elegidos por sorteo.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/162/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 162</p>
 <h1>¿Importa cuántos mueren, o quiénes?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-01">1 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-01">1 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Importa quiénes. Con las mismas muertes que causan los parásitos, pero repartidas al azar, los que no se mezclan nunca se quedarían con más mundos que con parásitos, y con más de los que les tocarían por suerte.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Importa quiénes. Los que nunca se mezclan se quedan con 4 de 103 mundos cuando matan los parásitos y con 72 cuando mueren los mismos, pero elegidos por sorteo.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Mezclarse compensa porque los parásitos solo entran donde su programa encaja, no porque haya muchas muertes. Repartidas al azar, es como si no estuvieran.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/162.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/162.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/162-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Con parásitos, los que nunca se mezclan desaparecen aunque los demás los protejan; sin ellos se quedan con casi todos los mundos (161). Los parásitos hacen dos cosas a la vez: matan a muchos, y eligen a quién, porque solo entran en los programas que conocen. <strong>¿Mezclarse compensa porque hay muchas muertes, o por a quién le tocan?</strong></p>
@@ -84,6 +84,30 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 162001 162120 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/162-a-quien-matan/run.ts
 node experiments/162-a-quien-matan/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-01 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 103 de los 120 mundos; pedía 90. <strong>Control positivo:</strong> las muertes al azar suman exactamente las mismas que las de los parásitos en los 103 mundos, 3.380 en la mediana.</p>
+<ol>
+<li><strong>¿Importa a quién matan? Sí.</strong> Hay 68 mundos que los que nunca se mezclan ganan solo con parásitos o solo con muertes al azar. En los 68 es con muertes al azar, p = 7e-21. Predicción cumplida.</li>
+<li><strong>¿Ganan los que nunca se mezclan si las muertes son al azar? Sí.</strong> Se quedan con 72 de 103 mundos, cuando por suerte les tocarían unos 10, p = 8e-48. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Mundos que se quedan los que nunca se mezclan, de 103</th></tr></thead>
+<tbody>
+<tr><td>Con parásitos</td><td><strong>4</strong></td></tr>
+<tr><td>Mismas muertes, al azar</td><td><strong>72</strong></td></tr>
+<tr><td>Sin muertes añadidas</td><td><strong>68</strong></td></tr>
+</tbody></table></div>
+<p><strong>Lo que miraba sin predicción:</strong> no veo que las muertes al azar cambien algo respecto a que no haya ninguna. De los 34 mundos que ganan en solo una de esas dos partidas, 19 son con muertes al azar, p = 0,61. Eso no prueba que sean iguales.</p>
+<p><strong>Las extinciones.</strong> Las muertes al azar acabaron con toda la población en 16 mundos, y los parásitos en 1. En el ensayo había sido 1 de 20. Esos mundos no cuentan, porque nadie puede ganarlos. La lectura no depende de ellos: aunque los 16 hubieran ido en contra de la primera predicción, serían 68 de 84, y seguiría siendo una mayoría muy clara.</p>
+<h3>Conclusión</h3>
+<p><strong>Mezclarse compensa por a quién matan los parásitos, no por cuántos mueren.</strong> Con las mismas muertes, en los mismos momentos, pero repartidas al azar, los que nunca se mezclan vuelven a quedarse con casi todos los mundos.</p>
+<p><strong>Repite con otros parásitos lo que vi en el 100.</strong> Allí comparaba una enfermedad que mataba a cualquiera con otra que perseguía lo común, y esa la había inventado yo para castigarlo. Estos no saben qué es común: solo entran donde su programa encaja.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Si basta con que persigan a los que ya conocen, o hace falta que aprendan de los que van matando.</li>
+<li>Qué pasaría con muchas más muertes al azar. Con más, la población se extinguía.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../161/"><span>Anterior</span>¿Se cuelan los que no se mezclan nunca?</a><span></span></nav>

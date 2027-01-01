@@ -61,3 +61,33 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 162001 162120 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/162-a-quien-matan/run.ts
 node experiments/162-a-quien-matan/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 103 de los 120 mundos; pedía 90. **Control positivo:** las muertes al azar suman exactamente las mismas que las de los parásitos en los 103 mundos, 3.380 en la mediana.
+
+1. **¿Importa a quién matan? Sí.** Hay 68 mundos que los que nunca se mezclan ganan solo con parásitos o solo con muertes al azar. En los 68 es con muertes al azar, p = 7e-21. Predicción cumplida.
+2. **¿Ganan los que nunca se mezclan si las muertes son al azar? Sí.** Se quedan con 72 de 103 mundos, cuando por suerte les tocarían unos 10, p = 8e-48. Predicción cumplida.
+
+| | Mundos que se quedan los que nunca se mezclan, de 103 |
+|---|---|
+| Con parásitos | **4** |
+| Mismas muertes, al azar | **72** |
+| Sin muertes añadidas | **68** |
+
+**Lo que miraba sin predicción:** no veo que las muertes al azar cambien algo respecto a que no haya ninguna. De los 34 mundos que ganan en solo una de esas dos partidas, 19 son con muertes al azar, p = 0,61. Eso no prueba que sean iguales.
+
+**Las extinciones.** Las muertes al azar acabaron con toda la población en 16 mundos, y los parásitos en 1. En el ensayo había sido 1 de 20. Esos mundos no cuentan, porque nadie puede ganarlos. La lectura no depende de ellos: aunque los 16 hubieran ido en contra de la primera predicción, serían 68 de 84, y seguiría siendo una mayoría muy clara.
+
+## Conclusión
+
+**Mezclarse compensa por a quién matan los parásitos, no por cuántos mueren.** Con las mismas muertes, en los mismos momentos, pero repartidas al azar, los que nunca se mezclan vuelven a quedarse con casi todos los mundos.
+
+**Repite con otros parásitos lo que vi en el 100.** Allí comparaba una enfermedad que mataba a cualquiera con otra que perseguía lo común, y esa la había inventado yo para castigarlo. Estos no saben qué es común: solo entran donde su programa encaja.
+
+**Lo que no prueba:**
+
+- Si basta con que persigan a los que ya conocen, o hace falta que aprendan de los que van matando.
+- Qué pasaría con muchas más muertes al azar. Con más, la población se extinguía.
