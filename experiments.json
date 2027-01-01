@@ -2625,6 +2625,21 @@
    "data": [
     "datos/152-results.json"
    ]
+  },
+  {
+   "number": "153",
+   "series": "Convivir con parásitos",
+   "question": "¿Gana la mezcla más mundos con más tiempo?",
+   "prediction": "Sí, despacio. Con partidas el triple de largas, la mezcla conservaría la mayoría de los mundos que ya tenía y ganaría más de los que pierde. Pero al final seguiría sin tener la mayoría de los mundos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/153/",
+   "report": "informes/153.md",
+   "data": []
   }
  ]
 }
