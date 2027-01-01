@@ -2948,6 +2948,21 @@
    "data": [
     "datos/171-results.json"
    ]
+  },
+  {
+   "number": "172",
+   "series": "Convivir con parásitos",
+   "question": "¿Acaban los parásitos de barrio con poblaciones enteras?",
+   "prediction": "Sí, más que los que caen en cualquier sitio. Con parásitos de barrio se extinguirían más poblaciones mezclándose con el vecino que con cualquiera, y todavía más si no se mezclan nunca.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/172/",
+   "report": "informes/172.md",
+   "data": []
   }
  ]
 }
