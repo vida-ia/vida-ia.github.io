@@ -62,3 +62,30 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 167001 167160 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/167-por-parecerse/run.ts
 node experiments/167-por-parecerse/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 157 de los 160 mundos; pedía 120. **Comprobación:** las parejas elegidas se parecen más, y menos, que una cualquiera en 156 de 157 mundos, p = 2e-45 en los dos casos.
+
+1. **¿Con el más parecido? Sí.** Mueren 5,4 veces más que con cualquiera, con un intervalo del 95 % de 4,6 a 6,2, p = 0,00005. Pasa en 152 de 157 mundos. Predicción cumplida.
+2. **¿Con el menos parecido? Sí.** Mueren 0,53 veces lo que con cualquiera, casi la mitad, con un intervalo de 0,47 a 0,60, p = 0,00005. Mueren más solo en 28 de 157. Predicción cumplida.
+
+| La pareja es… | Cuánto se parece | Muertes, mediana | Muertes frente a cualquiera |
+|---|---|---|---|
+| cualquiera | 33 % | 4.684 | – |
+| el más parecido de tres | 54 % | **27.102** | 5,4 veces |
+| el menos parecido de tres | 12 % | **2.519** | 0,53 veces |
+
+## Conclusión
+
+**El parecido importa por sí solo.** Sin cambiar cuánto se mezclan ni de dónde viene la pareja, cuanto más distinta es, menos matan los parásitos. Por eso puede proteger menos el vecino (166).
+
+**Elegir al parecido sale peor que mezclarse con el vecino,** que solo multiplicaba las muertes por 2,5, aunque los dos se parecen más o menos lo mismo a la madre. Son experimentos distintos y no los he comparado directamente. Quizá elegir siempre al parecido separe a la población en grupos de casi iguales.
+
+**Que proteja a todos no quiere decir que le convenga a cada uno.** En el 137, los que buscaban al más distinto perdían contra los que no elegían, también con parásitos. Allí elegían entre diez y se mezclaban menos, así que falta verlo en estas mismas condiciones.
+
+**Lo que no prueba:**
+
+- Que lo del vecino sea solo por el parecido.

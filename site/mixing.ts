@@ -99,6 +99,8 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 
 **Con el más cercano, algo más.** Si la pareja no puede ser cualquiera del mundo sino solo el vivo más cercano, se mezclan en el 30 % de las crías en vez del 26 %, y aun así los parásitos matan 1,28 veces más. [165](../experimentos/165/) Es que mezclarse con el vecino protege menos: con la misma cantidad de mezcla, mueren 2,5 veces más que si la pareja es cualquiera. [166](../experimentos/166/)
 
+**Cuanto más distinta la pareja, menos mueren.** Con parejas de cualquier sitio, si todos se quedan con el más parecido de tres, los parásitos matan 5,4 veces más. Si se quedan con el menos parecido, casi la mitad. [167](../experimentos/167/)
+
 **Esa dosis compite mejor que los extremos.** Mezclarse en tres de cada diez crías acaba con el 73 % de los vivos contra quienes lo hacen siempre, y con el 57 % contra quienes no lo hacen nunca. [159](../experimentos/159/)
 
 **Un poco ya protege a casi todos.** Si toda la población se mezcla igual, los parásitos matan así: [160](../experimentos/160/)
