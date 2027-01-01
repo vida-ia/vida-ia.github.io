@@ -2954,15 +2954,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Acaban los parásitos de barrio con poblaciones enteras?",
    "prediction": "Sí, más que los que caen en cualquier sitio. Con parásitos de barrio se extinguirían más poblaciones mezclándose con el vecino que con cualquiera, y todavía más si no se mezclan nunca.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Sí. De 300 poblaciones con parásitos de barrio se extinguen 157 si no se mezclan, 41 si lo hacen con el vecino y 13 si es con cualquiera. Con parásitos que caen en cualquier sitio, mezclándose con cualquiera, 2.",
+   "learned": "Una mezcla que protege menos no solo cuesta muertes: a veces cuesta la población entera. Y se confirma lo que en el 171 vi de casualidad.",
+   "verdict": "acierto",
    "date": "2027-01-01",
    "absence": false,
    "corrected": null,
    "page": "experimentos/172/",
    "report": "informes/172.md",
-   "data": []
+   "data": [
+    "datos/172-results.json"
+   ]
   }
  ]
 }

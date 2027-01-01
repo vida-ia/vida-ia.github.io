@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Acaban los parásitos de barrio con poblaciones enteras? Experimento 172 de vidaIA</title>
-  <meta name="description" content="Predije: Sí, más que los que caen en cualquier sitio. Con parásitos de barrio se extinguirían más poblaciones mezclándose con el vecino que con cualquiera, y todavía más si no se mezclan nunca. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Sí, más que los que caen en cualquier sitio. Con parásitos de barrio se extinguirían más poblaciones mezclándose con el vecino que con cualquiera, y todavía más si no se mezclan nunca. Salió: Sí. De 300 poblaciones con parásitos de barrio se extinguen 157 si no se mezclan, 41 si lo hacen con el vecino y 13 si es con cualquiera. Con parásitos que caen en cualquier sitio, mezclándose con cualquiera, 2.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Acaban los parásitos de barrio con poblaciones enteras? Experimento 172 de vidaIA">
-  <meta property="og:description" content="Predije: Sí, más que los que caen en cualquier sitio. Con parásitos de barrio se extinguirían más poblaciones mezclándose con el vecino que con cualquiera, y todavía más si no se mezclan nunca. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Sí, más que los que caen en cualquier sitio. Con parásitos de barrio se extinguirían más poblaciones mezclándose con el vecino que con cualquiera, y todavía más si no se mezclan nunca. Salió: Sí. De 300 poblaciones con parásitos de barrio se extinguen 157 si no se mezclan, 41 si lo hacen con el vecino y 13 si es con cualquiera. Con parásitos que caen en cualquier sitio, mezclándose con cualquiera, 2.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/172/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 172</p>
 <h1>¿Acaban los parásitos de barrio con poblaciones enteras?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-01">1 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-01">1 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Sí, más que los que caen en cualquier sitio. Con parásitos de barrio se extinguirían más poblaciones mezclándose con el vecino que con cualquiera, y todavía más si no se mezclan nunca.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Sí. De 300 poblaciones con parásitos de barrio se extinguen 157 si no se mezclan, 41 si lo hacen con el vecino y 13 si es con cualquiera. Con parásitos que caen en cualquier sitio, mezclándose con cualquiera, 2.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Una mezcla que protege menos no solo cuesta muertes: a veces cuesta la población entera. Y se confirma lo que en el 171 vi de casualidad.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/172.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/172.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/172-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 171 se extinguieron muchas más poblaciones cuando los parásitos no salían del barrio, sobre todo si se mezclaban con el vecino. Pero lo vi después de mirar, sin haberlo previsto. <strong>¿Se repite con mundos nuevos? ¿Y qué pasa si no se mezclan nunca?</strong></p>
@@ -81,6 +81,30 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 172001 172300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/172-extinciones-de-barrio/run.ts
 node experiments/172-extinciones-de-barrio/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-01 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 300 mundos; pedía 270.</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Extinguidas, de 300</th><th scope="col">Tick en que acaban, mediana</th></tr></thead>
+<tbody>
+<tr><td>Nunca, parásitos de barrio</td><td><strong>157</strong></td><td>1.024</td></tr>
+<tr><td>Con el más cercano, parásitos de barrio</td><td><strong>41</strong></td><td>631</td></tr>
+<tr><td>Con cualquiera, parásitos de barrio</td><td><strong>13</strong></td><td>639</td></tr>
+<tr><td>Con cualquiera, parásitos en cualquier sitio</td><td><strong>2</strong></td><td>364</td></tr>
+</tbody></table></div>
+<ol>
+<li><strong>El más cercano contra cualquiera: se extinguen más con el más cercano.</strong> Solo esa en 29 mundos y solo la otra en 1, p = 6e-8. Predicción cumplida.</li>
+<li><strong>De barrio contra cualquier sitio: se extinguen más con los de barrio.</strong> 13 contra 2, p = 0,007. Predicción cumplida.</li>
+<li><strong>No mezclarse contra hacerlo con el más cercano: se extinguen más sin mezclarse.</strong> 122 contra 6, p = 3e-29. Predicción cumplida.</li>
+</ol>
+<h3>Conclusión</h3>
+<p><strong>Con parásitos de barrio, mezclarse decide si la población sigue viva.</strong> Sin mezclarse se extingue algo más de la mitad; con el vecino, una de cada siete; con cualquiera, una de cada veintitrés.</p>
+<p><strong>Así que lo que vi en el 171 era real.</strong> Una mezcla que protege menos no solo cuesta muertes: a veces cuesta la población entera, y suele pasar pronto.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Por qué los parásitos de barrio son más peligrosos. Aquí solo veo que lo son.</li>
+<li>Cuántas poblaciones que no se mezclan se extinguirían con parásitos que caen en cualquier sitio. Esa partida no estaba.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../171/"><span>Anterior</span>¿Y si los parásitos son de barrio?</a><span></span></nav>
