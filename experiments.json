@@ -2999,6 +2999,21 @@
    "data": [
     "datos/174-results.json"
    ]
+  },
+  {
+   "number": "175",
+   "series": "Convivir con parásitos",
+   "question": "¿Le conviene a una madre mandar lejos a sus crías?",
+   "prediction": "Sí. En un mundo compartido, la mitad que manda lejos a sus crías ganaría sitio con parásitos de barrio y también sin ellos. Los parásitos solo añadirían un poco.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-02",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/175/",
+   "report": "informes/175.md",
+   "data": []
   }
  ]
 }

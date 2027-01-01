@@ -267,7 +267,9 @@ export class World {
     const inherited = this.#inherited(organism);
     const genome = mutate(inherited.genome, organism.founder % 2 === 1 ? (this.config.oddRates ?? this.config) : this.config, this.rng);
     const switches = this.config.switchRate && this.rng.chance(this.config.switchRate);
-    const child = this.#add(genome, this.config.bornAnywhere ? this.#free() : target, energy, switches ? organism.founder ^ 1 : organism.founder, organism.id, organism.generation + 1);
+    const { bornAnywhere } = this.config;
+    const far = bornAnywhere === true || (bornAnywhere === 'even' && organism.founder % 2 === 0);
+    const child = this.#add(genome, far ? this.#free() : target, energy, switches ? organism.founder ^ 1 : organism.founder, organism.id, organism.generation + 1);
     if (inherited.among !== undefined) child.among = inherited.among;
     if (this.config.amongRate && this.rng.chance(this.config.amongRate)) {
       child.among = Math.max(1, (child.among ?? this.config.mixAmong ?? 1) + (this.rng.chance(1 / 2) ? 1 : -1));
