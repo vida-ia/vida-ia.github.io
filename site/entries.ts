@@ -1275,6 +1275,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí, escalón a escalón. Sin parásitos se mezclan en el 12 % de las crías. Con parásitos que dejan 3, 8 y 20 crías por víctima, en el 16, el 22 y el 27 %.',
         learned: 'La costumbre de mezclarse sigue a la presión de los parásitos poco a poco, no de golpe. Ni con los más agresivos llega a la mitad de las crías.',
       },
+      {
+        id: '165-con-el-mas-cercano', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Y si solo pueden mezclarse con el más cercano?',
+        prediction: 'Con parásitos, se mezclarían más que si la pareja fuera cualquiera del mundo. Y aun así morirían más.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
