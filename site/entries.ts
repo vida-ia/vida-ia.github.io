@@ -1247,6 +1247,13 @@ export const SERIES: readonly Series[] = [
         result: 'Muy poco. Si nadie se mezcla mueren 139.741 víctimas por partida; con una de cada diez crías, 15.769; con tres, 3.385; con todas, 816.',
         learned: 'Una sola cría mezclada de cada diez quita el 86 % de las muertes por parásito. Mezclarse más sigue ayudando, pero queda cada vez menos por evitar.',
       },
+      {
+        id: '161-se-cuelan', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Se cuelan los que no se mezclan nunca?',
+        prediction: 'No. Con parásitos, los que no se mezclan nunca perderían más que por suerte cuando son pocos, y los que se mezclan de vez en cuando ganarían más de la mitad de los mundos aun empezando siendo uno de cada diez. Sin parásitos, los primeros ganarían más mundos que con ellos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
