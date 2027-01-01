@@ -2795,6 +2795,21 @@
    "data": [
     "datos/162-results.json"
    ]
+  },
+  {
+   "number": "163",
+   "series": "Convivir con parásitos",
+   "question": "¿Y si se mezclan los parásitos?",
+   "prediction": "Si sus víctimas no se mezclan, a los parásitos les perjudicaría hacerlo: los que se mezclan serían menos de la mitad. Si las víctimas se mezclan, habría más parásitos que también lo hacen.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/163/",
+   "report": "informes/163.md",
+   "data": []
   }
  ]
 }
