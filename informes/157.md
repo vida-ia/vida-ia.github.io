@@ -62,3 +62,38 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 157001 157175 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/157-quien-empieza-ganando/run.ts
 node experiments/157-quien-empieza-ganando/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 169 de los 175 mundos; pedía 150. **Control positivo:** en el primer tramo se mezclan más donde empiezan muchos en 138 de 169 mundos, p = 3e-17.
+
+1. **¿Tiene cada mundo su final? Sí.** La correlación entre los finales de las dos partidas es de 0,61, p = 0,00005. Predicción cumplida.
+2. **¿Queda huella de quién empezó ganando? Sí, pequeña.** Al final se mezclan 5 puntos más donde empezaron muchos, con un intervalo del 95 % de 1 a 9, p = 0,0237. Predicción cumplida, **muy cerca del umbral** de 0,025. Ese p sale de 20.000 sorteos; con un millón da 0,0226, así que no es cosa del sorteo.
+
+| Parte que se mezcla | 8.000 ticks | 24.000 | 40.000 | 56.000 | 72.000 |
+|---|---|---|---|---|---|
+| Empiezan pocos, un 10 % | 42 % | 37 % | 36 % | 35 % | **35 %** |
+| Empiezan muchos, un 90 % | 54 % | 41 % | 41 % | 40 % | **40 %** |
+
+**Lo que miraba sin predicción:**
+
+- **Gana la misma costumbre en las dos partidas en 135 de 169 mundos.**
+- **La huella se encoge pronto y luego se queda:** de 12 puntos en el primer tramo a unos 4 o 5 desde el tercero.
+
+**Exploración, hecha después de ver los datos.** La longitud de los programas ordena muy bien los finales. Con los mundos en cinco grupos, de más cortos a más largos:
+
+| Instrucciones (mediana del grupo) | 16 | 18 | 21 | 25 | 29 |
+|---|---|---|---|---|---|
+| Parte que se mezcla al final | **70 %** | 54 % | 32 % | 22 % | **9 %** |
+
+La correlación es de -0,75. En los mundos del 155 y del 156 sale lo mismo: -0,69 y -0,60. Es lo que ya decía el 151 con parásitos más suaves.
+
+## Conclusión
+
+**Lo decide sobre todo el mundo, no quién empieza ganando.** Pasar de un 10 % a un 90 % de ventaja inicial mueve el final 5 puntos. Pasar de programas de 16 instrucciones a 29 va con una diferencia de 60.
+
+**La mezcla no necesita empezar fuerte.** En los mundos que le van bien llega a mayoría desde uno de cada diez en 8.000 ticks.
+
+**Lo que no prueba:** que la longitud sea la causa. El 149 vio que alargar los programas con relleno quita a la mezcla del medio. Falta lo contrario: acortar los largos y ver si vuelve.

@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Importa quién empieza ganando? Experimento 157 de vidaIA</title>
-  <meta name="description" content="Predije: Cada mundo tendría su propio final: empiecen mezclándose pocos o muchos, las dos partidas acabarían pareciéndose. Aun así quedaría huella: al final se mezclarían más donde empezaron siendo muchos. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Cada mundo tendría su propio final: empiecen mezclándose pocos o muchos, las dos partidas acabarían pareciéndose. Aun así quedaría huella: al final se mezclarían más donde empezaron siendo muchos. Salió: Poco. Gana la misma costumbre en las dos partidas en 135 de 169 mundos. Empezar mezclándose nueve de cada diez, en vez de uno, deja solo 5 puntos más de mezcla al final.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Importa quién empieza ganando? Experimento 157 de vidaIA">
-  <meta property="og:description" content="Predije: Cada mundo tendría su propio final: empiecen mezclándose pocos o muchos, las dos partidas acabarían pareciéndose. Aun así quedaría huella: al final se mezclarían más donde empezaron siendo muchos. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Cada mundo tendría su propio final: empiecen mezclándose pocos o muchos, las dos partidas acabarían pareciéndose. Aun así quedaría huella: al final se mezclarían más donde empezaron siendo muchos. Salió: Poco. Gana la misma costumbre en las dos partidas en 135 de 169 mundos. Empezar mezclándose nueve de cada diez, en vez de uno, deja solo 5 puntos más de mezcla al final.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/157/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 157</p>
 <h1>¿Importa quién empieza ganando?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-01">1 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-01">1 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Cada mundo tendría su propio final: empiecen mezclándose pocos o muchos, las dos partidas acabarían pareciéndose. Aun así quedaría huella: al final se mezclarían más donde empezaron siendo muchos.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Poco. Gana la misma costumbre en las dos partidas en 135 de 169 mundos. Empezar mezclándose nueve de cada diez, en vez de uno, deja solo 5 puntos más de mezcla al final.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Cada mundo tira hacia su propio final, empiece como empiece. Mirando después los datos, lo que mejor lo anuncia es lo largos que son sus programas: con los más cortos se mezcla un 70 %, con los más largos un 9 %.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/157.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/157.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/157-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Con parásitos agresivos los mundos acaban casi siempre en un extremo. En el 156, con parásitos fijos en 20 crías, en el último tramo 89 de 172 mundos tenían menos de un 10 % de mezcla y 57 más de un 60 %. En todas las partidas de esta serie la mezcla empezaba siendo la mitad. <strong>¿Lo decide quién empieza siendo mayoría, o cada mundo tiene ya su final?</strong></p>
@@ -84,6 +84,35 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 157001 157175 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/157-quien-empieza-ganando/run.ts
 node experiments/157-quien-empieza-ganando/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-01 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 169 de los 175 mundos; pedía 150. <strong>Control positivo:</strong> en el primer tramo se mezclan más donde empiezan muchos en 138 de 169 mundos, p = 3e-17.</p>
+<ol>
+<li><strong>¿Tiene cada mundo su final? Sí.</strong> La correlación entre los finales de las dos partidas es de 0,61, p = 0,00005. Predicción cumplida.</li>
+<li><strong>¿Queda huella de quién empezó ganando? Sí, pequeña.</strong> Al final se mezclan 5 puntos más donde empezaron muchos, con un intervalo del 95 % de 1 a 9, p = 0,0237. Predicción cumplida, <strong>muy cerca del umbral</strong> de 0,025. Ese p sale de 20.000 sorteos; con un millón da 0,0226, así que no es cosa del sorteo.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Parte que se mezcla</th><th scope="col">8.000 ticks</th><th scope="col">24.000</th><th scope="col">40.000</th><th scope="col">56.000</th><th scope="col">72.000</th></tr></thead>
+<tbody>
+<tr><td>Empiezan pocos, un 10 %</td><td>42 %</td><td>37 %</td><td>36 %</td><td>35 %</td><td><strong>35 %</strong></td></tr>
+<tr><td>Empiezan muchos, un 90 %</td><td>54 %</td><td>41 %</td><td>41 %</td><td>40 %</td><td><strong>40 %</strong></td></tr>
+</tbody></table></div>
+<p><strong>Lo que miraba sin predicción:</strong></p>
+<ul>
+<li><strong>Gana la misma costumbre en las dos partidas en 135 de 169 mundos.</strong></li>
+<li><strong>La huella se encoge pronto y luego se queda:</strong> de 12 puntos en el primer tramo a unos 4 o 5 desde el tercero.</li>
+</ul>
+<p><strong>Exploración, hecha después de ver los datos.</strong> La longitud de los programas ordena muy bien los finales. Con los mundos en cinco grupos, de más cortos a más largos:</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Instrucciones (mediana del grupo)</th><th scope="col">16</th><th scope="col">18</th><th scope="col">21</th><th scope="col">25</th><th scope="col">29</th></tr></thead>
+<tbody>
+<tr><td>Parte que se mezcla al final</td><td><strong>70 %</strong></td><td>54 %</td><td>32 %</td><td>22 %</td><td><strong>9 %</strong></td></tr>
+</tbody></table></div>
+<p>La correlación es de -0,75. En los mundos del 155 y del 156 sale lo mismo: -0,69 y -0,60. Es lo que ya decía el 151 con parásitos más suaves.</p>
+<h3>Conclusión</h3>
+<p><strong>Lo decide sobre todo el mundo, no quién empieza ganando.</strong> Pasar de un 10 % a un 90 % de ventaja inicial mueve el final 5 puntos. Pasar de programas de 16 instrucciones a 29 va con una diferencia de 60.</p>
+<p><strong>La mezcla no necesita empezar fuerte.</strong> En los mundos que le van bien llega a mayoría desde uno de cada diez en 8.000 ticks.</p>
+<p><strong>Lo que no prueba:</strong> que la longitud sea la causa. El 149 vio que alargar los programas con relleno quita a la mezcla del medio. Falta lo contrario: acortar los largos y ver si vuelve.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../156/"><span>Anterior</span>¿Ayuda a la mezcla que los parásitos sigan empeorando?</a><span></span></nav>

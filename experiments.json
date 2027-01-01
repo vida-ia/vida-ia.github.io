@@ -2699,15 +2699,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Importa quién empieza ganando?",
    "prediction": "Cada mundo tendría su propio final: empiecen mezclándose pocos o muchos, las dos partidas acabarían pareciéndose. Aun así quedaría huella: al final se mezclarían más donde empezaron siendo muchos.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Poco. Gana la misma costumbre en las dos partidas en 135 de 169 mundos. Empezar mezclándose nueve de cada diez, en vez de uno, deja solo 5 puntos más de mezcla al final.",
+   "learned": "Cada mundo tira hacia su propio final, empiece como empiece. Mirando después los datos, lo que mejor lo anuncia es lo largos que son sus programas: con los más cortos se mezcla un 70 %, con los más largos un 9 %.",
+   "verdict": "acierto",
    "date": "2027-01-01",
    "absence": false,
    "corrected": null,
    "page": "experimentos/157/",
    "report": "informes/157.md",
-   "data": []
+   "data": [
+    "datos/157-results.json"
+   ]
   }
  ]
 }
