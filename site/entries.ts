@@ -1212,6 +1212,13 @@ export const SERIES: readonly Series[] = [
         result: 'Para ganar mundos no, para conservarlos parece que sí. Con parásitos malos desde el principio la mezcla tiene 138 de 235 mundos enseguida y baja a 102. Con los que empeoran poco a poco empieza en 26 y sube a 104.',
         learned: 'Que sean agresivos basta para que la mezcla gane un mundo. Pero si no siguen empeorando, va perdiendo terreno. Al final las dos líneas se cruzan, y no sé qué pasa después.',
       },
+      {
+        id: '156-que-sigan-empeorando', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Ayuda a la mezcla que los parásitos sigan empeorando?',
+        prediction: 'Si todos los parásitos empiezan igual de agresivos, a la mezcla le irá mejor con el tiempo cuando puedan ir a más que cuando se queden como están. Y al final se mezclarán más.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

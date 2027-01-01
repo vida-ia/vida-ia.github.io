@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { binomialP, fisherP, bootstrapInterval, median, permutationP, superiority, spearman } from '../experiments/stats.ts';
+import { binomialP, fisherP, bootstrapInterval, median, permutationP, signFlipP, superiority, spearman } from '../experiments/stats.ts';
 import { Rng } from '../src/sim/rng.ts';
 
 test('superiority counts wins and half of the ties', () => {
@@ -61,4 +61,15 @@ test('spearman follows ranks and shares them in ties', () => {
   assert.equal(spearman([1, 2, 3, 40], [2, 4, 9, 10]), 1);
   assert.equal(spearman([1, 2, 3], [9, 5, 1]), -1);
   assert.ok(Math.abs(spearman([1, 2, 2, 3], [1, 2, 3, 4]) - 0.9486832980505138) < 1e-12);
+});
+
+test('signFlipP is two-sided, exact in small cases and keeps its false positive rate', () => {
+  // All of one sign: only the two extreme choices of signs of 2 ** 6 get that far.
+  assert.ok(Math.abs(signFlipP([1, 2, 3, 4, 5, 6], 20_000, new Rng(1)) - 2 / 64) < 0.005);
+  assert.ok(signFlipP([-1, 1, -2, 2], 1_000, new Rng(2)) > 0.99);
+  const rng = new Rng(3);
+  const normal = () => Array.from({ length: 12 }, () => rng.below(1_000) / 1_000).reduce((a, b) => a + b) - 6;
+  let hits = 0;
+  for (let i = 0; i < 400; i++) if (signFlipP(Array.from({ length: 20 }, normal), 200, rng) < 0.05) hits++;
+  assert.ok(hits / 400 > 0.02 && hits / 400 < 0.085, String(hits));
 });

@@ -29,6 +29,17 @@ export function permutationP(a: readonly number[], b: readonly number[], rounds:
   return (extreme + 1) / (rounds + 1);
 }
 
+/** Two-sided p-value for the average of paired differences not being zero: how often random signs get as far. */
+export function signFlipP(differences: readonly number[], rounds: number, rng: Rng): number {
+  const observed = Math.abs(differences.reduce((sum, d) => sum + d, 0));
+  let extreme = 0;
+  for (let round = 0; round < rounds; round++) {
+    const flipped = differences.reduce((sum, d) => sum + (rng.chance(0.5) ? d : -d), 0);
+    if (Math.abs(flipped) >= observed - 1e-12) extreme++;
+  }
+  return (extreme + 1) / (rounds + 1);
+}
+
 /** 95 % percentile bootstrap interval for superiority. */
 export function bootstrapInterval(
   a: readonly number[], b: readonly number[], rounds: number, rng: Rng,
