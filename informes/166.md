@@ -66,3 +66,31 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 166001 166120 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/166-protege-menos-el-vecino/run.ts
 node experiments/166-protege-menos-el-vecino/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 119 de los 120 mundos; pedía 90. **Control positivo:** con cualquiera de pareja, mueren menos mezclándose siempre que en 3 de cada 10 crías en 107 de 119 mundos, p = 3e-20.
+
+1. **¿Mezclándose en 3 de cada 10 crías? Sí.** Con el más cercano mueren 2,5 veces más, con un intervalo del 95 % de 2,1 a 3,0, p = 0,00005. Pasa en 103 de 119 mundos. Predicción cumplida.
+2. **¿Mezclándose en todas? Sí.** Mueren 1,8 veces más, de 1,5 a 2,3, p = 0,00005. Pasa en 87 de 119 mundos. Predicción cumplida.
+
+| | Muertes, mediana | Se parece al más cercano | Se parece a cualquiera |
+|---|---|---|---|
+| 3 de cada 10, cualquiera | 3.854 | 56 % | 33 % |
+| 3 de cada 10, el más cercano | **8.693** | 59 % | 30 % |
+| Todas, cualquiera | 1.032 | 50 % | 34 % |
+| Todas, el más cercano | **1.687** | 57 % | 33 % |
+
+**Lo que miraba sin predicción:** los vecinos se parecen más entre sí que dos cualesquiera en los 119 mundos.
+
+## Conclusión
+
+**Mezclarse con el vecino protege menos.** Con la misma dosis y cambiando solo la pareja, los parásitos matan alrededor del doble. Eso explica lo que se veía en el 165.
+
+**Y los vecinos se parecen casi el doble que dos cualesquiera.** Encaja con que protejan menos por eso: un trozo casi igual al propio apenas cambia a la cría.
+
+**Lo que no prueba:**
+
+- Que la causa sea el parecido. Estar cerca y parecerse van juntos aquí. Para separarlos hace falta una pareja parecida que venga de cualquier sitio.

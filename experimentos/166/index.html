@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Protege menos mezclarse con el vecino? Experimento 166 de vidaIA</title>
-  <meta name="description" content="Predije: Sí. Si todos se mezclan lo mismo y solo cambia la pareja, los parásitos matarían más cuando es el vivo más cercano que cuando es cualquiera, tanto si se mezclan en tres de cada diez crías como si lo hacen en todas. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Sí. Si todos se mezclan lo mismo y solo cambia la pareja, los parásitos matarían más cuando es el vivo más cercano que cuando es cualquiera, tanto si se mezclan en tres de cada diez crías como si lo hacen en todas. Salió: Sí. Con la misma cantidad de mezcla, si la pareja es el más cercano los parásitos matan 2,5 veces más cuando se mezclan en tres de cada diez crías, y 1,8 veces más cuando lo hacen en todas.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Protege menos mezclarse con el vecino? Experimento 166 de vidaIA">
-  <meta property="og:description" content="Predije: Sí. Si todos se mezclan lo mismo y solo cambia la pareja, los parásitos matarían más cuando es el vivo más cercano que cuando es cualquiera, tanto si se mezclan en tres de cada diez crías como si lo hacen en todas. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Sí. Si todos se mezclan lo mismo y solo cambia la pareja, los parásitos matarían más cuando es el vivo más cercano que cuando es cualquiera, tanto si se mezclan en tres de cada diez crías como si lo hacen en todas. Salió: Sí. Con la misma cantidad de mezcla, si la pareja es el más cercano los parásitos matan 2,5 veces más cuando se mezclan en tres de cada diez crías, y 1,8 veces más cuando lo hacen en todas.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/166/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 166</p>
 <h1>¿Protege menos mezclarse con el vecino?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-01">1 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-01">1 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Sí. Si todos se mezclan lo mismo y solo cambia la pareja, los parásitos matarían más cuando es el vivo más cercano que cuando es cualquiera, tanto si se mezclan en tres de cada diez crías como si lo hacen en todas.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Sí. Con la misma cantidad de mezcla, si la pareja es el más cercano los parásitos matan 2,5 veces más cuando se mezclan en tres de cada diez crías, y 1,8 veces más cuando lo hacen en todas.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Con quién te mezclas importa, no solo cuánto. Los vecinos comparten el 59 % de las instrucciones y dos cualesquiera el 30 %. Falta probar que sea por ese parecido.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/166.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/166.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/166-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 165, los que solo podían mezclarse con el vivo más cercano se mezclaban algo más y morían más. Parecía que esa mezcla protege menos, pero allí cada población elegía cuánto mezclarse, y las dos cosas se empujan entre sí. <strong>Si todos se mezclan lo mismo y solo cambia la pareja, ¿mueren más con el más cercano?</strong></p>
@@ -88,6 +88,29 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 166001 166120 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/166-protege-menos-el-vecino/run.ts
 node experiments/166-protege-menos-el-vecino/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-01 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 119 de los 120 mundos; pedía 90. <strong>Control positivo:</strong> con cualquiera de pareja, mueren menos mezclándose siempre que en 3 de cada 10 crías en 107 de 119 mundos, p = 3e-20.</p>
+<ol>
+<li><strong>¿Mezclándose en 3 de cada 10 crías? Sí.</strong> Con el más cercano mueren 2,5 veces más, con un intervalo del 95 % de 2,1 a 3,0, p = 0,00005. Pasa en 103 de 119 mundos. Predicción cumplida.</li>
+<li><strong>¿Mezclándose en todas? Sí.</strong> Mueren 1,8 veces más, de 1,5 a 2,3, p = 0,00005. Pasa en 87 de 119 mundos. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Muertes, mediana</th><th scope="col">Se parece al más cercano</th><th scope="col">Se parece a cualquiera</th></tr></thead>
+<tbody>
+<tr><td>3 de cada 10, cualquiera</td><td>3.854</td><td>56 %</td><td>33 %</td></tr>
+<tr><td>3 de cada 10, el más cercano</td><td><strong>8.693</strong></td><td>59 %</td><td>30 %</td></tr>
+<tr><td>Todas, cualquiera</td><td>1.032</td><td>50 %</td><td>34 %</td></tr>
+<tr><td>Todas, el más cercano</td><td><strong>1.687</strong></td><td>57 %</td><td>33 %</td></tr>
+</tbody></table></div>
+<p><strong>Lo que miraba sin predicción:</strong> los vecinos se parecen más entre sí que dos cualesquiera en los 119 mundos.</p>
+<h3>Conclusión</h3>
+<p><strong>Mezclarse con el vecino protege menos.</strong> Con la misma dosis y cambiando solo la pareja, los parásitos matan alrededor del doble. Eso explica lo que se veía en el 165.</p>
+<p><strong>Y los vecinos se parecen casi el doble que dos cualesquiera.</strong> Encaja con que protejan menos por eso: un trozo casi igual al propio apenas cambia a la cría.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que la causa sea el parecido. Estar cerca y parecerse van juntos aquí. Para separarlos hace falta una pareja parecida que venga de cualquier sitio.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../165/"><span>Anterior</span>¿Y si solo pueden mezclarse con el más cercano?</a><span></span></nav>
