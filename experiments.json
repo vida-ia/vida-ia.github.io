@@ -2693,6 +2693,21 @@
    "data": [
     "datos/156-results.json"
    ]
+  },
+  {
+   "number": "157",
+   "series": "Convivir con parásitos",
+   "question": "¿Importa quién empieza ganando?",
+   "prediction": "Cada mundo tendría su propio final: empiecen mezclándose pocos o muchos, las dos partidas acabarían pareciéndose. Aun así quedaría huella: al final se mezclarían más donde empezaron siendo muchos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/157/",
+   "report": "informes/157.md",
+   "data": []
   }
  ]
 }
