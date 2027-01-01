@@ -2648,15 +2648,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Sigue ganando la mezcla si ser dañino cuesta?",
    "prediction": "No. Si a los parásitos les acorta la vida ser agresivos, la mezcla acabaría teniendo muchos menos mundos, por debajo del 15 %, y con el tiempo no avanzaría como lo hace cuando les sale gratis.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "No, las tres cosas se cumplen. Al final la mezcla tiene 124 de 240 mundos cuando ser agresivo sale gratis y 12 cuando cuesta. Y con precio, de los 15 que tenía a mitad de camino conserva 6.",
+   "learned": "La mezcla no avanza porque pase el tiempo, sino porque los parásitos no paran de empeorar. En cuanto tienen una razón para frenar, tener un solo padre vuelve a salir mejor.",
+   "verdict": "acierto",
    "date": "2027-01-01",
    "absence": false,
    "corrected": null,
    "page": "experimentos/154/",
    "report": "informes/154.md",
-   "data": []
+   "data": [
+    "datos/154-results.json"
+   ]
   }
  ]
 }

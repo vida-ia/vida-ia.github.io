@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Sigue ganando la mezcla si ser dañino cuesta? Experimento 154 de vidaIA</title>
-  <meta name="description" content="Predije: No. Si a los parásitos les acorta la vida ser agresivos, la mezcla acabaría teniendo muchos menos mundos, por debajo del 15 %, y con el tiempo no avanzaría como lo hace cuando les sale gratis. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: No. Si a los parásitos les acorta la vida ser agresivos, la mezcla acabaría teniendo muchos menos mundos, por debajo del 15 %, y con el tiempo no avanzaría como lo hace cuando les sale gratis. Salió: No, las tres cosas se cumplen. Al final la mezcla tiene 124 de 240 mundos cuando ser agresivo sale gratis y 12 cuando cuesta. Y con precio, de los 15 que tenía a mitad de camino conserva 6.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Sigue ganando la mezcla si ser dañino cuesta? Experimento 154 de vidaIA">
-  <meta property="og:description" content="Predije: No. Si a los parásitos les acorta la vida ser agresivos, la mezcla acabaría teniendo muchos menos mundos, por debajo del 15 %, y con el tiempo no avanzaría como lo hace cuando les sale gratis. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: No. Si a los parásitos les acorta la vida ser agresivos, la mezcla acabaría teniendo muchos menos mundos, por debajo del 15 %, y con el tiempo no avanzaría como lo hace cuando les sale gratis. Salió: No, las tres cosas se cumplen. Al final la mezcla tiene 124 de 240 mundos cuando ser agresivo sale gratis y 12 cuando cuesta. Y con precio, de los 15 que tenía a mitad de camino conserva 6.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/154/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 154</p>
 <h1>¿Sigue ganando la mezcla si ser dañino cuesta?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-01">1 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-01">1 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>No. Si a los parásitos les acorta la vida ser agresivos, la mezcla acabaría teniendo muchos menos mundos, por debajo del 15 %, y con el tiempo no avanzaría como lo hace cuando les sale gratis.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>No, las tres cosas se cumplen. Al final la mezcla tiene 124 de 240 mundos cuando ser agresivo sale gratis y 12 cuando cuesta. Y con precio, de los 15 que tenía a mitad de camino conserva 6.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>La mezcla no avanza porque pase el tiempo, sino porque los parásitos no paran de empeorar. En cuanto tienen una razón para frenar, tener un solo padre vuelve a salir mejor.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/154.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/154.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/154-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 153 la mezcla fue ganando mundos sin parar, hasta 135 de 299 a los 72.000 ticks. Mientras tanto los parásitos empeoraban sin freno, porque aquí ser agresivo no les cuesta nada. En el 145 les puse un precio y se quedaron en unas 6 crías por víctima. <strong>¿Sigue avanzando la mezcla contra parásitos que se frenan solos?</strong></p>
@@ -85,6 +85,31 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>. Son 240 mundos porque cada uno lleva dos partidas largas.</p>
 <pre tabindex="0"><code>seq 154001 154240 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/154-si-ser-danino-cuesta/run.ts
 node experiments/154-si-ser-danino-cuesta/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la mañana del 2027-01-01 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 240 mundos; pedía 200. <strong>Control positivo:</strong> los parásitos con precio acaban dejando menos crías en 239 de 240, 6 contra 24 en la mediana.</p>
+<ol>
+<li><strong>¿Gana menos mundos con precio? Sí.</strong> De los 116 mundos que la mezcla tiene al final con un solo tipo de parásito, 114 son con los gratis, p = 2e-31. Predicción cumplida.</li>
+<li><strong>¿Se queda en pocos? Sí.</strong> Con precio tiene 12 mundos de 240, un 5 %, p = 8e-7. Predicción cumplida.</li>
+<li><strong>¿Deja de avanzar? Sí.</strong> Entre los 24.000 y los 72.000 ticks le va distinto en 59 mundos, y en 51 le va mejor con los gratis, p = 9e-9. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Mundos de la mezcla</th><th scope="col">8.000 ticks</th><th scope="col">24.000</th><th scope="col">40.000</th><th scope="col">56.000</th><th scope="col">72.000</th></tr></thead>
+<tbody>
+<tr><td>Gratis</td><td>30</td><td>84</td><td>96</td><td>118</td><td><strong>124</strong></td></tr>
+<tr><td>Con precio</td><td>15</td><td>15</td><td>13</td><td>9</td><td><strong>12</strong></td></tr>
+</tbody></table></div>
+<p><strong>Secundaria, sin umbral. Con precio no hay trinquete:</strong> de los 15 mundos que tenía a los 24.000 ticks conserva 6. Con los gratis conserva 81 de 84.</p>
+<p><strong>Lo del 153 se repite</strong> en mundos nuevos: con los gratis la mezcla acaba teniendo 124 de 240, un 52 %. Allí fue un 45 %.</p>
+<h3>Conclusión</h3>
+<p><strong>La mezcla no avanza porque pase el tiempo, sino porque los parásitos no paran de empeorar.</strong> Si ser agresivo les cuesta, se quedan en unas 6 crías, y mezclarse vuelve a ser cosa de unos pocos mundos.</p>
+<p><strong>Lo que mantiene el sexo en estos mundos es una carrera que no se acaba.</strong> En cuanto los parásitos tienen una razón para frenar, tener un solo padre vuelve a salir mejor.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Si importa que los parásitos sean <strong>cada vez</strong> peores, o basta con que sean muy agresivos.</li>
+<li>Si es por ser más mansos o por ser menos. Con precio quedan unos 500 parásitos y gratis unos 7.800.</li>
+<li>Qué pasa con otros precios.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../153/"><span>Anterior</span>¿Gana la mezcla más mundos con más tiempo?</a><span></span></nav>
