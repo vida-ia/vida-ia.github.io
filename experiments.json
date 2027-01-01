@@ -2835,15 +2835,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Y si solo pueden mezclarse con el más cercano?",
    "prediction": "Con parásitos, se mezclarían más que si la pareja fuera cualquiera del mundo. Y aun así morirían más.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Se mezclan en el 30 % de las crías, frente al 26 % si la pareja es cualquiera, y mueren 1,28 veces más. Sin parásitos no veo diferencia en cuánto se mezclan.",
+   "learned": "Parece que mezclarse con el de al lado protege menos y que intentan compensarlo sin lograrlo. Para probarlo hay que fijar cuánto se mezclan y cambiar solo la pareja.",
+   "verdict": "acierto",
    "date": "2027-01-01",
    "absence": false,
    "corrected": null,
    "page": "experimentos/165/",
    "report": "informes/165.md",
-   "data": []
+   "data": [
+    "datos/165-results.json"
+   ]
   }
  ]
 }
