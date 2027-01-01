@@ -69,3 +69,31 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 163001 163120 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/163-parasitos-que-se-mezclan/run.ts
 node experiments/163-parasitos-que-se-mezclan/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 114 de los 120 mundos; pedía 90. **Control positivo:** los parásitos matan menos si las víctimas se mezclan en los 114 mundos.
+
+1. **¿Les perjudica mezclarse si las víctimas no lo hacen? Sí.** Los que se mezclan son menos de la mitad en 112 de 114 mundos, p = 6e-31, y de media un 11 %. Predicción cumplida.
+2. **¿Cambia si las víctimas se mezclan? Sí.** Entonces son 23 puntos más, con un intervalo del 95 % de 17 a 30, p = 0,00005. Predicción cumplida.
+
+| | Parásitos que se mezclan, de media | Mundos en que son más de la mitad |
+|---|---|---|
+| Las víctimas no se mezclan | **11 %** | 2 de 114 |
+| Las víctimas se mezclan | **34 %** | 36 de 114 |
+
+**Lo que miraba sin predicción: no les conviene en ningún caso.** Con víctimas que se mezclan, los parásitos que también lo hacen se quedan 16 puntos por debajo de la mitad, con un intervalo de 9 a 22. En el ensayo salía justo la mitad, y no aposté por eso.
+
+## Conclusión
+
+**Mezclarse no les sirve a los parásitos.** Les perjudica mucho cuando sus víctimas son copias, y menos cuando se mezclan.
+
+**Parte de ese «menos» puede ser solo suerte.** Con víctimas que se mezclan quedan unas decenas de parásitos, y con tan pocos el azar pesa más que la ventaja de unos u otros. Eso acerca el resultado a la mitad sin que mezclarse mejore nada.
+
+**La misma jugada vale para la víctima y no para el parásito.** La víctima gana siendo distinta. El parásito necesita parecerse a alguien que esté vivo, y su programa ya es copia de uno. Cambiarle un trozo por el de otro parásito suele alejarlo de los dos. Esto último es lo que sospecho, no lo que he medido.
+
+**Lo que no prueba:**
+
+- Que no les sirva nunca. Solo he probado un grado de mezcla y un tipo de parásito, que además puede copiar a sus víctimas. Si no pudiera, mezclarse podría ser su forma de probar cosas nuevas.

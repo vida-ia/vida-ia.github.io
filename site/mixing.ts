@@ -109,6 +109,8 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 
 **No es porque mueran muchos.** Con las mismas muertes, en los mismos momentos, pero de víctimas elegidas por sorteo, los que nunca se mezclan se quedan con 72 de 103 mundos. Con parásitos, con 4. Cuenta a quién matan. [162](../experimentos/162/)
 
+**A los parásitos no les sirve.** Si compiten unos que se mezclan con otros que no, los primeros acaban siendo el 11 % cuando las víctimas no se mezclan y el 34 % cuando sí. La víctima gana siendo distinta, pero el parásito necesita parecerse a alguien vivo. [163](../experimentos/163/)
+
 ## Qué decide en cada mundo
 
 - **El tiempo ayuda, si los parásitos no paran de empeorar.** Con partidas el triple de largas, la mezcla pasa de 85 a 135 mundos de 299. [153](../experimentos/153/) Si ser agresivos les cuesta, acaba con 12 de 240, contra 124 si les sale gratis. [154](../experimentos/154/)
