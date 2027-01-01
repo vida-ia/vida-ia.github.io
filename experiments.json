@@ -2869,15 +2869,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Protege menos porque se parecen?",
    "prediction": "Sí. Con parejas de cualquier sitio, los parásitos matarían más si cada uno se queda con el más parecido de tres que encuentra, y menos si se queda con el menos parecido.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Sí. Con parejas de cualquier sitio, los parásitos matan 5,4 veces más si cada uno se queda con el más parecido de tres, y casi la mitad si se queda con el menos parecido.",
+   "learned": "El parecido importa por sí solo, sin contar la distancia. Pero que proteja a todos no quiere decir que le convenga a cada uno: en el 137, quien buscaba al más distinto perdía.",
+   "verdict": "acierto",
    "date": "2027-01-01",
    "absence": false,
    "corrected": null,
    "page": "experimentos/167/",
    "report": "informes/167.md",
-   "data": []
+   "data": [
+    "datos/167-results.json"
+   ]
   }
  ]
 }
