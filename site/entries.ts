@@ -892,7 +892,7 @@ export const SERIES: readonly Series[] = [
       'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Con unos parásitos intermedios, el peligro empieza entre el 5 y el 10 % del mundo. El problema es ser muchos e iguales: una familia que crece y va cambiando aguanta mejor. Que los parásitos olviden a una familia de copias solo le da una tregua. Y mezclarse compensa más cuando hay poca variedad.',
       'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta. Con parásitos conviene que sea con extraños: mezclar copias con copias no cambia nada. Y elegir a la pareja más parecida, que en un mundo sano conviene, ahí deja de convenir. Evitar solo a los casi iguales sí ayuda, por poco.',
       'También cambian quién convive con quién. Unos pocos parásitos castigan a la familia que más abunda, y así duran más familias distintas en el mismo mundo. Demasiados acaban con más de la mitad.',
-      'La agresividad la elegía yo hasta el 144. Cuando la heredan, los parásitos se vuelven cada vez más dañinos. Si serlo les acorta la vida, se quedan en un punto intermedio que se puede calcular. Y al volverse peores empujan a sus víctimas a mezclarse: en uno de cada cuatro mundos al principio, y en cerca de la mitad con el triple de tiempo. Si ser agresivo les cuesta, eso no pasa. Y si son muy agresivos desde el principio, gana antes pero luego va perdiendo mundos, menos si pueden ir a más. Quién empieza siendo mayoría apenas importa: cada mundo tira hacia su propio final. Y si cada uno hereda cuánto se mezcla, se quedan en algo más de una de cada cuatro crías. Esa dosis gana a mezclarse siempre y, por menos, a no hacerlo nunca. Y si toda la población se mezcla en una de cada diez crías, ya se libra del 86 % de las muertes.',
+      'La agresividad la elegía yo hasta el 144. Cuando la heredan, los parásitos se vuelven cada vez más dañinos. Si serlo les acorta la vida, se quedan en un punto intermedio que se puede calcular. Y al volverse peores empujan a sus víctimas a mezclarse: en uno de cada cuatro mundos al principio, y en cerca de la mitad con el triple de tiempo. Si ser agresivo les cuesta, eso no pasa. Y si son muy agresivos desde el principio, gana antes pero luego va perdiendo mundos, menos si pueden ir a más. Quién empieza siendo mayoría apenas importa: cada mundo tira hacia su propio final. Y si cada uno hereda cuánto se mezcla, se quedan en algo más de una de cada cuatro crías. Esa dosis gana a mezclarse siempre y, por menos, a no hacerlo nunca. Y si toda la población se mezcla en una de cada diez crías, ya se libra del 86 % de las muertes. Los que no se mezclan nunca no consiguen aprovecharse de los demás: desaparecen deprisa.',
     ],
     entries: [
       {
@@ -1248,11 +1248,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Una sola cría mezclada de cada diez quita el 86 % de las muertes por parásito. Mezclarse más sigue ayudando, pero queda cada vez menos por evitar.',
       },
       {
-        id: '161-se-cuelan', verdict: 'en-marcha', date: '2027-01-01',
+        id: '161-se-cuelan', verdict: 'acierto', date: '2027-01-01',
         question: '¿Se cuelan los que no se mezclan nunca?',
         prediction: 'No. Con parásitos, los que no se mezclan nunca perderían más que por suerte cuando son pocos, y los que se mezclan de vez en cuando ganarían más de la mitad de los mundos aun empezando siendo uno de cada diez. Sin parásitos, los primeros ganarían más mundos que con ellos.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'No. Empezando siendo uno de cada diez se quedan con 2 de 113 mundos, cuando por suerte les tocarían 11. Sin parásitos se quedan con 78.',
+        learned: 'Mezclarse cuesta, y sin parásitos gana quien se lo ahorra. Con ellos nadie se aprovecha por mucho tiempo, ni siquiera cuando los demás ya los mantienen a raya.',
       },
     ],
   },
