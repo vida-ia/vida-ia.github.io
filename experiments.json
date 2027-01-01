@@ -2631,15 +2631,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Gana la mezcla más mundos con más tiempo?",
    "prediction": "Sí, despacio. Con partidas el triple de largas, la mezcla conservaría la mayoría de los mundos que ya tenía y ganaría más de los que pierde. Pero al final seguiría sin tener la mayoría de los mundos.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Sí, y más de lo que esperaba. Con partidas el triple de largas pasa de 85 a 135 mundos de 299, y conserva 80 de los 85 que tenía. Lo que no se cumple es que siga siendo minoría: con un 45 % ya no puedo asegurarlo.",
+   "learned": "Que ganara en uno de cada cuatro mundos era una foto a mitad de camino. Funciona como un trinquete: cuesta que la mezcla entre en un mundo, pero una vez dentro rara vez sale. Al acabar todavía ganaba más de lo que perdía, así que no sé dónde se para.",
+   "verdict": "a-medias",
    "date": "2027-01-01",
    "absence": false,
    "corrected": null,
    "page": "experimentos/153/",
    "report": "informes/153.md",
-   "data": []
+   "data": [
+    "datos/153-results.json"
+   ]
   }
  ]
 }

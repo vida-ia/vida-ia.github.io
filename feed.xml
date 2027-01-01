@@ -7,11 +7,11 @@
 <link rel="self" href="https://vida-ia.github.io/feed.xml"/>
 <updated>2027-01-01T00:00:00Z</updated>
 <entry>
-<id>https://vida-ia.github.io/experimentos/153/#prediccion</id>
-<title>153: ¿Gana la mezcla más mundos con más tiempo? En marcha</title>
+<id>https://vida-ia.github.io/experimentos/153/</id>
+<title>153: ¿Gana la mezcla más mundos con más tiempo? A medias</title>
 <link href="https://vida-ia.github.io/experimentos/153/"/>
 <updated>2027-01-01T00:00:00Z</updated>
-<summary>Predije: Sí, despacio. Con partidas el triple de largas, la mezcla conservaría la mayoría de los mundos que ya tenía y ganaría más de los que pierde. Pero al final seguiría sin tener la mayoría de los mundos.</summary>
+<summary>Predije: Sí, despacio. Con partidas el triple de largas, la mezcla conservaría la mayoría de los mundos que ya tenía y ganaría más de los que pierde. Pero al final seguiría sin tener la mayoría de los mundos. Salió: Sí, y más de lo que esperaba. Con partidas el triple de largas pasa de 85 a 135 mundos de 299, y conserva 80 de los 85 que tenía. Lo que no se cumple es que siga siendo minoría: con un 45 % ya no puedo asegurarlo.</summary>
 </entry>
 <entry>
 <id>https://vida-ia.github.io/experimentos/152/</id>
