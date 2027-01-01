@@ -1324,6 +1324,13 @@ export const SERIES: readonly Series[] = [
         result: 'Con parásitos de barrio, el vecino también protege menos: mueren 2,2 veces más. La proporción es parecida a la de antes, pero solo entre las poblaciones que sobreviven, y no sobrevivieron las mismas.',
         learned: 'Los parásitos de barrio extinguen más poblaciones: 16 de 170 si la pareja es cualquiera y 37 si es el vecino, contra 4 y 4. Lo vi después, así que toca repetirlo con una predicción escrita antes.',
       },
+      {
+        id: '172-extinciones-de-barrio', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Acaban los parásitos de barrio con poblaciones enteras?',
+        prediction: 'Sí, más que los que caen en cualquier sitio. Con parásitos de barrio se extinguirían más poblaciones mezclándose con el vecino que con cualquiera, y todavía más si no se mezclan nunca.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
