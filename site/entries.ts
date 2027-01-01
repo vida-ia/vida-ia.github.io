@@ -1184,6 +1184,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí, las tres cosas. En los mundos que la regla daba por perdidos, la mezcla se impuso en 3 de 122. Y en los que veía más probables, en 32 de 43.',
         learned: 'Dónde gana la mezcla se decide en buena parte antes de que haya un solo parásito. Un programa corto no se escapa solo, así que necesita otra defensa, y mezclarse solo lo es si los hijos salen vivos. El aguante lo he mirado, no cambiado: falta probar que sea la causa.',
       },
+      {
+        id: '152-antepasados-que-mezclaban', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Sirve de algo que los antepasados ya se mezclaran?',
+        prediction: 'No. Los programas aguantarían mejor la mezcla, pero no se impondría en más mundos: la diferencia quedaría por debajo de 10 puntos. Y sería menor de lo que promete la regla que acertó en el 151.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
