@@ -1205,6 +1205,13 @@ export const SERIES: readonly Series[] = [
         result: 'No, las tres cosas se cumplen. Al final la mezcla tiene 124 de 240 mundos cuando ser agresivo sale gratis y 12 cuando cuesta. Y con precio, de los 15 que tenía a mitad de camino conserva 6.',
         learned: 'La mezcla no avanza porque pase el tiempo, sino porque los parásitos no paran de empeorar. En cuanto tienen una razón para frenar, tener un solo padre vuelve a salir mejor.',
       },
+      {
+        id: '155-malos-desde-el-principio', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Tienen que empeorar poco a poco los parásitos?',
+        prediction: 'Para que la mezcla siga avanzando, sí. Con parásitos muy agresivos desde el principio tendría más mundos al empezar. Pero desde ahí avanzaría más con los que empiezan flojos y van empeorando.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
