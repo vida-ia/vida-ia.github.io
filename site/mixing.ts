@@ -107,7 +107,7 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 
 **Con parásitos de barrio, el vecino también protege menos.** Si los parásitos se mueven una casilla por tick como mucho, mezclarse con el más cercano cuesta 2,2 veces más muertes que hacerlo con cualquiera. [171](../experimentos/171/)
 
-**Mezclarse puede decidir si la población sigue viva.** Con esos parásitos de barrio se extinguen 157 de 300 poblaciones si no se mezclan nunca, 41 si lo hacen con el más cercano y 13 si es con cualquiera. [172](../experimentos/172/)
+**Mezclarse puede decidir si la población sigue viva.** Con esos parásitos de barrio se extinguen 157 de 300 poblaciones si no se mezclan nunca, 41 si lo hacen con el más cercano y 13 si es con cualquiera. [172](../experimentos/172/) Lo peligroso es que las crías del parásito nacen donde murió la víctima: si nacen lejos, aunque se muevan igual de poco, se extingue 1 de 300. [173](../experimentos/173/)
 
 **Esa dosis compite mejor que los extremos.** Mezclarse en tres de cada diez crías acaba con el 73 % de los vivos contra quienes lo hacen siempre, y con el 57 % contra quienes no lo hacen nunca. [159](../experimentos/159/)
 

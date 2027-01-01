@@ -66,3 +66,28 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 173001 173300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/173-nacer-junto-a-la-familia/run.ts
 node experiments/173-nacer-junto-a-la-familia/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 300 mundos; pedía 270. **Control positivo:** en 151 mundos se extingue solo la población con parásitos de barrio, y en ninguno solo la de los que caen en cualquier sitio, p = 7e-46.
+
+| Parásitos | Extinguidas, de 300 | Muertes si sobreviven, mediana |
+|---|---|---|
+| De barrio | **156** | 32.990 |
+| De barrio, nacidos lejos | **1** | 42.162 |
+| En cualquier sitio | **5** | 53.612 |
+
+1. **¿Importa dónde nacen? Sí, muchísimo.** En 155 mundos se extingue solo la población cuyos parásitos nacen donde murió la víctima, y en ninguno solo la otra, p = 4e-47. Predicción cumplida.
+2. **Nacidos lejos, ¿son como los que caen en cualquier sitio? Sí.** La diferencia es de -1,3 puntos, con un intervalo del 95 % de -3 a 0, dentro del margen de 5. Predicción cumplida.
+
+## Conclusión
+
+**El peligro está en dónde nacen, no en moverse poco.** Con el mismo movimiento, basta con que las crías del parásito nazcan en otro sitio para que casi ninguna población se extinga.
+
+**Extinguir no es matar más.** Donde la población sobrevive, los parásitos de barrio matan menos en total que los otros. Lo peligroso parece ser que maten a la vez, no cuántos.
+
+**Lo que no prueba:**
+
+- Si es porque encuentran a la familia de la víctima o porque nacen muchos juntos. Las dos cosas van unidas aquí.
