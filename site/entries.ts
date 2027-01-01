@@ -1170,6 +1170,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. La mezcla se impone en 81 de 300 mundos con los programas tal cual y en ninguno con relleno. Y con relleno los parásitos matan a menos víctimas en 299 de 300.',
         learned: 'Basta con ser largo desde el principio, aunque lo añadido no haga nada. Lo que mejor encaja es que los parásitos no siguen el paso a un programa largo, que cambia más en cada cría, y sin ellos mezclarse vuelve a salir caro. Falta separar las dos cosas.',
       },
+      {
+        id: '150-parasitos-que-no-se-pierden', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Vuelve la mezcla si los parásitos siguen el paso?',
+        prediction: 'Sí. Con programas largos, si a los parásitos les importa menos cada diferencia, la mezcla se impondría en más mundos que con los parásitos de siempre, y se mezclarían más.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
