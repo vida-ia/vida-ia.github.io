@@ -1296,6 +1296,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí. Con parejas de cualquier sitio, los parásitos matan 5,4 veces más si cada uno se queda con el más parecido de tres, y casi la mitad si se queda con el menos parecido.',
         learned: 'El parecido importa por sí solo, sin contar la distancia. Pero que proteja a todos no quiere decir que le convenga a cada uno: en el 137, quien buscaba al más distinto perdía.',
       },
+      {
+        id: '168-quien-paga-la-proteccion', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Le sale a cuenta elegir al distinto?',
+        prediction: 'No. Aunque proteja a todos, quien se mezcla con el menos parecido de tres perdería sitio frente a quien no elige. Con parásitos perdería menos que sin ellos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
