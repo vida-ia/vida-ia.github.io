@@ -1254,6 +1254,13 @@ export const SERIES: readonly Series[] = [
         result: 'No. Empezando siendo uno de cada diez se quedan con 2 de 113 mundos, cuando por suerte les tocarían 11. Sin parásitos se quedan con 78.',
         learned: 'Mezclarse cuesta, y sin parásitos gana quien se lo ahorra. Con ellos nadie se aprovecha por mucho tiempo, ni siquiera cuando los demás ya los mantienen a raya.',
       },
+      {
+        id: '162-a-quien-matan', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Importa cuántos mueren, o quiénes?',
+        prediction: 'Importa quiénes. Con las mismas muertes que causan los parásitos, pero repartidas al azar, los que no se mezclan nunca se quedarían con más mundos que con parásitos, y con más de los que les tocarían por suerte.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
