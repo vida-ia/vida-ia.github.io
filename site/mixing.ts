@@ -103,6 +103,8 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 
 **Pero lo paga quien lo hace.** Si compiten con otros que no eligen, los que buscan al distinto bajan de la mitad al 26 % en 3.000 ticks con parásitos, y al 18 % sin ellos. [168](../experimentos/168/) Sus hijos salen algo peores: de las crías mezcladas con la pareja menos parecida llega a criar el 39,9 %, contra el 42,9 % si no se elige. Con la más parecida pasa al revés. [169](../experimentos/169/)
 
+**Hay un término medio.** Rechazar solo a los casi iguales protege un poco, 0,87 veces las muertes, y no sale caro: quien lo hace sigue siendo la mitad de los vivos. No veo que gane sitio. [170](../experimentos/170/)
+
 **Esa dosis compite mejor que los extremos.** Mezclarse en tres de cada diez crías acaba con el 73 % de los vivos contra quienes lo hacen siempre, y con el 57 % contra quienes no lo hacen nunca. [159](../experimentos/159/)
 
 **Un poco ya protege a casi todos.** Si toda la población se mezcla igual, los parásitos matan así: [160](../experimentos/160/)
