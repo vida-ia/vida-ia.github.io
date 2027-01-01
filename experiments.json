@@ -2659,6 +2659,21 @@
    "data": [
     "datos/154-results.json"
    ]
+  },
+  {
+   "number": "155",
+   "series": "Convivir con parásitos",
+   "question": "¿Tienen que empeorar poco a poco los parásitos?",
+   "prediction": "Para que la mezcla siga avanzando, sí. Con parásitos muy agresivos desde el principio tendría más mundos al empezar. Pero desde ahí avanzaría más con los que empiezan flojos y van empeorando.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/155/",
+   "report": "informes/155.md",
+   "data": []
   }
  ]
 }
