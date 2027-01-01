@@ -2812,6 +2812,21 @@
    "data": [
     "datos/163-results.json"
    ]
+  },
+  {
+   "number": "164",
+   "series": "Convivir con parásitos",
+   "question": "¿Se mezclan más cuanto más aprietan los parásitos?",
+   "prediction": "Sí, poco a poco. Si cada programa hereda cuánto se mezcla, lo harían más con parásitos que dejan 8 crías por víctima que con los que dejan 3, y todavía más con los que dejan 20.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/164/",
+   "report": "informes/164.md",
+   "data": []
   }
  ]
 }
