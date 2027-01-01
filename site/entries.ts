@@ -1282,6 +1282,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Se mezclan en el 30 % de las crías, frente al 26 % si la pareja es cualquiera, y mueren 1,28 veces más. Sin parásitos no veo diferencia en cuánto se mezclan.',
         learned: 'Parece que mezclarse con el de al lado protege menos y que intentan compensarlo sin lograrlo. Para probarlo hay que fijar cuánto se mezclan y cambiar solo la pareja.',
       },
+      {
+        id: '166-protege-menos-el-vecino', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Protege menos mezclarse con el vecino?',
+        prediction: 'Sí. Si todos se mezclan lo mismo y solo cambia la pareja, los parásitos matarían más cuando es el vivo más cercano que cuando es cualquiera, tanto si se mezclan en tres de cada diez crías como si lo hacen en todas.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
