@@ -1233,6 +1233,13 @@ export const SERIES: readonly Series[] = [
         result: 'De vez en cuando. Con parásitos acaban mezclándose en el 28 % de las crías, y sin ellos en el 12 %. Los programas más cortos se mezclan en el 44 % y los más largos en el 16 %.',
         learned: 'Si pueden elegir cuánto, no van ni a siempre ni a nunca. Los extremos que veía antes venían en parte de mis reglas, que solo dejaban mezclarse del todo o nada.',
       },
+      {
+        id: '159-de-vez-en-cuando-a-prueba', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Gana mezclarse de vez en cuando?',
+        prediction: 'Mezclarse en tres de cada diez crías ganaría a hacerlo siempre, pero no a no hacerlo nunca: ahí se quedaría por debajo de la mitad. Y los parásitos matarían mucho menos donde la otra mitad se mezcla siempre.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
