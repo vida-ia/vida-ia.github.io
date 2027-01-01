@@ -64,3 +64,32 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 169001 169100 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/169-el-precio-de-ser-distinto/run.ts
 node experiments/169-el-precio-de-ser-distinto/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 100 mundos; pedía 80. **Control positivo:** entre los que se quedan con el primero, las crías mezcladas crían menos que las demás en los 100 mundos, p = 2e-30.
+
+1. **¿Con el menos parecido? Crían menos.** Son 3,0 puntos menos, con un intervalo del 95 % de 2,5 a 3,4, p = 0,00005. Pasa en 96 de 100 mundos. Predicción cumplida.
+2. **¿Con el más parecido? Crían más.** Son 2,5 puntos más, de 2,1 a 3,0, p = 0,00005. Pasa en 88 de 100 mundos. Predicción cumplida.
+
+| La madre se queda con… | Crías mezcladas que crían | Crías sin mezclar que crían |
+|---|---|---|
+| el menos parecido | **39,9 %** | 47,0 % |
+| el primero, en esas partidas | 42,9 % | 47,4 % |
+| el más parecido | **45,1 %** | 46,9 % |
+| el primero, en esas partidas | 42,5 % | 46,8 % |
+
+**Lo que miraba sin predicción:** en las crías sin mezclar casi no hay diferencia. Con el menos parecido son 0,4 puntos menos, de 0,2 a 0,6. Con el más parecido, 0,1 más, y no la distingo de cero.
+
+## Conclusión
+
+**Cuanto más distinta la pareja, peor le va al hijo.** Ese es un precio de la protección: lo que despista al parásito también estropea a veces el programa.
+
+**Es un precio pequeño por cría, pero se paga en cada generación.** Podría bastar para explicar que los que buscan al distinto pierdan el sitio en el 168, pero no lo he calculado.
+
+**Lo que no prueba:**
+
+- Qué se rompe en los hijos que no crían.
+- Que sea la única razón de lo que pasa en el 168.
