@@ -1268,6 +1268,13 @@ export const SERIES: readonly Series[] = [
         result: 'No les sirve. Compitiendo en el mismo mundo, los parásitos que se mezclan acaban siendo el 11 % si sus víctimas no lo hacen, y el 34 % si lo hacen. Si diera igual serían la mitad.',
         learned: 'La misma jugada vale para la víctima y no para el parásito. A una le conviene ser distinta; el otro necesita parecerse a alguien que esté vivo.',
       },
+      {
+        id: '164-cuanto-aprietan', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Se mezclan más cuanto más aprietan los parásitos?',
+        prediction: 'Sí, poco a poco. Si cada programa hereda cuánto se mezcla, lo harían más con parásitos que dejan 8 crías por víctima que con los que dejan 3, y todavía más con los que dejan 20.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
