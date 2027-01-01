@@ -65,3 +65,29 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 175001 175150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/175-le-conviene-separarse/run.ts
 node experiments/175-le-conviene-separarse/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-02 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 150 mundos; pedía 120. Se extinguieron 2 de las 600 partidas con parásitos y ninguna de las 600 sin ellos.
+
+1. **Con parásitos, ¿conviene mandarlas lejos? Sí.** A los 250 ticks son el 72,7 % de los vivos, con un intervalo del 95 % de 69,3 a 75,7, p = 0,00005. Pasan de la mitad en 139 de 150 mundos. Predicción cumplida.
+2. **¿Y sin parásitos? También.** Son el 68,0 %, de 64,8 a 71,0, p = 0,00005. Pasan de la mitad en 137 de 150. Predicción cumplida.
+3. **¿Añaden algo los parásitos? Sí, un poco.** Son 4,7 puntos más con ellos, de 3,3 a 6,1, p = 0,00005. Predicción cumplida.
+
+| Ticks | 100 | 250 | 500 | 1.000 |
+|---|---|---|---|---|
+| Con parásitos | 51 % | **73 %** | 82 % | 89 % |
+| Sin parásitos | 51 % | **68 %** | 79 % | 88 % |
+
+## Conclusión
+
+**Mandar lejos a las crías protege a todos y además le conviene a quien lo hace.** Es la primera costumbre de esta serie que cumple las dos cosas con claridad. Buscar a la pareja más distinta protegía a todos pero perdía el sitio (168), y evitar a los casi iguales ni ganaba ni perdía (170).
+
+**Pero no le conviene sobre todo por los parásitos.** La mayor parte de la ventaja está también sin ellos. La protección de la población sería entonces casi un regalo: una costumbre que se extiende por otro motivo y de paso evita el final.
+
+**Lo que no prueba:**
+
+- Por qué conviene sin parásitos. Sospecho que por tener menos familia cerca con la que competir, y no lo he medido.
+- Qué pasaría si mandarlas lejos costara algo. Aquí es gratis.

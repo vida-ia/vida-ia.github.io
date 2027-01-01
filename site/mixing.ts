@@ -109,7 +109,7 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 
 **Mezclarse puede decidir si la población sigue viva.** Con esos parásitos de barrio se extinguen 157 de 300 poblaciones si no se mezclan nunca, 41 si lo hacen con el más cercano y 13 si es con cualquiera. [172](../experimentos/172/) Lo peligroso es que las crías del parásito nacen donde murió la víctima: si nacen lejos, aunque se muevan igual de poco, se extingue 1 de 300. [173](../experimentos/173/)
 
-**Hay otra salida sin mezclarse: separar a la familia.** Si las crías de las víctimas nacen lejos de su madre, no se extingue ninguna de 300 poblaciones, contra 158 si nacen a su lado. Mueren algo más, pero repartidas. [174](../experimentos/174/)
+**Hay otra salida sin mezclarse: separar a la familia.** Si las crías de las víctimas nacen lejos de su madre, no se extingue ninguna de 300 poblaciones, contra 158 si nacen a su lado. Mueren algo más, pero repartidas. [174](../experimentos/174/) Y le conviene a la madre que lo hace: en un mundo compartido pasa de la mitad al 73 % en 250 ticks. Casi todo es por otra razón, porque sin parásitos llega al 68 %. [175](../experimentos/175/)
 
 **Esa dosis compite mejor que los extremos.** Mezclarse en tres de cada diez crías acaba con el 73 % de los vivos contra quienes lo hacen siempre, y con el 57 % contra quienes no lo hacen nunca. [159](../experimentos/159/)
 
