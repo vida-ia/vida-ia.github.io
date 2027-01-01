@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Son peligrosos los parásitos de barrio porque nacen junto a la familia? Experimento 173 de vidaIA</title>
-  <meta name="description" content="Predije: Sí. Si sus crías nacieran lejos, aunque se movieran igual de poco, extinguirían muchas menos poblaciones. Tantas, más o menos, como los que caen en cualquier sitio. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Sí. Si sus crías nacieran lejos, aunque se movieran igual de poco, extinguirían muchas menos poblaciones. Tantas, más o menos, como los que caen en cualquier sitio. Salió: Sí. De 300 poblaciones se extinguen 156 si las crías del parásito nacen donde murió la víctima, y solo 1 si nacen lejos aunque se muevan igual de poco. Con parásitos que caen en cualquier sitio, 5.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Son peligrosos los parásitos de barrio porque nacen junto a la familia? Experimento 173 de vidaIA">
-  <meta property="og:description" content="Predije: Sí. Si sus crías nacieran lejos, aunque se movieran igual de poco, extinguirían muchas menos poblaciones. Tantas, más o menos, como los que caen en cualquier sitio. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Sí. Si sus crías nacieran lejos, aunque se movieran igual de poco, extinguirían muchas menos poblaciones. Tantas, más o menos, como los que caen en cualquier sitio. Salió: Sí. De 300 poblaciones se extinguen 156 si las crías del parásito nacen donde murió la víctima, y solo 1 si nacen lejos aunque se muevan igual de poco. Con parásitos que caen en cualquier sitio, 5.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/173/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 173</p>
 <h1>¿Son peligrosos los parásitos de barrio porque nacen junto a la familia?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-01">1 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-01">1 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Sí. Si sus crías nacieran lejos, aunque se movieran igual de poco, extinguirían muchas menos poblaciones. Tantas, más o menos, como los que caen en cualquier sitio.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Sí. De 300 poblaciones se extinguen 156 si las crías del parásito nacen donde murió la víctima, y solo 1 si nacen lejos aunque se muevan igual de poco. Con parásitos que caen en cualquier sitio, 5.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>El peligro está en dónde nacen, no en moverse poco. Falta saber si es porque allí está la familia de la víctima o porque nacen muchos juntos.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/173.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/173.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/173-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Los parásitos de barrio acaban con más de la mitad de las poblaciones que no se mezclan (172). Son distintos en dos cosas a la vez: se mueven poco, y por eso sus crías se quedan donde murió la víctima, que es donde suele estar su familia. <strong>¿Qué los hace tan peligrosos, moverse poco o empezar la vida junto a la familia de la víctima?</strong></p>
@@ -88,6 +88,27 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 173001 173300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/173-nacer-junto-a-la-familia/run.ts
 node experiments/173-nacer-junto-a-la-familia/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-01 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 300 mundos; pedía 270. <strong>Control positivo:</strong> en 151 mundos se extingue solo la población con parásitos de barrio, y en ninguno solo la de los que caen en cualquier sitio, p = 7e-46.</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Parásitos</th><th scope="col">Extinguidas, de 300</th><th scope="col">Muertes si sobreviven, mediana</th></tr></thead>
+<tbody>
+<tr><td>De barrio</td><td><strong>156</strong></td><td>32.990</td></tr>
+<tr><td>De barrio, nacidos lejos</td><td><strong>1</strong></td><td>42.162</td></tr>
+<tr><td>En cualquier sitio</td><td><strong>5</strong></td><td>53.612</td></tr>
+</tbody></table></div>
+<ol>
+<li><strong>¿Importa dónde nacen? Sí, muchísimo.</strong> En 155 mundos se extingue solo la población cuyos parásitos nacen donde murió la víctima, y en ninguno solo la otra, p = 4e-47. Predicción cumplida.</li>
+<li><strong>Nacidos lejos, ¿son como los que caen en cualquier sitio? Sí.</strong> La diferencia es de -1,3 puntos, con un intervalo del 95 % de -3 a 0, dentro del margen de 5. Predicción cumplida.</li>
+</ol>
+<h3>Conclusión</h3>
+<p><strong>El peligro está en dónde nacen, no en moverse poco.</strong> Con el mismo movimiento, basta con que las crías del parásito nazcan en otro sitio para que casi ninguna población se extinga.</p>
+<p><strong>Extinguir no es matar más.</strong> Donde la población sobrevive, los parásitos de barrio matan menos en total que los otros. Lo peligroso parece ser que maten a la vez, no cuántos.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Si es porque encuentran a la familia de la víctima o porque nacen muchos juntos. Las dos cosas van unidas aquí.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../172/"><span>Anterior</span>¿Acaban los parásitos de barrio con poblaciones enteras?</a><span></span></nav>
