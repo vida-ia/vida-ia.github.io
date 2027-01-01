@@ -2965,6 +2965,21 @@
    "data": [
     "datos/172-results.json"
    ]
+  },
+  {
+   "number": "173",
+   "series": "Convivir con parásitos",
+   "question": "¿Son peligrosos los parásitos de barrio porque nacen junto a la familia?",
+   "prediction": "Sí. Si sus crías nacieran lejos, aunque se movieran igual de poco, extinguirían muchas menos poblaciones. Tantas, más o menos, como los que caen en cualquier sitio.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/173/",
+   "report": "informes/173.md",
+   "data": []
   }
  ]
 }
