@@ -1226,6 +1226,13 @@ export const SERIES: readonly Series[] = [
         result: 'Poco. Gana la misma costumbre en las dos partidas en 135 de 169 mundos. Empezar mezclándose nueve de cada diez, en vez de uno, deja solo 5 puntos más de mezcla al final.',
         learned: 'Cada mundo tira hacia su propio final, empiece como empiece. Mirando después los datos, lo que mejor lo anuncia es lo largos que son sus programas: con los más cortos se mezcla un 70 %, con los más largos un 9 %.',
       },
+      {
+        id: '158-cuanto-mezclarse', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Cuánto se mezclan si pueden elegir?',
+        prediction: 'Si cada programa hereda en cuántas crías se mezcla, con parásitos se mezclarían más que sin ellos, pero en menos de la mitad de las crías. Y cuanto más largos sean los programas, menos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

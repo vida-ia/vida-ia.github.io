@@ -393,3 +393,29 @@ test('parents with an odd founder number can mix less often than the others', ()
   assert.equal(births(0, { mixRate: 1, oddMixRate: 0 }), births(0, { mixRate: 1 }));
   assert.throws(() => parseConfig({ ...baseline, oddMixRate: 0 }), /unknown config key: oddMixRate/);
 });
+
+test('with a dose of its own, a parent mixes that share of its births and its children inherit it, one tenth up or down now and then', () => {
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 9, height: 9, packetsPerTick: 0, mixRate: 1, mixAnywhere: true as const };
+  const program: Genome = Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(0)]);
+  const births = (dose: number | undefined, doseRate: number | undefined) => seeds.map((seed) => {
+    const world = new World({ ...quiet, doseRate }, seed, []);
+    const parent = world.place(program, 40, 200, 0);
+    // Nine others, so that it seldom meets itself.
+    for (let i = 0; i < 9; i++) world.place(program, i, 200, 1);
+    if (dose !== undefined) parent.dose = dose;
+    let mixed = false;
+    world.observer = { ate: () => {}, attacked: () => {}, mixed: () => { mixed = true; } };
+    world.act(parent);
+    return { mixed, dose: world.organisms().find((o) => o.parentId === parent.id)!.dose };
+  });
+  const share = (list: ReturnType<typeof births>) => list.filter((b) => b.mixed).length / list.length;
+  assert.equal(share(births(0, 0)), 0);
+  assert.ok(Math.abs(share(births(3, 0)) - 0.3 * 0.9) < 0.08);
+  assert.ok(Math.abs(share(births(10, 0)) - 0.9) < 0.06);
+  assert.equal(share(births(undefined, 0)), share(births(undefined, undefined)));
+  assert.deepEqual(new Set(births(3, 0).map((b) => b.dose)), new Set([3]));
+  assert.deepEqual(new Set(births(3, 1).map((b) => b.dose)), new Set([2, 4]));
+  assert.deepEqual(new Set(births(0, 1).map((b) => b.dose)), new Set([0, 1]));
+  assert.deepEqual(new Set(births(10, 1).map((b) => b.dose)), new Set([9, 10]));
+  assert.deepEqual(new Set(births(undefined, 1).map((b) => b.dose)), new Set([undefined]));
+});

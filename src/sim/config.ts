@@ -42,6 +42,8 @@ export interface SimConfig {
   oddRates?: MutationRates;
   /** Chance that an even founder number is inherited as the next odd one, or an odd one as the even before it; 0 if missing. Only experiments set it; files cannot. */
   switchRate?: number;
+  /** Chance that the child of a parent with a `dose` inherits one tenth more or one fewer, never under none or over ten; 0 if missing. Only experiments set it; files cannot. */
+  doseRate?: number;
   /**
    * With partners from the whole world or among the breeders, how many of them the parent meets before keeping the most alike; one
    * at random if missing. Only experiments set it; files cannot.
@@ -78,7 +80,7 @@ export type MutationRates = Pick<SimConfig, 'byteMutationRate' | 'insertRate' | 
 
 type Kind = 'positive' | 'natural' | 'rate';
 
-type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere' | 'mixOnly' | 'oddMixRate' | 'oddRates' | 'switchRate' | 'mixAmong' | 'mixCost' | 'amongRate' | 'mixBlind' | 'mixAligned' | 'oddNoise' | 'mixKeeps' | 'keepLength'>;
+type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere' | 'mixOnly' | 'oddMixRate' | 'oddRates' | 'switchRate' | 'doseRate' | 'mixAmong' | 'mixCost' | 'amongRate' | 'mixBlind' | 'mixAligned' | 'oddNoise' | 'mixKeeps' | 'keepLength'>;
 
 const KINDS: Record<FileKey, Kind> = {
   width: 'positive',
