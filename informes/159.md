@@ -65,3 +65,40 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 159001 159150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/159-de-vez-en-cuando-a-prueba/run.ts
 node experiments/159-de-vez-en-cuando-a-prueba/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 143 de los 150 mundos; pedía 120. **Control positivo:** contra nunca, los parásitos matan más de 1.000 víctimas en los 143 mundos.
+
+1. **¿Gana a siempre? Sí.** Al final tiene más de la mitad en 131 de 143 mundos, p = 2e-26, con un 73 % de los vivos de media. Predicción cumplida.
+2. **¿Gana a nunca? Sí, al revés de lo que predije.** Acaba con un 57 % de los vivos de media, 7 puntos por encima de la mitad, con un intervalo del 95 % de 4 a 11 puntos, p = 0,00005. **Predicción fallada:** esperaba que se quedara por debajo.
+3. **¿Protege a todos que nadie deje de mezclarse? Sí.** Los parásitos matan menos contra siempre que contra nunca en 140 de 143 mundos, p = 9e-38: unas 4.700 víctimas en la mediana, contra 59.400. Predicción cumplida.
+
+| Parte que se mezcla de vez en cuando | 8.000 ticks | 24.000 | 40.000 | 56.000 | 72.000 |
+|---|---|---|---|---|---|
+| Contra nunca | 65 % | 60 % | 58 % | 57 % | **57 %** |
+| Contra siempre | 73 % | 74 % | 74 % | 73 % | **72 %** |
+
+**Por qué me equivoqué.** Predije con un ensayo de 20 mundos donde salía un 43 %. Con tan pocos mundos ese número podía estar muy lejos del real, y ya lo avisaba su propio intervalo: de 33 a 53 %. Lo que sí se repite es la forma: empieza con más ventaja y cede un poco.
+
+**Explorando después,** la longitud vuelve a contar. Mundos en cinco grupos, de programas más cortos a más largos:
+
+| Instrucciones (mediana del grupo) | 15 | 18 | 21 | 24 | 30 |
+|---|---|---|---|---|---|
+| Contra nunca | **77 %** | 65 % | 61 % | 48 % | **34 %** |
+| Contra siempre | 64 % | 76 % | 71 % | 76 % | 78 % |
+
+Con programas largos, no mezclarse nunca sale mejor. Y las dos costumbres suelen convivir: en 118 de 143 mundos ninguna baja del 20 %. Ese límite lo elegí al mirar los datos, y los cambios de costumbre ayudan a que ninguna desaparezca.
+
+## Conclusión
+
+**Mezclarse en tres de cada diez crías gana a hacerlo siempre y a no hacerlo nunca.** La dosis adonde llegaron solos en el 158 compite mejor que los dos extremos, aunque contra nunca la ventaja es pequeña y depende del mundo.
+
+**Mezclarse protege también a los demás.** Cuando la otra mitad lo hace siempre, los parásitos casi desaparecen para todos. Eso explica en parte que siempre pierda: paga el coste entero de una protección que aprovechan los dos.
+
+**Lo que no prueba:**
+
+- Que tres de cada diez sea la mejor dosis de todas. Solo he probado esa en medio.
+- Cuánto hace falta que se mezcle una población entera para librarse de los parásitos.

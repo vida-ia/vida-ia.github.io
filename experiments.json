@@ -2733,15 +2733,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Gana mezclarse de vez en cuando?",
    "prediction": "Mezclarse en tres de cada diez crías ganaría a hacerlo siempre, pero no a no hacerlo nunca: ahí se quedaría por debajo de la mitad. Y los parásitos matarían mucho menos donde la otra mitad se mezcla siempre.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Sí, y más de lo que predije. Gana a siempre en 131 de 143 mundos, con un 73 % de los vivos. Contra nunca yo esperaba que perdiera, y acaba con un 57 %. Donde la otra mitad se mezcla siempre, los parásitos matan a doce veces menos.",
+   "learned": "La dosis adonde llegaron solos compite mejor que los dos extremos. Y mezclarse protege también a los demás: quien lo hace siempre paga entera una protección que aprovechan todos. Me equivoqué por fiarme de un ensayo de 20 mundos.",
+   "verdict": "a-medias",
    "date": "2027-01-01",
    "absence": false,
    "corrected": null,
    "page": "experimentos/159/",
    "report": "informes/159.md",
-   "data": []
+   "data": [
+    "datos/159-results.json"
+   ]
   }
  ]
 }
