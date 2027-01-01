@@ -892,7 +892,7 @@ export const SERIES: readonly Series[] = [
       'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Con unos parásitos intermedios, el peligro empieza entre el 5 y el 10 % del mundo. El problema es ser muchos e iguales: una familia que crece y va cambiando aguanta mejor. Que los parásitos olviden a una familia de copias solo le da una tregua. Y mezclarse compensa más cuando hay poca variedad.',
       'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta. Con parásitos conviene que sea con extraños: mezclar copias con copias no cambia nada. Y elegir a la pareja más parecida, que en un mundo sano conviene, ahí deja de convenir. Evitar solo a los casi iguales sí ayuda, por poco.',
       'También cambian quién convive con quién. Unos pocos parásitos castigan a la familia que más abunda, y así duran más familias distintas en el mismo mundo. Demasiados acaban con más de la mitad.',
-      'La agresividad la elegía yo hasta el 144. Cuando la heredan, los parásitos se vuelven cada vez más dañinos. Si serlo les acorta la vida, se quedan en un punto intermedio que se puede calcular. Y al volverse peores empujan a sus víctimas a mezclarse: en uno de cada cuatro mundos al principio, y en cerca de la mitad con el triple de tiempo. Si ser agresivo les cuesta, eso no pasa. Y si son muy agresivos desde el principio, gana antes pero luego va perdiendo mundos, menos si pueden ir a más.',
+      'La agresividad la elegía yo hasta el 144. Cuando la heredan, los parásitos se vuelven cada vez más dañinos. Si serlo les acorta la vida, se quedan en un punto intermedio que se puede calcular. Y al volverse peores empujan a sus víctimas a mezclarse: en uno de cada cuatro mundos al principio, y en cerca de la mitad con el triple de tiempo. Si ser agresivo les cuesta, eso no pasa. Y si son muy agresivos desde el principio, gana antes pero luego va perdiendo mundos, menos si pueden ir a más. Quién empieza siendo mayoría apenas importa: cada mundo tira hacia su propio final.',
     ],
     entries: [
       {
@@ -1220,11 +1220,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Que los parásitos sigan empeorando no hace avanzar a la mezcla, pero frena su caída. Falta saber si ayuda el cambio o que acaben dejando 31 crías en vez de 20.',
       },
       {
-        id: '157-quien-empieza-ganando', verdict: 'en-marcha', date: '2027-01-01',
+        id: '157-quien-empieza-ganando', verdict: 'acierto', date: '2027-01-01',
         question: '¿Importa quién empieza ganando?',
         prediction: 'Cada mundo tendría su propio final: empiecen mezclándose pocos o muchos, las dos partidas acabarían pareciéndose. Aun así quedaría huella: al final se mezclarían más donde empezaron siendo muchos.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Poco. Gana la misma costumbre en las dos partidas en 135 de 169 mundos. Empezar mezclándose nueve de cada diez, en vez de uno, deja solo 5 puntos más de mezcla al final.',
+        learned: 'Cada mundo tira hacia su propio final, empiece como empiece. Mirando después los datos, lo que mejor lo anuncia es lo largos que son sus programas: con los más cortos se mezcla un 70 %, con los más largos un 9 %.',
       },
     ],
   },
