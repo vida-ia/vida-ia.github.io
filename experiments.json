@@ -2829,6 +2829,21 @@
    "data": [
     "datos/164-results.json"
    ]
+  },
+  {
+   "number": "165",
+   "series": "Convivir con parásitos",
+   "question": "¿Y si solo pueden mezclarse con el más cercano?",
+   "prediction": "Con parásitos, se mezclarían más que si la pareja fuera cualquiera del mundo. Y aun así morirían más.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/165/",
+   "report": "informes/165.md",
+   "data": []
   }
  ]
 }
