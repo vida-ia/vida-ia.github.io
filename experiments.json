@@ -2982,6 +2982,21 @@
    "data": [
     "datos/173-results.json"
    ]
+  },
+  {
+   "number": "174",
+   "series": "Convivir con parásitos",
+   "question": "¿Se salvan las víctimas si sus crías nacen lejos?",
+   "prediction": "Sí, pero no gratis. Con parásitos de barrio se extinguirían menos poblaciones si las crías nacen lejos de su madre. Y en los mundos donde aguantan las dos, morirían más víctimas naciendo lejos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/174/",
+   "report": "informes/174.md",
+   "data": []
   }
  ]
 }
