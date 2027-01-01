@@ -63,3 +63,40 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 153001 153300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/153-con-mas-tiempo/run.ts
 node experiments/153-con-mas-tiempo/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la mañana del 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 299 mundos de 300; pedía 240. **Control positivo:** los parásitos dejan más crías al final que a los 24.000 ticks en 293 de 299.
+
+1. **¿Conserva lo ganado? Sí.** De los 85 mundos que tenía a los 24.000 ticks, a los 72.000 conserva 80, p = 2e-18. Predicción cumplida.
+2. **¿Gana más? Sí.** De los 60 que cambian de manos, la mezcla gana 55, p = 1e-11. Predicción cumplida.
+3. **¿Sigue siendo minoría? No se sabe.** Al final tiene 135 mundos de 299, un 45 %. No llega a la mitad, pero la diferencia no basta para asegurarlo (p = 0,11). **Mi predicción no se cumple.**
+
+| Ticks | Mundos de la mezcla | Gana en el tramo | Pierde en el tramo |
+|---|---|---|---|
+| 8.000 | 35 | | |
+| 16.000 | 63 | 30 | 2 |
+| 24.000 | **85** | 25 | 3 |
+| 32.000 | 100 | 18 | 3 |
+| 40.000 | 112 | 14 | 2 |
+| 48.000 | 115 | 7 | 4 |
+| 56.000 | 122 | 8 | 1 |
+| 64.000 | 125 | 6 | 3 |
+| 72.000 | **135** | 12 | 2 |
+
+**Secundaria, sin umbral:** la mezcla llega a tener la mayoría en algún tramo en 145 mundos.
+
+## Conclusión
+
+**Uno de cada cuatro era una foto a mitad de camino.** Con el triple de tiempo la mezcla tiene casi la mitad de los mundos, y cada tramo gana más de los que pierde.
+
+**Se comporta como un trinquete:** cuesta que entre en un mundo, pero una vez dentro rara vez sale. Mientras tanto los parásitos siguen empeorando, de 14 a 23 crías por víctima, y eso empuja en la misma dirección.
+
+**Esto cambia cómo hay que leer los experimentos 147 a 152.** Sus comparaciones valen, porque los dos lados duraban lo mismo. Las cifras sueltas de en cuántos mundos gana la mezcla dependen de cuándo se mire.
+
+**Lo que no prueba:**
+
+- Dónde se para. Entre los 64.000 y los 72.000 ticks todavía ganó 12 mundos y perdió 2.
+- Que siga así si a los parásitos les cuesta ser agresivos. Aquí empeoran sin freno.
