@@ -2880,6 +2880,21 @@
    "data": [
     "datos/167-results.json"
    ]
+  },
+  {
+   "number": "168",
+   "series": "Convivir con parásitos",
+   "question": "¿Le sale a cuenta elegir al distinto?",
+   "prediction": "No. Aunque proteja a todos, quien se mezcla con el menos parecido de tres perdería sitio frente a quien no elige. Con parásitos perdería menos que sin ellos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/168/",
+   "report": "informes/168.md",
+   "data": []
   }
  ]
 }
