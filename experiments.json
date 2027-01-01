@@ -2863,6 +2863,21 @@
    "data": [
     "datos/166-results.json"
    ]
+  },
+  {
+   "number": "167",
+   "series": "Convivir con parásitos",
+   "question": "¿Protege menos porque se parecen?",
+   "prediction": "Sí. Con parejas de cualquier sitio, los parásitos matarían más si cada uno se queda con el más parecido de tres que encuentra, y menos si se queda con el menos parecido.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/167/",
+   "report": "informes/167.md",
+   "data": []
   }
  ]
 }
