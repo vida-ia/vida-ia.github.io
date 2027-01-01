@@ -105,7 +105,9 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 
 **Hay un término medio.** Rechazar solo a los casi iguales protege un poco, 0,87 veces las muertes, y no sale caro: quien lo hace sigue siendo la mitad de los vivos. No veo que gane sitio. [170](../experimentos/170/)
 
-**Con parásitos de barrio, el vecino también protege menos.** Si los parásitos se mueven una casilla por tick como mucho, mezclarse con el más cercano cuesta 2,2 veces más muertes que hacerlo con cualquiera. Y se extinguen más poblaciones, aunque eso lo vi después y falta repetirlo. [171](../experimentos/171/)
+**Con parásitos de barrio, el vecino también protege menos.** Si los parásitos se mueven una casilla por tick como mucho, mezclarse con el más cercano cuesta 2,2 veces más muertes que hacerlo con cualquiera. [171](../experimentos/171/)
+
+**Mezclarse puede decidir si la población sigue viva.** Con esos parásitos de barrio se extinguen 157 de 300 poblaciones si no se mezclan nunca, 41 si lo hacen con el más cercano y 13 si es con cualquiera. [172](../experimentos/172/)
 
 **Esa dosis compite mejor que los extremos.** Mezclarse en tres de cada diez crías acaba con el 73 % de los vivos contra quienes lo hacen siempre, y con el 57 % contra quienes no lo hacen nunca. [159](../experimentos/159/)
 

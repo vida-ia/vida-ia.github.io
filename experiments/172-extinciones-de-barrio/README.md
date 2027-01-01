@@ -59,3 +59,31 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 172001 172300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/172-extinciones-de-barrio/run.ts
 node experiments/172-extinciones-de-barrio/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 300 mundos; pedía 270.
+
+| | Extinguidas, de 300 | Tick en que acaban, mediana |
+|---|---|---|
+| Nunca, parásitos de barrio | **157** | 1.024 |
+| Con el más cercano, parásitos de barrio | **41** | 631 |
+| Con cualquiera, parásitos de barrio | **13** | 639 |
+| Con cualquiera, parásitos en cualquier sitio | **2** | 364 |
+
+1. **El más cercano contra cualquiera: se extinguen más con el más cercano.** Solo esa en 29 mundos y solo la otra en 1, p = 6e-8. Predicción cumplida.
+2. **De barrio contra cualquier sitio: se extinguen más con los de barrio.** 13 contra 2, p = 0,007. Predicción cumplida.
+3. **No mezclarse contra hacerlo con el más cercano: se extinguen más sin mezclarse.** 122 contra 6, p = 3e-29. Predicción cumplida.
+
+## Conclusión
+
+**Con parásitos de barrio, mezclarse decide si la población sigue viva.** Sin mezclarse se extingue algo más de la mitad; con el vecino, una de cada siete; con cualquiera, una de cada veintitrés.
+
+**Así que lo que vi en el 171 era real.** Una mezcla que protege menos no solo cuesta muertes: a veces cuesta la población entera, y suele pasar pronto.
+
+**Lo que no prueba:**
+
+- Por qué los parásitos de barrio son más peligrosos. Aquí solo veo que lo son.
+- Cuántas poblaciones que no se mezclan se extinguirían con parásitos que caen en cualquier sitio. Esa partida no estaba.
