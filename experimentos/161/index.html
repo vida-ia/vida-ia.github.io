@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Se cuelan los que no se mezclan nunca? Experimento 161 de vidaIA</title>
-  <meta name="description" content="Predije: No. Con parásitos, los que no se mezclan nunca perderían más que por suerte cuando son pocos, y los que se mezclan de vez en cuando ganarían más de la mitad de los mundos aun empezando siendo uno de cada diez. Sin parásitos, los primeros ganarían más mundos que con ellos. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: No. Con parásitos, los que no se mezclan nunca perderían más que por suerte cuando son pocos, y los que se mezclan de vez en cuando ganarían más de la mitad de los mundos aun empezando siendo uno de cada diez. Sin parásitos, los primeros ganarían más mundos que con ellos. Salió: No. Empezando siendo uno de cada diez se quedan con 2 de 113 mundos, cuando por suerte les tocarían 11. Sin parásitos se quedan con 78.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Se cuelan los que no se mezclan nunca? Experimento 161 de vidaIA">
-  <meta property="og:description" content="Predije: No. Con parásitos, los que no se mezclan nunca perderían más que por suerte cuando son pocos, y los que se mezclan de vez en cuando ganarían más de la mitad de los mundos aun empezando siendo uno de cada diez. Sin parásitos, los primeros ganarían más mundos que con ellos. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: No. Con parásitos, los que no se mezclan nunca perderían más que por suerte cuando son pocos, y los que se mezclan de vez en cuando ganarían más de la mitad de los mundos aun empezando siendo uno de cada diez. Sin parásitos, los primeros ganarían más mundos que con ellos. Salió: No. Empezando siendo uno de cada diez se quedan con 2 de 113 mundos, cuando por suerte les tocarían 11. Sin parásitos se quedan con 78.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/161/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 161</p>
 <h1>¿Se cuelan los que no se mezclan nunca?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-01">1 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-01">1 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>No. Con parásitos, los que no se mezclan nunca perderían más que por suerte cuando son pocos, y los que se mezclan de vez en cuando ganarían más de la mitad de los mundos aun empezando siendo uno de cada diez. Sin parásitos, los primeros ganarían más mundos que con ellos.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>No. Empezando siendo uno de cada diez se quedan con 2 de 113 mundos, cuando por suerte les tocarían 11. Sin parásitos se quedan con 78.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Mezclarse cuesta, y sin parásitos gana quien se lo ahorra. Con ellos nadie se aprovecha por mucho tiempo, ni siquiera cuando los demás ya los mantienen a raya.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/161.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/161.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/161-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Mezclarse un poco quita a una población casi todos sus parásitos (160), y protege también a los vecinos que no lo hacen (159). Entonces no mezclarse debería salir a cuenta mientras los demás te protejan: te ahorras el coste y aprovechas lo de otros. <strong>¿Se cuelan los que no se mezclan nunca cuando son pocos?</strong></p>
@@ -86,6 +86,32 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 161001 161120 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/161-se-cuelan/run.ts
 node experiments/161-se-cuelan/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-01 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 113 de los 120 mundos; pedía 100. <strong>Control positivo:</strong> donde empiezan muchos, los parásitos matan más de 1.200 víctimas en los 113 mundos.</p>
+<ol>
+<li><strong>¿Se cuelan? No.</strong> Cuando empiezan pocos, los que nunca se mezclan se quedan con 2 mundos de 113. Por suerte les tocarían unos 11, p = 0,0006. Predicción cumplida.</li>
+<li><strong>¿Ganan los otros aun siendo pocos? Sí.</strong> Los que se mezclan de vez en cuando se quedan con 84 de 113 mundos empezando siendo uno de cada diez, p = 2e-7. Predicción cumplida.</li>
+<li><strong>¿Son los parásitos? Sí.</strong> Hay 76 mundos que los que nunca se mezclan, empezando pocos, ganan en una sola de las dos partidas. En los 76 es la partida sin parásitos, p = 3e-23. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Mundos que se quedan los que nunca se mezclan, de 113</th><th scope="col">Por suerte</th><th scope="col">Resultado</th></tr></thead>
+<tbody>
+<tr><td>Empiezan pocos</td><td>11</td><td><strong>2</strong></td></tr>
+<tr><td>Empiezan muchos</td><td>102</td><td><strong>29</strong></td></tr>
+<tr><td>Empiezan pocos, sin parásitos</td><td>11</td><td><strong>78</strong></td></tr>
+</tbody></table></div>
+<p><strong>Lo que miraba sin predicción:</strong></p>
+<ul>
+<li><strong>Sin parásitos arrasan:</strong> pasan de uno de cada diez a quedarse con 78 de 113 mundos, siete veces más que por suerte. Ahí se ve lo que cuesta mezclarse.</li>
+<li><strong>Con parásitos desaparecen deprisa.</strong> Cuando empiezan pocos, en 105 de 113 mundos ya solo queda una costumbre a los 2.000 ticks.</li>
+</ul>
+<p><strong>Un número que no cuadraba.</strong> En el ensayo, sin parásitos ganaban 5 de 20 mundos, y aquí un 69 %. Por azar eso pasa unas 7 veces de cada 100.000, así que antes de publicar busqué un fallo. Recalculé en mi equipo cuatro mundos del lote y salieron idénticos byte a byte, y el programa es el mismo que el del ensayo. Después jugué esa partida en mundos nuevos: ganan en 19 de 28, un 68 %. No he encontrado ningún error, y lo que se repite es el resultado del lote. El ensayo fue una racha muy rara.</p>
+<h3>Conclusión</h3>
+<p><strong>Nadie se aprovecha por mucho tiempo.</strong> Aunque los demás mantengan a raya a los parásitos, no mezclarse nunca sale mal siendo pocos, y casi siempre también siendo muchos.</p>
+<p><strong>Cada parte tiene su precio.</strong> Mezclarse cuesta, y sin parásitos quien no lo paga se queda con el mundo. Con parásitos, ahorrárselo sale más caro.</p>
+<p><strong>Ayuda a leer el 159.</strong> Allí los que nunca se mezclan aguantaban con un 43 %, pero una de cada cien crías cambiaba de costumbre. Sin ese relevo, aquí desaparecen.</p>
+<p><strong>Lo que no prueba:</strong> por qué caen tan deprisa. Lo que sospecho es que sus familias son copias casi iguales, y el parásito que aprende a entrar en una entra en todas.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../160/"><span>Anterior</span>¿Cuánto hay que mezclarse para librarse de los parásitos?</a><span></span></nav>
