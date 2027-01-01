@@ -66,3 +66,31 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 165001 165150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/165-con-el-mas-cercano/run.ts
 node experiments/165-con-el-mas-cercano/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 148 de los 150 mundos; pedía 120. **Control positivo:** con cualquiera de pareja, la dosis es mayor con parásitos en 133 de 148 mundos, p = 8e-25.
+
+1. **¿Cambia la dosis? Sí.** Con el más cercano se mezclan 4 puntos más, con un intervalo del 95 % de 2 a 6, p = 0,0008. Pasa en 101 de 148 mundos. Predicción cumplida.
+2. **¿Cambian las muertes? Sí.** Mueren 1,28 veces más, con un intervalo de 1,18 a 1,40, p = 0,00005. Pasa en 107 de 148 mundos. Predicción cumplida.
+
+| | Dosis con parásitos | Dosis sin parásitos | Muertes por parásitos, mediana |
+|---|---|---|---|
+| La pareja es cualquiera | 26 % | 11 % | 42.611 |
+| La pareja es el más cercano | **30 %** | 11 % | 52.295 |
+
+**El ensayo exageraba.** Allí la diferencia de dosis era de 11 puntos, y aquí es de 4. El sentido es el mismo, el tamaño no.
+
+**Lo que miraba sin predicción:** sin parásitos no veo diferencia en la dosis, 0 puntos, con un intervalo de -2 a 2.
+
+## Conclusión
+
+**Con el más cercano se mezclan algo más, y aun así mueren más.** La diferencia de dosis solo aparece con parásitos, así que parece una respuesta a ellos.
+
+**La lectura más sencilla es que mezclarse con el de al lado protege menos.** Pero estas partidas no lo demuestran, porque dosis y muertes se empujan entre sí. Para saberlo hay que dejar fija la dosis y cambiar solo la pareja.
+
+**Lo que no prueba:**
+
+- Que sea por parentesco. No lo he medido.

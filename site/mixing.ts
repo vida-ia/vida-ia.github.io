@@ -97,6 +97,8 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 
 **Siempre o nunca era una regla mía.** Dejé que cada programa heredara en cuántas crías se mezcla y que eso pudiera cambiar. Con parásitos agresivos se quedan en el 28 % de las crías; sin ellos bajan al 12 %, que es más o menos lo que dejan los cambios al azar. Los programas cortos se mezclan más, y los largos menos. [158](../experimentos/158/) Y responden poco a poco: con parásitos que dejan 3, 8 y 20 crías por víctima se quedan en el 16, el 22 y el 27 %. [164](../experimentos/164/)
 
+**Con el más cercano, algo más.** Si la pareja no puede ser cualquiera del mundo sino solo el vivo más cercano, se mezclan en el 30 % de las crías en vez del 26 %, y aun así los parásitos matan 1,28 veces más. [165](../experimentos/165/)
+
 **Esa dosis compite mejor que los extremos.** Mezclarse en tres de cada diez crías acaba con el 73 % de los vivos contra quienes lo hacen siempre, y con el 57 % contra quienes no lo hacen nunca. [159](../experimentos/159/)
 
 **Un poco ya protege a casi todos.** Si toda la población se mezcla igual, los parásitos matan así: [160](../experimentos/160/)
