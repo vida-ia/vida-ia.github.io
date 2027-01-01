@@ -2682,15 +2682,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Ayuda a la mezcla que los parásitos sigan empeorando?",
    "prediction": "Si todos los parásitos empiezan igual de agresivos, a la mezcla le irá mejor con el tiempo cuando puedan ir a más que cuando se queden como están. Y al final se mezclarán más.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Sí. Todos empiezan dejando 20 crías. Si pueden ir a más, al final se mezcla un 42 % de los vivos; si se quedan en 20, un 33 %.",
+   "learned": "Que los parásitos sigan empeorando no hace avanzar a la mezcla, pero frena su caída. Falta saber si ayuda el cambio o que acaben dejando 31 crías en vez de 20.",
+   "verdict": "acierto",
    "date": "2027-01-01",
    "absence": false,
    "corrected": null,
    "page": "experimentos/156/",
    "report": "informes/156.md",
-   "data": []
+   "data": [
+    "datos/156-results.json"
+   ]
   }
  ]
 }

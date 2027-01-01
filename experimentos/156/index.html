@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Ayuda a la mezcla que los parásitos sigan empeorando? Experimento 156 de vidaIA</title>
-  <meta name="description" content="Predije: Si todos los parásitos empiezan igual de agresivos, a la mezcla le irá mejor con el tiempo cuando puedan ir a más que cuando se queden como están. Y al final se mezclarán más. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Si todos los parásitos empiezan igual de agresivos, a la mezcla le irá mejor con el tiempo cuando puedan ir a más que cuando se queden como están. Y al final se mezclarán más. Salió: Sí. Todos empiezan dejando 20 crías. Si pueden ir a más, al final se mezcla un 42 % de los vivos; si se quedan en 20, un 33 %.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Ayuda a la mezcla que los parásitos sigan empeorando? Experimento 156 de vidaIA">
-  <meta property="og:description" content="Predije: Si todos los parásitos empiezan igual de agresivos, a la mezcla le irá mejor con el tiempo cuando puedan ir a más que cuando se queden como están. Y al final se mezclarán más. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Si todos los parásitos empiezan igual de agresivos, a la mezcla le irá mejor con el tiempo cuando puedan ir a más que cuando se queden como están. Y al final se mezclarán más. Salió: Sí. Todos empiezan dejando 20 crías. Si pueden ir a más, al final se mezcla un 42 % de los vivos; si se quedan en 20, un 33 %.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/156/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 156</p>
 <h1>¿Ayuda a la mezcla que los parásitos sigan empeorando?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-01">1 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-01">1 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Si todos los parásitos empiezan igual de agresivos, a la mezcla le irá mejor con el tiempo cuando puedan ir a más que cuando se queden como están. Y al final se mezclarán más.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Sí. Todos empiezan dejando 20 crías. Si pueden ir a más, al final se mezcla un 42 % de los vivos; si se quedan en 20, un 33 %.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Que los parásitos sigan empeorando no hace avanzar a la mezcla, pero frena su caída. Falta saber si ayuda el cambio o que acaben dejando 31 crías en vez de 20.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/156.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/156.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/156-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 155, con parásitos agresivos desde el principio la mezcla ganaba mundos enseguida y luego los iba perdiendo. Con los que empeoraban poco a poco, los conservaba. Pero unos empezaban con 20 crías y otros con 3, así que no se ve si lo que ayuda es seguir empeorando o haber empezado mansos. <strong>Si todos empiezan igual de agresivos, ¿ayuda a la mezcla que puedan ir a más?</strong></p>
@@ -84,6 +84,29 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 156001 156175 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/156-que-sigan-empeorando/run.ts
 node experiments/156-que-sigan-empeorando/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la mañana del 2027-01-01 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 172 de los 175 mundos; pedía 150. <strong>Control positivo:</strong> los que pueden empeorar acaban heredando más de 20 crías en 166 de 172 mundos, 31 en la mediana.</p>
+<ol>
+<li><strong>¿Le va mejor con el tiempo? Sí.</strong> Del principio al final, la parte que se mezcla cambia 10 puntos mejor con los que pueden empeorar, con un intervalo del 95 % de 6 a 14, p = 0,00005. Predicción cumplida.</li>
+<li><strong>¿Acaba con más? Sí.</strong> Al final se mezclan 9 puntos más con los que pueden empeorar, de 5 a 14, p = 0,0002. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Parte que se mezcla</th><th scope="col">8.000 ticks</th><th scope="col">24.000</th><th scope="col">40.000</th><th scope="col">56.000</th><th scope="col">72.000</th></tr></thead>
+<tbody>
+<tr><td>Pueden empeorar</td><td>47 %</td><td>41 %</td><td>41 %</td><td>42 %</td><td><strong>42 %</strong></td></tr>
+<tr><td>Fijos en 20</td><td>48 %</td><td>38 %</td><td>34 %</td><td>33 %</td><td><strong>33 %</strong></td></tr>
+</tbody></table></div>
+<p><strong>Lo que miraba sin predicción:</strong></p>
+<ul>
+<li><strong>Con los dos pierde algo:</strong> 5 puntos con los que pueden empeorar (de 1 a 9) y 15 con los fijos (de 12 a 19).</li>
+<li><strong>En mundos ganados</strong> también se nota: al final tiene 83 de 172 con los que pueden empeorar y 63 con los fijos. De los 48 que tiene solo con uno de los dos, 34 son con los primeros, p = 0,006.</li>
+<li><strong>Conserva más:</strong> 73 de los 91 mundos que tenía al principio, contra 59 de 97.</li>
+</ul>
+<h3>Conclusión</h3>
+<p><strong>Aunque todos empiecen igual de agresivos, que los parásitos puedan ir a más ayuda a la mezcla.</strong> La pérdida del 155 no venía solo de que unos empezaran mansos y otros no.</p>
+<p><strong>La mayor parte de la diferencia es que frena la caída,</strong> no que la mezcla avance. Con los que pueden empeorar cae al principio y luego se queda en torno al 41 o 42 %. Con los fijos sigue bajando hasta un tercio.</p>
+<p><strong>Lo que no prueba:</strong> si ayuda el cambio en sí o que al final dejen 31 crías en vez de 20. Para separarlo hacen falta parásitos que dejen 30 desde el principio.</p>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../155/"><span>Anterior</span>¿Tienen que empeorar poco a poco los parásitos?</a><span></span></nav>

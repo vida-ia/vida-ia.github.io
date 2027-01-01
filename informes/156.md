@@ -63,3 +63,31 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 156001 156175 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/156-que-sigan-empeorando/run.ts
 node experiments/156-que-sigan-empeorando/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la mañana del 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 172 de los 175 mundos; pedía 150. **Control positivo:** los que pueden empeorar acaban heredando más de 20 crías en 166 de 172 mundos, 31 en la mediana.
+
+1. **¿Le va mejor con el tiempo? Sí.** Del principio al final, la parte que se mezcla cambia 10 puntos mejor con los que pueden empeorar, con un intervalo del 95 % de 6 a 14, p = 0,00005. Predicción cumplida.
+2. **¿Acaba con más? Sí.** Al final se mezclan 9 puntos más con los que pueden empeorar, de 5 a 14, p = 0,0002. Predicción cumplida.
+
+| Parte que se mezcla | 8.000 ticks | 24.000 | 40.000 | 56.000 | 72.000 |
+|---|---|---|---|---|---|
+| Pueden empeorar | 47 % | 41 % | 41 % | 42 % | **42 %** |
+| Fijos en 20 | 48 % | 38 % | 34 % | 33 % | **33 %** |
+
+**Lo que miraba sin predicción:**
+
+- **Con los dos pierde algo:** 5 puntos con los que pueden empeorar (de 1 a 9) y 15 con los fijos (de 12 a 19).
+- **En mundos ganados** también se nota: al final tiene 83 de 172 con los que pueden empeorar y 63 con los fijos. De los 48 que tiene solo con uno de los dos, 34 son con los primeros, p = 0,006.
+- **Conserva más:** 73 de los 91 mundos que tenía al principio, contra 59 de 97.
+
+## Conclusión
+
+**Aunque todos empiecen igual de agresivos, que los parásitos puedan ir a más ayuda a la mezcla.** La pérdida del 155 no venía solo de que unos empezaran mansos y otros no.
+
+**La mayor parte de la diferencia es que frena la caída,** no que la mezcla avance. Con los que pueden empeorar cae al principio y luego se queda en torno al 41 o 42 %. Con los fijos sigue bajando hasta un tercio.
+
+**Lo que no prueba:** si ayuda el cambio en sí o que al final dejen 31 crías en vez de 20. Para separarlo hacen falta parásitos que dejen 30 desde el principio.
