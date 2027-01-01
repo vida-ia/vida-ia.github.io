@@ -1219,6 +1219,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí. Todos empiezan dejando 20 crías. Si pueden ir a más, al final se mezcla un 42 % de los vivos; si se quedan en 20, un 33 %.',
         learned: 'Que los parásitos sigan empeorando no hace avanzar a la mezcla, pero frena su caída. Falta saber si ayuda el cambio o que acaben dejando 31 crías en vez de 20.',
       },
+      {
+        id: '157-quien-empieza-ganando', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Importa quién empieza ganando?',
+        prediction: 'Cada mundo tendría su propio final: empiecen mezclándose pocos o muchos, las dos partidas acabarían pareciéndose. Aun así quedaría huella: al final se mezclarían más donde empezaron siendo muchos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
