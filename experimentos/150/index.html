@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Vuelve la mezcla si los parásitos siguen el paso? Experimento 150 de vidaIA</title>
-  <meta name="description" content="Predije: Sí. Con programas largos, si a los parásitos les importa menos cada diferencia, la mezcla se impondría en más mundos que con los parásitos de siempre, y se mezclarían más. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Sí. Con programas largos, si a los parásitos les importa menos cada diferencia, la mezcla se impondría en más mundos que con los parásitos de siempre, y se mezclarían más. Salió: Las dos cosas. Con programas largos, la mezcla se impone en 52 de 240 mundos con los parásitos tolerantes y en ninguno con los de siempre. Y se mezclan más en 178 de 240.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Vuelve la mezcla si los parásitos siguen el paso? Experimento 150 de vidaIA">
-  <meta property="og:description" content="Predije: Sí. Con programas largos, si a los parásitos les importa menos cada diferencia, la mezcla se impondría en más mundos que con los parásitos de siempre, y se mezclarían más. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Sí. Con programas largos, si a los parásitos les importa menos cada diferencia, la mezcla se impondría en más mundos que con los parásitos de siempre, y se mezclarían más. Salió: Las dos cosas. Con programas largos, la mezcla se impone en 52 de 240 mundos con los parásitos tolerantes y en ninguno con los de siempre. Y se mezclan más en 178 de 240.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/150/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 150</p>
 <h1>¿Vuelve la mezcla si los parásitos siguen el paso?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-01">1 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-01">1 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Sí. Con programas largos, si a los parásitos les importa menos cada diferencia, la mezcla se impondría en más mundos que con los parásitos de siempre, y se mezclarían más.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Con programas largos, la mezcla se impone en 52 de 240 mundos con los parásitos tolerantes y en ninguno con los de siempre. Y se mezclan más en 178 de 240.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Ser largo no estaba reñido con mezclarse: faltaban parásitos capaces de seguir a programas que cambian tanto. Con ellos la mezcla se impone casi en tantos mundos como con programas cortos, que son 56. Aun así pierde en cuatro de cada cinco, y no sé por qué en unos sí y en otros no.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/150.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/150.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/150-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 149 añadí a los programas un relleno que nunca se ejecuta. Los parásitos casi desaparecieron y la mezcla dejó de imponerse en todos los mundos. Las dos cosas iban juntas, y no probé que una causara la otra. <strong>Si la mezcla pierde porque faltan parásitos, debería volver al devolverles la fuerza,</strong> con los mismos programas largos.</p>
@@ -88,6 +88,39 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>. Son 240 mundos y no 300 porque cada uno tarda más que en los anteriores.</p>
 <pre tabindex="0"><code>seq 150001 150240 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/150-parasitos-que-no-se-pierden/run.ts
 node experiments/150-parasitos-que-no-se-pierden/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la madrugada del 2027-01-01 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 240 mundos; pedía 200. <strong>Control positivo:</strong> los tolerantes matan más que los estrictos en 239 de 240.</p>
+<ol>
+<li><strong>¿Vuelve a imponerse la mezcla? Sí.</strong> Con programas largos se impone en 52 mundos con los parásitos tolerantes y en <strong>ninguno</strong> con los estrictos, p = 4e-16. Predicción cumplida.</li>
+<li><strong>¿Se mezclan más? Sí.</strong> En 178 de 240 mundos, p = 4e-14. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Cortos</th><th scope="col">Largos, estrictos</th><th scope="col">Largos, tolerantes</th></tr></thead>
+<tbody>
+<tr><td>Mundos en que la mezcla se impone</td><td>56</td><td><strong>0</strong></td><td><strong>52</strong></td></tr>
+<tr><td>Parte que se mezcla (mediana)</td><td>14 %</td><td>9 %</td><td>17 %</td></tr>
+<tr><td>Víctimas que matan en total (mediana)</td><td>50.219</td><td>877</td><td>25.012</td></tr>
+</tbody></table></div>
+<p><strong>Secundarias, sin umbral:</strong></p>
+<ul>
+<li><strong>Largos con tolerantes y cortos quedan parecidos:</strong> 52 mundos contra 56. De los 44 que cambian, 20 son a favor de los largos, p = 0,65. No he probado que sean iguales.</li>
+<li><strong>Con los tolerantes se mezclan más donde matan más:</strong> correlación de 0,58.</li>
+</ul>
+<h3>Conclusión</h3>
+<p><strong>Los programas largos no estaban reñidos con la mezcla. Lo que faltaba eran parásitos que pudieran seguirlos.</strong> Con los mismos programas y el mismo relleno, devolver la fuerza a los parásitos devuelve la mezcla a uno de cada cinco mundos.</p>
+<p>Con esto se cierra la cadena que empezó en el 147:</p>
+<ol>
+<li>Los parásitos que evolucionan se vuelven agresivos y empujan a mezclarse.</li>
+<li>Un programa largo cambia más en cada cría y se les escapa solo.</li>
+<li>Sin parásitos que aprieten, mezclarse no compensa.</li>
+<li>Si los parásitos vuelven a seguirles el paso, compensa otra vez.</li>
+</ol>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Por qué, con la misma presión, la mezcla se impone en unos mundos y en otros no. Sigue perdiendo en cuatro de cada cinco.</li>
+<li>Que no haya algo más. Ser tolerante cambia también a quién reconoce el parásito entre los hijos de la mezcla.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../149/"><span>Anterior</span>¿Frena la mezcla empezar con programas largos?</a><span></span></nav>

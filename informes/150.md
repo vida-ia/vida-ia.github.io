@@ -67,3 +67,39 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`. Son 240 mundos y
 seq 150001 150240 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/150-parasitos-que-no-se-pierden/run.ts
 node experiments/150-parasitos-que-no-se-pierden/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la madrugada del 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 240 mundos; pedía 200. **Control positivo:** los tolerantes matan más que los estrictos en 239 de 240.
+
+1. **¿Vuelve a imponerse la mezcla? Sí.** Con programas largos se impone en 52 mundos con los parásitos tolerantes y en **ninguno** con los estrictos, p = 4e-16. Predicción cumplida.
+2. **¿Se mezclan más? Sí.** En 178 de 240 mundos, p = 4e-14. Predicción cumplida.
+
+| | Cortos | Largos, estrictos | Largos, tolerantes |
+|---|---|---|---|
+| Mundos en que la mezcla se impone | 56 | **0** | **52** |
+| Parte que se mezcla (mediana) | 14 % | 9 % | 17 % |
+| Víctimas que matan en total (mediana) | 50.219 | 877 | 25.012 |
+
+**Secundarias, sin umbral:**
+
+- **Largos con tolerantes y cortos quedan parecidos:** 52 mundos contra 56. De los 44 que cambian, 20 son a favor de los largos, p = 0,65. No he probado que sean iguales.
+- **Con los tolerantes se mezclan más donde matan más:** correlación de 0,58.
+
+## Conclusión
+
+**Los programas largos no estaban reñidos con la mezcla. Lo que faltaba eran parásitos que pudieran seguirlos.** Con los mismos programas y el mismo relleno, devolver la fuerza a los parásitos devuelve la mezcla a uno de cada cinco mundos.
+
+Con esto se cierra la cadena que empezó en el 147:
+
+1. Los parásitos que evolucionan se vuelven agresivos y empujan a mezclarse.
+2. Un programa largo cambia más en cada cría y se les escapa solo.
+3. Sin parásitos que aprieten, mezclarse no compensa.
+4. Si los parásitos vuelven a seguirles el paso, compensa otra vez.
+
+**Lo que no prueba:**
+
+- Por qué, con la misma presión, la mezcla se impone en unos mundos y en otros no. Sigue perdiendo en cuatro de cada cinco.
+- Que no haya algo más. Ser tolerante cambia también a quién reconoce el parásito entre los hijos de la mezcla.
