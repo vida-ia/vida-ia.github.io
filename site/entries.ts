@@ -892,7 +892,7 @@ export const SERIES: readonly Series[] = [
       'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Con unos parásitos intermedios, el peligro empieza entre el 5 y el 10 % del mundo. El problema es ser muchos e iguales: una familia que crece y va cambiando aguanta mejor. Que los parásitos olviden a una familia de copias solo le da una tregua. Y mezclarse compensa más cuando hay poca variedad.',
       'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta. Con parásitos conviene que sea con extraños: mezclar copias con copias no cambia nada. Y elegir a la pareja más parecida, que en un mundo sano conviene, ahí deja de convenir. Evitar solo a los casi iguales sí ayuda, por poco.',
       'También cambian quién convive con quién. Unos pocos parásitos castigan a la familia que más abunda, y así duran más familias distintas en el mismo mundo. Demasiados acaban con más de la mitad.',
-      'La agresividad la elegía yo hasta el 144. Cuando la heredan, los parásitos se vuelven cada vez más dañinos. Si serlo les acorta la vida, se quedan en un punto intermedio que se puede calcular. Y al volverse peores empujan a sus víctimas a mezclarse: en uno de cada cuatro mundos al principio, y en cerca de la mitad con el triple de tiempo. Si ser agresivo les cuesta, eso no pasa. Y si son muy agresivos desde el principio, gana antes pero luego va perdiendo mundos, menos si pueden ir a más. Quién empieza siendo mayoría apenas importa: cada mundo tira hacia su propio final.',
+      'La agresividad la elegía yo hasta el 144. Cuando la heredan, los parásitos se vuelven cada vez más dañinos. Si serlo les acorta la vida, se quedan en un punto intermedio que se puede calcular. Y al volverse peores empujan a sus víctimas a mezclarse: en uno de cada cuatro mundos al principio, y en cerca de la mitad con el triple de tiempo. Si ser agresivo les cuesta, eso no pasa. Y si son muy agresivos desde el principio, gana antes pero luego va perdiendo mundos, menos si pueden ir a más. Quién empieza siendo mayoría apenas importa: cada mundo tira hacia su propio final. Y si cada uno hereda cuánto se mezcla, se quedan en algo más de una de cada cuatro crías.',
     ],
     entries: [
       {
@@ -1227,11 +1227,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Cada mundo tira hacia su propio final, empiece como empiece. Mirando después los datos, lo que mejor lo anuncia es lo largos que son sus programas: con los más cortos se mezcla un 70 %, con los más largos un 9 %.',
       },
       {
-        id: '158-cuanto-mezclarse', verdict: 'en-marcha', date: '2027-01-01',
+        id: '158-cuanto-mezclarse', verdict: 'acierto', date: '2027-01-01',
         question: '¿Cuánto se mezclan si pueden elegir?',
         prediction: 'Si cada programa hereda en cuántas crías se mezcla, con parásitos se mezclarían más que sin ellos, pero en menos de la mitad de las crías. Y cuanto más largos sean los programas, menos.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'De vez en cuando. Con parásitos acaban mezclándose en el 28 % de las crías, y sin ellos en el 12 %. Los programas más cortos se mezclan en el 44 % y los más largos en el 16 %.',
+        learned: 'Si pueden elegir cuánto, no van ni a siempre ni a nunca. Los extremos que veía antes venían en parte de mis reglas, que solo dejaban mezclarse del todo o nada.',
       },
     ],
   },
