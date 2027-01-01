@@ -1198,6 +1198,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí, y más de lo que esperaba. Con partidas el triple de largas pasa de 85 a 135 mundos de 299, y conserva 80 de los 85 que tenía. Lo que no se cumple es que siga siendo minoría: con un 45 % ya no puedo asegurarlo.',
         learned: 'Que ganara en uno de cada cuatro mundos era una foto a mitad de camino. Funciona como un trinquete: cuesta que la mezcla entre en un mundo, pero una vez dentro rara vez sale. Al acabar todavía ganaba más de lo que perdía, así que no sé dónde se para.',
       },
+      {
+        id: '154-si-ser-danino-cuesta', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Sigue ganando la mezcla si ser dañino cuesta?',
+        prediction: 'No. Si a los parásitos les acorta la vida ser agresivos, la mezcla acabaría teniendo muchos menos mundos, por debajo del 15 %, y con el tiempo no avanzaría como lo hace cuando les sale gratis.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
