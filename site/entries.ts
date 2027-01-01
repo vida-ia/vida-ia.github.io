@@ -1289,6 +1289,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí. Con la misma cantidad de mezcla, si la pareja es el más cercano los parásitos matan 2,5 veces más cuando se mezclan en tres de cada diez crías, y 1,8 veces más cuando lo hacen en todas.',
         learned: 'Con quién te mezclas importa, no solo cuánto. Los vecinos comparten el 59 % de las instrucciones y dos cualesquiera el 30 %. Falta probar que sea por ese parecido.',
       },
+      {
+        id: '167-por-parecerse', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Protege menos porque se parecen?',
+        prediction: 'Sí. Con parejas de cualquier sitio, los parásitos matarían más si cada uno se queda con el más parecido de tres que encuentra, y menos si se queda con el menos parecido.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
