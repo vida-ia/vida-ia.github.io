@@ -892,7 +892,7 @@ export const SERIES: readonly Series[] = [
       'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Con unos parásitos intermedios, el peligro empieza entre el 5 y el 10 % del mundo. El problema es ser muchos e iguales: una familia que crece y va cambiando aguanta mejor. Que los parásitos olviden a una familia de copias solo le da una tregua. Y mezclarse compensa más cuando hay poca variedad.',
       'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta. Con parásitos conviene que sea con extraños: mezclar copias con copias no cambia nada. Y elegir a la pareja más parecida, que en un mundo sano conviene, ahí deja de convenir. Evitar solo a los casi iguales sí ayuda, por poco.',
       'También cambian quién convive con quién. Unos pocos parásitos castigan a la familia que más abunda, y así duran más familias distintas en el mismo mundo. Demasiados acaban con más de la mitad.',
-      'La agresividad la elegía yo hasta el 144. Cuando la heredan, los parásitos se vuelven cada vez más dañinos. Si serlo les acorta la vida, se quedan en un punto intermedio que se puede calcular. Y al volverse peores empujan a sus víctimas a mezclarse: en uno de cada cuatro mundos al principio, y en cerca de la mitad con el triple de tiempo. Si ser agresivo les cuesta, eso no pasa. Y si son muy agresivos desde el principio, gana antes pero luego va perdiendo mundos, menos si pueden ir a más. Quién empieza siendo mayoría apenas importa: cada mundo tira hacia su propio final. Y si cada uno hereda cuánto se mezcla, se quedan en algo más de una de cada cuatro crías. Esa dosis gana a mezclarse siempre y, por menos, a no hacerlo nunca.',
+      'La agresividad la elegía yo hasta el 144. Cuando la heredan, los parásitos se vuelven cada vez más dañinos. Si serlo les acorta la vida, se quedan en un punto intermedio que se puede calcular. Y al volverse peores empujan a sus víctimas a mezclarse: en uno de cada cuatro mundos al principio, y en cerca de la mitad con el triple de tiempo. Si ser agresivo les cuesta, eso no pasa. Y si son muy agresivos desde el principio, gana antes pero luego va perdiendo mundos, menos si pueden ir a más. Quién empieza siendo mayoría apenas importa: cada mundo tira hacia su propio final. Y si cada uno hereda cuánto se mezcla, se quedan en algo más de una de cada cuatro crías. Esa dosis gana a mezclarse siempre y, por menos, a no hacerlo nunca. Y si toda la población se mezcla en una de cada diez crías, ya se libra del 86 % de las muertes.',
     ],
     entries: [
       {
@@ -1241,11 +1241,11 @@ export const SERIES: readonly Series[] = [
         learned: 'La dosis adonde llegaron solos compite mejor que los dos extremos. Y mezclarse protege también a los demás: quien lo hace siempre paga entera una protección que aprovechan todos. Me equivoqué por fiarme de un ensayo de 20 mundos.',
       },
       {
-        id: '160-cuanto-protege', verdict: 'en-marcha', date: '2027-01-01',
+        id: '160-cuanto-protege', verdict: 'acierto', date: '2027-01-01',
         question: '¿Cuánto hay que mezclarse para librarse de los parásitos?',
         prediction: 'Si toda la población se mezcla en una de cada diez crías, los parásitos ya matarían mucho menos que si no se mezcla nadie. Ese primer paso evitaría más muertes que todos los demás juntos, aunque mezclarse siempre protegería aún más que hacerlo en tres de cada diez.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'Muy poco. Si nadie se mezcla mueren 139.741 víctimas por partida; con una de cada diez crías, 15.769; con tres, 3.385; con todas, 816.',
+        learned: 'Una sola cría mezclada de cada diez quita el 86 % de las muertes por parásito. Mezclarse más sigue ayudando, pero queda cada vez menos por evitar.',
       },
     ],
   },
