@@ -2642,6 +2642,21 @@
    "data": [
     "datos/153-results.json"
    ]
+  },
+  {
+   "number": "154",
+   "series": "Convivir con parásitos",
+   "question": "¿Sigue ganando la mezcla si ser dañino cuesta?",
+   "prediction": "No. Si a los parásitos les acorta la vida ser agresivos, la mezcla acabaría teniendo muchos menos mundos, por debajo del 15 %, y con el tiempo no avanzaría como lo hace cuando les sale gratis.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/154/",
+   "report": "informes/154.md",
+   "data": []
   }
  ]
 }
