@@ -2886,15 +2886,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Le sale a cuenta elegir al distinto?",
    "prediction": "No. Aunque proteja a todos, quien se mezcla con el menos parecido de tres perdería sitio frente a quien no elige. Con parásitos perdería menos que sin ellos.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "No. Empezando a la mitad, a los 3.000 ticks quienes buscan al distinto son el 26 % con parásitos y el 18 % sin ellos. A los 24.000 casi no quedan.",
+   "learned": "Lo que protege a todos lo paga quien lo hace. Los parásitos hacen que salga menos caro, pero no que compense.",
+   "verdict": "acierto",
    "date": "2027-01-01",
    "absence": false,
    "corrected": null,
    "page": "experimentos/168/",
    "report": "informes/168.md",
-   "data": []
+   "data": [
+    "datos/168-results.json"
+   ]
   }
  ]
 }

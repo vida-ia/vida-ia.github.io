@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Le sale a cuenta elegir al distinto? Experimento 168 de vidaIA</title>
-  <meta name="description" content="Predije: No. Aunque proteja a todos, quien se mezcla con el menos parecido de tres perdería sitio frente a quien no elige. Con parásitos perdería menos que sin ellos. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: No. Aunque proteja a todos, quien se mezcla con el menos parecido de tres perdería sitio frente a quien no elige. Con parásitos perdería menos que sin ellos. Salió: No. Empezando a la mitad, a los 3.000 ticks quienes buscan al distinto son el 26 % con parásitos y el 18 % sin ellos. A los 24.000 casi no quedan.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Le sale a cuenta elegir al distinto? Experimento 168 de vidaIA">
-  <meta property="og:description" content="Predije: No. Aunque proteja a todos, quien se mezcla con el menos parecido de tres perdería sitio frente a quien no elige. Con parásitos perdería menos que sin ellos. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: No. Aunque proteja a todos, quien se mezcla con el menos parecido de tres perdería sitio frente a quien no elige. Con parásitos perdería menos que sin ellos. Salió: No. Empezando a la mitad, a los 3.000 ticks quienes buscan al distinto son el 26 % con parásitos y el 18 % sin ellos. A los 24.000 casi no quedan.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/168/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 168</p>
 <h1>¿Le sale a cuenta elegir al distinto?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-01">1 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-01">1 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>No. Aunque proteja a todos, quien se mezcla con el menos parecido de tres perdería sitio frente a quien no elige. Con parásitos perdería menos que sin ellos.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>No. Empezando a la mitad, a los 3.000 ticks quienes buscan al distinto son el 26 % con parásitos y el 18 % sin ellos. A los 24.000 casi no quedan.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Lo que protege a todos lo paga quien lo hace. Los parásitos hacen que salga menos caro, pero no que compense.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/168.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/168.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/168-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Si todos se mezclan con el menos parecido de tres que encuentran, los parásitos matan casi la mitad (167). Pero lo que protege a todos puede no convenir a quien lo hace. <strong>En un mundo con las dos costumbres, ¿quién se queda con el sitio: quien busca al distinto o quien se mezcla con el primero que encuentra?</strong></p>
@@ -83,6 +83,29 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 168001 168120 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/168-quien-paga-la-proteccion/run.ts
 node experiments/168-quien-paga-la-proteccion/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-01 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 119 de los 120 mundos; pedía 90. <strong>Control positivo:</strong> sin parásitos, a los 1.000 ticks, los que buscan al distinto son menos de la mitad en 111 de 119 mundos, p = 3e-24.</p>
+<ol>
+<li><strong>Con parásitos, ¿le sale a cuenta? No.</strong> A los 3.000 ticks son el 26 % de los vivos, 24 puntos por debajo de la mitad, con un intervalo del 95 % de 20 a 27, p = 0,00005. Solo pasan de la mitad en 15 de 119 mundos. Predicción cumplida.</li>
+<li><strong>¿Ayudan los parásitos? Sí.</strong> Son 8 puntos más que en el mundo sin ellos, de 4 a 12, p = 0,0001. Predicción cumplida.</li>
+</ol>
+<p>Parte de los vivos que busca al distinto:</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Ticks</th><th scope="col">1.000</th><th scope="col">3.000</th><th scope="col">8.000</th><th scope="col">24.000</th></tr></thead>
+<tbody>
+<tr><td>Con parásitos</td><td>39 %</td><td><strong>26 %</strong></td><td>16 %</td><td>9 %</td></tr>
+<tr><td>Sin parásitos</td><td>34 %</td><td><strong>18 %</strong></td><td>6 %</td><td>1 %</td></tr>
+</tbody></table></div>
+<p><strong>El ensayo exageraba la ayuda de los parásitos:</strong> allí eran 18 puntos y son 8.</p>
+<h3>Conclusión</h3>
+<p><strong>Lo que protege a todos lo paga quien lo hace.</strong> Si todos buscaran al distinto, los parásitos matarían casi la mitad (167). Pero quien lo hace en un mundo mezclado va perdiendo el sitio, y a los 24.000 ticks casi no queda.</p>
+<p><strong>Los parásitos hacen que salga menos caro, no que compense.</strong> Parte de la protección les llega también a los que no eligen, que no pagan nada.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Por qué sale caro. Lo más sencillo es que los hijos de padres muy distintos funcionen peor, y se puede medir.</li>
+<li>Cuánta protección reciben los que no eligen. Que les llegue es lo que supongo, porque los parásitos son los mismos para todos.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../167/"><span>Anterior</span>¿Protege menos porque se parecen?</a><span></span></nav>

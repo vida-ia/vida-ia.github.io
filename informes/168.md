@@ -61,3 +61,32 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 168001 168120 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/168-quien-paga-la-proteccion/run.ts
 node experiments/168-quien-paga-la-proteccion/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 119 de los 120 mundos; pedía 90. **Control positivo:** sin parásitos, a los 1.000 ticks, los que buscan al distinto son menos de la mitad en 111 de 119 mundos, p = 3e-24.
+
+1. **Con parásitos, ¿le sale a cuenta? No.** A los 3.000 ticks son el 26 % de los vivos, 24 puntos por debajo de la mitad, con un intervalo del 95 % de 20 a 27, p = 0,00005. Solo pasan de la mitad en 15 de 119 mundos. Predicción cumplida.
+2. **¿Ayudan los parásitos? Sí.** Son 8 puntos más que en el mundo sin ellos, de 4 a 12, p = 0,0001. Predicción cumplida.
+
+Parte de los vivos que busca al distinto:
+
+| Ticks | 1.000 | 3.000 | 8.000 | 24.000 |
+|---|---|---|---|---|
+| Con parásitos | 39 % | **26 %** | 16 % | 9 % |
+| Sin parásitos | 34 % | **18 %** | 6 % | 1 % |
+
+**El ensayo exageraba la ayuda de los parásitos:** allí eran 18 puntos y son 8.
+
+## Conclusión
+
+**Lo que protege a todos lo paga quien lo hace.** Si todos buscaran al distinto, los parásitos matarían casi la mitad (167). Pero quien lo hace en un mundo mezclado va perdiendo el sitio, y a los 24.000 ticks casi no queda.
+
+**Los parásitos hacen que salga menos caro, no que compense.** Parte de la protección les llega también a los que no eligen, que no pagan nada.
+
+**Lo que no prueba:**
+
+- Por qué sale caro. Lo más sencillo es que los hijos de padres muy distintos funcionen peor, y se puede medir.
+- Cuánta protección reciben los que no eligen. Que les llegue es lo que supongo, porque los parásitos son los mismos para todos.
