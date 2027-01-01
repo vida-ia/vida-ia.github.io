@@ -2665,15 +2665,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Tienen que empeorar poco a poco los parásitos?",
    "prediction": "Para que la mezcla siga avanzando, sí. Con parásitos muy agresivos desde el principio tendría más mundos al empezar. Pero desde ahí avanzaría más con los que empiezan flojos y van empeorando.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Para ganar mundos no, para conservarlos parece que sí. Con parásitos malos desde el principio la mezcla tiene 138 de 235 mundos enseguida y baja a 102. Con los que empeoran poco a poco empieza en 26 y sube a 104.",
+   "learned": "Que sean agresivos basta para que la mezcla gane un mundo. Pero si no siguen empeorando, va perdiendo terreno. Al final las dos líneas se cruzan, y no sé qué pasa después.",
+   "verdict": "acierto",
    "date": "2027-01-01",
    "absence": false,
    "corrected": null,
    "page": "experimentos/155/",
    "report": "informes/155.md",
-   "data": []
+   "data": [
+    "datos/155-results.json"
+   ]
   }
  ]
 }

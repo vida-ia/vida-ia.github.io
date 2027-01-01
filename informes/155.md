@@ -63,3 +63,36 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 155001 155240 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/155-malos-desde-el-principio/run.ts
 node experiments/155-malos-desde-el-principio/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la mañana del 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 235 de los 240 mundos; pedía 200. **Control positivo:** en el primer tramo matan más los malos desde el principio en 159 de 235 mundos, p = 7e-8.
+
+1. **¿Ayudan antes los malos desde el principio? Sí.** En el primer tramo la mezcla tiene 138 mundos con ellos y 26 con los que evolucionan. De los 118 que tiene con un solo tipo, 115 son con los malos, p = 2e-30. Predicción cumplida.
+2. **¿Avanza más con los que evolucionan? Sí.** Entre el primer tramo y el último le va distinto en 112 mundos, y en 107 le va mejor con los que evolucionan, p = 5e-26. Predicción cumplida.
+
+| Mundos de la mezcla, de 235 | 8.000 ticks | 24.000 | 40.000 | 56.000 | 72.000 |
+|---|---|---|---|---|---|
+| Evolucionan | 26 | 65 | 89 | 95 | **104** |
+| Malos desde el principio | 138 | 120 | 115 | 109 | **102** |
+
+**Lo que miraba sin predicción:**
+
+- **Con los malos desde el principio la mezcla pierde mundos.** Del primer tramo al último gana 7 y pierde 43, p = 2e-7. Con los que evolucionan gana 78 y no pierde ninguno.
+- **Al final no veo diferencia:** 104 contra 102. De los 60 mundos que tiene con un solo tipo, 31 son con los que evolucionan, p = 0,90. No es una prueba de que sean iguales: con estos mundos no descarto una diferencia de unos 6 puntos.
+
+**Un detalle de los datos:** el `brood` de los malos es el número que heredan, que con ellos no hace nada. Dejan siempre 20 crías, aunque ahí ponga 3 o 4.
+
+## Conclusión
+
+**Con parásitos muy agresivos la mezcla gana enseguida, sin esperar a que empeoren, pero luego va perdiendo terreno.** Con los que empeoran poco a poco tarda más, y lo que gana lo conserva casi siempre.
+
+**Corrige en parte lo que dije en el 154.** Allí concluí que hacía falta que no pararan de empeorar. Para ganar un mundo no hace falta: basta con que sean agresivos. Para conservarlo parece que sí ayuda.
+
+**Lo que no prueba:**
+
+- Qué pasa después. A los 72.000 ticks una línea sube y la otra baja, y se están cruzando. Pueden separarse o quedarse las dos ahí.
+- Por qué pierde mundos con los malos. Parte puede ser que quien tiene más mundos tiene más que perder.
+- Que lo que cuente sea ir empeorando y no lo malos que son en cada momento: los que evolucionan acaban dejando 24 crías, más de 20.

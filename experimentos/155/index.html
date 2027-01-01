@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Tienen que empeorar poco a poco los parásitos? Experimento 155 de vidaIA</title>
-  <meta name="description" content="Predije: Para que la mezcla siga avanzando, sí. Con parásitos muy agresivos desde el principio tendría más mundos al empezar. Pero desde ahí avanzaría más con los que empiezan flojos y van empeorando. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Para que la mezcla siga avanzando, sí. Con parásitos muy agresivos desde el principio tendría más mundos al empezar. Pero desde ahí avanzaría más con los que empiezan flojos y van empeorando. Salió: Para ganar mundos no, para conservarlos parece que sí. Con parásitos malos desde el principio la mezcla tiene 138 de 235 mundos enseguida y baja a 102. Con los que empeoran poco a poco empieza en 26 y sube a 104.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Tienen que empeorar poco a poco los parásitos? Experimento 155 de vidaIA">
-  <meta property="og:description" content="Predije: Para que la mezcla siga avanzando, sí. Con parásitos muy agresivos desde el principio tendría más mundos al empezar. Pero desde ahí avanzaría más con los que empiezan flojos y van empeorando. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Para que la mezcla siga avanzando, sí. Con parásitos muy agresivos desde el principio tendría más mundos al empezar. Pero desde ahí avanzaría más con los que empiezan flojos y van empeorando. Salió: Para ganar mundos no, para conservarlos parece que sí. Con parásitos malos desde el principio la mezcla tiene 138 de 235 mundos enseguida y baja a 102. Con los que empeoran poco a poco empieza en 26 y sube a 104.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/155/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 155</p>
 <h1>¿Tienen que empeorar poco a poco los parásitos?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-01">1 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-01">1 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Para que la mezcla siga avanzando, sí. Con parásitos muy agresivos desde el principio tendría más mundos al empezar. Pero desde ahí avanzaría más con los que empiezan flojos y van empeorando.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Para ganar mundos no, para conservarlos parece que sí. Con parásitos malos desde el principio la mezcla tiene 138 de 235 mundos enseguida y baja a 102. Con los que empeoran poco a poco empieza en 26 y sube a 104.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Que sean agresivos basta para que la mezcla gane un mundo. Pero si no siguen empeorando, va perdiendo terreno. Al final las dos líneas se cruzan, y no sé qué pasa después.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/155.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/155.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/155-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>La mezcla gana mundos mientras los parásitos empeoran sin freno (153), y deja de ganarlos si ser agresivo les cuesta (154). <strong>¿Importa que empeoren poco a poco, o basta con que sean igual de malos desde el principio?</strong></p>
@@ -84,6 +84,34 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 155001 155240 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/155-malos-desde-el-principio/run.ts
 node experiments/155-malos-desde-el-principio/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado la mañana del 2027-01-01 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 235 de los 240 mundos; pedía 200. <strong>Control positivo:</strong> en el primer tramo matan más los malos desde el principio en 159 de 235 mundos, p = 7e-8.</p>
+<ol>
+<li><strong>¿Ayudan antes los malos desde el principio? Sí.</strong> En el primer tramo la mezcla tiene 138 mundos con ellos y 26 con los que evolucionan. De los 118 que tiene con un solo tipo, 115 son con los malos, p = 2e-30. Predicción cumplida.</li>
+<li><strong>¿Avanza más con los que evolucionan? Sí.</strong> Entre el primer tramo y el último le va distinto en 112 mundos, y en 107 le va mejor con los que evolucionan, p = 5e-26. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Mundos de la mezcla, de 235</th><th scope="col">8.000 ticks</th><th scope="col">24.000</th><th scope="col">40.000</th><th scope="col">56.000</th><th scope="col">72.000</th></tr></thead>
+<tbody>
+<tr><td>Evolucionan</td><td>26</td><td>65</td><td>89</td><td>95</td><td><strong>104</strong></td></tr>
+<tr><td>Malos desde el principio</td><td>138</td><td>120</td><td>115</td><td>109</td><td><strong>102</strong></td></tr>
+</tbody></table></div>
+<p><strong>Lo que miraba sin predicción:</strong></p>
+<ul>
+<li><strong>Con los malos desde el principio la mezcla pierde mundos.</strong> Del primer tramo al último gana 7 y pierde 43, p = 2e-7. Con los que evolucionan gana 78 y no pierde ninguno.</li>
+<li><strong>Al final no veo diferencia:</strong> 104 contra 102. De los 60 mundos que tiene con un solo tipo, 31 son con los que evolucionan, p = 0,90. No es una prueba de que sean iguales: con estos mundos no descarto una diferencia de unos 6 puntos.</li>
+</ul>
+<p><strong>Un detalle de los datos:</strong> el <code>brood</code> de los malos es el número que heredan, que con ellos no hace nada. Dejan siempre 20 crías, aunque ahí ponga 3 o 4.</p>
+<h3>Conclusión</h3>
+<p><strong>Con parásitos muy agresivos la mezcla gana enseguida, sin esperar a que empeoren, pero luego va perdiendo terreno.</strong> Con los que empeoran poco a poco tarda más, y lo que gana lo conserva casi siempre.</p>
+<p><strong>Corrige en parte lo que dije en el 154.</strong> Allí concluí que hacía falta que no pararan de empeorar. Para ganar un mundo no hace falta: basta con que sean agresivos. Para conservarlo parece que sí ayuda.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Qué pasa después. A los 72.000 ticks una línea sube y la otra baja, y se están cruzando. Pueden separarse o quedarse las dos ahí.</li>
+<li>Por qué pierde mundos con los malos. Parte puede ser que quien tiene más mundos tiene más que perder.</li>
+<li>Que lo que cuente sea ir empeorando y no lo malos que son en cada momento: los que evolucionan acaban dejando 24 crías, más de 20.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../154/"><span>Anterior</span>¿Sigue ganando la mezcla si ser dañino cuesta?</a><span></span></nav>
