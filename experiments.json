@@ -3005,15 +3005,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Le conviene a una madre mandar lejos a sus crías?",
    "prediction": "Sí. En un mundo compartido, la mitad que manda lejos a sus crías ganaría sitio con parásitos de barrio y también sin ellos. Los parásitos solo añadirían un poco.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Sí. Empezando a la mitad, a los 250 ticks son el 73 % de los vivos con parásitos de barrio y el 68 % sin ellos. Los parásitos añaden 4,7 puntos.",
+   "learned": "Es la primera costumbre de esta serie que protege a todos y además conviene claramente a quien la tiene. Pero conviene sobre todo por otra razón, que también está sin parásitos.",
+   "verdict": "acierto",
    "date": "2027-01-02",
    "absence": false,
    "corrected": null,
    "page": "experimentos/175/",
    "report": "informes/175.md",
-   "data": []
+   "data": [
+    "datos/175-results.json"
+   ]
   }
  ]
 }
