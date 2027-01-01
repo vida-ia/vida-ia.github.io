@@ -1338,6 +1338,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí. De 300 poblaciones se extinguen 156 si las crías del parásito nacen donde murió la víctima, y solo 1 si nacen lejos aunque se muevan igual de poco. Con parásitos que caen en cualquier sitio, 5.',
         learned: 'El peligro está en dónde nacen, no en moverse poco. Falta saber si es porque allí está la familia de la víctima o porque nacen muchos juntos.',
       },
+      {
+        id: '174-crias-que-se-van-lejos', verdict: 'en-marcha', date: '2027-01-01',
+        question: '¿Se salvan las víctimas si sus crías nacen lejos?',
+        prediction: 'Sí, pero no gratis. Con parásitos de barrio se extinguirían menos poblaciones si las crías nacen lejos de su madre. Y en los mundos donde aguantan las dos, morirían más víctimas naciendo lejos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

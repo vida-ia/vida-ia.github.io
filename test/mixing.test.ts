@@ -419,3 +419,41 @@ test('with a dose of its own, a parent mixes that share of its births and its ch
   assert.deepEqual(new Set(births(10, 1).map((b) => b.dose)), new Set([9, 10]));
   assert.deepEqual(new Set(births(undefined, 1).map((b) => b.dose)), new Set([undefined]));
 });
+
+test('with bornAnywhere the young appear in any free cell, only if there was room next to the mother, and nothing else changes at birth', () => {
+  const run = (bornAnywhere: true | undefined) => seeds.flatMap((seed) => {
+    const world = new World({ ...withoutMutation(parseConfig(baseline)), bornAnywhere }, seed, [ANCESTOR]);
+    while (world.totals.births === 0 && world.tick < 2_000) world.step();
+    const all = world.organisms();
+    const child = all.find((o) => o.parentId !== null);
+    if (!child) return [];
+    assert.equal(new Set(all.map((o) => o.cell)).size, all.length);
+    assert.equal(world.organismAt(child.cell), child);
+    assert.deepEqual(child.genome, ANCESTOR);
+    return [{ child, mother: all.find((o) => o.id === child.parentId) }];
+  });
+  const beside = (births: ReturnType<typeof run>) => births.filter(({ child, mother }) => {
+    if (!mother) return false;
+    const size = baseline.width;
+    const away = (a: number, b: number) => Math.min(Math.abs(a - b), size - Math.abs(a - b));
+    return away(child.cell % size, mother.cell % size) + away(Math.floor(child.cell / size), Math.floor(mother.cell / size)) <= 2;
+  }).length;
+  const near = run(undefined);
+  const far = run(true);
+  assert.ok(near.length > 250);
+  assert.equal(far.length, near.length);
+  assert.ok(beside(near) > 250, String(beside(near)));
+  assert.ok(beside(far) < 10, String(beside(far)));
+  // Surrounded, it has no young, although there are free cells.
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 9, height: 9, packetsPerTick: 0, bornAnywhere: true as const };
+  const program: Genome = Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(0)]);
+  const born = (around: number[]) => {
+    const world = new World(quiet, 1, []);
+    const parent = world.place(program, 40, 200, 0);
+    for (const cell of around) world.place(new Uint8Array(30), cell, 200, 0);
+    world.act(parent);
+    return world.totals.births;
+  };
+  assert.equal(born([]), 1);
+  assert.equal(born([31, 39, 41, 49]), 0);
+});
