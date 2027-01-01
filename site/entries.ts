@@ -892,7 +892,7 @@ export const SERIES: readonly Series[] = [
       'Y aprenden de los que abundan. Por eso ser raro protege: el mismo programa sale adelante cuando hay pocas copias y casi desaparece cuando hay muchas. Con unos parásitos intermedios, el peligro empieza entre el 5 y el 10 % del mundo. El problema es ser muchos e iguales: una familia que crece y va cambiando aguanta mejor. Que los parásitos olviden a una familia de copias solo le da una tregua. Y mezclarse compensa más cuando hay poca variedad.',
       'Pero no basta con salir distinto. Cambiar las mismas instrucciones al azar ayuda algo contra los parásitos y rompe demasiado. La mezcla toma trozos que ya funcionan en otro, y por eso le sale a cuenta. Con parásitos conviene que sea con extraños: mezclar copias con copias no cambia nada. Y elegir a la pareja más parecida, que en un mundo sano conviene, ahí deja de convenir. Evitar solo a los casi iguales sí ayuda, por poco.',
       'También cambian quién convive con quién. Unos pocos parásitos castigan a la familia que más abunda, y así duran más familias distintas en el mismo mundo. Demasiados acaban con más de la mitad.',
-      'La agresividad la elegía yo hasta el 144. Cuando la heredan, los parásitos se vuelven cada vez más dañinos. Si serlo les acorta la vida, se quedan en un punto intermedio que se puede calcular. Y al volverse peores empujan a sus víctimas a mezclarse: en uno de cada cuatro mundos al principio, y en casi la mitad con el triple de tiempo.',
+      'La agresividad la elegía yo hasta el 144. Cuando la heredan, los parásitos se vuelven cada vez más dañinos. Si serlo les acorta la vida, se quedan en un punto intermedio que se puede calcular. Y al volverse peores empujan a sus víctimas a mezclarse: en uno de cada cuatro mundos al principio, y en cerca de la mitad con el triple de tiempo. Si ser agresivo les cuesta, eso no pasa.',
     ],
     entries: [
       {
@@ -1199,11 +1199,11 @@ export const SERIES: readonly Series[] = [
         learned: 'Que ganara en uno de cada cuatro mundos era una foto a mitad de camino. Funciona como un trinquete: cuesta que la mezcla entre en un mundo, pero una vez dentro rara vez sale. Al acabar todavía ganaba más de lo que perdía, así que no sé dónde se para.',
       },
       {
-        id: '154-si-ser-danino-cuesta', verdict: 'en-marcha', date: '2027-01-01',
+        id: '154-si-ser-danino-cuesta', verdict: 'acierto', date: '2027-01-01',
         question: '¿Sigue ganando la mezcla si ser dañino cuesta?',
         prediction: 'No. Si a los parásitos les acorta la vida ser agresivos, la mezcla acabaría teniendo muchos menos mundos, por debajo del 15 %, y con el tiempo no avanzaría como lo hace cuando les sale gratis.',
-        result: 'Todavía calculando.',
-        learned: 'Pendiente.',
+        result: 'No, las tres cosas se cumplen. Al final la mezcla tiene 124 de 240 mundos cuando ser agresivo sale gratis y 12 cuando cuesta. Y con precio, de los 15 que tenía a mitad de camino conserva 6.',
+        learned: 'La mezcla no avanza porque pase el tiempo, sino porque los parásitos no paran de empeorar. En cuanto tienen una razón para frenar, tener un solo padre vuelve a salir mejor.',
       },
     ],
   },

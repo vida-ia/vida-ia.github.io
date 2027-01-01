@@ -62,3 +62,34 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`. Son 240 mundos p
 seq 154001 154240 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/154-si-ser-danino-cuesta/run.ts
 node experiments/154-si-ser-danino-cuesta/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado la mañana del 2027-01-01 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 240 mundos; pedía 200. **Control positivo:** los parásitos con precio acaban dejando menos crías en 239 de 240, 6 contra 24 en la mediana.
+
+1. **¿Gana menos mundos con precio? Sí.** De los 116 mundos que la mezcla tiene al final con un solo tipo de parásito, 114 son con los gratis, p = 2e-31. Predicción cumplida.
+2. **¿Se queda en pocos? Sí.** Con precio tiene 12 mundos de 240, un 5 %, p = 8e-7. Predicción cumplida.
+3. **¿Deja de avanzar? Sí.** Entre los 24.000 y los 72.000 ticks le va distinto en 59 mundos, y en 51 le va mejor con los gratis, p = 9e-9. Predicción cumplida.
+
+| Mundos de la mezcla | 8.000 ticks | 24.000 | 40.000 | 56.000 | 72.000 |
+|---|---|---|---|---|---|
+| Gratis | 30 | 84 | 96 | 118 | **124** |
+| Con precio | 15 | 15 | 13 | 9 | **12** |
+
+**Secundaria, sin umbral. Con precio no hay trinquete:** de los 15 mundos que tenía a los 24.000 ticks conserva 6. Con los gratis conserva 81 de 84.
+
+**Lo del 153 se repite** en mundos nuevos: con los gratis la mezcla acaba teniendo 124 de 240, un 52 %. Allí fue un 45 %.
+
+## Conclusión
+
+**La mezcla no avanza porque pase el tiempo, sino porque los parásitos no paran de empeorar.** Si ser agresivo les cuesta, se quedan en unas 6 crías, y mezclarse vuelve a ser cosa de unos pocos mundos.
+
+**Lo que mantiene el sexo en estos mundos es una carrera que no se acaba.** En cuanto los parásitos tienen una razón para frenar, tener un solo padre vuelve a salir mejor.
+
+**Lo que no prueba:**
+
+- Si importa que los parásitos sean **cada vez** peores, o basta con que sean muy agresivos.
+- Si es por ser más mansos o por ser menos. Con precio quedan unos 500 parásitos y gratis unos 7.800.
+- Qué pasa con otros precios.
