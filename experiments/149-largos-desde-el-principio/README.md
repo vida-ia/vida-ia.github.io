@@ -99,6 +99,6 @@ Ejecutado la noche del 2026-12-31 en GitHub Actions. Datos en `results.json`.
 
 **Lo que no prueba:**
 
-- Que la mezcla pierda **porque** faltan parásitos. Las dos cosas van juntas; no las he separado.
+- Que la mezcla pierda **porque** faltan parásitos. Las dos cosas van juntas; no las he separado. **Añadido después:** el 150 las separa, y la mezcla vuelve al devolver la fuerza a los parásitos.
 - Que pase con parásitos que miren solo una parte del programa.
 - Dónde está el límite. Solo he probado un relleno.
