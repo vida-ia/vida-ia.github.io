@@ -2710,6 +2710,21 @@
    "data": [
     "datos/157-results.json"
    ]
+  },
+  {
+   "number": "158",
+   "series": "Convivir con parásitos",
+   "question": "¿Cuánto se mezclan si pueden elegir?",
+   "prediction": "Si cada programa hereda en cuántas crías se mezcla, con parásitos se mezclarían más que sin ellos, pero en menos de la mitad de las crías. Y cuanto más largos sean los programas, menos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-01",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/158/",
+   "report": "informes/158.md",
+   "data": []
   }
  ]
 }

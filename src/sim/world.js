@@ -18,6 +18,8 @@ import { Rng } from './rng.js';
                  
                                                                                                                          
                  
+                                                                                                            
+                
  
 
                          
@@ -270,6 +272,10 @@ export class World {
     if (this.config.amongRate && this.rng.chance(this.config.amongRate)) {
       child.among = Math.max(1, (child.among ?? this.config.mixAmong ?? 1) + (this.rng.chance(1 / 2) ? 1 : -1));
     }
+    if (organism.dose !== undefined) {
+      child.dose = organism.dose;
+      if (this.config.doseRate && this.rng.chance(this.config.doseRate)) child.dose = Math.min(10, Math.max(0, child.dose + (this.rng.chance(1 / 2) ? 1 : -1)));
+    }
     if (this.config.mixAnywhere === 'breeders') this.#breeders[this.totals.births % REMEMBERED] = organism;
     this.totals.births++;
   }
@@ -339,7 +345,8 @@ export class World {
   /** What a child receives before mutating. It looks for a partner only once, and there may be none. */
   #inherited(parent          )                                     {
     const odd = parent.founder % 2 === 1;
-    const rate = odd ? (this.config.oddMixRate ?? this.config.mixRate) : this.config.mixRate;
+    const common = odd ? (this.config.oddMixRate ?? this.config.mixRate) : this.config.mixRate;
+    const rate = parent.dose !== undefined ? parent.dose / 10 : common;
     if (!rate || (this.config.mixOnly && odd) || !this.rng.chance(rate)) return parent;
     const partner = this.#partner(parent);
     if (!partner || partner === parent) return parent;
