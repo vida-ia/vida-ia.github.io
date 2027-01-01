@@ -2801,15 +2801,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Y si se mezclan los parásitos?",
    "prediction": "Si sus víctimas no se mezclan, a los parásitos les perjudicaría hacerlo: los que se mezclan serían menos de la mitad. Si las víctimas se mezclan, habría más parásitos que también lo hacen.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "No les sirve. Compitiendo en el mismo mundo, los parásitos que se mezclan acaban siendo el 11 % si sus víctimas no lo hacen, y el 34 % si lo hacen. Si diera igual serían la mitad.",
+   "learned": "La misma jugada vale para la víctima y no para el parásito. A una le conviene ser distinta; el otro necesita parecerse a alguien que esté vivo.",
+   "verdict": "acierto",
    "date": "2027-01-01",
    "absence": false,
    "corrected": null,
    "page": "experimentos/163/",
    "report": "informes/163.md",
-   "data": []
+   "data": [
+    "datos/163-results.json"
+   ]
   }
  ]
 }

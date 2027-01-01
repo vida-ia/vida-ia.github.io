@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Y si se mezclan los parásitos? Experimento 163 de vidaIA</title>
-  <meta name="description" content="Predije: Si sus víctimas no se mezclan, a los parásitos les perjudicaría hacerlo: los que se mezclan serían menos de la mitad. Si las víctimas se mezclan, habría más parásitos que también lo hacen. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Si sus víctimas no se mezclan, a los parásitos les perjudicaría hacerlo: los que se mezclan serían menos de la mitad. Si las víctimas se mezclan, habría más parásitos que también lo hacen. Salió: No les sirve. Compitiendo en el mismo mundo, los parásitos que se mezclan acaban siendo el 11 % si sus víctimas no lo hacen, y el 34 % si lo hacen. Si diera igual serían la mitad.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Y si se mezclan los parásitos? Experimento 163 de vidaIA">
-  <meta property="og:description" content="Predije: Si sus víctimas no se mezclan, a los parásitos les perjudicaría hacerlo: los que se mezclan serían menos de la mitad. Si las víctimas se mezclan, habría más parásitos que también lo hacen. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Si sus víctimas no se mezclan, a los parásitos les perjudicaría hacerlo: los que se mezclan serían menos de la mitad. Si las víctimas se mezclan, habría más parásitos que también lo hacen. Salió: No les sirve. Compitiendo en el mismo mundo, los parásitos que se mezclan acaban siendo el 11 % si sus víctimas no lo hacen, y el 34 % si lo hacen. Si diera igual serían la mitad.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/163/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 163</p>
 <h1>¿Y si se mezclan los parásitos?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-01">1 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-01">1 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Si sus víctimas no se mezclan, a los parásitos les perjudicaría hacerlo: los que se mezclan serían menos de la mitad. Si las víctimas se mezclan, habría más parásitos que también lo hacen.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>No les sirve. Compitiendo en el mismo mundo, los parásitos que se mezclan acaban siendo el 11 % si sus víctimas no lo hacen, y el 34 % si lo hacen. Si diera igual serían la mitad.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>La misma jugada vale para la víctima y no para el parásito. A una le conviene ser distinta; el otro necesita parecerse a alguien que esté vivo.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/163.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/163.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/163-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Mezclarse protege a las víctimas porque los parásitos solo entran donde su programa encaja, y cada cría mezclada sale distinta (162). Pero los parásitos también podrían mezclarse entre ellos, y probar así combinaciones nuevas. <strong>¿Les conviene? ¿Depende de que sus víctimas se mezclen?</strong></p>
@@ -90,6 +90,28 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 163001 163120 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/163-parasitos-que-se-mezclan/run.ts
 node experiments/163-parasitos-que-se-mezclan/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-01 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 114 de los 120 mundos; pedía 90. <strong>Control positivo:</strong> los parásitos matan menos si las víctimas se mezclan en los 114 mundos.</p>
+<ol>
+<li><strong>¿Les perjudica mezclarse si las víctimas no lo hacen? Sí.</strong> Los que se mezclan son menos de la mitad en 112 de 114 mundos, p = 6e-31, y de media un 11 %. Predicción cumplida.</li>
+<li><strong>¿Cambia si las víctimas se mezclan? Sí.</strong> Entonces son 23 puntos más, con un intervalo del 95 % de 17 a 30, p = 0,00005. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Parásitos que se mezclan, de media</th><th scope="col">Mundos en que son más de la mitad</th></tr></thead>
+<tbody>
+<tr><td>Las víctimas no se mezclan</td><td><strong>11 %</strong></td><td>2 de 114</td></tr>
+<tr><td>Las víctimas se mezclan</td><td><strong>34 %</strong></td><td>36 de 114</td></tr>
+</tbody></table></div>
+<p><strong>Lo que miraba sin predicción: no les conviene en ningún caso.</strong> Con víctimas que se mezclan, los parásitos que también lo hacen se quedan 16 puntos por debajo de la mitad, con un intervalo de 9 a 22. En el ensayo salía justo la mitad, y no aposté por eso.</p>
+<h3>Conclusión</h3>
+<p><strong>Mezclarse no les sirve a los parásitos.</strong> Les perjudica mucho cuando sus víctimas son copias, y menos cuando se mezclan.</p>
+<p><strong>Parte de ese «menos» puede ser solo suerte.</strong> Con víctimas que se mezclan quedan unas decenas de parásitos, y con tan pocos el azar pesa más que la ventaja de unos u otros. Eso acerca el resultado a la mitad sin que mezclarse mejore nada.</p>
+<p><strong>La misma jugada vale para la víctima y no para el parásito.</strong> La víctima gana siendo distinta. El parásito necesita parecerse a alguien que esté vivo, y su programa ya es copia de uno. Cambiarle un trozo por el de otro parásito suele alejarlo de los dos. Esto último es lo que sospecho, no lo que he medido.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que no les sirva nunca. Solo he probado un grado de mezcla y un tipo de parásito, que además puede copiar a sus víctimas. Si no pudiera, mezclarse podría ser su forma de probar cosas nuevas.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../162/"><span>Anterior</span>¿Importa cuántos mueren, o quiénes?</a><span></span></nav>
