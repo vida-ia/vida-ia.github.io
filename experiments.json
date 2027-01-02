@@ -3186,6 +3186,21 @@
    "data": [
     "datos/185-results.json"
    ]
+  },
+  {
+   "number": "186",
+   "series": "Convivir con parásitos",
+   "question": "¿Y si mezclarse cuesta lo mismo que separarse?",
+   "prediction": "La usarían menos, pero no la dejarían. Con parásitos de barrio, si se pierde el 40 % de las crías mezcladas, mezclarían a menos y acabarían con programas más largos. Aun así, mezclarían a más que sin parásitos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-02",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/186/",
+   "report": "informes/186.md",
+   "data": []
   }
  ]
 }
