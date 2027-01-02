@@ -1387,6 +1387,13 @@ export const SERIES: readonly Series[] = [
         result: 'Casi nada. Empezando juntas acaban mandando lejos a 6,0 de cada 10 crías, y empezando separadas a 6,6. Era una distancia de 8. Solo el 29 % de las partidas acaba en medio.',
         learned: 'Hay dos finales y el comienzo solo inclina un poco la balanza. La pista es que deciden los programas: dos partidas con los mismos suelen acabar en el mismo lado.',
       },
+      {
+        id: '181-lo-llevan-los-programas', verdict: 'en-marcha', date: '2027-01-02',
+        question: '¿Llevan los programas dentro si sus familias acaban juntas o separadas?',
+        prediction: 'Sí. Si los programas que quedan al final vuelven a empezar con la costumbre repartida de nuevo, acabarían donde acabaron. Y más cerca que si se vuelve a empezar con los programas del principio.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
