@@ -113,6 +113,8 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 
 **Una defensa no hace innecesaria la otra.** Aunque todas las crías nazcan lejos, los que se mezclan se quedan con el 89 % de los vivos; naciendo al lado, con el 92 %. [176](../experimentos/176/)
 
+**Si separarse cuesta caro, lo sostienen los parásitos.** Cuando se pierde el 40 % de las crías que se mandan lejos, quienes lo hacen bajan de la mitad al 7 % en un mundo sano, y se quedan en el 49 % con parásitos de barrio. [177](../experimentos/177/)
+
 **Esa dosis compite mejor que los extremos.** Mezclarse en tres de cada diez crías acaba con el 73 % de los vivos contra quienes lo hacen siempre, y con el 57 % contra quienes no lo hacen nunca. [159](../experimentos/159/)
 
 **Un poco ya protege a casi todos.** Si toda la población se mezcla igual, los parásitos matan así: [160](../experimentos/160/)
