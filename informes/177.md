@@ -65,3 +65,40 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 177001 177170 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/177-lo-que-vale-separarse/run.ts
 node experiments/177-lo-que-vale-separarse/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-02 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 170 mundos; pedía 150.
+
+Con un 40 % de crías perdidas, a los 1.000 ticks:
+
+1. **Sin parásitos, ¿deja de convenir? Sí.** Quienes las mandan lejos son el 7,3 % de los vivos, con un intervalo del 95 % de 4,3 a 10,8, p = 0,00005. Solo pasan de la mitad en 12 de 170 mundos. Predicción cumplida.
+2. **¿Cambian algo los parásitos? Sí, mucho.** Son 42 puntos más con ellos, de 36 a 48, p = 0,00005. Pasa en 134 de 170 mundos. Predicción cumplida.
+
+**Lo que miraba sin predicción:** con parásitos son el 49,3 %, con un intervalo de 43,3 a 55,3. No ganan ni pierden a esa altura.
+
+Parte de los vivos que las manda lejos:
+
+| Crías perdidas | 20 % | 40 % | 60 % | 80 % |
+|---|---|---|---|---|
+| Con parásitos, 250 ticks | 46 % | 22 % | 7 % | 2 % |
+| Con parásitos, 1.000 ticks | 69 % | **49 %** | 25 % | 5 % |
+| Con parásitos, 3.000 ticks | 79 % | 59 % | 27 % | 4 % |
+| Sin parásitos, 1.000 ticks | 40 % | **7 %** | 1 % | 0 % |
+| Extinguidas con parásitos a los 1.000 ticks, de 340 | 2 | 6 | 46 | 90 |
+
+Sin parásitos no se extinguió ninguna partida. Quitando las extinguidas, el 49 % pasa a ser un 51 %: no cambia nada.
+
+## Conclusión
+
+**Hay un precio que solo aguanta con parásitos.** Perdiendo cuatro de cada diez crías, separarse es una ruina en un mundo sano y se sostiene donde hay parásitos de barrio.
+
+**Primero pierden y luego remontan.** A los 250 ticks el precio se nota igual en los dos mundos. Después, con parásitos, las familias que siguen juntas van cayendo.
+
+**Cuanto más caro, más extinciones.** Lo que tiene sentido es que, si los que se separan desaparecen pronto, el mundo se queda solo con familias juntas, que son las que se extinguen. Es una lectura; no lo he comprobado partida a partida.
+
+**Lo que no prueba:**
+
+- Que la costumbre pueda aparecer y extenderse desde muy pocos. Aquí empezaba en la mitad.

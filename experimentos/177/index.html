@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Cuánto puede costar separarse? Experimento 177 de vidaIA</title>
-  <meta name="description" content="Predije: Si se pierde el 40 % de las crías que se mandan lejos, sin parásitos dejaría de convenir: la mitad que lo hace perdería sitio. Con parásitos de barrio aguantaría mejor que sin ellos. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Si se pierde el 40 % de las crías que se mandan lejos, sin parásitos dejaría de convenir: la mitad que lo hace perdería sitio. Con parásitos de barrio aguantaría mejor que sin ellos. Salió: Si se pierde el 40 % de las crías que se mandan lejos, a los 1.000 ticks quienes lo hacen son el 7 % de los vivos sin parásitos y el 49 % con parásitos de barrio. Empezaban en la mitad.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Cuánto puede costar separarse? Experimento 177 de vidaIA">
-  <meta property="og:description" content="Predije: Si se pierde el 40 % de las crías que se mandan lejos, sin parásitos dejaría de convenir: la mitad que lo hace perdería sitio. Con parásitos de barrio aguantaría mejor que sin ellos. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Si se pierde el 40 % de las crías que se mandan lejos, sin parásitos dejaría de convenir: la mitad que lo hace perdería sitio. Con parásitos de barrio aguantaría mejor que sin ellos. Salió: Si se pierde el 40 % de las crías que se mandan lejos, a los 1.000 ticks quienes lo hacen son el 7 % de los vivos sin parásitos y el 49 % con parásitos de barrio. Empezaban en la mitad.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/177/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 177</p>
 <h1>¿Cuánto puede costar separarse?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-02">2 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-02">2 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Si se pierde el 40 % de las crías que se mandan lejos, sin parásitos dejaría de convenir: la mitad que lo hace perdería sitio. Con parásitos de barrio aguantaría mejor que sin ellos.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Si se pierde el 40 % de las crías que se mandan lejos, a los 1.000 ticks quienes lo hacen son el 7 % de los vivos sin parásitos y el 49 % con parásitos de barrio. Empezaban en la mitad.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Hay un precio que solo aguanta con parásitos. Al principio pierden igual en los dos mundos, y luego, con parásitos, remontan.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/177.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/177.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/177-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Mandar lejos a las crías conviene a la madre incluso sin parásitos (175), pero allí era gratis. En la naturaleza muchas se pierden por el camino. <strong>Si una parte se pierde, ¿deja de convenir? ¿Y hay un precio que solo valga la pena pagar cuando hay parásitos de barrio?</strong></p>
@@ -83,6 +83,34 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 177001 177170 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/177-lo-que-vale-separarse/run.ts
 node experiments/177-lo-que-vale-separarse/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-02 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 170 mundos; pedía 150.</p>
+<p>Con un 40 % de crías perdidas, a los 1.000 ticks:</p>
+<ol>
+<li><strong>Sin parásitos, ¿deja de convenir? Sí.</strong> Quienes las mandan lejos son el 7,3 % de los vivos, con un intervalo del 95 % de 4,3 a 10,8, p = 0,00005. Solo pasan de la mitad en 12 de 170 mundos. Predicción cumplida.</li>
+<li><strong>¿Cambian algo los parásitos? Sí, mucho.</strong> Son 42 puntos más con ellos, de 36 a 48, p = 0,00005. Pasa en 134 de 170 mundos. Predicción cumplida.</li>
+</ol>
+<p><strong>Lo que miraba sin predicción:</strong> con parásitos son el 49,3 %, con un intervalo de 43,3 a 55,3. No ganan ni pierden a esa altura.</p>
+<p>Parte de los vivos que las manda lejos:</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Crías perdidas</th><th scope="col">20 %</th><th scope="col">40 %</th><th scope="col">60 %</th><th scope="col">80 %</th></tr></thead>
+<tbody>
+<tr><td>Con parásitos, 250 ticks</td><td>46 %</td><td>22 %</td><td>7 %</td><td>2 %</td></tr>
+<tr><td>Con parásitos, 1.000 ticks</td><td>69 %</td><td><strong>49 %</strong></td><td>25 %</td><td>5 %</td></tr>
+<tr><td>Con parásitos, 3.000 ticks</td><td>79 %</td><td>59 %</td><td>27 %</td><td>4 %</td></tr>
+<tr><td>Sin parásitos, 1.000 ticks</td><td>40 %</td><td><strong>7 %</strong></td><td>1 %</td><td>0 %</td></tr>
+<tr><td>Extinguidas con parásitos a los 1.000 ticks, de 340</td><td>2</td><td>6</td><td>46</td><td>90</td></tr>
+</tbody></table></div>
+<p>Sin parásitos no se extinguió ninguna partida. Quitando las extinguidas, el 49 % pasa a ser un 51 %: no cambia nada.</p>
+<h3>Conclusión</h3>
+<p><strong>Hay un precio que solo aguanta con parásitos.</strong> Perdiendo cuatro de cada diez crías, separarse es una ruina en un mundo sano y se sostiene donde hay parásitos de barrio.</p>
+<p><strong>Primero pierden y luego remontan.</strong> A los 250 ticks el precio se nota igual en los dos mundos. Después, con parásitos, las familias que siguen juntas van cayendo.</p>
+<p><strong>Cuanto más caro, más extinciones.</strong> Lo que tiene sentido es que, si los que se separan desaparecen pronto, el mundo se queda solo con familias juntas, que son las que se extinguen. Es una lectura; no lo he comprobado partida a partida.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que la costumbre pueda aparecer y extenderse desde muy pocos. Aquí empezaba en la mitad.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../176/"><span>Anterior</span>¿Sigue compensando mezclarse si las crías nacen lejos?</a><span></span></nav>
