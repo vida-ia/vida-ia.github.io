@@ -65,3 +65,34 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 185001 185300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/185-tres-defensas/run.ts
 node experiments/185-tres-defensas/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-02 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 294 de los 300 mundos; pedía 270. Se extinguieron 1 partida con mezcla, 6 sin ella y ninguna sin parásitos.
+
+| | Mezclan, de cada 10 | Mandan lejos, de cada 10 | Instrucciones, media | Muertes por parásitos, mediana |
+|---|---|---|---|---|
+| Con mezcla | 3,0 | **2,2** | **21,8** | 11.141 |
+| Sin mezcla | no pueden | 2,9 | 37,3 | 20.363 |
+| Con mezcla, sin parásitos | 1,6 | 1,7 | 18,2 | 0 |
+
+1. **¿Dejan de alargarse? Sí.** Acaban 15,6 instrucciones más cortos si pueden mezclarse, con un intervalo del 95 % de 14,6 a 16,6, p = 0,00005. Pasa en 284 de 294 mundos. Predicción cumplida.
+2. **¿Se separan menos? Sí, un poco.** Mandan lejos a 0,7 crías menos de cada 10, de 0,3 a 1,0, p = 0,0004. Predicción cumplida.
+3. **¿Se mezclan por los parásitos? Sí.** Mezclan a 1,4 crías más de cada 10 que sin ellos, de 1,2 a 1,6, p = 0,00005. Predicción cumplida.
+
+**Lo que miraba sin predicción:** no abandonan del todo las otras dos. Pudiendo mezclarse, con parásitos siguen midiendo 3,5 instrucciones más que sin ellos, de 2,9 a 4,2, y mandando lejos a 0,5 crías más, de 0,2 a 0,8.
+
+## Conclusión
+
+**Con las tres a mano, usan sobre todo la mezcla.** Basta con poder mezclar a unas 3 de cada 10 crías para que casi desaparezca la necesidad de alargarse, y mueren la mitad que sin mezclarse.
+
+**Es la razón más completa que tengo para la mezcla.** Aparece sola y crece por los parásitos, y les quita el sitio a las otras defensas.
+
+**Pero jugaba con ventaja:** mezclarse era gratis, y las otras dos no.
+
+**Lo que no prueba:**
+
+- Que la mezcla gane si cuesta. Es lo siguiente que hay que mirar.
+- Que gane si la pareja tiene que estar cerca.
