@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Si pueden elegir defensa, ¿con cuál se quedan? Experimento 184 de vidaIA</title>
-  <meta name="description" content="Predije: Con la de alargarse. Con parásitos de barrio, si la longitud de los programas puede cambiar, mandarían lejos a menos crías que si no puede. Y acabarían más largos que sin parásitos. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Con la de alargarse. Con parásitos de barrio, si la longitud de los programas puede cambiar, mandarían lejos a menos crías que si no puede. Y acabarían más largos que sin parásitos. Salió: Con la de alargarse. Si la longitud puede cambiar, las crías mandadas lejos bajan de 7,0 a 3,1 de cada 10, y los programas acaban con 35 instrucciones, contra 19 sin parásitos.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="Si pueden elegir defensa, ¿con cuál se quedan? Experimento 184 de vidaIA">
-  <meta property="og:description" content="Predije: Con la de alargarse. Con parásitos de barrio, si la longitud de los programas puede cambiar, mandarían lejos a menos crías que si no puede. Y acabarían más largos que sin parásitos. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Con la de alargarse. Con parásitos de barrio, si la longitud de los programas puede cambiar, mandarían lejos a menos crías que si no puede. Y acabarían más largos que sin parásitos. Salió: Con la de alargarse. Si la longitud puede cambiar, las crías mandadas lejos bajan de 7,0 a 3,1 de cada 10, y los programas acaban con 35 instrucciones, contra 19 sin parásitos.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/184/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 184</p>
 <h1>Si pueden elegir defensa, ¿con cuál se quedan?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-02">2 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-02">2 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Con la de alargarse. Con parásitos de barrio, si la longitud de los programas puede cambiar, mandarían lejos a menos crías que si no puede. Y acabarían más largos que sin parásitos.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Con la de alargarse. Si la longitud puede cambiar, las crías mandadas lejos bajan de 7,0 a 3,1 de cada 10, y los programas acaban con 35 instrucciones, contra 19 sin parásitos.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Una defensa quita el sitio a la otra, aunque no del todo. Los parásitos casi duplican el tamaño de los programas, y eso que cada instrucción encarece criar.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/184.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/184.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/184-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Contra los parásitos de barrio hay dos defensas que sirven para lo mismo: mandar lejos a las crías (179) y tener un programa largo (182 y 183). Hasta ahora la longitud la ponía yo y no podía cambiar. <strong>Si pueden cambiar las dos solas, ¿con cuál se quedan?</strong></p>
@@ -90,6 +90,34 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 184001 184150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/184-con-cual-se-quedan/run.ts
 node experiments/184-con-cual-se-quedan/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-02 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 150 mundos; pedía 135. Se extinguieron 4 partidas con la longitud fija, 3 con la libre, y ninguna de las otras.</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Crías lejos, de cada 10</th><th scope="col">Instrucciones, mediana</th><th scope="col">Muertes por parásitos, mediana</th></tr></thead>
+<tbody>
+<tr><td>Longitud fija</td><td>7,0</td><td>20</td><td>102.467</td></tr>
+<tr><td>Longitud libre</td><td><strong>3,1</strong></td><td><strong>35</strong></td><td>19.415</td></tr>
+<tr><td>Libre, sin parásitos</td><td>2,1</td><td>19</td><td>0</td></tr>
+<tr><td>Libre y gratis</td><td>2,7</td><td>55</td><td>10.660</td></tr>
+</tbody></table></div>
+<ol>
+<li><strong>¿Dejan de separarse? Sí, en buena parte.</strong> Mandan lejos a 3,6 crías menos de cada 10, con un intervalo del 95 % de 2,9 a 4,3, p = 0,00005, contando en contra las extinguidas. Pasa en 112 de 150 mundos. Predicción cumplida.</li>
+<li><strong>¿Se alargan por los parásitos? Sí.</strong> Acaban 16,5 instrucciones más largos que sin ellos, de 15,5 a 17,5, p = 0,00005. Pasa en 146 de 147 mundos. Predicción cumplida.</li>
+</ol>
+<p><strong>Lo que miraba sin predicción:</strong></p>
+<ul>
+<li><strong>No dejan del todo la otra.</strong> Con la longitud libre siguen mandando lejos a 1,0 crías más de cada 10 que sin parásitos, de 0,6 a 1,5.</li>
+<li><strong>Si ser largo es gratis, crecen más:</strong> 55 instrucciones de mediana. Y aun así mandan lejos a casi las mismas crías que pagando.</li>
+</ul>
+<h3>Conclusión</h3>
+<p><strong>Si pueden elegir, se defienden sobre todo alargándose.</strong> Nadie les dice para qué sirve: los parásitos casi duplican el tamaño de los programas, aunque cada instrucción encarezca criar.</p>
+<p><strong>Una defensa quita el sitio a la otra, no del todo.</strong> Con la longitud fija, separarse era lo único que tenían y llegaba a 7 de cada 10. Con las dos disponibles se queda cerca de donde estaría sin parásitos.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que alargarse sea mejor en general. Depende de lo que cuesta cada una, y aquí perder el 40 % de las crías es caro.</li>
+<li>Qué harían si también pudieran mezclarse.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../183/"><span>Anterior</span>¿Protege ser largo, o cambiar más al nacer?</a><span></span></nav>
