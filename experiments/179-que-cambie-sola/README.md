@@ -66,3 +66,42 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 179001 179150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/179-que-cambie-sola/run.ts
 node experiments/179-que-cambie-sola/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-02 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 150 mundos; pedía 135. Se extinguieron 3 de las 300 partidas con parásitos, que cuentan como cero, y ninguna sin ellos.
+
+1. **¿Se mandan lejos más crías con parásitos? Sí.** Son 3,8 más de cada 10, con un intervalo del 95 % de 3,3 a 4,3, p = 0,00005. Pasa en 133 de 150 mundos. Predicción cumplida.
+2. **Con parásitos, ¿sube de 5? Sí, pero poco.** Llega a 5,9, de 5,4 a 6,3, p = 0,0005. Predicción cumplida.
+3. **Sin parásitos, ¿baja de 5? Sí.** Llega a 2,1, de 1,8 a 2,4, p = 0,00005. Predicción cumplida.
+
+| Ticks | 1.000 | 3.000 | 8.000 | 20.000 |
+|---|---|---|---|---|
+| Con parásitos | 4,1 | 4,7 | 5,3 | **5,9** |
+| Sin parásitos | 2,1 | 1,8 | 2,0 | **2,1** |
+
+**El ensayo exageraba la segunda:** daba 7,4.
+
+**La media esconde dos finales.** En cuántas partidas acaba la costumbre en cada tramo:
+
+| Crías lejos, de cada 10 | 0 a 2 | 2 a 4 | 4 a 6 | 6 a 8 | 8 a 10 |
+|---|---|---|---|---|---|
+| Con parásitos | **71** | 28 | 26 | 50 | **122** |
+| Sin parásitos | **227** | 26 | 9 | 26 | 12 |
+
+Con parásitos hay muchas arriba, bastantes abajo y pocas en medio. No lo había predicho.
+
+**Lo que miré después:** en todas las partidas con parásitos que siguen vivas, los parásitos también siguen, y matando. Pero donde la costumbre acaba abajo mueren menos: 16.000 en los últimos 12.000 ticks, de mediana, contra 70.000 donde acaba arriba.
+
+## Conclusión
+
+**Nadie impone la costumbre, y los parásitos la empujan hacia arriba.** Sin ellos baja, porque mandar lejos a las crías sale caro.
+
+**Pero no siempre llega arriba.** Un cuarto de las poblaciones con parásitos acaba con las familias juntas y, aun así, aguanta. Puede que haya dos formas estables de vivir con ellos, o que a esas poblaciones les falte tiempo.
+
+**Lo que no prueba:**
+
+- Que sean dos finales estables. Para eso hay que empezar desde cada lado y ver si se quedan.
+- Por qué mueren menos donde las familias siguen juntas.
