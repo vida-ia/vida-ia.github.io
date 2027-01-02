@@ -3169,6 +3169,21 @@
    "data": [
     "datos/184-results.json"
    ]
+  },
+  {
+   "number": "185",
+   "series": "Convivir con parásitos",
+   "question": "Con tres defensas a mano, ¿cuál usan?",
+   "prediction": "Mezclarse. Con parásitos de barrio, si pueden mezclarse acabarían con programas más cortos y mandarían lejos a menos crías que si no pueden. Y se mezclarían más que sin parásitos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-02",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/185/",
+   "report": "informes/185.md",
+   "data": []
   }
  ]
 }
