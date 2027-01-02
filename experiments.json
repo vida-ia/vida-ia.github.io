@@ -3192,15 +3192,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Y si mezclarse cuesta lo mismo que separarse?",
    "prediction": "La usarían menos, pero no la dejarían. Con parásitos de barrio, si se pierde el 40 % de las crías mezcladas, mezclarían a menos y acabarían con programas más largos. Aun así, mezclarían a más que sin parásitos.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "La usan menos, pero no la dejan. Perdiendo el 40 % de las crías mezcladas, mezclan a 1,0 de cada 10 en vez de a 3,0, y los programas pasan de 22,0 a 26,7 instrucciones. Sin parásitos, pagando lo mismo, mezclan a 0,6.",
+   "learned": "La mezcla aguanta el precio solo en parte, y las otras dos defensas ocupan el hueco. Que mandara sola dependía mucho de que fuera gratis.",
+   "verdict": "acierto",
    "date": "2027-01-02",
    "absence": false,
    "corrected": null,
    "page": "experimentos/186/",
    "report": "informes/186.md",
-   "data": []
+   "data": [
+    "datos/186-results.json"
+   ]
   }
  ]
 }
