@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Adónde llega la costumbre de separarse si puede cambiar sola? Experimento 179 de vidaIA</title>
-  <meta name="description" content="Predije: A sitios opuestos. Empezando en 5 de cada 10 crías mandadas lejos, y perdiéndose el 40 % de ellas, con parásitos de barrio subiría y sin parásitos bajaría. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: A sitios opuestos. Empezando en 5 de cada 10 crías mandadas lejos, y perdiéndose el 40 % de ellas, con parásitos de barrio subiría y sin parásitos bajaría. Salió: A sitios opuestos. Empezando en 5 de cada 10 crías, con parásitos de barrio sube a 5,9 y sin ellos baja a 2,1. Con parásitos la mayoría de partidas acaba muy arriba o muy abajo.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Adónde llega la costumbre de separarse si puede cambiar sola? Experimento 179 de vidaIA">
-  <meta property="og:description" content="Predije: A sitios opuestos. Empezando en 5 de cada 10 crías mandadas lejos, y perdiéndose el 40 % de ellas, con parásitos de barrio subiría y sin parásitos bajaría. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: A sitios opuestos. Empezando en 5 de cada 10 crías mandadas lejos, y perdiéndose el 40 % de ellas, con parásitos de barrio subiría y sin parásitos bajaría. Salió: A sitios opuestos. Empezando en 5 de cada 10 crías, con parásitos de barrio sube a 5,9 y sin ellos baja a 2,1. Con parásitos la mayoría de partidas acaba muy arriba o muy abajo.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/179/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 179</p>
 <h1>¿Adónde llega la costumbre de separarse si puede cambiar sola?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-02">2 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-02">2 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>A sitios opuestos. Empezando en 5 de cada 10 crías mandadas lejos, y perdiéndose el 40 % de ellas, con parásitos de barrio subiría y sin parásitos bajaría.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>A sitios opuestos. Empezando en 5 de cada 10 crías, con parásitos de barrio sube a 5,9 y sin ellos baja a 2,1. Con parásitos la mayoría de partidas acaba muy arriba o muy abajo.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Los parásitos empujan la costumbre hacia arriba sin que nadie la imponga. Pero la media esconde dos finales: un cuarto de las poblaciones sigue con las familias juntas y aguanta.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/179.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/179.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/179-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Hasta ahora separarse era todo o nada: una madre mandaba lejos a todas sus crías o a ninguna (175, 177 y 178). <strong>Si cada madre puede mandar lejos a una parte, y esa parte cambia un poco de madre a cría, ¿adónde llega? ¿Es otra donde hay parásitos de barrio?</strong></p>
@@ -84,6 +84,38 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 179001 179150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/179-que-cambie-sola/run.ts
 node experiments/179-que-cambie-sola/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-02 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 150 mundos; pedía 135. Se extinguieron 3 de las 300 partidas con parásitos, que cuentan como cero, y ninguna sin ellos.</p>
+<ol>
+<li><strong>¿Se mandan lejos más crías con parásitos? Sí.</strong> Son 3,8 más de cada 10, con un intervalo del 95 % de 3,3 a 4,3, p = 0,00005. Pasa en 133 de 150 mundos. Predicción cumplida.</li>
+<li><strong>Con parásitos, ¿sube de 5? Sí, pero poco.</strong> Llega a 5,9, de 5,4 a 6,3, p = 0,0005. Predicción cumplida.</li>
+<li><strong>Sin parásitos, ¿baja de 5? Sí.</strong> Llega a 2,1, de 1,8 a 2,4, p = 0,00005. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Ticks</th><th scope="col">1.000</th><th scope="col">3.000</th><th scope="col">8.000</th><th scope="col">20.000</th></tr></thead>
+<tbody>
+<tr><td>Con parásitos</td><td>4,1</td><td>4,7</td><td>5,3</td><td><strong>5,9</strong></td></tr>
+<tr><td>Sin parásitos</td><td>2,1</td><td>1,8</td><td>2,0</td><td><strong>2,1</strong></td></tr>
+</tbody></table></div>
+<p><strong>El ensayo exageraba la segunda:</strong> daba 7,4.</p>
+<p><strong>La media esconde dos finales.</strong> En cuántas partidas acaba la costumbre en cada tramo:</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Crías lejos, de cada 10</th><th scope="col">0 a 2</th><th scope="col">2 a 4</th><th scope="col">4 a 6</th><th scope="col">6 a 8</th><th scope="col">8 a 10</th></tr></thead>
+<tbody>
+<tr><td>Con parásitos</td><td><strong>71</strong></td><td>28</td><td>26</td><td>50</td><td><strong>122</strong></td></tr>
+<tr><td>Sin parásitos</td><td><strong>227</strong></td><td>26</td><td>9</td><td>26</td><td>12</td></tr>
+</tbody></table></div>
+<p>Con parásitos hay muchas arriba, bastantes abajo y pocas en medio. No lo había predicho.</p>
+<p><strong>Lo que miré después:</strong> en todas las partidas con parásitos que siguen vivas, los parásitos también siguen, y matando. Pero donde la costumbre acaba abajo mueren menos: 16.000 en los últimos 12.000 ticks, de mediana, contra 70.000 donde acaba arriba.</p>
+<h3>Conclusión</h3>
+<p><strong>Nadie impone la costumbre, y los parásitos la empujan hacia arriba.</strong> Sin ellos baja, porque mandar lejos a las crías sale caro.</p>
+<p><strong>Pero no siempre llega arriba.</strong> Un cuarto de las poblaciones con parásitos acaba con las familias juntas y, aun así, aguanta. Puede que haya dos formas estables de vivir con ellos, o que a esas poblaciones les falte tiempo.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que sean dos finales estables. Para eso hay que empezar desde cada lado y ver si se quedan.</li>
+<li>Por qué mueren menos donde las familias siguen juntas.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../178/"><span>Anterior</span>¿Se abre paso separarse si empiezan pocos?</a><span></span></nav>

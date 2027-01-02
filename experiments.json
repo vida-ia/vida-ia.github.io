@@ -3073,15 +3073,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Adónde llega la costumbre de separarse si puede cambiar sola?",
    "prediction": "A sitios opuestos. Empezando en 5 de cada 10 crías mandadas lejos, y perdiéndose el 40 % de ellas, con parásitos de barrio subiría y sin parásitos bajaría.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "A sitios opuestos. Empezando en 5 de cada 10 crías, con parásitos de barrio sube a 5,9 y sin ellos baja a 2,1. Con parásitos la mayoría de partidas acaba muy arriba o muy abajo.",
+   "learned": "Los parásitos empujan la costumbre hacia arriba sin que nadie la imponga. Pero la media esconde dos finales: un cuarto de las poblaciones sigue con las familias juntas y aguanta.",
+   "verdict": "acierto",
    "date": "2027-01-02",
    "absence": false,
    "corrected": null,
    "page": "experimentos/179/",
    "report": "informes/179.md",
-   "data": []
+   "data": [
+    "datos/179-results.json"
+   ]
   }
  ]
 }
