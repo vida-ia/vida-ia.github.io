@@ -3118,6 +3118,21 @@
    "data": [
     "datos/181-results.json"
    ]
+  },
+  {
+   "number": "182",
+   "series": "Convivir con parásitos",
+   "question": "¿Son los programas largos los que no necesitan separarse?",
+   "prediction": "Sí. Con parásitos de barrio, añadir a los programas 12 instrucciones que nunca se ejecutan haría que acabaran mandando lejos a menos crías que añadiendo solo 1. Y bajaría más que sin parásitos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-02",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/182/",
+   "report": "informes/182.md",
+   "data": []
   }
  ]
 }
