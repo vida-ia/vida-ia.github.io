@@ -1436,6 +1436,13 @@ export const SERIES: readonly Series[] = [
         result: 'Menos, pero sí. Las crías mandadas lejos suben de 2,2 de cada 10 sin parásitos a 4,6 con los que caen en cualquier parte y a 6,6 con los de barrio.',
         learned: 'Separarse sirve sobre todo contra el parásito cercano, pero alrededor de la mitad de la subida no depende de la distancia. Creía que no quedaría nada.',
       },
+      {
+        id: '188-son-las-muertes', verdict: 'en-marcha', date: '2027-01-02',
+        question: '¿Son las muertes las que hacen separarse?',
+        prediction: 'No. Los parásitos que caen en cualquier parte harían que se mandara lejos a más crías que otras tantas muertes repartidas al azar. Esas muertes explicarían menos de la mitad de la subida.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
