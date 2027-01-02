@@ -3152,6 +3152,21 @@
    "data": [
     "datos/183-results.json"
    ]
+  },
+  {
+   "number": "184",
+   "series": "Convivir con parásitos",
+   "question": "Si pueden elegir defensa, ¿con cuál se quedan?",
+   "prediction": "Con la de alargarse. Con parásitos de barrio, si la longitud de los programas puede cambiar, mandarían lejos a menos crías que si no puede. Y acabarían más largos que sin parásitos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-02",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/184/",
+   "report": "informes/184.md",
+   "data": []
   }
  ]
 }
