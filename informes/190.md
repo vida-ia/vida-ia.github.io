@@ -69,3 +69,31 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 190001 190300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/190-mezclarse-con-el-vecino/run.ts
 node experiments/190-mezclarse-con-el-vecino/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-02 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 294 de los 300 mundos; pedía 270. Con parásitos se extinguieron 4 partidas con cualquiera de pareja y 5 con el vecino; sin parásitos, 1 y 1. **Control positivo:** con el vecino, los parásitos suben la mezcla 2,1 crías de cada 10, p = 0,00005.
+
+| | Mezclan, de cada 10 | Mandan lejos, de cada 10 |
+|---|---|---|
+| Con cualquiera | 3,3 | 2,3 |
+| Con el vecino | **3,6** | **2,3** |
+| Con cualquiera, sin parásitos | 1,5 | 1,9 |
+| Con el vecino, sin parásitos | 1,5 | 2,1 |
+
+1. **¿Se mezclan más con el vecino? Sí, un poco.** Son 0,3 crías más de cada 10, con un intervalo del 95 % de 0,1 a 0,5, p = 0,002. Predicción cumplida. En el ensayo la diferencia era de 0,5.
+2. **¿Se separan igual? Sí.** La diferencia es de -0,1 crías de cada 10, con un intervalo de -0,4 a 0,2, dentro del margen de 1. Predicción cumplida.
+
+**Lo que miraba sin predicción:** sin parásitos no veo diferencia en ninguna de las dos costumbres (p = 0,25 y p = 0,26).
+
+## Conclusión
+
+**Si la pareja es el vecino, se mezclan algo más, pero no se separan más.** La idea de la que partía, que se alejarían para no cruzarse con parientes, no se ve aquí.
+
+**El efecto sobre la mezcla es pequeño.** Coincide en dirección y en tamaño con el del 165, que tenía otros mundos.
+
+**Lo que no prueba:**
+
+- Que alejarse nunca sirva para eso. Aquí mezclarse era gratis y separarse costaba el 40 % de las crías, así que lo barato era mezclarse más.

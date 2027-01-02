@@ -3260,15 +3260,17 @@
    "series": "Convivir con parásitos",
    "question": "Si la pareja es el vecino, ¿hace falta separarse más?",
    "prediction": "No. Con parásitos de barrio, si la pareja es la más cercana se mezclarían más que si es cualquiera. Pero mandarían lejos a las mismas crías, con menos de 1 de cada 10 de diferencia.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "No. Con el vecino de pareja mezclan 3,6 de cada 10 crías, contra 3,3 con cualquiera. Mandan lejos a las mismas, 2,3 de cada 10.",
+   "learned": "No se alejan para no cruzarse con la familia: se mezclan algo más. Pero aquí mezclarse era gratis y separarse no.",
+   "verdict": "acierto",
    "date": "2027-01-02",
    "absence": false,
    "corrected": null,
    "page": "experimentos/190/",
    "report": "informes/190.md",
-   "data": []
+   "data": [
+    "datos/190-results.json"
+   ]
   }
  ]
 }
