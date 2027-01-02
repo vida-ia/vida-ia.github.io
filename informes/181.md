@@ -65,3 +65,33 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 181001 181250 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/181-lo-llevan-los-programas/run.ts
 node experiments/181-lo-llevan-los-programas/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-02 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 239 de los 250 mundos; pedía 200. Se extinguieron 1 de las primeras partidas, 6 de las de "otra vez" y 4 de las "de cero".
+
+1. **¿Repiten? Sí.** La correlación entre "otra vez" y la primera es de 0,81, con un intervalo del 95 % de 0,75 a 0,87, p = 0,00005. Predicción cumplida.
+2. **¿Más que volviendo de cero? Sí.** "Otra vez" acaba 1,0 crías de cada 10 más cerca de la primera, de 0,7 a 1,4, p = 0,00005. Predicción cumplida.
+
+| Comparada con la primera | Otra vez | De cero |
+|---|---|---|
+| Correlación | **0,81** | 0,45 |
+| Distancia media, en crías de cada 10 | **1,3** | 2,3 |
+| Acaban en el mismo lado, de 239 | 210 | 175 |
+
+**Lo que miraba sin predicción:** la correlación volviendo de cero es de 0,45, con un intervalo de 0,32 a 0,56. Confirma la pista del 180: los programas del principio ya inclinan el final.
+
+**Las extinguidas no cambian el resultado.** Contándolas como 0 o como 10, "otra vez" sigue acabando 1,0 crías más cerca.
+
+## Conclusión
+
+**El final lo llevan los programas que quedan.** La costumbre se reparte de nuevo, los parásitos son otros, y aun así la población vuelve casi siempre al mismo lado.
+
+**La primera partida decide cuáles quedan.** Por eso repetir con los ganadores se parece más que volver al principio, donde puede ganar otro.
+
+**Lo que no prueba:**
+
+- Qué tienen esos programas.
+- Que sea algo del programa y no de tener menos variedad. "Otra vez" empieza con la descendencia de muy pocos fundadores, y eso también ayuda a repetir.

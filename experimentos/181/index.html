@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Llevan los programas dentro si sus familias acaban juntas o separadas? Experimento 181 de vidaIA</title>
-  <meta name="description" content="Predije: Sí. Si los programas que quedan al final vuelven a empezar con la costumbre repartida de nuevo, acabarían donde acabaron. Y más cerca que si se vuelve a empezar con los programas del principio. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Sí. Si los programas que quedan al final vuelven a empezar con la costumbre repartida de nuevo, acabarían donde acabaron. Y más cerca que si se vuelve a empezar con los programas del principio. Salió: Sí. Al volver a empezar con los programas que quedaban y la costumbre repartida de nuevo, acaban en el mismo lado en 210 de 239 mundos. La correlación es de 0,81, contra 0,45 con los programas del principio.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Llevan los programas dentro si sus familias acaban juntas o separadas? Experimento 181 de vidaIA">
-  <meta property="og:description" content="Predije: Sí. Si los programas que quedan al final vuelven a empezar con la costumbre repartida de nuevo, acabarían donde acabaron. Y más cerca que si se vuelve a empezar con los programas del principio. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Sí. Si los programas que quedan al final vuelven a empezar con la costumbre repartida de nuevo, acabarían donde acabaron. Y más cerca que si se vuelve a empezar con los programas del principio. Salió: Sí. Al volver a empezar con los programas que quedaban y la costumbre repartida de nuevo, acaban en el mismo lado en 210 de 239 mundos. La correlación es de 0,81, contra 0,45 con los programas del principio.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/181/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 181</p>
 <h1>¿Llevan los programas dentro si sus familias acaban juntas o separadas?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-02">2 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-02">2 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Sí. Si los programas que quedan al final vuelven a empezar con la costumbre repartida de nuevo, acabarían donde acabaron. Y más cerca que si se vuelve a empezar con los programas del principio.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Sí. Al volver a empezar con los programas que quedaban y la costumbre repartida de nuevo, acaban en el mismo lado en 210 de 239 mundos. La correlación es de 0,81, contra 0,45 con los programas del principio.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>El final lo llevan los programas que quedan, no la costumbre con la que empiezan ni los parásitos que les tocan. Falta saber qué tienen.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/181.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/181.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/181-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Con parásitos de barrio, unas poblaciones acaban mandando lejos a casi todas sus crías y otras a casi ninguna, y por dónde empiecen importa poco (180). Como pista, dos partidas con los mismos programas solían acabar en el mismo lado. <strong>¿Lo llevan dentro los programas que quedan al final? Si vuelven a empezar con la costumbre repartida de nuevo, ¿acaban donde acabaron?</strong></p>
@@ -86,6 +86,30 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 181001 181250 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/181-lo-llevan-los-programas/run.ts
 node experiments/181-lo-llevan-los-programas/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-02 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 239 de los 250 mundos; pedía 200. Se extinguieron 1 de las primeras partidas, 6 de las de &quot;otra vez&quot; y 4 de las &quot;de cero&quot;.</p>
+<ol>
+<li><strong>¿Repiten? Sí.</strong> La correlación entre &quot;otra vez&quot; y la primera es de 0,81, con un intervalo del 95 % de 0,75 a 0,87, p = 0,00005. Predicción cumplida.</li>
+<li><strong>¿Más que volviendo de cero? Sí.</strong> &quot;Otra vez&quot; acaba 1,0 crías de cada 10 más cerca de la primera, de 0,7 a 1,4, p = 0,00005. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Comparada con la primera</th><th scope="col">Otra vez</th><th scope="col">De cero</th></tr></thead>
+<tbody>
+<tr><td>Correlación</td><td><strong>0,81</strong></td><td>0,45</td></tr>
+<tr><td>Distancia media, en crías de cada 10</td><td><strong>1,3</strong></td><td>2,3</td></tr>
+<tr><td>Acaban en el mismo lado, de 239</td><td>210</td><td>175</td></tr>
+</tbody></table></div>
+<p><strong>Lo que miraba sin predicción:</strong> la correlación volviendo de cero es de 0,45, con un intervalo de 0,32 a 0,56. Confirma la pista del 180: los programas del principio ya inclinan el final.</p>
+<p><strong>Las extinguidas no cambian el resultado.</strong> Contándolas como 0 o como 10, &quot;otra vez&quot; sigue acabando 1,0 crías más cerca.</p>
+<h3>Conclusión</h3>
+<p><strong>El final lo llevan los programas que quedan.</strong> La costumbre se reparte de nuevo, los parásitos son otros, y aun así la población vuelve casi siempre al mismo lado.</p>
+<p><strong>La primera partida decide cuáles quedan.</strong> Por eso repetir con los ganadores se parece más que volver al principio, donde puede ganar otro.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Qué tienen esos programas.</li>
+<li>Que sea algo del programa y no de tener menos variedad. &quot;Otra vez&quot; empieza con la descendencia de muy pocos fundadores, y eso también ayuda a repetir.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../180/"><span>Anterior</span>¿Importa por dónde se empieza?</a><span></span></nav>

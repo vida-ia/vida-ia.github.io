@@ -3107,15 +3107,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Llevan los programas dentro si sus familias acaban juntas o separadas?",
    "prediction": "Sí. Si los programas que quedan al final vuelven a empezar con la costumbre repartida de nuevo, acabarían donde acabaron. Y más cerca que si se vuelve a empezar con los programas del principio.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Sí. Al volver a empezar con los programas que quedaban y la costumbre repartida de nuevo, acaban en el mismo lado en 210 de 239 mundos. La correlación es de 0,81, contra 0,45 con los programas del principio.",
+   "learned": "El final lo llevan los programas que quedan, no la costumbre con la que empiezan ni los parásitos que les tocan. Falta saber qué tienen.",
+   "verdict": "acierto",
    "date": "2027-01-02",
    "absence": false,
    "corrected": null,
    "page": "experimentos/181/",
    "report": "informes/181.md",
-   "data": []
+   "data": [
+    "datos/181-results.json"
+   ]
   }
  ]
 }
