@@ -1450,6 +1450,13 @@ export const SERIES: readonly Series[] = [
         result: 'Solo lo tapan, si caen en cualquier parte. Quienes se separan pasan de la mitad al 18,7 % de los vivos, contra el 5,9 % sin parásitos. Con los de barrio se quedan en el 48,4 %.',
         learned: 'Que una costumbre suba no quiere decir que convenga: también sube si deja de importar. Contra el parásito cercano, en cambio, separarse compensa casi todo su precio.',
       },
+      {
+        id: '190-mezclarse-con-el-vecino', verdict: 'en-marcha', date: '2027-01-02',
+        question: 'Si la pareja es el vecino, ¿hace falta separarse más?',
+        prediction: 'No. Con parásitos de barrio, si la pareja es la más cercana se mezclarían más que si es cualquiera. Pero mandarían lejos a las mismas crías, con menos de 1 de cada 10 de diferencia.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
