@@ -1457,6 +1457,13 @@ export const SERIES: readonly Series[] = [
         result: 'No. Con el vecino de pareja mezclan 3,6 de cada 10 crías, contra 3,3 con cualquiera. Mandan lejos a las mismas, 2,3 de cada 10.',
         learned: 'No se alejan para no cruzarse con la familia: se mezclan algo más. Pero aquí mezclarse era gratis y separarse no.',
       },
+      {
+        id: '191-alejarse-del-vecino', verdict: 'en-marcha', date: '2027-01-02',
+        question: 'Si hay que mezclarse con el vecino, ¿conviene alejarse?',
+        prediction: 'Al revés. Si todas las crías se mezclan, con la pareja más cercana mandarían lejos a menos que con una cualquiera. Y pasaría igual sin parásitos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
