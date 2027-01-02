@@ -20,6 +20,8 @@ import { Rng } from './rng.js';
                  
                                                                                                             
                 
+                                                                                                                  
+                
  
 
                          
@@ -265,7 +267,9 @@ export class World {
     const energy = Math.floor(organism.energy / 2);
     if (energy === 0 || this.#grid[target] || !this.#passes(organism.cell, target)) return;
     const { bornAnywhere, farLoss } = this.config;
-    const far = bornAnywhere === true || (bornAnywhere === 'even' && organism.founder % 2 === 0);
+    const far = organism.afar !== undefined
+      ? this.rng.chance(organism.afar / 10)
+      : bornAnywhere === true || (bornAnywhere === 'even' && organism.founder % 2 === 0);
     if (far && farLoss && this.rng.chance(farLoss)) {
       this.#spend(organism, energy);
       return;
@@ -282,6 +286,10 @@ export class World {
     if (organism.dose !== undefined) {
       child.dose = organism.dose;
       if (this.config.doseRate && this.rng.chance(this.config.doseRate)) child.dose = Math.min(10, Math.max(0, child.dose + (this.rng.chance(1 / 2) ? 1 : -1)));
+    }
+    if (organism.afar !== undefined) {
+      child.afar = organism.afar;
+      if (this.config.afarRate && this.rng.chance(this.config.afarRate)) child.afar = Math.min(10, Math.max(0, child.afar + (this.rng.chance(1 / 2) ? 1 : -1)));
     }
     if (this.config.mixAnywhere === 'breeders') this.#breeders[this.totals.births % REMEMBERED] = organism;
     this.totals.births++;
