@@ -1422,6 +1422,13 @@ export const SERIES: readonly Series[] = [
         result: 'Mezclarse. Si pueden, los programas acaban con 21,8 instrucciones en vez de 37,3, y mandan lejos a 2,2 crías de cada 10 en vez de 2,9. Mezclan a 3,0 de cada 10 con parásitos y a 1,6 sin ellos.',
         learned: 'La mezcla les quita el sitio a las otras dos defensas, aunque no del todo. Jugaba con ventaja: era la única gratis.',
       },
+      {
+        id: '186-pagar-por-mezclarse', verdict: 'en-marcha', date: '2027-01-02',
+        question: '¿Y si mezclarse cuesta lo mismo que separarse?',
+        prediction: 'La usarían menos, pero no la dejarían. Con parásitos de barrio, si se pierde el 40 % de las crías mezcladas, mezclarían a menos y acabarían con programas más largos. Aun así, mezclarían a más que sin parásitos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];

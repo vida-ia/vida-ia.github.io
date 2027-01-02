@@ -519,3 +519,34 @@ test('with an afar of its own, a parent sends that share of its young far away a
   assert.deepEqual(new Set(births(10, 1).map((b) => b.afar)), new Set([9, 10]));
   assert.deepEqual(new Set(births(undefined, 1).map((b) => b.afar)), new Set([undefined]));
 });
+
+test('with mixLoss that share of the mixed young is lost with its energy, and none of the others', () => {
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 9, height: 9, packetsPerTick: 0, mixRate: 1, mixAnywhere: true as const };
+  const program: Genome = Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(0)]);
+  const births = (dose: number, mixLoss: number | undefined) => {
+    const seen = seeds.map((seed) => {
+      const world = new World({ ...quiet, mixLoss }, seed, []);
+      const parent = world.place(program, 40, 200, 0);
+      for (let i = 0; i < 9; i++) world.place(program, i, 200, 1);
+      parent.dose = dose;
+      let mixed = false;
+      world.observer = { ate: () => {}, attacked: () => {}, mixed: () => { mixed = true; } };
+      world.act(parent);
+      // The mother pays the same whether the young is lost or not.
+      assert.ok(parent.energy > 0 && parent.energy <= 100);
+      assert.equal(energyBalance(world), 0);
+      const born = world.organisms().some((o) => o.parentId === parent.id);
+      assert.equal(world.totals.births, born ? 1 : 0);
+      return { mixed, born };
+    });
+    const share = (list: typeof seen) => (list.length === 0 ? null : list.filter((b) => b.born).length / list.length);
+    return { mixed: share(seen.filter((b) => b.mixed)), others: share(seen.filter((b) => !b.mixed)) };
+  };
+  assert.deepEqual(births(5, undefined), { mixed: 1, others: 1 });
+  assert.deepEqual(births(5, 1), { mixed: 0, others: 1 });
+  assert.deepEqual(births(0, 1), { mixed: null, others: 1 });
+  const some = births(10, 0.4);
+  assert.ok(Math.abs(some.mixed! - 0.6) < 0.08);
+  assert.equal(some.others, 1);
+  assert.throws(() => new World({ ...quiet, mixLoss: -0.1 }, 1, []), /mixLoss/);
+});

@@ -50,6 +50,8 @@ export interface SimConfig {
   bornAnywhere?: true | 'even';
   /** Chance that a child that would be born far away is lost, with the energy its mother gave it; 0 if missing. Only experiments set it; files cannot. */
   farLoss?: number;
+  /** Chance that a child that mixed is lost, with the energy its mother gave it; 0 if missing. Only experiments set it; files cannot. */
+  mixLoss?: number;
   /**
    * With partners from the whole world or among the breeders, how many of them the parent meets before keeping the most alike; one
    * at random if missing. Only experiments set it; files cannot.
@@ -86,7 +88,7 @@ export type MutationRates = Pick<SimConfig, 'byteMutationRate' | 'insertRate' | 
 
 type Kind = 'positive' | 'natural' | 'rate';
 
-type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere' | 'mixOnly' | 'oddMixRate' | 'oddRates' | 'switchRate' | 'doseRate' | 'afarRate' | 'bornAnywhere' | 'farLoss' | 'mixAmong' | 'mixCost' | 'amongRate' | 'mixBlind' | 'mixAligned' | 'oddNoise' | 'mixKeeps' | 'keepLength'>;
+type FileKey = Exclude<keyof SimConfig, 'lengthCost' | 'upkeepStep' | 'zones' | 'crossing' | 'mixRate' | 'mixAnywhere' | 'mixOnly' | 'oddMixRate' | 'oddRates' | 'switchRate' | 'doseRate' | 'afarRate' | 'bornAnywhere' | 'farLoss' | 'mixLoss' | 'mixAmong' | 'mixCost' | 'amongRate' | 'mixBlind' | 'mixAligned' | 'oddNoise' | 'mixKeeps' | 'keepLength'>;
 
 const KINDS: Record<FileKey, Kind> = {
   width: 'positive',

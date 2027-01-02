@@ -80,6 +80,7 @@ export class World {
       throw new Error('mixAmong must be an integer >= 1, with partners from the whole world or among the breeders');
     }
     if (config.mixCost !== undefined && !(Number.isFinite(config.mixCost) && config.mixCost >= 0)) throw new Error('mixCost must be a number >= 0');
+    if (config.mixLoss !== undefined && !(config.mixLoss >= 0 && config.mixLoss <= 1)) throw new Error('mixLoss must be between 0 and 1');
     if (config.farLoss !== undefined && !(config.farLoss >= 0 && config.farLoss <= 1)) throw new Error('farLoss must be between 0 and 1');
     if (config.amongRate !== undefined && !(config.amongRate >= 0 && config.amongRate <= 1)) throw new Error('amongRate must be between 0 and 1');
     this.config = config;
@@ -276,6 +277,10 @@ export class World {
     }
     organism.energy -= energy;
     const inherited = this.#inherited(organism);
+    if (this.config.mixLoss && inherited !== organism && this.rng.chance(this.config.mixLoss)) {
+      this.totals.dissipated += energy;
+      return;
+    }
     const genome = mutate(inherited.genome, organism.founder % 2 === 1 ? (this.config.oddRates ?? this.config) : this.config, this.rng);
     const switches = this.config.switchRate && this.rng.chance(this.config.switchRate);
     const child = this.#add(genome, far ? this.#free() : target, energy, switches ? organism.founder ^ 1 : organism.founder, organism.id, organism.generation + 1);
