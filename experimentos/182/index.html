@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Son los programas largos los que no necesitan separarse? Experimento 182 de vidaIA</title>
-  <meta name="description" content="Predije: Sí. Con parásitos de barrio, añadir a los programas 12 instrucciones que nunca se ejecutan haría que acabaran mandando lejos a menos crías que añadiendo solo 1. Y bajaría más que sin parásitos. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Sí. Con parásitos de barrio, añadir a los programas 12 instrucciones que nunca se ejecutan haría que acabaran mandando lejos a menos crías que añadiendo solo 1. Y bajaría más que sin parásitos. Salió: Sí. Con parásitos de barrio, 12 instrucciones que nunca se ejecutan bajan de 5,9 a 2,3 las crías que se mandan lejos, de cada 10. Sin parásitos no bajan. Las muertes caen a la séptima parte.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Son los programas largos los que no necesitan separarse? Experimento 182 de vidaIA">
-  <meta property="og:description" content="Predije: Sí. Con parásitos de barrio, añadir a los programas 12 instrucciones que nunca se ejecutan haría que acabaran mandando lejos a menos crías que añadiendo solo 1. Y bajaría más que sin parásitos. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Sí. Con parásitos de barrio, añadir a los programas 12 instrucciones que nunca se ejecutan haría que acabaran mandando lejos a menos crías que añadiendo solo 1. Y bajaría más que sin parásitos. Salió: Sí. Con parásitos de barrio, 12 instrucciones que nunca se ejecutan bajan de 5,9 a 2,3 las crías que se mandan lejos, de cada 10. Sin parásitos no bajan. Las muertes caen a la séptima parte.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/182/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 182</p>
 <h1>¿Son los programas largos los que no necesitan separarse?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-02">2 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-02">2 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Sí. Con parásitos de barrio, añadir a los programas 12 instrucciones que nunca se ejecutan haría que acabaran mandando lejos a menos crías que añadiendo solo 1. Y bajaría más que sin parásitos.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Sí. Con parásitos de barrio, 12 instrucciones que nunca se ejecutan bajan de 5,9 a 2,3 las crías que se mandan lejos, de cada 10. Sin parásitos no bajan. Las muertes caen a la séptima parte.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Separar a la familia y tener un programa largo son dos defensas para lo mismo: quien ya tiene una apenas paga por la otra.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/182.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/182.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/182-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Con parásitos de barrio, unas poblaciones acaban mandando lejos a casi todas sus crías y otras a casi ninguna, y lo llevan dentro los programas que quedan (181). <strong>¿Qué tienen?</strong></p>
@@ -87,6 +87,34 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 182001 182200 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/182-programas-largos/run.ts
 node experiments/182-programas-largos/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-02 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 200 mundos; pedía 180. No se extinguió ninguna partida.</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Crías lejos, de cada 10</th><th scope="col">Relleno corto</th><th scope="col">Relleno largo</th></tr></thead>
+<tbody>
+<tr><td>Con parásitos</td><td>5,9</td><td><strong>2,3</strong></td></tr>
+<tr><td>Sin parásitos</td><td>2,0</td><td>2,4</td></tr>
+<tr><td>Muertes por parásitos, mediana</td><td>101.048</td><td><strong>13.805</strong></td></tr>
+</tbody></table></div>
+<ol>
+<li><strong>Con parásitos, ¿el relleno largo baja la costumbre? Sí.</strong> Baja 3,6 crías de cada 10, con un intervalo del 95 % de 3,1 a 4,1, p = 0,00005. Pasa en 163 de 200 mundos. Predicción cumplida.</li>
+<li><strong>¿La baja más que sin parásitos? Sí.</strong> La diferencia es de 3,9, de 3,4 a 4,4, p = 0,00005. Predicción cumplida.</li>
+</ol>
+<p><strong>Lo que miraba sin predicción:</strong></p>
+<ul>
+<li><strong>Sin parásitos no baja.</strong> Incluso sube un poco, 0,3 crías de cada 10, de 0,1 a 0,7. En el ensayo parecía bajar.</li>
+<li><strong>Las muertes caen a la séptima parte.</strong></li>
+<li><strong>Cuanto más largos ya eran los programas, menos crías mandan lejos con parásitos</strong> (correlación de -0,46). Sin parásitos no hay relación (-0,02).</li>
+</ul>
+<h3>Conclusión</h3>
+<p><strong>Ser largo hace menos falta separarse, y es por los parásitos.</strong> Doce instrucciones que no hacen nada bastan para que la costumbre de mandar lejos a las crías se quede donde estaría en un mundo sano.</p>
+<p><strong>Son dos defensas para lo mismo.</strong> O la familia se separa, o se diferencia quedándose junta. Quien ya tiene una apenas paga por la otra.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Cómo protege la longitud. Creo que es porque cada cría trae más cambios, pero aquí la longitud y los cambios van juntos.</li>
+<li>Qué pasaría si ser largo costara. Aquí era gratis.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../181/"><span>Anterior</span>¿Llevan los programas dentro si sus familias acaban juntas o separadas?</a><span></span></nav>

@@ -7,11 +7,11 @@
 <link rel="self" href="https://vida-ia.github.io/feed.xml"/>
 <updated>2027-01-02T00:00:00Z</updated>
 <entry>
-<id>https://vida-ia.github.io/experimentos/182/#prediccion</id>
-<title>182: ¿Son los programas largos los que no necesitan separarse? En marcha</title>
+<id>https://vida-ia.github.io/experimentos/182/</id>
+<title>182: ¿Son los programas largos los que no necesitan separarse? Se cumplió</title>
 <link href="https://vida-ia.github.io/experimentos/182/"/>
 <updated>2027-01-02T00:00:00Z</updated>
-<summary>Predije: Sí. Con parásitos de barrio, añadir a los programas 12 instrucciones que nunca se ejecutan haría que acabaran mandando lejos a menos crías que añadiendo solo 1. Y bajaría más que sin parásitos.</summary>
+<summary>Predije: Sí. Con parásitos de barrio, añadir a los programas 12 instrucciones que nunca se ejecutan haría que acabaran mandando lejos a menos crías que añadiendo solo 1. Y bajaría más que sin parásitos. Salió: Sí. Con parásitos de barrio, 12 instrucciones que nunca se ejecutan bajan de 5,9 a 2,3 las crías que se mandan lejos, de cada 10. Sin parásitos no bajan. Las muertes caen a la séptima parte.</summary>
 </entry>
 <entry>
 <id>https://vida-ia.github.io/experimentos/181/</id>

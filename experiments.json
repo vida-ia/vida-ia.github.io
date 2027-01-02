@@ -3124,15 +3124,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Son los programas largos los que no necesitan separarse?",
    "prediction": "Sí. Con parásitos de barrio, añadir a los programas 12 instrucciones que nunca se ejecutan haría que acabaran mandando lejos a menos crías que añadiendo solo 1. Y bajaría más que sin parásitos.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Sí. Con parásitos de barrio, 12 instrucciones que nunca se ejecutan bajan de 5,9 a 2,3 las crías que se mandan lejos, de cada 10. Sin parásitos no bajan. Las muertes caen a la séptima parte.",
+   "learned": "Separar a la familia y tener un programa largo son dos defensas para lo mismo: quien ya tiene una apenas paga por la otra.",
+   "verdict": "acierto",
    "date": "2027-01-02",
    "absence": false,
    "corrected": null,
    "page": "experimentos/182/",
    "report": "informes/182.md",
-   "data": []
+   "data": [
+    "datos/182-results.json"
+   ]
   }
  ]
 }
