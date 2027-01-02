@@ -73,3 +73,42 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 180001 180250 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/180-dos-finales/run.ts
 node experiments/180-dos-finales/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-02 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 238 de los 250 mundos; pedía 225. Se extinguieron 10 partidas de las que empiezan juntas y 3 de las que empiezan separadas. **Control positivo:** a los 1.000 ticks las separadas mandan lejos a 6,2 crías más de cada 10, p = 0,00005.
+
+1. **¿Acaban en el mismo sitio? Sí, dentro del margen.** La diferencia es de 0,64 crías de cada 10, con un intervalo del 95 % de 0,19 a 1,10. Cabe entre -1,5 y 1,5. Predicción cumplida.
+2. **¿Acaban en los extremos? Sí.** Solo el 28,6 % de las partidas acaba en medio, entre 2 y 8, contra el 60 % que tocaría si diera igual; p = 0,00005. Predicción cumplida.
+
+| Ticks | 1.000 | 8.000 | 20.000 | 40.000 |
+|---|---|---|---|---|
+| Empiezan juntas | 2,0 | 5,2 | 5,9 | **6,0** |
+| Empiezan separadas | 8,2 | 6,6 | 6,7 | **6,6** |
+
+| Crías lejos, de cada 10 | 0 a 2 | 2 a 4 | 4 a 6 | 6 a 8 | 8 a 10 |
+|---|---|---|---|---|---|
+| Empiezan juntas | 63 | 14 | 13 | 45 | 103 |
+| Empiezan separadas | 52 | 7 | 15 | 42 | 122 |
+
+**Queda un rastro del comienzo.** La diferencia es pequeña, pero no es cero (p = 0,005). De las 8 crías de distancia que había al empezar queda menos de una décima parte.
+
+**Las extinguidas no cambian el resultado.** Como se concentran en las que empiezan juntas, repetí la cuenta con los 250 mundos, dando a las extinguidas un 0, un 5 o un 10. Los tres intervalos siguen dentro del margen.
+
+**Lo que miré después:**
+
+- **Las dos partidas de un mismo mundo se parecen.** Acaban en el mismo lado en 171 de 238 mundos, aunque empiecen en lados opuestos. Lo que comparten son los programas. En el 179 pasa igual, también sin parásitos.
+- **Cambiar de extremo es raro.** Entre los 20.000 y los 40.000 ticks, de 322 partidas que estaban en un extremo cruzaron al otro 9.
+
+## Conclusión
+
+**Hay dos finales, y el comienzo casi no decide cuál toca.** Las poblaciones se van a un lado o al otro, y empezar con las familias juntas o separadas solo inclina un poco la balanza.
+
+**Parece que deciden los programas.** Es una pista, porque lo miré después. Quizá los que se mueven mucho ya separan a su familia ellos solos, y no les compensa pagar por mandar lejos a las crías.
+
+**Lo que no prueba:**
+
+- Que el comienzo no importe nada. Queda una diferencia pequeña.
+- Que los extremos sean para siempre.
