@@ -1415,6 +1415,13 @@ export const SERIES: readonly Series[] = [
         result: 'Con la de alargarse. Si la longitud puede cambiar, las crías mandadas lejos bajan de 7,0 a 3,1 de cada 10, y los programas acaban con 35 instrucciones, contra 19 sin parásitos.',
         learned: 'Una defensa quita el sitio a la otra, aunque no del todo. Los parásitos casi duplican el tamaño de los programas, y eso que cada instrucción encarece criar.',
       },
+      {
+        id: '185-tres-defensas', verdict: 'en-marcha', date: '2027-01-02',
+        question: 'Con tres defensas a mano, ¿cuál usan?',
+        prediction: 'Mezclarse. Con parásitos de barrio, si pueden mezclarse acabarían con programas más cortos y mandarían lejos a menos crías que si no pueden. Y se mezclarían más que sin parásitos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
