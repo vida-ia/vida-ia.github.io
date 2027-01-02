@@ -121,7 +121,7 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 
 **Separarse no solo sirve contra el vecino.** Si es la única defensa, las crías mandadas lejos suben de 2,2 a 6,6 de cada 10 con parásitos de barrio, y a 4,6 con parásitos que caen en cualquier parte. [187](../experimentos/187/) Lo segundo no es por las muertes: otras tantas repartidas al azar no la suben. [188](../experimentos/188/) Tampoco es que convenga: compitiendo en el mismo mundo, quien se separa sigue perdiendo sitio, solo que menos. [189](../experimentos/189/)
 
-**No se alejan para no cruzarse con la familia.** Si la pareja es siempre el vecino, mezclan 3,6 de cada 10 crías en lugar de 3,3, y mandan lejos a las mismas. Aquí mezclarse era gratis y separarse costaba. [190](../experimentos/190/)
+**No se alejan para no cruzarse con la familia.** Si la pareja es siempre el vecino, mezclan 3,6 de cada 10 crías en lugar de 3,3, y mandan lejos a las mismas. Aquí mezclarse era gratis y separarse costaba. [190](../experimentos/190/) Tampoco veo que se alejen más cuando todas las crías se mezclan: con parásitos mandan lejos a 2 de cada 10, sea cual sea la pareja, contra 6,8 si nadie se mezcla. [191](../experimentos/191/)
 
 **Esa dosis compite mejor que los extremos.** Mezclarse en tres de cada diez crías acaba con el 73 % de los vivos contra quienes lo hacen siempre, y con el 57 % contra quienes no lo hacen nunca. [159](../experimentos/159/)
 
