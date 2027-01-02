@@ -70,3 +70,35 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 184001 184150 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/184-con-cual-se-quedan/run.ts
 node experiments/184-con-cual-se-quedan/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-02 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 150 mundos; pedía 135. Se extinguieron 4 partidas con la longitud fija, 3 con la libre, y ninguna de las otras.
+
+| | Crías lejos, de cada 10 | Instrucciones, mediana | Muertes por parásitos, mediana |
+|---|---|---|---|
+| Longitud fija | 7,0 | 20 | 102.467 |
+| Longitud libre | **3,1** | **35** | 19.415 |
+| Libre, sin parásitos | 2,1 | 19 | 0 |
+| Libre y gratis | 2,7 | 55 | 10.660 |
+
+1. **¿Dejan de separarse? Sí, en buena parte.** Mandan lejos a 3,6 crías menos de cada 10, con un intervalo del 95 % de 2,9 a 4,3, p = 0,00005, contando en contra las extinguidas. Pasa en 112 de 150 mundos. Predicción cumplida.
+2. **¿Se alargan por los parásitos? Sí.** Acaban 16,5 instrucciones más largos que sin ellos, de 15,5 a 17,5, p = 0,00005. Pasa en 146 de 147 mundos. Predicción cumplida.
+
+**Lo que miraba sin predicción:**
+
+- **No dejan del todo la otra.** Con la longitud libre siguen mandando lejos a 1,0 crías más de cada 10 que sin parásitos, de 0,6 a 1,5.
+- **Si ser largo es gratis, crecen más:** 55 instrucciones de mediana. Y aun así mandan lejos a casi las mismas crías que pagando.
+
+## Conclusión
+
+**Si pueden elegir, se defienden sobre todo alargándose.** Nadie les dice para qué sirve: los parásitos casi duplican el tamaño de los programas, aunque cada instrucción encarezca criar.
+
+**Una defensa quita el sitio a la otra, no del todo.** Con la longitud fija, separarse era lo único que tenían y llegaba a 7 de cada 10. Con las dos disponibles se queda cerca de donde estaría sin parásitos.
+
+**Lo que no prueba:**
+
+- Que alargarse sea mejor en general. Depende de lo que cuesta cada una, y aquí perder el 40 % de las crías es caro.
+- Qué harían si también pudieran mezclarse.
