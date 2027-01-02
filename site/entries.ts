@@ -1443,6 +1443,13 @@ export const SERIES: readonly Series[] = [
         result: 'No. Con parásitos que caen en cualquier parte se mandan lejos 4,4 de cada 10 crías. Con las mismas muertes repartidas al azar, 2,1, casi lo mismo que sin ninguna de las dos cosas, 2,0.',
         learned: 'Mi sospecha del 187 era falsa. Importa a quién matan los parásitos, no cuántos mueren. Quizá no favorecen separarse, sino que tapan lo que cuesta.',
       },
+      {
+        id: '189-favorecer-o-tapar', verdict: 'en-marcha', date: '2027-01-02',
+        question: '¿Favorecen los parásitos separarse, o solo tapan lo que cuesta?',
+        prediction: 'Solo lo tapan, si caen en cualquier parte. Quienes mandan lejos a sus crías, perdiendo el 40 %, perderían menos sitio que sin parásitos. Pero lo seguirían perdiendo: acabarían siendo menos de la mitad.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
