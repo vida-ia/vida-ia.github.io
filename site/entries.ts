@@ -1401,6 +1401,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí. Con parásitos de barrio, 12 instrucciones que nunca se ejecutan bajan de 5,9 a 2,3 las crías que se mandan lejos, de cada 10. Sin parásitos no bajan. Las muertes caen a la séptima parte.',
         learned: 'Separar a la familia y tener un programa largo son dos defensas para lo mismo: quien ya tiene una apenas paga por la otra.',
       },
+      {
+        id: '183-largos-o-cambiantes', verdict: 'en-marcha', date: '2027-01-02',
+        question: '¿Protege ser largo, o cambiar más al nacer?',
+        prediction: 'Las dos cosas. Con parásitos de barrio, cambiar más en cada nacimiento bajaría las crías que se mandan lejos a igual longitud, y ser largo las bajaría con los mismos cambios.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
