@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Se abre paso separarse si empiezan pocos? Experimento 178 de vidaIA</title>
-  <meta name="description" content="Predije: Sí, con parásitos de barrio. Aunque se pierda el 40 % de las crías que se mandan lejos, quienes lo hacen acabarían siendo más del 10 % con el que empiezan. Y más que sin parásitos. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Sí, con parásitos de barrio. Aunque se pierda el 40 % de las crías que se mandan lejos, quienes lo hacen acabarían siendo más del 10 % con el que empiezan. Y más que sin parásitos. Salió: Sí, con parásitos de barrio. Quienes mandan lejos a sus crías, perdiendo el 40 %, pasan del 10 al 20,9 % de los vivos. Sin parásitos bajan al 2 %.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Se abre paso separarse si empiezan pocos? Experimento 178 de vidaIA">
-  <meta property="og:description" content="Predije: Sí, con parásitos de barrio. Aunque se pierda el 40 % de las crías que se mandan lejos, quienes lo hacen acabarían siendo más del 10 % con el que empiezan. Y más que sin parásitos. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Sí, con parásitos de barrio. Aunque se pierda el 40 % de las crías que se mandan lejos, quienes lo hacen acabarían siendo más del 10 % con el que empiezan. Y más que sin parásitos. Salió: Sí, con parásitos de barrio. Quienes mandan lejos a sus crías, perdiendo el 40 %, pasan del 10 al 20,9 % de los vivos. Sin parásitos bajan al 2 %.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/178/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 178</p>
 <h1>¿Se abre paso separarse si empiezan pocos?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-02">2 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-02">2 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Sí, con parásitos de barrio. Aunque se pierda el 40 % de las crías que se mandan lejos, quienes lo hacen acabarían siendo más del 10 % con el que empiezan. Y más que sin parásitos.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Sí, con parásitos de barrio. Quienes mandan lejos a sus crías, perdiendo el 40 %, pasan del 10 al 20,9 % de los vivos. Sin parásitos bajan al 2 %.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Los parásitos bastan para que una costumbre cara se abra paso desde pocos. No gana siempre: lo más frecuente es que se pierda.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/178.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/178.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/178-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Si se pierde el 40 % de las crías que se mandan lejos, la costumbre solo se sostiene donde hay parásitos de barrio (177). Pero allí empezaba siendo de la mitad. Una costumbre nueva empieza siendo de pocos, y los que se quedan juntos son entonces casi todos. <strong>¿Puede abrirse paso, a ese precio, si empieza siendo de uno de cada diez?</strong></p>
@@ -90,6 +90,37 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 178001 178200 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/178-separarse-desde-pocos/run.ts
 node experiments/178-separarse-desde-pocos/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-02 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 200 mundos; pedía 180.</p>
+<ol>
+<li><strong>Con parásitos, ¿se abre paso? Sí.</strong> Empiezan siendo el 10 % y acaban siendo el 20,9 %, con un intervalo del 95 % de 17,0 a 25,1, p = 0,00005. Predicción cumplida.</li>
+<li><strong>¿Es por los parásitos? Sí.</strong> Son 18,9 puntos más que sin ellos, de 15,2 a 22,9, p = 0,00005. Predicción cumplida.</li>
+</ol>
+<p><strong>Lo que miraba sin predicción:</strong> sin parásitos bajan del 10 al 2,0 %, con un intervalo de 0,8 a 3,5.</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Ticks</th><th scope="col">250</th><th scope="col">1.000</th><th scope="col">3.000</th><th scope="col">8.000</th></tr></thead>
+<tbody>
+<tr><td>Con parásitos</td><td>3 %</td><td>17 %</td><td>20 %</td><td><strong>20,9 %</strong></td></tr>
+<tr><td>Sin parásitos</td><td>2 %</td><td>2 %</td><td>2 %</td><td><strong>2,0 %</strong></td></tr>
+</tbody></table></div>
+<p>Cómo acaban las 800 partidas de cada tipo:</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">No queda nadie</th><th scope="col">Solo los que las mandan lejos</th><th scope="col">Solo los otros</th><th scope="col">Los dos</th></tr></thead>
+<tbody>
+<tr><td>Con parásitos</td><td>302</td><td>162</td><td>330</td><td>6</td></tr>
+<tr><td>Sin parásitos</td><td>0</td><td>15</td><td>784</td><td>1</td></tr>
+</tbody></table></div>
+<p><strong>Algo que miré después, sin haberlo fijado antes:</strong> de las 680 partidas con parásitos donde quedaba alguien a los 1.000 ticks, en 211 seguía habiendo quien mandaba lejos a sus crías. De esas se extinguieron después 8. De las otras 469, 174.</p>
+<h3>Conclusión</h3>
+<p><strong>Una costumbre cara puede abrirse paso desde pocos, si hay parásitos de barrio.</strong> Duplica su parte. Sin parásitos casi desaparece.</p>
+<p><strong>No gana siempre.</strong> Lo más frecuente sigue siendo que se pierda: a los 250 ticks ya ha desaparecido en 163 de las 800 partidas con parásitos. Pero gana el doble de veces de las que tocaría por su número.</p>
+<p><strong>Y quien no la conserva se arriesga más.</strong> Las poblaciones que la perdieron pronto se extinguieron mucho más a menudo. No lo fijé antes, así que es una pista. Además, podría ser al revés: que la pierdan los mundos que ya iban peor.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que pueda abrirse paso desde uno solo.</li>
+<li>Hasta dónde llegaría si pudiera cambiar poco a poco. Aquí era todo o nada: o todas las crías lejos, o ninguna.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../177/"><span>Anterior</span>¿Cuánto puede costar separarse?</a><span></span></nav>

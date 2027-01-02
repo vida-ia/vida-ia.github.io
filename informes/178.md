@@ -68,3 +68,41 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 178001 178200 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/178-separarse-desde-pocos/run.ts
 node experiments/178-separarse-desde-pocos/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-02 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 200 mundos; pedía 180.
+
+1. **Con parásitos, ¿se abre paso? Sí.** Empiezan siendo el 10 % y acaban siendo el 20,9 %, con un intervalo del 95 % de 17,0 a 25,1, p = 0,00005. Predicción cumplida.
+2. **¿Es por los parásitos? Sí.** Son 18,9 puntos más que sin ellos, de 15,2 a 22,9, p = 0,00005. Predicción cumplida.
+
+**Lo que miraba sin predicción:** sin parásitos bajan del 10 al 2,0 %, con un intervalo de 0,8 a 3,5.
+
+| Ticks | 250 | 1.000 | 3.000 | 8.000 |
+|---|---|---|---|---|
+| Con parásitos | 3 % | 17 % | 20 % | **20,9 %** |
+| Sin parásitos | 2 % | 2 % | 2 % | **2,0 %** |
+
+Cómo acaban las 800 partidas de cada tipo:
+
+| | No queda nadie | Solo los que las mandan lejos | Solo los otros | Los dos |
+|---|---|---|---|---|
+| Con parásitos | 302 | 162 | 330 | 6 |
+| Sin parásitos | 0 | 15 | 784 | 1 |
+
+**Algo que miré después, sin haberlo fijado antes:** de las 680 partidas con parásitos donde quedaba alguien a los 1.000 ticks, en 211 seguía habiendo quien mandaba lejos a sus crías. De esas se extinguieron después 8. De las otras 469, 174.
+
+## Conclusión
+
+**Una costumbre cara puede abrirse paso desde pocos, si hay parásitos de barrio.** Duplica su parte. Sin parásitos casi desaparece.
+
+**No gana siempre.** Lo más frecuente sigue siendo que se pierda: a los 250 ticks ya ha desaparecido en 163 de las 800 partidas con parásitos. Pero gana el doble de veces de las que tocaría por su número.
+
+**Y quien no la conserva se arriesga más.** Las poblaciones que la perdieron pronto se extinguieron mucho más a menudo. No lo fijé antes, así que es una pista. Además, podría ser al revés: que la pierdan los mundos que ya iban peor.
+
+**Lo que no prueba:**
+
+- Que pueda abrirse paso desde uno solo.
+- Hasta dónde llegaría si pudiera cambiar poco a poco. Aquí era todo o nada: o todas las crías lejos, o ninguna.
