@@ -3141,15 +3141,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Protege ser largo, o cambiar más al nacer?",
    "prediction": "Las dos cosas. Con parásitos de barrio, cambiar más en cada nacimiento bajaría las crías que se mandan lejos a igual longitud, y ser largo las bajaría con los mismos cambios.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Las dos cosas. Con parásitos de barrio, cambiar más baja 1,3 las crías mandadas lejos, de cada 10, a igual longitud. Ser largo las baja 2,0 con los mismos cambios.",
+   "learned": "Creía que la longitud protegía solo porque trae más cambios. Protege también por sí misma, y no sé todavía por qué.",
+   "verdict": "acierto",
    "date": "2027-01-02",
    "absence": false,
    "corrected": null,
    "page": "experimentos/183/",
    "report": "informes/183.md",
-   "data": []
+   "data": [
+    "datos/183-results.json"
+   ]
   }
  ]
 }

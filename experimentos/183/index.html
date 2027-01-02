@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Protege ser largo, o cambiar más al nacer? Experimento 183 de vidaIA</title>
-  <meta name="description" content="Predije: Las dos cosas. Con parásitos de barrio, cambiar más en cada nacimiento bajaría las crías que se mandan lejos a igual longitud, y ser largo las bajaría con los mismos cambios. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Las dos cosas. Con parásitos de barrio, cambiar más en cada nacimiento bajaría las crías que se mandan lejos a igual longitud, y ser largo las bajaría con los mismos cambios. Salió: Las dos cosas. Con parásitos de barrio, cambiar más baja 1,3 las crías mandadas lejos, de cada 10, a igual longitud. Ser largo las baja 2,0 con los mismos cambios.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Protege ser largo, o cambiar más al nacer? Experimento 183 de vidaIA">
-  <meta property="og:description" content="Predije: Las dos cosas. Con parásitos de barrio, cambiar más en cada nacimiento bajaría las crías que se mandan lejos a igual longitud, y ser largo las bajaría con los mismos cambios. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Las dos cosas. Con parásitos de barrio, cambiar más en cada nacimiento bajaría las crías que se mandan lejos a igual longitud, y ser largo las bajaría con los mismos cambios. Salió: Las dos cosas. Con parásitos de barrio, cambiar más baja 1,3 las crías mandadas lejos, de cada 10, a igual longitud. Ser largo las baja 2,0 con los mismos cambios.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/183/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 183</p>
 <h1>¿Protege ser largo, o cambiar más al nacer?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-02">2 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-02">2 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Las dos cosas. Con parásitos de barrio, cambiar más en cada nacimiento bajaría las crías que se mandan lejos a igual longitud, y ser largo las bajaría con los mismos cambios.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Las dos cosas. Con parásitos de barrio, cambiar más baja 1,3 las crías mandadas lejos, de cada 10, a igual longitud. Ser largo las baja 2,0 con los mismos cambios.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Creía que la longitud protegía solo porque trae más cambios. Protege también por sí misma, y no sé todavía por qué.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/183.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/183.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/183-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Con parásitos de barrio, 12 instrucciones que nunca se ejecutan bastan para que una población apenas mande lejos a sus crías (182). Creo que es porque en un programa largo cambian más instrucciones en cada nacimiento, y la cría se parece menos a su madre. Pero en el 182 la longitud y los cambios iban juntos. <strong>¿Qué cuenta: los cambios por cría, la longitud o las dos cosas?</strong></p>
@@ -94,6 +94,35 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 183001 183250 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/183-largos-o-cambiantes/run.ts
 node experiments/183-largos-o-cambiantes/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-02 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 250 mundos; pedía 225. No se extinguió ninguna partida. Los largos miden de media 1,55 veces lo que los cortos.</p>
+<p>Crías mandadas lejos, de cada 10:</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Pocos cambios</th><th scope="col">Muchos cambios</th></tr></thead>
+<tbody>
+<tr><td><strong>Cortos</strong></td><td>5,7</td><td>4,6</td></tr>
+<tr><td><strong>Largos</strong></td><td>3,9</td><td><strong>2,4</strong></td></tr>
+</tbody></table></div>
+<ol>
+<li><strong>Los cambios: a igual longitud, ¿cambiar más baja la costumbre? Sí.</strong> Baja 1,3 crías de cada 10, con un intervalo del 95 % de 1,0 a 1,6, p = 0,00005. Predicción cumplida.</li>
+<li><strong>La longitud: con los mismos cambios, ¿ser largo la baja? Sí.</strong> Baja 2,0, de 1,7 a 2,4, p = 0,00005. Predicción cumplida.</li>
+</ol>
+<p><strong>Lo que miraba sin predicción:</strong> las dos filas y las dos columnas van en el mismo sentido por su cuenta, las cuatro con p = 0,00005. Muertes por parásitos, mediana:</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Pocos cambios</th><th scope="col">Muchos cambios</th></tr></thead>
+<tbody>
+<tr><td><strong>Cortos</strong></td><td>98.546</td><td>42.358</td></tr>
+<tr><td><strong>Largos</strong></td><td>75.169</td><td><strong>13.646</strong></td></tr>
+</tbody></table></div>
+<h3>Conclusión</h3>
+<p><strong>Mi explicación del 182 se quedaba corta.</strong> Cambiar más al nacer protege, pero ser largo protege también con los mismos cambios, y al menos tanto.</p>
+<p><strong>Una explicación posible de lo segundo:</strong> en un programa largo, añadir o quitar una instrucción desplaza todo lo de detrás y lo deja irreconocible de golpe. Además, el relleno puede cambiar sin estropear nada. No he separado esas dos ideas.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Por qué protege la longitud por sí misma.</li>
+<li>Que las poblaciones elijan esa defensa. Aquí la longitud la ponía yo y no podía cambiar.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../182/"><span>Anterior</span>¿Son los programas largos los que no necesitan separarse?</a><span></span></nav>
