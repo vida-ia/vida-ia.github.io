@@ -1429,6 +1429,13 @@ export const SERIES: readonly Series[] = [
         result: 'La usan menos, pero no la dejan. Perdiendo el 40 % de las crías mezcladas, mezclan a 1,0 de cada 10 en vez de a 3,0, y los programas pasan de 22,0 a 26,7 instrucciones. Sin parásitos, pagando lo mismo, mezclan a 0,6.',
         learned: 'La mezcla aguanta el precio solo en parte, y las otras dos defensas ocupan el hueco. Que mandara sola dependía mucho de que fuera gratis.',
       },
+      {
+        id: '187-separarse-de-quien', verdict: 'en-marcha', date: '2027-01-02',
+        question: '¿Sirve separarse si el parásito llega a cualquier parte?',
+        prediction: 'Menos, pero algo sí. Los parásitos de barrio harían que se mandara lejos a más crías que los que caen en cualquier parte. Y estos, a más que en un mundo sin parásitos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
