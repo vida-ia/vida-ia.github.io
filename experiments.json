@@ -3101,6 +3101,21 @@
    "data": [
     "datos/180-results.json"
    ]
+  },
+  {
+   "number": "181",
+   "series": "Convivir con parásitos",
+   "question": "¿Llevan los programas dentro si sus familias acaban juntas o separadas?",
+   "prediction": "Sí. Si los programas que quedan al final vuelven a empezar con la costumbre repartida de nuevo, acabarían donde acabaron. Y más cerca que si se vuelve a empezar con los programas del principio.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-02",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/181/",
+   "report": "informes/181.md",
+   "data": []
   }
  ]
 }
