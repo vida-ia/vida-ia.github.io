@@ -65,3 +65,30 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 187001 187200 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/187-separarse-de-quien/run.ts
 node experiments/187-separarse-de-quien/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-02 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 189 de los 200 mundos; pedía 180. Se extinguieron 10 partidas con parásitos de barrio, 2 con los de cualquier parte y ninguna sin ellos. **Control positivo:** los de barrio suben la costumbre 4,3 crías de cada 10, p = 0,00005.
+
+| | Crías lejos, de cada 10 | Muertes por parásitos, mediana |
+|---|---|---|
+| De barrio | **6,6** | 99.196 |
+| De cualquier parte | **4,6** | 127.923 |
+| Sin parásitos | 2,2 | 0 |
+
+1. **¿La suben más los de barrio? Sí.** Son 2,0 crías más de cada 10 que con los de cualquier parte, con un intervalo del 95 % de 1,6 a 2,4, p = 0,00005. Predicción cumplida.
+2. **¿La suben también los de cualquier parte? Sí.** Son 2,3 más que sin parásitos, de 1,9 a 2,8, p = 0,00005. Predicción cumplida.
+
+**Las extinguidas no cambian el resultado.** Incluso contándolas del todo en contra, las dos diferencias son de 1,6 y de 2,2 crías de cada 10.
+
+## Conclusión
+
+**Separarse sirve sobre todo contra el parásito cercano, pero no solo.** Alrededor de la mitad de la subida sigue ahí cuando el parásito puede caer en cualquier parte.
+
+**Hay, pues, otra razón que no depende de la distancia.** Mi sospecha es que son las muertes: dejan huecos repartidos por el mundo, y quien manda lejos a sus crías los aprovecha.
+
+**Lo que no prueba:**
+
+- Esa sospecha. Se puede mirar matando al azar al mismo ritmo, sin parásitos.
