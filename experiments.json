@@ -3254,6 +3254,21 @@
    "data": [
     "datos/189-results.json"
    ]
+  },
+  {
+   "number": "190",
+   "series": "Convivir con parásitos",
+   "question": "Si la pareja es el vecino, ¿hace falta separarse más?",
+   "prediction": "No. Con parásitos de barrio, si la pareja es la más cercana se mezclarían más que si es cualquiera. Pero mandarían lejos a las mismas crías, con menos de 1 de cada 10 de diferencia.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-02",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/190/",
+   "report": "informes/190.md",
+   "data": []
   }
  ]
 }
