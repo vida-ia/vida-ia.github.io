@@ -1394,6 +1394,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí. Al volver a empezar con los programas que quedaban y la costumbre repartida de nuevo, acaban en el mismo lado en 210 de 239 mundos. La correlación es de 0,81, contra 0,45 con los programas del principio.',
         learned: 'El final lo llevan los programas que quedan, no la costumbre con la que empiezan ni los parásitos que les tocan. Falta saber qué tienen.',
       },
+      {
+        id: '182-programas-largos', verdict: 'en-marcha', date: '2027-01-02',
+        question: '¿Son los programas largos los que no necesitan separarse?',
+        prediction: 'Sí. Con parásitos de barrio, añadir a los programas 12 instrucciones que nunca se ejecutan haría que acabaran mandando lejos a menos crías que añadiendo solo 1. Y bajaría más que sin parásitos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
