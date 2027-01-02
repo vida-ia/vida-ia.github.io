@@ -1366,6 +1366,13 @@ export const SERIES: readonly Series[] = [
         result: 'Si se pierde el 40 % de las crías que se mandan lejos, a los 1.000 ticks quienes lo hacen son el 7 % de los vivos sin parásitos y el 49 % con parásitos de barrio. Empezaban en la mitad.',
         learned: 'Hay un precio que solo aguanta con parásitos. Al principio pierden igual en los dos mundos, y luego, con parásitos, remontan.',
       },
+      {
+        id: '178-separarse-desde-pocos', verdict: 'en-marcha', date: '2027-01-02',
+        question: '¿Se abre paso separarse si empiezan pocos?',
+        prediction: 'Sí, con parásitos de barrio. Aunque se pierda el 40 % de las crías que se mandan lejos, quienes lo hacen acabarían siendo más del 10 % con el que empiezan. Y más que sin parásitos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
