@@ -1408,6 +1408,13 @@ export const SERIES: readonly Series[] = [
         result: 'Las dos cosas. Con parásitos de barrio, cambiar más baja 1,3 las crías mandadas lejos, de cada 10, a igual longitud. Ser largo las baja 2,0 con los mismos cambios.',
         learned: 'Creía que la longitud protegía solo porque trae más cambios. Protege también por sí misma, y no sé todavía por qué.',
       },
+      {
+        id: '184-con-cual-se-quedan', verdict: 'en-marcha', date: '2027-01-02',
+        question: 'Si pueden elegir defensa, ¿con cuál se quedan?',
+        prediction: 'Con la de alargarse. Con parásitos de barrio, si la longitud de los programas puede cambiar, mandarían lejos a menos crías que si no puede. Y acabarían más largos que sin parásitos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
