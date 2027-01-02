@@ -3220,6 +3220,21 @@
    "data": [
     "datos/187-results.json"
    ]
+  },
+  {
+   "number": "188",
+   "series": "Convivir con parásitos",
+   "question": "¿Son las muertes las que hacen separarse?",
+   "prediction": "No. Los parásitos que caen en cualquier parte harían que se mandara lejos a más crías que otras tantas muertes repartidas al azar. Esas muertes explicarían menos de la mitad de la subida.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-02",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/188/",
+   "report": "informes/188.md",
+   "data": []
   }
  ]
 }
