@@ -3050,6 +3050,21 @@
    "data": [
     "datos/177-results.json"
    ]
+  },
+  {
+   "number": "178",
+   "series": "Convivir con parásitos",
+   "question": "¿Se abre paso separarse si empiezan pocos?",
+   "prediction": "Sí, con parásitos de barrio. Aunque se pierda el 40 % de las crías que se mandan lejos, quienes lo hacen acabarían siendo más del 10 % con el que empiezan. Y más que sin parásitos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-02",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/178/",
+   "report": "informes/178.md",
+   "data": []
   }
  ]
 }
