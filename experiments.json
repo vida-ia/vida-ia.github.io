@@ -3226,15 +3226,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Son las muertes las que hacen separarse?",
    "prediction": "No. Los parásitos que caen en cualquier parte harían que se mandara lejos a más crías que otras tantas muertes repartidas al azar. Esas muertes explicarían menos de la mitad de la subida.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "No. Con parásitos que caen en cualquier parte se mandan lejos 4,4 de cada 10 crías. Con las mismas muertes repartidas al azar, 2,1, casi lo mismo que sin ninguna de las dos cosas, 2,0.",
+   "learned": "Mi sospecha del 187 era falsa. Importa a quién matan los parásitos, no cuántos mueren. Quizá no favorecen separarse, sino que tapan lo que cuesta.",
+   "verdict": "acierto",
    "date": "2027-01-02",
    "absence": false,
    "corrected": null,
    "page": "experimentos/188/",
    "report": "informes/188.md",
-   "data": []
+   "data": [
+    "datos/188-results.json"
+   ]
   }
  ]
 }
