@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Con tres defensas a mano, ¿cuál usan? Experimento 185 de vidaIA</title>
-  <meta name="description" content="Predije: Mezclarse. Con parásitos de barrio, si pueden mezclarse acabarían con programas más cortos y mandarían lejos a menos crías que si no pueden. Y se mezclarían más que sin parásitos. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Mezclarse. Con parásitos de barrio, si pueden mezclarse acabarían con programas más cortos y mandarían lejos a menos crías que si no pueden. Y se mezclarían más que sin parásitos. Salió: Mezclarse. Si pueden, los programas acaban con 21,8 instrucciones en vez de 37,3, y mandan lejos a 2,2 crías de cada 10 en vez de 2,9. Mezclan a 3,0 de cada 10 con parásitos y a 1,6 sin ellos.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="Con tres defensas a mano, ¿cuál usan? Experimento 185 de vidaIA">
-  <meta property="og:description" content="Predije: Mezclarse. Con parásitos de barrio, si pueden mezclarse acabarían con programas más cortos y mandarían lejos a menos crías que si no pueden. Y se mezclarían más que sin parásitos. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Mezclarse. Con parásitos de barrio, si pueden mezclarse acabarían con programas más cortos y mandarían lejos a menos crías que si no pueden. Y se mezclarían más que sin parásitos. Salió: Mezclarse. Si pueden, los programas acaban con 21,8 instrucciones en vez de 37,3, y mandan lejos a 2,2 crías de cada 10 en vez de 2,9. Mezclan a 3,0 de cada 10 con parásitos y a 1,6 sin ellos.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/185/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 185</p>
 <h1>Con tres defensas a mano, ¿cuál usan?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-02">2 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-02">2 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Mezclarse. Con parásitos de barrio, si pueden mezclarse acabarían con programas más cortos y mandarían lejos a menos crías que si no pueden. Y se mezclarían más que sin parásitos.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Mezclarse. Si pueden, los programas acaban con 21,8 instrucciones en vez de 37,3, y mandan lejos a 2,2 crías de cada 10 en vez de 2,9. Mezclan a 3,0 de cada 10 con parásitos y a 1,6 sin ellos.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>La mezcla les quita el sitio a las otras dos defensas, aunque no del todo. Jugaba con ventaja: era la única gratis.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/185.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/185.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/185-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Contra los parásitos de barrio, si pueden elegir entre separar a la familia y alargar el programa, se defienden sobre todo alargándose (184). Falta la tercera defensa, la que empezó esta serie: mezclarse con otro al criar. <strong>Si las tres pueden cambiar solas a la vez, ¿cuál usan?</strong></p>
@@ -87,6 +87,31 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 185001 185300 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/185-tres-defensas/run.ts
 node experiments/185-tres-defensas/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-02 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 294 de los 300 mundos; pedía 270. Se extinguieron 1 partida con mezcla, 6 sin ella y ninguna sin parásitos.</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Mezclan, de cada 10</th><th scope="col">Mandan lejos, de cada 10</th><th scope="col">Instrucciones, media</th><th scope="col">Muertes por parásitos, mediana</th></tr></thead>
+<tbody>
+<tr><td>Con mezcla</td><td>3,0</td><td><strong>2,2</strong></td><td><strong>21,8</strong></td><td>11.141</td></tr>
+<tr><td>Sin mezcla</td><td>no pueden</td><td>2,9</td><td>37,3</td><td>20.363</td></tr>
+<tr><td>Con mezcla, sin parásitos</td><td>1,6</td><td>1,7</td><td>18,2</td><td>0</td></tr>
+</tbody></table></div>
+<ol>
+<li><strong>¿Dejan de alargarse? Sí.</strong> Acaban 15,6 instrucciones más cortos si pueden mezclarse, con un intervalo del 95 % de 14,6 a 16,6, p = 0,00005. Pasa en 284 de 294 mundos. Predicción cumplida.</li>
+<li><strong>¿Se separan menos? Sí, un poco.</strong> Mandan lejos a 0,7 crías menos de cada 10, de 0,3 a 1,0, p = 0,0004. Predicción cumplida.</li>
+<li><strong>¿Se mezclan por los parásitos? Sí.</strong> Mezclan a 1,4 crías más de cada 10 que sin ellos, de 1,2 a 1,6, p = 0,00005. Predicción cumplida.</li>
+</ol>
+<p><strong>Lo que miraba sin predicción:</strong> no abandonan del todo las otras dos. Pudiendo mezclarse, con parásitos siguen midiendo 3,5 instrucciones más que sin ellos, de 2,9 a 4,2, y mandando lejos a 0,5 crías más, de 0,2 a 0,8.</p>
+<h3>Conclusión</h3>
+<p><strong>Con las tres a mano, usan sobre todo la mezcla.</strong> Basta con poder mezclar a unas 3 de cada 10 crías para que casi desaparezca la necesidad de alargarse, y mueren la mitad que sin mezclarse.</p>
+<p><strong>Es la razón más completa que tengo para la mezcla.</strong> Aparece sola y crece por los parásitos, y les quita el sitio a las otras defensas.</p>
+<p><strong>Pero jugaba con ventaja:</strong> mezclarse era gratis, y las otras dos no.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que la mezcla gane si cuesta. Es lo siguiente que hay que mirar.</li>
+<li>Que gane si la pareja tiene que estar cerca.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../184/"><span>Anterior</span>Si pueden elegir defensa, ¿con cuál se quedan?</a><span></span></nav>
