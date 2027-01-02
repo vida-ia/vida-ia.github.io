@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Favorecen los parásitos separarse, o solo tapan lo que cuesta? Experimento 189 de vidaIA</title>
-  <meta name="description" content="Predije: Solo lo tapan, si caen en cualquier parte. Quienes mandan lejos a sus crías, perdiendo el 40 %, perderían menos sitio que sin parásitos. Pero lo seguirían perdiendo: acabarían siendo menos de la mitad. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Solo lo tapan, si caen en cualquier parte. Quienes mandan lejos a sus crías, perdiendo el 40 %, perderían menos sitio que sin parásitos. Pero lo seguirían perdiendo: acabarían siendo menos de la mitad. Salió: Solo lo tapan, si caen en cualquier parte. Quienes se separan pasan de la mitad al 18,7 % de los vivos, contra el 5,9 % sin parásitos. Con los de barrio se quedan en el 48,4 %.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Favorecen los parásitos separarse, o solo tapan lo que cuesta? Experimento 189 de vidaIA">
-  <meta property="og:description" content="Predije: Solo lo tapan, si caen en cualquier parte. Quienes mandan lejos a sus crías, perdiendo el 40 %, perderían menos sitio que sin parásitos. Pero lo seguirían perdiendo: acabarían siendo menos de la mitad. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Solo lo tapan, si caen en cualquier parte. Quienes mandan lejos a sus crías, perdiendo el 40 %, perderían menos sitio que sin parásitos. Pero lo seguirían perdiendo: acabarían siendo menos de la mitad. Salió: Solo lo tapan, si caen en cualquier parte. Quienes se separan pasan de la mitad al 18,7 % de los vivos, contra el 5,9 % sin parásitos. Con los de barrio se quedan en el 48,4 %.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/189/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 189</p>
 <h1>¿Favorecen los parásitos separarse, o solo tapan lo que cuesta?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-02">2 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-02">2 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Solo lo tapan, si caen en cualquier parte. Quienes mandan lejos a sus crías, perdiendo el 40 %, perderían menos sitio que sin parásitos. Pero lo seguirían perdiendo: acabarían siendo menos de la mitad.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Solo lo tapan, si caen en cualquier parte. Quienes se separan pasan de la mitad al 18,7 % de los vivos, contra el 5,9 % sin parásitos. Con los de barrio se quedan en el 48,4 %.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Que una costumbre suba no quiere decir que convenga: también sube si deja de importar. Contra el parásito cercano, en cambio, separarse compensa casi todo su precio.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/189.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/189.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/189-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Cuando la costumbre de mandar lejos a las crías cambia sola, los parásitos que caen en cualquier parte la suben de 2,0 a 4,4 de cada 10, y no es por las muertes (188). Pero las poblaciones acababan repartidas entre todos los tramos, casi como si la costumbre diera igual. <strong>¿Esos parásitos hacen que separarse convenga, o solo que se note menos lo que cuesta?</strong></p>
@@ -86,6 +86,29 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 189001 189200 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/189-favorecer-o-tapar/run.ts
 node experiments/189-favorecer-o-tapar/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-02 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan los 200 mundos; pedía 180. A los 1.000 ticks se habían extinguido 19 de las 400 partidas con parásitos de barrio, 6 de las 400 con los de cualquier parte y ninguna sin ellos. <strong>Control positivo:</strong> con los de barrio, quienes se separan son 42,5 puntos más que sin parásitos, p = 0,00005.</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Parte de los vivos que las manda lejos</th><th scope="col">250 ticks</th><th scope="col">500</th><th scope="col">1.000</th><th scope="col">3.000</th></tr></thead>
+<tbody>
+<tr><td>De barrio</td><td>21 %</td><td>31 %</td><td><strong>48,4 %</strong></td><td>58 %</td></tr>
+<tr><td>De cualquier parte</td><td>19 %</td><td>20 %</td><td><strong>18,7 %</strong></td><td>19 %</td></tr>
+<tr><td>Sin parásitos</td><td>17 %</td><td>9 %</td><td><strong>5,9 %</strong></td><td>7 %</td></tr>
+</tbody></table></div>
+<ol>
+<li><strong>Con parásitos de cualquier parte, ¿pierden menos sitio? Sí.</strong> Son 12,7 puntos más que sin parásitos, con un intervalo del 95 % de 10,1 a 15,4, p = 0,00005. Predicción cumplida.</li>
+<li><strong>¿Lo siguen perdiendo? Sí.</strong> Contando como ganadas las partidas extinguidas, quedan 29,9 puntos por debajo de la mitad, de 26,5 a 33,0, p = 0,00005. Predicción cumplida.</li>
+</ol>
+<p><strong>Lo que miraba sin predicción:</strong> con los de barrio no se distinguen de la mitad a los 1.000 ticks (-1,6 puntos, de -7,0 a 3,9), y son 29,8 puntos más que con los de cualquier parte.</p>
+<h3>Conclusión</h3>
+<p><strong>Los parásitos que llegan a cualquier parte no hacen que separarse convenga.</strong> Quien manda lejos a sus crías sigue perdiendo la mayor parte del sitio. Solo lo pierde menos.</p>
+<p><strong>Eso explica la subida del 187 y del 188:</strong> la costumbre no subía porque fuera buena, sino porque importaba menos.</p>
+<p><strong>Contra el parásito cercano es distinto.</strong> Ahí separarse compensa casi todo su precio.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Por qué lo tapan. Creo que es porque cada vez gana la familia que esquiva a los parásitos, se separe o no.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../188/"><span>Anterior</span>¿Son las muertes las que hacen separarse?</a><span></span></nav>

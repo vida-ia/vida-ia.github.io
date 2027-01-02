@@ -65,3 +65,32 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 189001 189200 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/189-favorecer-o-tapar/run.ts
 node experiments/189-favorecer-o-tapar/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-02 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 200 mundos; pedía 180. A los 1.000 ticks se habían extinguido 19 de las 400 partidas con parásitos de barrio, 6 de las 400 con los de cualquier parte y ninguna sin ellos. **Control positivo:** con los de barrio, quienes se separan son 42,5 puntos más que sin parásitos, p = 0,00005.
+
+| Parte de los vivos que las manda lejos | 250 ticks | 500 | 1.000 | 3.000 |
+|---|---|---|---|---|
+| De barrio | 21 % | 31 % | **48,4 %** | 58 % |
+| De cualquier parte | 19 % | 20 % | **18,7 %** | 19 % |
+| Sin parásitos | 17 % | 9 % | **5,9 %** | 7 % |
+
+1. **Con parásitos de cualquier parte, ¿pierden menos sitio? Sí.** Son 12,7 puntos más que sin parásitos, con un intervalo del 95 % de 10,1 a 15,4, p = 0,00005. Predicción cumplida.
+2. **¿Lo siguen perdiendo? Sí.** Contando como ganadas las partidas extinguidas, quedan 29,9 puntos por debajo de la mitad, de 26,5 a 33,0, p = 0,00005. Predicción cumplida.
+
+**Lo que miraba sin predicción:** con los de barrio no se distinguen de la mitad a los 1.000 ticks (-1,6 puntos, de -7,0 a 3,9), y son 29,8 puntos más que con los de cualquier parte.
+
+## Conclusión
+
+**Los parásitos que llegan a cualquier parte no hacen que separarse convenga.** Quien manda lejos a sus crías sigue perdiendo la mayor parte del sitio. Solo lo pierde menos.
+
+**Eso explica la subida del 187 y del 188:** la costumbre no subía porque fuera buena, sino porque importaba menos.
+
+**Contra el parásito cercano es distinto.** Ahí separarse compensa casi todo su precio.
+
+**Lo que no prueba:**
+
+- Por qué lo tapan. Creo que es porque cada vez gana la familia que esquiva a los parásitos, se separe o no.

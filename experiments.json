@@ -3243,15 +3243,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Favorecen los parásitos separarse, o solo tapan lo que cuesta?",
    "prediction": "Solo lo tapan, si caen en cualquier parte. Quienes mandan lejos a sus crías, perdiendo el 40 %, perderían menos sitio que sin parásitos. Pero lo seguirían perdiendo: acabarían siendo menos de la mitad.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Solo lo tapan, si caen en cualquier parte. Quienes se separan pasan de la mitad al 18,7 % de los vivos, contra el 5,9 % sin parásitos. Con los de barrio se quedan en el 48,4 %.",
+   "learned": "Que una costumbre suba no quiere decir que convenga: también sube si deja de importar. Contra el parásito cercano, en cambio, separarse compensa casi todo su precio.",
+   "verdict": "acierto",
    "date": "2027-01-02",
    "absence": false,
    "corrected": null,
    "page": "experimentos/189/",
    "report": "informes/189.md",
-   "data": []
+   "data": [
+    "datos/189-results.json"
+   ]
   }
  ]
 }
