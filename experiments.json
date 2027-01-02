@@ -3203,6 +3203,21 @@
    "data": [
     "datos/186-results.json"
    ]
+  },
+  {
+   "number": "187",
+   "series": "Convivir con parásitos",
+   "question": "¿Sirve separarse si el parásito llega a cualquier parte?",
+   "prediction": "Menos, pero algo sí. Los parásitos de barrio harían que se mandara lejos a más crías que los que caen en cualquier parte. Y estos, a más que en un mundo sin parásitos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-02",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/187/",
+   "report": "informes/187.md",
+   "data": []
   }
  ]
 }
