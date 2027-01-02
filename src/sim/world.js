@@ -78,6 +78,7 @@ export class World {
       throw new Error('mixAmong must be an integer >= 1, with partners from the whole world or among the breeders');
     }
     if (config.mixCost !== undefined && !(Number.isFinite(config.mixCost) && config.mixCost >= 0)) throw new Error('mixCost must be a number >= 0');
+    if (config.farLoss !== undefined && !(config.farLoss >= 0 && config.farLoss <= 1)) throw new Error('farLoss must be between 0 and 1');
     if (config.amongRate !== undefined && !(config.amongRate >= 0 && config.amongRate <= 1)) throw new Error('amongRate must be between 0 and 1');
     this.config = config;
     this.rng = new Rng(seed);
@@ -263,12 +264,16 @@ export class World {
   #reproduce(organism          , target        )       {
     const energy = Math.floor(organism.energy / 2);
     if (energy === 0 || this.#grid[target] || !this.#passes(organism.cell, target)) return;
+    const { bornAnywhere, farLoss } = this.config;
+    const far = bornAnywhere === true || (bornAnywhere === 'even' && organism.founder % 2 === 0);
+    if (far && farLoss && this.rng.chance(farLoss)) {
+      this.#spend(organism, energy);
+      return;
+    }
     organism.energy -= energy;
     const inherited = this.#inherited(organism);
     const genome = mutate(inherited.genome, organism.founder % 2 === 1 ? (this.config.oddRates ?? this.config) : this.config, this.rng);
     const switches = this.config.switchRate && this.rng.chance(this.config.switchRate);
-    const { bornAnywhere } = this.config;
-    const far = bornAnywhere === true || (bornAnywhere === 'even' && organism.founder % 2 === 0);
     const child = this.#add(genome, far ? this.#free() : target, energy, switches ? organism.founder ^ 1 : organism.founder, organism.id, organism.generation + 1);
     if (inherited.among !== undefined) child.among = inherited.among;
     if (this.config.amongRate && this.rng.chance(this.config.amongRate)) {

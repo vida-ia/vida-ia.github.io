@@ -3033,6 +3033,21 @@
    "data": [
     "datos/176-results.json"
    ]
+  },
+  {
+   "number": "177",
+   "series": "Convivir con parásitos",
+   "question": "¿Cuánto puede costar separarse?",
+   "prediction": "Si se pierde el 40 % de las crías que se mandan lejos, sin parásitos dejaría de convenir: la mitad que lo hace perdería sitio. Con parásitos de barrio aguantaría mejor que sin ellos.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-02",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/177/",
+   "report": "informes/177.md",
+   "data": []
   }
  ]
 }
