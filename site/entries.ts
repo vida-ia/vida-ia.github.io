@@ -1380,6 +1380,13 @@ export const SERIES: readonly Series[] = [
         result: 'A sitios opuestos. Empezando en 5 de cada 10 crías, con parásitos de barrio sube a 5,9 y sin ellos baja a 2,1. Con parásitos la mayoría de partidas acaba muy arriba o muy abajo.',
         learned: 'Los parásitos empujan la costumbre hacia arriba sin que nadie la imponga. Pero la media esconde dos finales: un cuarto de las poblaciones sigue con las familias juntas y aguanta.',
       },
+      {
+        id: '180-dos-finales', verdict: 'en-marcha', date: '2027-01-02',
+        question: '¿Importa por dónde se empieza?',
+        prediction: 'No. Con parásitos de barrio, las poblaciones que empiezan con las familias juntas y las que empiezan separadas acabarían mandando lejos a las mismas crías de media. Y casi todas acabarían en un extremo o en el otro.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
