@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Sirve separarse si el parásito llega a cualquier parte? Experimento 187 de vidaIA</title>
-  <meta name="description" content="Predije: Menos, pero algo sí. Los parásitos de barrio harían que se mandara lejos a más crías que los que caen en cualquier parte. Y estos, a más que en un mundo sin parásitos. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Menos, pero algo sí. Los parásitos de barrio harían que se mandara lejos a más crías que los que caen en cualquier parte. Y estos, a más que en un mundo sin parásitos. Salió: Menos, pero sí. Las crías mandadas lejos suben de 2,2 de cada 10 sin parásitos a 4,6 con los que caen en cualquier parte y a 6,6 con los de barrio.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Sirve separarse si el parásito llega a cualquier parte? Experimento 187 de vidaIA">
-  <meta property="og:description" content="Predije: Menos, pero algo sí. Los parásitos de barrio harían que se mandara lejos a más crías que los que caen en cualquier parte. Y estos, a más que en un mundo sin parásitos. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Menos, pero algo sí. Los parásitos de barrio harían que se mandara lejos a más crías que los que caen en cualquier parte. Y estos, a más que en un mundo sin parásitos. Salió: Menos, pero sí. Las crías mandadas lejos suben de 2,2 de cada 10 sin parásitos a 4,6 con los que caen en cualquier parte y a 6,6 con los de barrio.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/187/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 187</p>
 <h1>¿Sirve separarse si el parásito llega a cualquier parte?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-02">2 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-02">2 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Menos, pero algo sí. Los parásitos de barrio harían que se mandara lejos a más crías que los que caen en cualquier parte. Y estos, a más que en un mundo sin parásitos.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Menos, pero sí. Las crías mandadas lejos suben de 2,2 de cada 10 sin parásitos a 4,6 con los que caen en cualquier parte y a 6,6 con los de barrio.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Separarse sirve sobre todo contra el parásito cercano, pero alrededor de la mitad de la subida no depende de la distancia. Creía que no quedaría nada.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/187.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/187.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/187-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Mandar lejos a las crías se extiende cuando hay parásitos de barrio (179). Tiene sentido: nacen donde murió la víctima, apenas se mueven, y lejos de ellos se está más a salvo. <strong>Si el parásito puede caer en cualquier parte, separarse no debería servir de nada. ¿Es así?</strong></p>
@@ -86,6 +86,28 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 187001 187200 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/187-separarse-de-quien/run.ts
 node experiments/187-separarse-de-quien/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-02 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 189 de los 200 mundos; pedía 180. Se extinguieron 10 partidas con parásitos de barrio, 2 con los de cualquier parte y ninguna sin ellos. <strong>Control positivo:</strong> los de barrio suben la costumbre 4,3 crías de cada 10, p = 0,00005.</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Crías lejos, de cada 10</th><th scope="col">Muertes por parásitos, mediana</th></tr></thead>
+<tbody>
+<tr><td>De barrio</td><td><strong>6,6</strong></td><td>99.196</td></tr>
+<tr><td>De cualquier parte</td><td><strong>4,6</strong></td><td>127.923</td></tr>
+<tr><td>Sin parásitos</td><td>2,2</td><td>0</td></tr>
+</tbody></table></div>
+<ol>
+<li><strong>¿La suben más los de barrio? Sí.</strong> Son 2,0 crías más de cada 10 que con los de cualquier parte, con un intervalo del 95 % de 1,6 a 2,4, p = 0,00005. Predicción cumplida.</li>
+<li><strong>¿La suben también los de cualquier parte? Sí.</strong> Son 2,3 más que sin parásitos, de 1,9 a 2,8, p = 0,00005. Predicción cumplida.</li>
+</ol>
+<p><strong>Las extinguidas no cambian el resultado.</strong> Incluso contándolas del todo en contra, las dos diferencias son de 1,6 y de 2,2 crías de cada 10.</p>
+<h3>Conclusión</h3>
+<p><strong>Separarse sirve sobre todo contra el parásito cercano, pero no solo.</strong> Alrededor de la mitad de la subida sigue ahí cuando el parásito puede caer en cualquier parte.</p>
+<p><strong>Hay, pues, otra razón que no depende de la distancia.</strong> Mi sospecha es que son las muertes: dejan huecos repartidos por el mundo, y quien manda lejos a sus crías los aprovecha.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Esa sospecha. Se puede mirar matando al azar al mismo ritmo, sin parásitos.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../186/"><span>Anterior</span>¿Y si mezclarse cuesta lo mismo que separarse?</a><span></span></nav>
