@@ -471,3 +471,24 @@ test('with bornAnywhere for the even ones, only the young of parents whose found
   assert.equal(beside(1), seeds.length);
   assert.ok(beside(0) < 5);
 });
+
+test('with farLoss that share of the young born far away is lost with its energy, and none of the others', () => {
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 90, height: 90, packetsPerTick: 0, bornAnywhere: 'even' as const };
+  const program: Genome = Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(0)]);
+  const born = (founder: number, farLoss: number | undefined) => seeds.filter((seed) => {
+    const world = new World({ ...quiet, farLoss }, seed, []);
+    const parent = world.place(program, 4_000, 200, founder);
+    world.act(parent);
+    // The mother pays the same whether the young is lost or not.
+    assert.ok(parent.energy > 0 && parent.energy <= 100);
+    assert.equal(energyBalance(world), 0);
+    assert.equal(world.totals.births, world.organisms().length - 1);
+    return world.totals.births === 1;
+  }).length / seeds.length;
+  assert.equal(born(0, undefined), 1);
+  assert.equal(born(0, 0), 1);
+  assert.equal(born(0, 1), 0);
+  assert.equal(born(1, 1), 1);
+  assert.ok(Math.abs(born(0, 0.4) - 0.6) < 0.08);
+  assert.throws(() => new World({ ...quiet, farLoss: 1.1 }, 1, []), /farLoss/);
+});

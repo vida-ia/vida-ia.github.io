@@ -1359,6 +1359,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí. Aunque todas las crías nazcan lejos, los que se mezclan acaban siendo el 89,1 % de los vivos. Naciendo al lado son el 91,6 %, y no distingo esa diferencia del azar.',
         learned: 'Una defensa no hace innecesaria la otra. Separar a la familia reparte las muertes; ser distinto las evita.',
       },
+      {
+        id: '177-lo-que-vale-separarse', verdict: 'en-marcha', date: '2027-01-02',
+        question: '¿Cuánto puede costar separarse?',
+        prediction: 'Si se pierde el 40 % de las crías que se mandan lejos, sin parásitos dejaría de convenir: la mitad que lo hace perdería sitio. Con parásitos de barrio aguantaría mejor que sin ellos.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
