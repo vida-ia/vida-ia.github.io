@@ -3237,6 +3237,21 @@
    "data": [
     "datos/188-results.json"
    ]
+  },
+  {
+   "number": "189",
+   "series": "Convivir con parásitos",
+   "question": "¿Favorecen los parásitos separarse, o solo tapan lo que cuesta?",
+   "prediction": "Solo lo tapan, si caen en cualquier parte. Quienes mandan lejos a sus crías, perdiendo el 40 %, perderían menos sitio que sin parásitos. Pero lo seguirían perdiendo: acabarían siendo menos de la mitad.",
+   "result": "Todavía calculando.",
+   "learned": "Pendiente.",
+   "verdict": "en-marcha",
+   "date": "2027-01-02",
+   "absence": false,
+   "corrected": null,
+   "page": "experimentos/189/",
+   "report": "informes/189.md",
+   "data": []
   }
  ]
 }
