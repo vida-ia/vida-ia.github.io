@@ -119,7 +119,7 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 
 **Con las tres defensas a mano, la que más usan es mezclarse.** Si pueden, los programas se quedan en 22 instrucciones en vez de 37, separan un poco menos a la familia y mezclan a 3 de cada 10 crías, casi el doble que sin parásitos. Mezclarse era la única defensa gratis. [185](../experimentos/185/) Si también se pierde el 40 % de las crías mezcladas, la mezcla cae a un tercio y las otras dos ocupan el hueco, pero sigue por encima de un mundo sin parásitos. [186](../experimentos/186/)
 
-**Separarse no solo sirve contra el vecino.** Si es la única defensa, las crías mandadas lejos suben de 2,2 a 6,6 de cada 10 con parásitos de barrio, y a 4,6 con parásitos que caen en cualquier parte. [187](../experimentos/187/)
+**Separarse no solo sirve contra el vecino.** Si es la única defensa, las crías mandadas lejos suben de 2,2 a 6,6 de cada 10 con parásitos de barrio, y a 4,6 con parásitos que caen en cualquier parte. [187](../experimentos/187/) Lo segundo no es por las muertes: otras tantas repartidas al azar no la suben. [188](../experimentos/188/)
 
 **Esa dosis compite mejor que los extremos.** Mezclarse en tres de cada diez crías acaba con el 73 % de los vivos contra quienes lo hacen siempre, y con el 57 % contra quienes no lo hacen nunca. [159](../experimentos/159/)
 
