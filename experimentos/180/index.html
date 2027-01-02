@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Importa por dónde se empieza? Experimento 180 de vidaIA</title>
-  <meta name="description" content="Predije: No. Con parásitos de barrio, las poblaciones que empiezan con las familias juntas y las que empiezan separadas acabarían mandando lejos a las mismas crías de media. Y casi todas acabarían en un extremo o en el otro. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: No. Con parásitos de barrio, las poblaciones que empiezan con las familias juntas y las que empiezan separadas acabarían mandando lejos a las mismas crías de media. Y casi todas acabarían en un extremo o en el otro. Salió: Casi nada. Empezando juntas acaban mandando lejos a 6,0 de cada 10 crías, y empezando separadas a 6,6. Era una distancia de 8. Solo el 29 % de las partidas acaba en medio.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="¿Importa por dónde se empieza? Experimento 180 de vidaIA">
-  <meta property="og:description" content="Predije: No. Con parásitos de barrio, las poblaciones que empiezan con las familias juntas y las que empiezan separadas acabarían mandando lejos a las mismas crías de media. Y casi todas acabarían en un extremo o en el otro. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: No. Con parásitos de barrio, las poblaciones que empiezan con las familias juntas y las que empiezan separadas acabarían mandando lejos a las mismas crías de media. Y casi todas acabarían en un extremo o en el otro. Salió: Casi nada. Empezando juntas acaban mandando lejos a 6,0 de cada 10 crías, y empezando separadas a 6,6. Era una distancia de 8. Solo el 29 % de las partidas acaba en medio.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/180/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 180</p>
 <h1>¿Importa por dónde se empieza?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-02">2 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict acierto"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M6 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/></svg>Se cumplió</span> <span class="day"><time datetime="2027-01-02">2 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>No. Con parásitos de barrio, las poblaciones que empiezan con las familias juntas y las que empiezan separadas acabarían mandando lejos a las mismas crías de media. Y casi todas acabarían en un extremo o en el otro.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>Casi nada. Empezando juntas acaban mandando lejos a 6,0 de cada 10 crías, y empezando separadas a 6,6. Era una distancia de 8. Solo el 29 % de las partidas acaba en medio.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>Hay dos finales y el comienzo solo inclina un poco la balanza. La pista es que deciden los programas: dos partidas con los mismos suelen acabar en el mismo lado.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/180.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/180.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/180-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>Cuando la costumbre de mandar lejos a las crías cambia sola, con parásitos de barrio muchas poblaciones acaban arriba del todo y otras abajo del todo (179). Allí se empezaba con todas las costumbres mezcladas. <strong>Si todas las familias empiezan juntas, ¿se quedan juntas? ¿Y si empiezan separadas? ¿O el final no depende de dónde se empiece?</strong></p>
@@ -93,6 +93,40 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 180001 180250 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/180-dos-finales/run.ts
 node experiments/180-dos-finales/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-02 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 238 de los 250 mundos; pedía 225. Se extinguieron 10 partidas de las que empiezan juntas y 3 de las que empiezan separadas. <strong>Control positivo:</strong> a los 1.000 ticks las separadas mandan lejos a 6,2 crías más de cada 10, p = 0,00005.</p>
+<ol>
+<li><strong>¿Acaban en el mismo sitio? Sí, dentro del margen.</strong> La diferencia es de 0,64 crías de cada 10, con un intervalo del 95 % de 0,19 a 1,10. Cabe entre -1,5 y 1,5. Predicción cumplida.</li>
+<li><strong>¿Acaban en los extremos? Sí.</strong> Solo el 28,6 % de las partidas acaba en medio, entre 2 y 8, contra el 60 % que tocaría si diera igual; p = 0,00005. Predicción cumplida.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Ticks</th><th scope="col">1.000</th><th scope="col">8.000</th><th scope="col">20.000</th><th scope="col">40.000</th></tr></thead>
+<tbody>
+<tr><td>Empiezan juntas</td><td>2,0</td><td>5,2</td><td>5,9</td><td><strong>6,0</strong></td></tr>
+<tr><td>Empiezan separadas</td><td>8,2</td><td>6,6</td><td>6,7</td><td><strong>6,6</strong></td></tr>
+</tbody></table></div>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col">Crías lejos, de cada 10</th><th scope="col">0 a 2</th><th scope="col">2 a 4</th><th scope="col">4 a 6</th><th scope="col">6 a 8</th><th scope="col">8 a 10</th></tr></thead>
+<tbody>
+<tr><td>Empiezan juntas</td><td>63</td><td>14</td><td>13</td><td>45</td><td>103</td></tr>
+<tr><td>Empiezan separadas</td><td>52</td><td>7</td><td>15</td><td>42</td><td>122</td></tr>
+</tbody></table></div>
+<p><strong>Queda un rastro del comienzo.</strong> La diferencia es pequeña, pero no es cero (p = 0,005). De las 8 crías de distancia que había al empezar queda menos de una décima parte.</p>
+<p><strong>Las extinguidas no cambian el resultado.</strong> Como se concentran en las que empiezan juntas, repetí la cuenta con los 250 mundos, dando a las extinguidas un 0, un 5 o un 10. Los tres intervalos siguen dentro del margen.</p>
+<p><strong>Lo que miré después:</strong></p>
+<ul>
+<li><strong>Las dos partidas de un mismo mundo se parecen.</strong> Acaban en el mismo lado en 171 de 238 mundos, aunque empiecen en lados opuestos. Lo que comparten son los programas. En el 179 pasa igual, también sin parásitos.</li>
+<li><strong>Cambiar de extremo es raro.</strong> Entre los 20.000 y los 40.000 ticks, de 322 partidas que estaban en un extremo cruzaron al otro 9.</li>
+</ul>
+<h3>Conclusión</h3>
+<p><strong>Hay dos finales, y el comienzo casi no decide cuál toca.</strong> Las poblaciones se van a un lado o al otro, y empezar con las familias juntas o separadas solo inclina un poco la balanza.</p>
+<p><strong>Parece que deciden los programas.</strong> Es una pista, porque lo miré después. Quizá los que se mueven mucho ya separan a su familia ellos solos, y no les compensa pagar por mandar lejos a las crías.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que el comienzo no importe nada. Queda una diferencia pequeña.</li>
+<li>Que los extremos sean para siempre.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../179/"><span>Anterior</span>¿Adónde llega la costumbre de separarse si puede cambiar sola?</a><span></span></nav>

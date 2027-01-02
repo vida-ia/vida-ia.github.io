@@ -3090,15 +3090,17 @@
    "series": "Convivir con parásitos",
    "question": "¿Importa por dónde se empieza?",
    "prediction": "No. Con parásitos de barrio, las poblaciones que empiezan con las familias juntas y las que empiezan separadas acabarían mandando lejos a las mismas crías de media. Y casi todas acabarían en un extremo o en el otro.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "Casi nada. Empezando juntas acaban mandando lejos a 6,0 de cada 10 crías, y empezando separadas a 6,6. Era una distancia de 8. Solo el 29 % de las partidas acaba en medio.",
+   "learned": "Hay dos finales y el comienzo solo inclina un poco la balanza. La pista es que deciden los programas: dos partidas con los mismos suelen acabar en el mismo lado.",
+   "verdict": "acierto",
    "date": "2027-01-02",
    "absence": false,
    "corrected": null,
    "page": "experimentos/180/",
    "report": "informes/180.md",
-   "data": []
+   "data": [
+    "datos/180-results.json"
+   ]
   }
  ]
 }
