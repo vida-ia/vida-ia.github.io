@@ -492,3 +492,30 @@ test('with farLoss that share of the young born far away is lost with its energy
   assert.ok(Math.abs(born(0, 0.4) - 0.6) < 0.08);
   assert.throws(() => new World({ ...quiet, farLoss: 1.1 }, 1, []), /farLoss/);
 });
+
+test('with an afar of its own, a parent sends that share of its young far away and its children inherit it, one tenth up or down now and then', () => {
+  const quiet = { ...withoutMutation(parseConfig(baseline)), width: 90, height: 90, packetsPerTick: 0 };
+  const program: Genome = Uint8Array.from([1, 0, 1, 15, 0, 0, ...Array(24).fill(0)]);
+  const births = (afar: number | undefined, afarRate: number | undefined, farLoss = 0) => seeds.map((seed) => {
+    const world = new World({ ...quiet, afarRate, farLoss }, seed, []);
+    const parent = world.place(program, 4_000, 200, 0);
+    if (afar !== undefined) parent.afar = afar;
+    world.act(parent);
+    assert.equal(energyBalance(world), 0);
+    const child = world.organisms().find((o) => o.parentId === parent.id);
+    return { born: child !== undefined, far: child !== undefined && ![1, 2, 3, 4].some((dir) => world.neighbour(parent.cell, dir) === child.cell), afar: child?.afar };
+  });
+  const share = (list: ReturnType<typeof births>, of: 'born' | 'far') => list.filter((b) => b[of]).length / list.length;
+  assert.equal(share(births(0, 0), 'far'), 0);
+  assert.ok(Math.abs(share(births(3, 0), 'far') - 0.3) < 0.08);
+  assert.ok(share(births(10, 0), 'far') > 0.97);
+  assert.equal(share(births(undefined, 0), 'far'), 0);
+  // Only those sent far away can be lost.
+  assert.equal(share(births(0, 0, 1), 'born'), 1);
+  assert.equal(share(births(10, 0, 1), 'born'), 0);
+  assert.deepEqual(new Set(births(3, 0).map((b) => b.afar)), new Set([3]));
+  assert.deepEqual(new Set(births(3, 1).map((b) => b.afar)), new Set([2, 4]));
+  assert.deepEqual(new Set(births(0, 1).map((b) => b.afar)), new Set([0, 1]));
+  assert.deepEqual(new Set(births(10, 1).map((b) => b.afar)), new Set([9, 10]));
+  assert.deepEqual(new Set(births(undefined, 1).map((b) => b.afar)), new Set([undefined]));
+});

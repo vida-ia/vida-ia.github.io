@@ -1373,6 +1373,13 @@ export const SERIES: readonly Series[] = [
         result: 'Sí, con parásitos de barrio. Quienes mandan lejos a sus crías, perdiendo el 40 %, pasan del 10 al 20,9 % de los vivos. Sin parásitos bajan al 2 %.',
         learned: 'Los parásitos bastan para que una costumbre cara se abra paso desde pocos. No gana siempre: lo más frecuente es que se pierda.',
       },
+      {
+        id: '179-que-cambie-sola', verdict: 'en-marcha', date: '2027-01-02',
+        question: '¿Adónde llega la costumbre de separarse si puede cambiar sola?',
+        prediction: 'A sitios opuestos. Empezando en 5 de cada 10 crías mandadas lejos, y perdiéndose el 40 % de ellas, con parásitos de barrio subiría y sin parásitos bajaría.',
+        result: 'Todavía calculando.',
+        learned: 'Pendiente.',
+      },
     ],
   },
 ];
