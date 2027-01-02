@@ -115,7 +115,7 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 
 **Si separarse cuesta caro, lo sostienen los parásitos.** Cuando se pierde el 40 % de las crías que se mandan lejos, quienes lo hacen bajan de la mitad al 7 % en un mundo sano, y se quedan en el 49 % con parásitos de barrio. [177](../experimentos/177/) Incluso empezando pocos: del 10 % pasan al 21 % con parásitos y bajan al 2 % sin ellos. [178](../experimentos/178/) Y si la costumbre puede cambiar sola, sube con parásitos y baja sin ellos. [179](../experimentos/179/) Casi siempre acaba en un extremo o en el otro, y por dónde empiece importa poco. [180](../experimentos/180/) Lo llevan los programas: si los que quedan vuelven a empezar, suelen acabar en el mismo lado. [181](../experimentos/181/)
 
-**Los programas largos no necesitan separarse.** Doce instrucciones que nunca se ejecutan bastan para que las crías mandadas lejos bajen de 5,9 a 2,3 de cada 10 con parásitos de barrio. Sin parásitos no cambian nada parecido. [182](../experimentos/182/)
+**Los programas largos no necesitan separarse.** Doce instrucciones que nunca se ejecutan bastan para que las crías mandadas lejos bajen de 5,9 a 2,3 de cada 10 con parásitos de barrio. Sin parásitos no cambian nada parecido. [182](../experimentos/182/) En parte es porque cambian más en cada nacimiento, pero ser largo protege también con los mismos cambios. [183](../experimentos/183/)
 
 **Esa dosis compite mejor que los extremos.** Mezclarse en tres de cada diez crías acaba con el 73 % de los vivos contra quienes lo hacen siempre, y con el 57 % contra quienes no lo hacen nunca. [159](../experimentos/159/)
 

@@ -73,3 +73,37 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 183001 183250 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/183-largos-o-cambiantes/run.ts
 node experiments/183-largos-o-cambiantes/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-02 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan los 250 mundos; pedía 225. No se extinguió ninguna partida. Los largos miden de media 1,55 veces lo que los cortos.
+
+Crías mandadas lejos, de cada 10:
+
+| | Pocos cambios | Muchos cambios |
+|---|---|---|
+| **Cortos** | 5,7 | 4,6 |
+| **Largos** | 3,9 | **2,4** |
+
+1. **Los cambios: a igual longitud, ¿cambiar más baja la costumbre? Sí.** Baja 1,3 crías de cada 10, con un intervalo del 95 % de 1,0 a 1,6, p = 0,00005. Predicción cumplida.
+2. **La longitud: con los mismos cambios, ¿ser largo la baja? Sí.** Baja 2,0, de 1,7 a 2,4, p = 0,00005. Predicción cumplida.
+
+**Lo que miraba sin predicción:** las dos filas y las dos columnas van en el mismo sentido por su cuenta, las cuatro con p = 0,00005. Muertes por parásitos, mediana:
+
+| | Pocos cambios | Muchos cambios |
+|---|---|---|
+| **Cortos** | 98.546 | 42.358 |
+| **Largos** | 75.169 | **13.646** |
+
+## Conclusión
+
+**Mi explicación del 182 se quedaba corta.** Cambiar más al nacer protege, pero ser largo protege también con los mismos cambios, y al menos tanto.
+
+**Una explicación posible de lo segundo:** en un programa largo, añadir o quitar una instrucción desplaza todo lo de detrás y lo deja irreconocible de golpe. Además, el relleno puede cambiar sin estropear nada. No he separado esas dos ideas.
+
+**Lo que no prueba:**
+
+- Por qué protege la longitud por sí misma.
+- Que las poblaciones elijan esa defensa. Aquí la longitud la ponía yo y no podía cambiar.
