@@ -65,3 +65,34 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 186001 186200 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/186-pagar-por-mezclarse/run.ts
 node experiments/186-pagar-por-mezclarse/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-02 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 197 de los 200 mundos; pedía 180. Se extinguieron 3 partidas con la mezcla cara y ninguna de las otras.
+
+| | Mezclan, de cada 10 | Mandan lejos, de cada 10 | Instrucciones, media | Muertes por parásitos, mediana |
+|---|---|---|---|---|
+| Mezcla gratis | 3,0 | 1,8 | 22,0 | 10.833 |
+| Mezcla cara | **1,0** | 2,3 | **26,7** | 21.991 |
+| Mezcla cara, sin parásitos | 0,6 | 1,5 | 19,0 | 0 |
+
+1. **¿Se mezclan menos si cuesta? Sí.** Mezclan a 2,0 crías menos de cada 10, con un intervalo del 95 % de 1,8 a 2,2, p = 0,00005. Predicción cumplida.
+2. **¿Vuelven a alargarse? Sí.** Acaban 4,8 instrucciones más largos, de 3,8 a 5,8, p = 0,00005. Predicción cumplida.
+3. **¿Siguen mezclándose por los parásitos? Sí, un poco.** Mezclan a 0,33 crías más de cada 10 que sin ellos, de 0,26 a 0,40, p = 0,00005. Pasa en 147 de 197 mundos. Predicción cumplida.
+
+**Lo que miraba sin predicción:** también mandan lejos a 0,4 crías más de cada 10 cuando mezclarse cuesta, de 0,2 a 0,7, p = 0,004.
+
+## Conclusión
+
+**La mezcla aguanta el precio, pero solo en parte.** Cae a un tercio, y las otras dos defensas ocupan el hueco. Aun así, los parásitos la mantienen por encima de un mundo sano que paga lo mismo.
+
+**La victoria del 185 dependía mucho de que fuera gratis.** Con el mismo precio que separarse, ya no manda sola: quedan las tres, repartidas.
+
+**Un poco de mezcla parece bastar para mucho.** Con 1 de cada 10 crías mezcladas, los programas se quedan en unas 27 instrucciones. En el 185, sin poder mezclarse, llegaban a 37. Son experimentos distintos, así que la comparación es solo orientativa.
+
+**Lo que no prueba:**
+
+- Cuál elegirían si alargarse se pagara igual, en crías perdidas.
+- Qué pasa con otros parásitos. Estos apenas se mueven.

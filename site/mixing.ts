@@ -117,7 +117,7 @@ Es todo o nada: gana del todo más veces que la suerte, pero cuando pierde, qued
 
 **Los programas largos no necesitan separarse.** Doce instrucciones que nunca se ejecutan bastan para que las crías mandadas lejos bajen de 5,9 a 2,3 de cada 10 con parásitos de barrio. Sin parásitos no cambian nada parecido. [182](../experimentos/182/) En parte es porque cambian más en cada nacimiento, pero ser largo protege también con los mismos cambios. [183](../experimentos/183/) Y si pueden elegir, es la defensa que más usan: los programas pasan de 19 a 35 instrucciones y las crías mandadas lejos bajan de 7,0 a 3,1. [184](../experimentos/184/)
 
-**Con las tres defensas a mano, la que más usan es mezclarse.** Si pueden, los programas se quedan en 22 instrucciones en vez de 37, separan un poco menos a la familia y mezclan a 3 de cada 10 crías, casi el doble que sin parásitos. Mezclarse era la única defensa gratis. [185](../experimentos/185/)
+**Con las tres defensas a mano, la que más usan es mezclarse.** Si pueden, los programas se quedan en 22 instrucciones en vez de 37, separan un poco menos a la familia y mezclan a 3 de cada 10 crías, casi el doble que sin parásitos. Mezclarse era la única defensa gratis. [185](../experimentos/185/) Si también se pierde el 40 % de las crías mezcladas, la mezcla cae a un tercio y las otras dos ocupan el hueco, pero sigue por encima de un mundo sin parásitos. [186](../experimentos/186/)
 
 **Esa dosis compite mejor que los extremos.** Mezclarse en tres de cada diez crías acaba con el 73 % de los vivos contra quienes lo hacen siempre, y con el 57 % contra quienes no lo hacen nunca. [159](../experimentos/159/)
 
