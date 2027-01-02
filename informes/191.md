@@ -70,3 +70,35 @@ En GitHub Actions, con la tarea `.github/workflows/worlds.yml`.
 seq 191001 191200 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/191-alejarse-del-vecino/run.ts
 node experiments/191-alejarse-del-vecino/analyze.ts
 ```
+
+## Resultados
+
+Ejecutado el 2027-01-02 en GitHub Actions. Datos en `results.json`.
+
+**Validez:** se cumple. Cuentan 192 de los 200 mundos; pedía 150. Se extinguieron 5 partidas sin mezcla, 3 con cualquiera y 3 con el vecino, todas con parásitos. **Control positivo:** los que nunca se mezclan mandan lejos 4,8 crías más de cada 10 que los que se mezclan con cualquiera, p = 0,00005.
+
+| | Crías lejos, de cada 10 |
+|---|---|
+| Con cualquiera | 2,0 |
+| Con el vecino | 1,9 |
+| Con cualquiera, sin parásitos | 2,0 |
+| Con el vecino, sin parásitos | 1,9 |
+| Sin mezcla, con parásitos | **6,8** |
+
+1. **Con parásitos, ¿cambia según la pareja? No lo veo.** Son 0,1 crías más de cada 10 con cualquiera, con un intervalo del 95 % de -0,2 a 0,4, p = 0,49. Predicción fallada.
+2. **¿Y sin parásitos? Tampoco.** Son 0,1 más, de -0,2 a 0,4, p = 0,44. Predicción fallada.
+
+**Lo que miraba sin predicción:** si todos se mezclan, tampoco veo que los parásitos cambien la costumbre, ni con cualquiera (0,0, de -0,3 a 0,3) ni con el vecino (0,0, de -0,2 a 0,3).
+
+## Conclusión
+
+**El ensayo me engañó.** En 21 mundos la diferencia era de 1,6 y de 1,3 crías, con p = 0,006 y 0,02. En 192 mundos se queda en 0,1. No hay nada que explicar.
+
+**Tampoco vuelve la idea de partida:** con el vecino no se alejan más.
+
+**Lo que sí se ve es el control, y es muy grande.** Si nadie se mezcla, los parásitos llevan a mandar lejos a casi 7 de cada 10 crías. Si todos se mezclan, a 2, lo mismo que en un mundo sin parásitos. Mezclarse deja sin trabajo a separarse.
+
+**Lo que no prueba:**
+
+- Que sean iguales. No fijé un margen de antemano, así que solo puedo dar los intervalos.
+- Cuánta mezcla hace falta para que separarse sobre. Aquí solo hay todo o nada.

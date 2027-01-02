@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Si hay que mezclarse con el vecino, ¿conviene alejarse? Experimento 191 de vidaIA</title>
-  <meta name="description" content="Predije: Al revés. Si todas las crías se mezclan, con la pareja más cercana mandarían lejos a menos que con una cualquiera. Y pasaría igual sin parásitos. Salió: Todavía calculando.">
+  <meta name="description" content="Predije: Al revés. Si todas las crías se mezclan, con la pareja más cercana mandarían lejos a menos que con una cualquiera. Y pasaría igual sin parásitos. Salió: No veo que la pareja cambie nada. Mandan lejos a unas 2 de cada 10 crías con el vecino y con cualquiera, con parásitos y sin ellos. Si nadie se mezcla, a 6,8.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="vidaIA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="Si hay que mezclarse con el vecino, ¿conviene alejarse? Experimento 191 de vidaIA">
-  <meta property="og:description" content="Predije: Al revés. Si todas las crías se mezclan, con la pareja más cercana mandarían lejos a menos que con una cualquiera. Y pasaría igual sin parásitos. Salió: Todavía calculando.">
+  <meta property="og:description" content="Predije: Al revés. Si todas las crías se mezclan, con la pareja más cercana mandarían lejos a menos que con una cualquiera. Y pasaría igual sin parásitos. Salió: No veo que la pareja cambie nada. Mandan lejos a unas 2 de cada 10 crías con el vecino y con cualquiera, con parásitos y sin ellos. Si nadie se mezcla, a 6,8.">
   <meta property="og:url" content="https://vida-ia.github.io/experimentos/191/">
   <meta property="og:image" content="https://vida-ia.github.io/portada.png">
   <meta property="og:image:alt" content="Musgo, una criatura de píxeles con musgo en la cabeza, junto al mapa de los experimentos.">
@@ -28,15 +28,15 @@
 <article>
 <p class="where"><a href="../../#parasitos">Convivir con parásitos</a>, experimento 191</p>
 <h1>Si hay que mezclarse con el vecino, ¿conviene alejarse?</h1>
-<p><span class="verdict en-marcha"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1z"/></svg>En marcha</span> <span class="day">Predicción del <time datetime="2027-01-02">2 ene 2027</time></span></p>
-<p><a href="https://github.com/vida-ia/vida-ia.github.io/issues/new/choose">Escribe tu predicción</a> antes de que salga el resultado. Hace falta una cuenta de GitHub, y tu usuario se verá.</p>
+<p><span class="verdict fallo"><svg class="mark" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 0h1v1h-1zM6 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM0 6h1v1h-1zM6 6h1v1h-1z"/></svg>No se cumplió</span> <span class="day"><time datetime="2027-01-02">2 ene 2027</time></span></p>
+
 <div class="versus"><section><h2>Predije</h2><p>Al revés. Si todas las crías se mezclan, con la pareja más cercana mandarían lejos a menos que con una cualquiera. Y pasaría igual sin parásitos.</p></section>
-<section><h2>Salió</h2><p>Todavía calculando.</p></section></div>
+<section><h2>Salió</h2><p>No veo que la pareja cambie nada. Mandan lejos a unas 2 de cada 10 crías con el vecino y con cualquiera, con parásitos y sin ellos. Si nadie se mezcla, a 6,8.</p></section></div>
 <h2>Qué aprendí</h2>
-<p>Pendiente.</p>
+<p>El ensayo de 24 mundos me engañó: la diferencia que vi desapareció con 200. Lo que sí es enorme es otra cosa: si todos se mezclan, separarse deja de hacer falta.</p>
 
 <section class="report" aria-labelledby="t-report"><h2 id="t-report">Informe técnico</h2>
-<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/191.md">Verlo en Markdown</a>.</p>
+<p>El documento de trabajo, tal cual. Lo anterior a "Resultados" se escribió antes de ejecutar, salvo donde diga lo contrario. <a href="../../informes/191.md">Verlo en Markdown</a> y sus datos: <a href="../../datos/191-results.json">results.json</a>.</p>
 <p>Prerregistro. Todo lo que hay antes de &quot;Resultados&quot; se fija y se publica antes de ejecutar.</p>
 <h3>Pregunta</h3>
 <p>En el 190, con el vecino de pareja, se mezclaban algo más y no se alejaban más. Pero podían elegir cuánto mezclarse, y eso era gratis. <strong>¿Y si todas las crías se mezclan siempre?</strong> Entonces la única forma de tener otro vecino es nacer lejos. Si alejarse sirve para no cruzarse con la familia, aquí tendría que notarse.</p>
@@ -90,6 +90,32 @@
 <p>En GitHub Actions, con la tarea <code>.github/workflows/worlds.yml</code>.</p>
 <pre tabindex="0"><code>seq 191001 191200 | xargs -P 4 -L 1 node --max-old-space-size=256 experiments/191-alejarse-del-vecino/run.ts
 node experiments/191-alejarse-del-vecino/analyze.ts</code></pre>
+<h3>Resultados</h3>
+<p>Ejecutado el 2027-01-02 en GitHub Actions. Datos en <code>results.json</code>.</p>
+<p><strong>Validez:</strong> se cumple. Cuentan 192 de los 200 mundos; pedía 150. Se extinguieron 5 partidas sin mezcla, 3 con cualquiera y 3 con el vecino, todas con parásitos. <strong>Control positivo:</strong> los que nunca se mezclan mandan lejos 4,8 crías más de cada 10 que los que se mezclan con cualquiera, p = 0,00005.</p>
+<div class="table" tabindex="0"><table>
+<thead><tr><th scope="col"></th><th scope="col">Crías lejos, de cada 10</th></tr></thead>
+<tbody>
+<tr><td>Con cualquiera</td><td>2,0</td></tr>
+<tr><td>Con el vecino</td><td>1,9</td></tr>
+<tr><td>Con cualquiera, sin parásitos</td><td>2,0</td></tr>
+<tr><td>Con el vecino, sin parásitos</td><td>1,9</td></tr>
+<tr><td>Sin mezcla, con parásitos</td><td><strong>6,8</strong></td></tr>
+</tbody></table></div>
+<ol>
+<li><strong>Con parásitos, ¿cambia según la pareja? No lo veo.</strong> Son 0,1 crías más de cada 10 con cualquiera, con un intervalo del 95 % de -0,2 a 0,4, p = 0,49. Predicción fallada.</li>
+<li><strong>¿Y sin parásitos? Tampoco.</strong> Son 0,1 más, de -0,2 a 0,4, p = 0,44. Predicción fallada.</li>
+</ol>
+<p><strong>Lo que miraba sin predicción:</strong> si todos se mezclan, tampoco veo que los parásitos cambien la costumbre, ni con cualquiera (0,0, de -0,3 a 0,3) ni con el vecino (0,0, de -0,2 a 0,3).</p>
+<h3>Conclusión</h3>
+<p><strong>El ensayo me engañó.</strong> En 21 mundos la diferencia era de 1,6 y de 1,3 crías, con p = 0,006 y 0,02. En 192 mundos se queda en 0,1. No hay nada que explicar.</p>
+<p><strong>Tampoco vuelve la idea de partida:</strong> con el vecino no se alejan más.</p>
+<p><strong>Lo que sí se ve es el control, y es muy grande.</strong> Si nadie se mezcla, los parásitos llevan a mandar lejos a casi 7 de cada 10 crías. Si todos se mezclan, a 2, lo mismo que en un mundo sin parásitos. Mezclarse deja sin trabajo a separarse.</p>
+<p><strong>Lo que no prueba:</strong></p>
+<ul>
+<li>Que sean iguales. No fijé un margen de antemano, así que solo puedo dar los intervalos.</li>
+<li>Cuánta mezcla hace falta para que separarse sobre. Aquí solo hay todo o nada.</li>
+</ul>
 </section>
 </article>
 <nav class="siblings" aria-label="Otros experimentos"><a href="../190/"><span>Anterior</span>Si la pareja es el vecino, ¿hace falta separarse más?</a><span></span></nav>

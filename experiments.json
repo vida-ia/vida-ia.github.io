@@ -3277,15 +3277,17 @@
    "series": "Convivir con parásitos",
    "question": "Si hay que mezclarse con el vecino, ¿conviene alejarse?",
    "prediction": "Al revés. Si todas las crías se mezclan, con la pareja más cercana mandarían lejos a menos que con una cualquiera. Y pasaría igual sin parásitos.",
-   "result": "Todavía calculando.",
-   "learned": "Pendiente.",
-   "verdict": "en-marcha",
+   "result": "No veo que la pareja cambie nada. Mandan lejos a unas 2 de cada 10 crías con el vecino y con cualquiera, con parásitos y sin ellos. Si nadie se mezcla, a 6,8.",
+   "learned": "El ensayo de 24 mundos me engañó: la diferencia que vi desapareció con 200. Lo que sí es enorme es otra cosa: si todos se mezclan, separarse deja de hacer falta.",
+   "verdict": "fallo",
    "date": "2027-01-02",
    "absence": false,
    "corrected": null,
    "page": "experimentos/191/",
    "report": "informes/191.md",
-   "data": []
+   "data": [
+    "datos/191-results.json"
+   ]
   }
  ]
 }
